@@ -85,6 +85,20 @@ TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_CLANG_COMPILE := false
 
+# EL TOOLCHAIN ES CRITICO, NO UN DETALLE: con GCC 9/11 el kernel compila limpio
+# y NO ARRANCA (5 builds verificados, ver docs/15-kernel.md). El de fabrica es
+#   gcc version 5.3.1 20160412 (Linaro GCC 5.3-2016.05)
+# y el binario que se ubica en prebuilts reporta exactamente esa cadena.
+# Se baja del Internet Archive: releases.linaro.org hoy redirige a una pagina
+# de contacto.
+#
+# Se fijan las DOS variables a proposito. BoardConfigKernel.mk las declara con
+# `?=`, asi que lo puesto aca gana. Si solo se define
+# TARGET_KERNEL_CROSS_COMPILE_PREFIX, KERNEL_TOOLCHAIN queda vacio y LineageOS
+# NO agrega el compilador al PATH: el build caeria en el GCC 4.9 de AOSP.
+KERNEL_TOOLCHAIN := $(abspath prebuilts/gcc/linux-x86/aarch64/aarch64-linux-gnu-5.3/bin)
+KERNEL_TOOLCHAIN_PREFIX := aarch64-linux-gnu-
+
 # --- Particiones ----------------------------------------------------------
 # [MEDIDO] Tamanos leidos de la tabla de particiones de la caja y de la
 # metadata liblp del respaldo de super, con herramientas/extraer-de-super.py:

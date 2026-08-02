@@ -11,8 +11,17 @@ $(call inherit-product, device/google/atv/products/atv_base.mk)
 # Idiomas
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
-# ABI de 32 bits: el vendor no tiene lib64 (0 archivos, MEDIDO)
-$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
+# ABI de 32 bits: el vendor no tiene lib64 (0 archivos, MEDIDO).
+#
+# NO se hereda core_64_bit_only.mk -- decia lo CONTRARIO de lo que el comentario
+# pretendia: ese archivo declara un userspace de 64 bits EXCLUSIVAMENTE
+# (zygote64, TARGET_SUPPORTS_32_BIT_APPS=false), y choca con TARGET_ARCH := arm
+# del BoardConfig. Sintoma que producia: modulos sin archivo instalado
+# ("Unknown installed file for module RSTestBackward19"), porque el empaquetado
+# buscaba variantes de 64 bits que este target no genera.
+#
+# Para ARM de 32 bits puro NO hay nada que heredar: es el comportamiento por
+# omision. core_64_bit.mk seria 64+32, y tampoco aplica sin lib64 en el vendor.
 
 PRODUCT_SOONG_NAMESPACES += $(COMMON_PATH)
 
