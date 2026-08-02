@@ -145,7 +145,8 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
 # [MEDIDO] El vendor exige VNDK 29 (ro.vndk.version=29, first_api_level=29).
 # Es Android 10; por eso una GSI moderna necesita traer el APEX de VNDK 29.
 BOARD_VNDK_VERSION := current
-PRODUCT_SHIPPING_API_LEVEL := 29
+# PRODUCT_SHIPPING_API_LEVEL es variable de PRODUCTO: en BoardConfig es de solo
+# lectura y aborta el lunch. Se declara en device/mbox/eros-p1/device.mk.
 BOARD_SYSTEMSDK_VERSIONS := 29
 
 # --- Otros ----------------------------------------------------------------

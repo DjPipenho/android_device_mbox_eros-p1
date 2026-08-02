@@ -8,7 +8,7 @@ $(call inherit-product, vendor/lineage/config/common_full_tv.mk)
 # GApps de TV para ARM 32: el vendor es de 32 bits, no hay lib64.
 $(call inherit-product-if-exists, vendor/gapps_tv/arm/arm-vendor.mk)
 
-PRODUCT_NAME := lineage_eros-p1
+PRODUCT_NAME := lineage_erosp1
 PRODUCT_DEVICE := eros-p1
 PRODUCT_MANUFACTURER := Allwinner
 PRODUCT_BRAND := mbox
