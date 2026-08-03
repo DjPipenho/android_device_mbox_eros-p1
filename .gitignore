@@ -1,0 +1,6 @@
+vendor/allwinner/cupid-common/.copyf.txt
+vendor/allwinner/cupid-common/.elfbin.txt
+vendor/allwinner/cupid-common/.elflib.txt
+vendor/allwinner/cupid-common/.kmods.txt
+*.bak
+*.bak-*

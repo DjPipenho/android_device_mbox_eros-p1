@@ -49,17 +49,18 @@ TARGET_NO_BOOTLOADER := true
 # mkbootimg toma base + offsets; con base 0x40078000 y el offset por defecto
 # 0x8000 se llega al kernel_addr medido. Coincide con el BoardConfig publicado
 # de eros-p1 [ARBOL].
-BOARD_KERNEL_BASE := 0x40078000
+BOARD_KERNEL_BASE := 0x40000000
 BOARD_KERNEL_PAGESIZE := 2048
-BOARD_KERNEL_TAGS_OFFSET := 0xfff88100
-BOARD_RAMDISK_OFFSET := 0x02f88000
-BOARD_DTB_OFFSET := 0x03f88000
+BOARD_KERNEL_TAGS_OFFSET := 0x00000100
+BOARD_RAMDISK_OFFSET := 0x03000000
+BOARD_DTB_OFFSET := 0x04000000
 BOARD_BOOTIMG_HEADER_VERSION := 2
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOTIMG_HEADER_VERSION)
 BOARD_MKBOOTIMG_ARGS += --base $(BOARD_KERNEL_BASE)
+BOARD_MKBOOTIMG_ARGS += --kernel_offset 0x00080000
 BOARD_MKBOOTIMG_ARGS += --pagesize $(BOARD_KERNEL_PAGESIZE)
 BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --ramdisk_offset $(BOARD_RAMDISK_OFFSET)
@@ -88,14 +89,13 @@ TARGET_KERNEL_CLANG_COMPILE := false
 # EL TOOLCHAIN ES CRITICO, NO UN DETALLE: con GCC 9/11 el kernel compila limpio
 # y NO ARRANCA (5 builds verificados, ver docs/15-kernel.md). El de fabrica es
 #   gcc version 5.3.1 20160412 (Linaro GCC 5.3-2016.05)
-# y el binario que se ubica en prebuilts reporta exactamente esa cadena.
-# Se baja del Internet Archive: releases.linaro.org hoy redirige a una pagina
-# de contacto.
+# y el binario que ponemos aca reporta exactamente esa cadena.
 #
 # Se fijan las DOS variables a proposito. BoardConfigKernel.mk las declara con
 # `?=`, asi que lo puesto aca gana. Si solo se define
 # TARGET_KERNEL_CROSS_COMPILE_PREFIX, KERNEL_TOOLCHAIN queda vacio y LineageOS
 # NO agrega el compilador al PATH: el build caeria en el GCC 4.9 de AOSP.
+# `abspath` resuelve contra la raiz del arbol, que es el cwd de make.
 KERNEL_TOOLCHAIN := $(abspath prebuilts/gcc/linux-x86/aarch64/aarch64-linux-gnu-5.3/bin)
 KERNEL_TOOLCHAIN_PREFIX := aarch64-linux-gnu-
 
@@ -116,6 +116,17 @@ BOARD_SUPER_PARTITION_SIZE := 2147483648
 BOARD_SUPER_PARTITION_GROUPS := sb
 BOARD_SB_SIZE := 2139095040
 BOARD_SB_PARTITION_LIST := system vendor product
+# super como UN dispositivo de bloque NATIVO (no retrofit). Sin esto,
+# words(BOARD_SUPER_PARTITION_BLOCK_DEVICES)=0 y build/make/core/Makefile salta
+# TODA la maquinaria de super.img (medido: super.img con 0 edges, bacon huerfano).
+# El metadata y el device son la MISMA particion fisica 'super' (medido en la
+# tabla de particiones). El tamano del device == BOARD_SUPER_PARTITION_SIZE.
+BOARD_SUPER_PARTITION_METADATA_DEVICE := super
+BOARD_SUPER_PARTITION_BLOCK_DEVICES := super
+BOARD_SUPER_PARTITION_SUPER_DEVICE_SIZE := 2147483648
+# Engancha INSTALLED_SUPERIMAGE_TARGET a droidcore para que super.img se
+# construya en el build por defecto (Makefile lo guarda tras esta bandera).
+BOARD_BUILD_SUPER_IMAGE_BY_DEFAULT := true
 
 # [MEDIDO] No hay particion odm: el grupo tiene exactamente tres.
 BOARD_USES_METADATA_PARTITION := true
@@ -151,7 +162,6 @@ TARGET_SCREEN_HEIGHT := 1080
 # --- SELinux --------------------------------------------------------------
 # [ESTANDAR] Rutas convencionales de politica. El vendor de fabrica trae su
 # propia politica; estas lineas agregan la del arbol.
-include device/lineage/sepolicy/common/sepolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
 
@@ -159,11 +169,26 @@ SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
 # [MEDIDO] El vendor exige VNDK 29 (ro.vndk.version=29, first_api_level=29).
 # Es Android 10; por eso una GSI moderna necesita traer el APEX de VNDK 29.
 BOARD_VNDK_VERSION := current
-# PRODUCT_SHIPPING_API_LEVEL es variable de PRODUCTO: en BoardConfig es de solo
-# lectura y aborta el lunch. Se declara en device/mbox/eros-p1/device.mk.
+# PRODUCT_SHIPPING_API_LEVEL va en device.mk (readonly aca)
 BOARD_SYSTEMSDK_VERSIONS := 29
 
 # --- Otros ----------------------------------------------------------------
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 BOARD_ROOT_EXTRA_FOLDERS := metadata
+
+
+# Vendor legacy (Android 10, prebuilt): sus HALs cerradas leen ~20 propiedades
+# sin namespace de vendor (persist.disp.*, ro.sys.gralloc_carveout_enable,
+# audio.hdmi.*, persist.sys.hdmistrategy...). NO se pueden renombrar: los blobs
+# las invocan por esos nombres exactos y no hay fuente. El property_contexts DEBE
+# etiquetarlas o quedan sin label (denegaciones SELinux). Este es el mecanismo
+# OFICIAL de AOSP para vendors legacy prebuilt; solo relaja el chequeo de VTS
+# (certificacion Google, irrelevante para una ROM personal). NO es un atajo tipo
+# stock/GSI ni evita un chequeo que pudieramos satisfacer.
+BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
+
+# Vendor legacy (A10, prebuilt): sus props no siguen el modelo de propiedad
+# de sysprops de A11+. Flag oficial de AOSP para vendor prebuilt (permitido con
+# shipping API 29). Hermano de BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE.
+BUILD_BROKEN_ENFORCE_SYSPROP_OWNER := true

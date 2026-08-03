@@ -1,0 +1,1392 @@
+// Generado por herramientas/armar-vendor-completo.sh. NO editar a mano.
+// ELF (bin + .so) del vendor de fabrica como prebuilts de soong. El build
+// RECHAZA ELF en PRODUCT_COPY_FILES; este es el mecanismo correcto.
+soong_namespace {
+}
+
+cc_prebuilt_binary {
+    name: "busybox",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/busybox"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "busybox-smp",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/busybox-smp"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "cpu_monitor",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/cpu_monitor"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "crda",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/crda"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "crda.uevent",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/crda.uevent"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "dispconfig",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/dispconfig"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "dom2reg",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/dom2reg"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "hdcptool",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hdcptool"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.audio@2.0-service",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/android.hardware.audio@2.0-service"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.drm@1.2-service-lazy.widevine",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/android.hardware.drm@1.2-service-lazy.widevine"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.sensors@2.0-service",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/android.hardware.sensors@2.0-service"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "hostapd",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/hostapd"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "null",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/null"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "tee_supplicant",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/tee_supplicant"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "wireless_hwinfo",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/wireless_hwinfo"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "wpa_supplicant",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/hw/wpa_supplicant"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "memtester",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/memtester"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "mtop",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/mtop"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "parsedispconfig",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/parsedispconfig"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "regdbdump",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/regdbdump"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "rootservice",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/rootservice"],
+        },
+    },
+}
+
+cc_prebuilt_binary {
+    name: "slabinfo",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/bin/slabinfo"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvtswidevine",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "drm-vts-test-libs",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/drm-vts-test-libs/libvtswidevine.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libGLES_mali",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "egl",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/egl/libGLES_mali.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "audio.primary.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/audio.primary.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "camera.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/camera.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "gatekeeper.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/gatekeeper.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "gralloc.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/gralloc.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "hdmi_cec.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/hdmi_cec.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "hwcomposer.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/hwcomposer.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "memtrack.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/memtrack.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "power.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/power.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "sound_trigger.primary.cupid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "hw",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/hw/sound_trigger.primary.cupid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libMemAdapter",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libMemAdapter.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libOmxCore",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libOmxCore.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libOmxVdec",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libOmxVdec.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libOmxVenc",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libOmxVenc.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libVE",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libVE.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawavs",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawavs.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawavs2",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawavs2.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawh264",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawh264.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawh265",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawh265.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawh265soft",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawh265soft.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmjpeg",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmjpeg.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmjpegplus",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmjpegplus.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg2",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg2.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg4base",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg4base.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg4dx",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg4dx.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg4h263",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg4h263.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg4normal",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg4normal.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawmpeg4vp6",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawmpeg4vp6.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawvp6soft",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawvp6soft.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawvp8",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawvp8.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawvp9Hw",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawvp9Hw.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawvp9HwAL",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawvp9HwAL.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawvp9soft",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawvp9soft.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawwmv12soft",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawwmv12soft.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libawwmv3",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libawwmv3.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-broadcom",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libbt-broadcom.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-realtek",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libbt-realtek.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-sprd",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libbt-sprd.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-xradio",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libbt-xradio.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libcdc_base",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libcdc_base.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libdisplayconfig",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libdisplayconfig.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libdisplayd",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libdisplayd.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libedid",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libedid.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libhdr",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libhdr.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libhwc_config",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libhwc_config.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "liblowi_wifihal",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/liblowi_wifihal.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libplayreadypk",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libplayreadypk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libproc",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libproc.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libstagefrighthw",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libstagefrighthw.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libsync_aw",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libsync_aw.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libteec",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libteec.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libtinyalsa_audio",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libtinyalsa_audio.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvdecoder",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libvdecoder.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvenc_base",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libvenc_base.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvenc_codec",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libvenc_codec.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvencoder",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libvencoder.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvideoengine",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libvideoengine.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwebrtc_audio_preprocessing",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwebrtc_audio_preprocessing.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi-hal-bcm",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwifi-hal-bcm.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi-hal-rtk",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwifi-hal-rtk.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi-hal-sprd",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwifi-hal-sprd.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi-hal-ssv",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwifi-hal-ssv.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi-hal-xradio",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwifi-hal-xradio.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwpa_client",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwpa_client.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwvhidl",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libwvhidl.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libplayreadydrmplugin",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "mediadrm",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/mediadrm/libplayreadydrmplugin.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libwvdrmengine",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    relative_install_path: "mediadrm",
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/mediadrm/libwvdrmengine.so"],
+        },
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.display.config@1.0-impl",
+    owner: "allwinner",
+    vendor: true,
+    compile_multilib: "32",
+    check_elf_files: false,
+    strip: { none: true },
+    prefer: true,
+    target: {
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/vendor.display.config@1.0-impl.so"],
+        },
+    },
+}
+

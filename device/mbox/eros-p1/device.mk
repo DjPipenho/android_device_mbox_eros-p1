@@ -20,3 +20,11 @@ PRODUCT_SUPPORTS_BLUETOOTH := false
 PRODUCT_SHIPPING_API_LEVEL := 29
 
 $(call inherit-product, vendor/allwinner/cupid-common/cupid-common-vendor.mk)
+
+# El kernel es Allwinner 5.4.125 (GKI-R) pero el dispositivo es Q (manifest
+# target-level=4). check_vintf no reconcilia esa combo (no compatible kernel
+# requirement en FCM 5). El kernel arranca la caja de fabrica; no vamos a
+# tocarlo (solo el Linaro 5.3 bootea). Flag oficial de AOSP para kernels legacy
+# que no cumplen los requisitos VINTF estrictos; afecta garantias de OTA, no el
+# boot. Hermano de los BUILD_BROKEN de vendor legacy.
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false

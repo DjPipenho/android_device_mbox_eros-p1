@@ -8,6 +8,15 @@ COMMON_PATH := device/allwinner/cupid-common
 # Android TV: esta plataforma es de cajas de TV (ro.product.vendor.platform=homlet)
 $(call inherit-product, device/google/atv/products/atv_base.mk)
 
+# Launcher de TV. HUECO REAL DETECTADO: atv_base.mk trae TvSettings,
+# TvProvider, SystemUI y los overlays, pero NINGUN launcher --
+# TvSampleLeanbackLauncher solo lo declaran aosp_tv_* y gsi_tv_base, que no
+# heredamos. Sin esto la ROM arranca a una pantalla vacia.
+# LeanbackIME ya viene por vendor/lineage/config/common_tv.mk (verificado:
+# packages/inputmethods/LeanbackIME esta en el arbol).
+PRODUCT_PACKAGES += \
+    TvSampleLeanbackLauncher
+
 # Idiomas
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
@@ -15,10 +24,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 #
 # NO se hereda core_64_bit_only.mk -- decia lo CONTRARIO de lo que el comentario
 # pretendia: ese archivo declara un userspace de 64 bits EXCLUSIVAMENTE
-# (zygote64, TARGET_SUPPORTS_32_BIT_APPS=false), y choca con TARGET_ARCH := arm
-# del BoardConfig. Sintoma que producia: modulos sin archivo instalado
-# ("Unknown installed file for module RSTestBackward19"), porque el empaquetado
-# buscaba variantes de 64 bits que este target no genera.
+# (zygote64, TARGET_SUPPORTS_32_BIT_APPS=false), y choca con
+# TARGET_ARCH := arm del BoardConfig. Sintoma que producia: modulos sin archivo
+# instalado ("Unknown installed file for module RSTestBackward19"), porque se
+# buscaban variantes de 64 bits que este target no genera.
 #
 # Para ARM de 32 bits puro NO hay nada que heredar: es el comportamiento por
 # omision. core_64_bit.mk seria 64+32, y tampoco aplica sin lib64 en el vendor.
@@ -60,7 +69,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.ethernet.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.ethernet.xml \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml \
-    frameworks/native/data/etc/android.software.leanback.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.leanback.xml \
     frameworks/native/data/etc/android.hardware.hdmi.cec.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.hdmi.cec.xml
 
 # --- Lo que esta caja NO tiene --------------------------------------------
@@ -69,3 +77,13 @@ PRODUCT_COPY_FILES += \
 # ataque sin beneficio. Se apagan a nivel producto.
 PRODUCT_SUPPORTS_CAMERA := false
 PRODUCT_SUPPORTS_TUNER := false
+
+# --- Particiones dinamicas: declaracion del lado PRODUCTO --------------------
+# Los BOARD_SUPER_* viven en BoardConfigCommon.mk (lado board), pero faltaba la
+# contraparte de producto. Sin ella, product_config.mk (ifndef ...:=$(PRODUCT_USE
+# _DYNAMIC_PARTITIONS)) congela PRODUCT_BUILD_SUPER_PARTITION en falso ANTES de
+# que board_config infiera dynamic=true desde BOARD_SUPER_PARTITION_SIZE. Efecto
+# medido: super.img con 0 edges, ninguna imagen construida, bacon huerfano.
+# Declararla aca es lo canonico que hace todo device tree real de particiones
+# dinamicas; NO es un override sobre un GSI (gsi_release NO esta en el cierre).
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
