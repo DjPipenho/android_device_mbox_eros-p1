@@ -192,3 +192,14 @@ BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
 # de sysprops de A11+. Flag oficial de AOSP para vendor prebuilt (permitido con
 # shipping API 29). Hermano de BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE.
 BUILD_BROKEN_ENFORCE_SYSPROP_OWNER := true
+
+# Habilita el paquete OTA (zip instalable de LineageOS): build/make/core/Makefile
+# pone build_ota_package:=false si recovery_fstab esta vacio. Usamos el fstab del
+# vendor de fabrica (particiones dinamicas system/vendor/product + super/data).
+TARGET_RECOVERY_FSTAB := vendor/allwinner/cupid-common/proprietary/vendor/etc/fstab.sun50iw9p1
+
+# El OTA no-A/B (blockimgdiff) usa el tamano de cache para trocear transferencias
+# (assert cache_size is not None). El device tiene particion cache real (fstab)
+# pero no se declaraba el tamano. 256MB: valor seguro para trocear un OTA completo.
+BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
+BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
