@@ -19,4 +19,4 @@ PRODUCT_SUPPORTS_BLUETOOTH := false
 
 PRODUCT_SHIPPING_API_LEVEL := 29
 
-$(call inherit-product, vendor/mbox/eros-p1/eros-p1-vendor.mk)
+$(call inherit-product, vendor/allwinner/cupid-common/cupid-common-vendor.mk)

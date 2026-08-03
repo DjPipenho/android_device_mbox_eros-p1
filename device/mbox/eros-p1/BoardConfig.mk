@@ -31,4 +31,4 @@ BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
 include device/allwinner/cupid-common/BoardConfigCommon.mk
 
 # --- Blobs ----------------------------------------------------------------
-include vendor/mbox/eros-p1/BoardConfigVendor.mk
+include vendor/allwinner/cupid-common/BoardConfigVendor.mk
