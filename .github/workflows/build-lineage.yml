@@ -10,7 +10,7 @@ name: Compilar LineageOS (H_BOX_TS)
       target:
         description: 'Objetivo(s) de build'
         required: true
-        default: 'bootimage superimage'
+        default: 'bootimage'
 
 jobs:
   build:
@@ -77,7 +77,9 @@ jobs:
           export LC_ALL=C
           source build/envsetup.sh
           lunch lineage_erosp1-userdebug
-          mka ${{ github.event.inputs.target }} -j$(nproc --all)
+          df -h /
+          free -g || true
+          mka ${{ github.event.inputs.target }} -j2
 
       - name: Espacio tras compilar
         if: always()
