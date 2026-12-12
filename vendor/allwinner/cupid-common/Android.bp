@@ -312,21 +312,7 @@ cc_prebuilt_binary {
     },
 }
 
-cc_prebuilt_binary {
-    name: "rootservice",
-    owner: "allwinner",
-    vendor: true,
-    compile_multilib: "32",
-    check_elf_files: false,
-    strip: { none: true },
-    prefer: true,
-    target: {
-        android_arm: {
-            srcs: ["proprietary/vendor/bin/rootservice"],
-        },
-    },
-}
-
+// rootservice: no presente en el vendor de la H_BOX_TS — modulo retirado (build v2).
 cc_prebuilt_binary {
     name: "slabinfo",
     owner: "allwinner",

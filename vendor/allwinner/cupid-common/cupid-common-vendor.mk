@@ -92,7 +92,6 @@ PRODUCT_PACKAGES += \
     parsedispconfig \
     power.cupid \
     regdbdump \
-    rootservice \
     slabinfo \
     sound_trigger.primary.cupid \
     tee_supplicant \
