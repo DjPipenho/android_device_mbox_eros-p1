@@ -12,7 +12,7 @@ PRODUCT_NAME := lineage_erosp1
 PRODUCT_DEVICE := eros-p1
 PRODUCT_MANUFACTURER := Allwinner
 PRODUCT_BRAND := mbox
-PRODUCT_MODEL := ATV-X3PLUS
+PRODUCT_MODEL := H_BOX_TS
 
 # [MEDIDO] Huella del vendor de fabrica. OJO: es un spoof de Pixel 2 que puso
 # el fabricante -'walleye' es el Pixel 2- y encima mal hecho: dice

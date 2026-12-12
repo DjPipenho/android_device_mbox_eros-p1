@@ -1,23 +1,5 @@
-# Blobs propietarios para ATV-X3PLUS (eros-p1) — Allwinner H616 / cupid
-#
-# COMO SE GENERO: se tomo la lista del vendor publicado
-# (lineage-on-allwinner/android_vendor_allwinner_cupid-common, 164 archivos) y
-# se verifico cual existe REALMENTE en el vendor.img de esta caja.
-# Resultado: 153 de 164 presentes.
-#
-# Los 11 ausentes NO son un error: son de otra variante de placa y confirman
-# las diferencias que ya habiamos medido en el hardware.
-#   - firmware Broadcom AP6256 / BCM43456  -> esa caja tiene WiFi+BT Broadcom;
-#     ESTA tiene SSV6006C (modulo ssv6x5x) y NO tiene Bluetooth (el HAL corre
-#     pero /sys/class/bluetooth esta vacio)
-#   - HAL widevine @1.4 -> esta caja trae @1.2
-#
-# IMPORTANTE: aunque los NOMBRES coincidan, varios BINARIOS diferen. Verificado
-# por md5 contra el vendor publicado:
-#   libVE.so       IDENTICO      libawh264.so   IDENTICO
-#   libOmxVdec.so  DISTINTO      libawh265.so   DISTINTO
-# Por eso los blobs hay que extraerlos de ESTA caja, no copiarlos del repo
-# publicado. Este archivo dice QUE extraer; extract-files.sh dice DE DONDE.
+# Blobs H_BOX_TS (eros-p1/cupid) — lista adaptada: base Filarh (153) verificada en
+# vendor-rootfs de esta caja + AIC8800 (48) + rc wifi/bt de stock.
 vendor/etc/bt_configure_pskey.ini
 vendor/etc/bt_configure_rf.ini
 vendor/etc/firmware/EXEC_KERNEL_IMAGE.bin
@@ -171,3 +153,54 @@ vendor/lib/libwvhidl.so
 vendor/lib/mediadrm/libwvdrmengine.so
 vendor/lib/optee_armtz/2233b43b-cec6-449a-9509469f5023e425.ta
 vendor/lib/optee_armtz/663d017b-102d-4fe0-c086523e1c754846.ta
+vendor/etc/firmware/fmacfw_patch_tbl_8800dc_h_u02.bin
+vendor/etc/firmware/fw_patch_table_8800dc_u02h.bin
+vendor/etc/firmware/fw_adid_8800d80_u02.bin
+vendor/etc/firmware/fw_patch_8800dc_u02h.bin
+vendor/etc/firmware/fw_patch_8800dc_u02.bin
+vendor/etc/firmware/fw_adid_8800dc_u02.bin
+vendor/etc/firmware/aic_userconfig_8800d80.txt
+vendor/etc/firmware/fw_patch_table_8800d80_u02.bin
+vendor/etc/firmware/fw_adid_8800dc_u02h.bin
+vendor/etc/firmware/fw_patch_8800d80_u02.bin
+vendor/etc/firmware/fmacfw_patch_tbl_8800dc_u02.bin
+vendor/etc/firmware/fmacfw_calib_8800dc_h_u02.bin
+vendor/etc/firmware/fmacfw_patch_8800dc_u02.bin
+vendor/etc/firmware/fmacfw_8800d80_u02.bin
+vendor/etc/firmware/fmacfw_calib_8800dc_u02.bin
+vendor/etc/firmware/aic_userconfig_8800dc.txt
+vendor/etc/firmware/lmacfw_rf_8800dc.bin
+vendor/etc/firmware/fmacfw_8800d80_h_u02.bin
+vendor/etc/firmware/fmacfw_patch_8800dc_h_u02.bin
+vendor/etc/firmware/fw_patch_table_8800dc_u02.bin
+vendor/etc/firmware/lmacfw_rf_8800d80_u02.bin
+vendor/etc/firmware/aic_userconfig.txt
+vendor/etc/firmware/aic8800dc/fmacfw_patch_tbl_8800dc_h_u02.bin
+vendor/etc/firmware/aic8800dc/fw_patch_table_8800dc_u02h.bin
+vendor/etc/firmware/aic8800dc/fw_patch_8800dc_u02h.bin
+vendor/etc/firmware/aic8800dc/fw_patch_8800dc_u02.bin
+vendor/etc/firmware/aic8800dc/fw_adid_8800dc_u02.bin
+vendor/etc/firmware/aic8800dc/fw_adid_8800dc_u02h.bin
+vendor/etc/firmware/aic8800dc/fmacfw_patch_tbl_8800dc_u02.bin
+vendor/etc/firmware/aic8800dc/fmacfw_calib_8800dc_h_u02.bin
+vendor/etc/firmware/aic8800dc/fmacfw_patch_8800dc_u02.bin
+vendor/etc/firmware/aic8800dc/fmacfw_calib_8800dc_u02.bin
+vendor/etc/firmware/aic8800dc/aic_userconfig_8800dc.txt
+vendor/etc/firmware/aic8800dc/lmacfw_rf_8800dc.bin
+vendor/etc/firmware/aic8800dc/fmacfw_patch_8800dc_h_u02.bin
+vendor/etc/firmware/aic8800dc/fw_patch_table_8800dc_u02.bin
+vendor/etc/firmware/aic8800d80/fw_adid_8800d80_u02.bin
+vendor/etc/firmware/aic8800d80/aic_userconfig_8800d80.txt
+vendor/etc/firmware/aic8800d80/fw_patch_table_8800d80_u02.bin
+vendor/etc/firmware/aic8800d80/fw_patch_8800d80_u02.bin
+vendor/etc/firmware/aic8800d80/fmacfw_8800d80_u02.bin
+vendor/etc/firmware/aic8800d80/fmacfw_8800d80_h_u02.bin
+vendor/etc/firmware/aic8800d80/lmacfw_rf_8800d80_u02.bin
+vendor/lib/libbt-aic.so
+vendor/lib/libwifi-hal-aic.so
+vendor/modules/aic8800_fdrv.ko
+vendor/modules/aic8800_bsp.ko
+vendor/modules/aic8800_btlpm.ko
+vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc
+vendor/etc/init/android.hardware.bluetooth@1.0-service.rc
+vendor/etc/init/init.bluetooth.common.rc

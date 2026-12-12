@@ -26,10 +26,10 @@ COMMON_PATH := device/allwinner/cupid-common
 # en el IKCONFIG del kernel de fabrica), asi que la limitacion es del vendor,
 # no del SoC.
 TARGET_ARCH := arm
-TARGET_ARCH_VARIANT := armv7-a-neon
+TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_ABI := armeabi-v7a
 TARGET_CPU_ABI2 := armeabi
-TARGET_CPU_VARIANT := generic
+TARGET_CPU_VARIANT := cortex-a53
 TARGET_CPU_VARIANT_RUNTIME := cortex-a53
 
 TARGET_USES_64_BIT_BINDER := true
@@ -74,6 +74,7 @@ BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_KERNEL_CMDLINE := \
     firmware_class.path=/vendor/etc/firmware \
     selinux=1 \
+    androidboot.selinux=permissive \
     androidboot.dtbo_idx=0,1,2 \
     buildvariant=userdebug
 

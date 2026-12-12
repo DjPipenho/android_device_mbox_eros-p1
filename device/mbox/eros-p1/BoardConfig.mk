@@ -32,3 +32,9 @@ include device/allwinner/cupid-common/BoardConfigCommon.mk
 
 # --- Blobs ----------------------------------------------------------------
 include vendor/allwinner/cupid-common/BoardConfigVendor.mk
+
+# H_BOX_TS: primer boot con kernel/DTB de stock (probados en esta placa,
+# del recovery de fabrica). Evita depender de un arbol de kernel 4.9
+# que no esta publicado; el port de kernel nuevo va en una fase posterior.
+TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/kernel
+TARGET_KERNEL_SOURCE :=
