@@ -12,6 +12,9 @@ name: Compilar LineageOS (H_BOX_TS)
         required: true
         default: 'bootimage'
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-22.04
@@ -70,6 +73,16 @@ jobs:
           ls -la lineage/device/mbox/eros-p1
           ls lineage/vendor/mbox/eros-p1/proprietary/etc/firmware | head
 
+      - name: Swap anti-OOM
+        run: |
+          sudo fallocate -l 12G /swapfile2 2>/dev/null || sudo dd if=/dev/zero of=/swapfile2 bs=1M count=12288 status=none
+          sudo chmod 600 /swapfile2
+          sudo mkswap /swapfile2
+          sudo swapon /swapfile2 || true
+          sudo sysctl vm.swappiness=10 || true
+          free -g
+          df -h /
+
       - name: Compilar
         run: |
           cd lineage
@@ -79,7 +92,17 @@ jobs:
           lunch lineage_erosp1-userdebug
           df -h /
           free -g || true
-          mka ${{ github.event.inputs.target }} -j2
+          mkdir -p /tmp/logpush && cd /tmp/logpush && git init -q -b build-log && git config user.email "ci@localhost" && git config user.name "ci" && git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          cd $GITHUB_WORKSPACE/lineage
+          ( while true; do sleep 180; cp build.log /tmp/logpush/build.log 2>/dev/null || true; cd /tmp/logpush && git add build.log && git commit -q -m "build log $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true; cd $GITHUB_WORKSPACE/lineage; echo "[keepalive] $(date -u +%H:%M:%SZ)"; df -h / | tail -1; free -m | head -2; done ) &
+          LOGPID=$!
+          set -o pipefail
+          mka ${{ github.event.inputs.target }} -j2 2>&1 | tee build.log
+          EXITCODE=$?
+          kill $LOGPID 2>/dev/null || true
+          cp build.log /tmp/logpush/build.log 2>/dev/null || true
+          cd /tmp/logpush && git add build.log && git commit -q -m "build log final $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true
+          exit $EXITCODE
 
       - name: Espacio tras compilar
         if: always()
