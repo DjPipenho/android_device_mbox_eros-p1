@@ -63,18 +63,7 @@ jobs:
           git config --global user.email "ci@localhost"
           git config --global color.ui false
           mkdir -p lineage && cd lineage
-          repo init --depth=1 -u ${{ github.event.inputs.manifest_url }} -b ${{ github.event.inputs.manifest_branch }}
-          mkdir -p .repo/local_manifests
-          cat > .repo/local_manifests/hboxts.xml <<'EOF'
-          <?xml version="1.0" encoding="UTF-8"?>
-          <manifest>
-            <project path="device/google/atv" name="device/google/atv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="external/turbine" name="platform/external/turbine" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="external/jarjar" name="platform/external/jarjar" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="external/guava" name="platform/external/guava" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="external/javapoet" name="platform/external/javapoet" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-          </manifest>
-          EOF
+          repo init --depth=1 -u ${{ github.event.inputs.manifest_url }} -b ${{ github.event.inputs.manifest_branch }} -g default,pdk
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
           df -h /
           du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
