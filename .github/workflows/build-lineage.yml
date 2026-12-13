@@ -101,12 +101,18 @@ jobs:
           lunch lineage_erosp1-userdebug
           df -h /
           free -g || true
-          ( while true; do sleep 60; echo "[keepalive] $(date -u +%H:%M:%SZ)"; df -h / | tail -1; free -m | head -2; done ) &
+          mkdir -p /tmp/logpush && cd /tmp/logpush && git init -q -b build-log && git config user.email "ci@localhost" && git config user.name "ci" && git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          cd $GITHUB_WORKSPACE/lineage
+          ( while true; do sleep 180; cp build.log /tmp/logpush/build.log 2>/dev/null || true; { echo "== STATS $(date -u +%H:%M:%SZ)"; df -h /; free -m; } >> /tmp/logpush/build.log; cd /tmp/logpush && git add build.log && git commit -q -m "build log $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true; cd $GITHUB_WORKSPACE/lineage; echo "[keepalive] $(date -u +%H:%M:%SZ)"; done ) &
           LOGPID=$!
           set -o pipefail
-          mka ${{ github.event.inputs.target }} -j2 2>&1 | tee build.log
+          mka ${{ github.event.inputs.target }} -j4 2>&1 | tee build.log
           EXITCODE=$?
           kill $LOGPID 2>/dev/null || true
+          cp build.log /tmp/logpush/build.log 2>/dev/null || true
+          { echo "== STATS FINAL $(date -u +%H:%M:%SZ)"; df -h /; free -m; } >> /tmp/logpush/build.log
+          cd /tmp/logpush && git add build.log && git commit -q -m "build log final $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true
+          cd $GITHUB_WORKSPACE/lineage
           exit $EXITCODE
 
       - name: Espacio tras compilar
@@ -120,8 +126,11 @@ jobs:
           tail -30 lineage/build.log 2>/dev/null || true
 
       - name: Subir imagenes
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: lineage-hboxts
-          path: lineage/out/target/product/eros-p1/*.img
+          path: |
+            lineage/out/target/product/eros-p1/*.img
+            lineage/build.log
           if-no-files-found: warn
