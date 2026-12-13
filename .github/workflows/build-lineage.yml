@@ -73,7 +73,8 @@ jobs:
           } > /tmp/DISK.txt
           rm -rf .repo
           find . -name .git -exec rm -rf {} + 2>/dev/null || true
-          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 development sdk
+          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 development sdk cts test platform_testing
+          find device/google -mindepth 1 -maxdepth 1 ! -name atv -exec rm -rf {} + 2>/dev/null || true
           {
             echo "== despues de podar $(date -u +%H:%M:%SZ)"; df -h /
             du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
