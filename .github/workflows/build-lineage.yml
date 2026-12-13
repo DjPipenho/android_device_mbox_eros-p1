@@ -101,13 +101,15 @@ jobs:
           lunch lineage_erosp1-userdebug
           df -h /
           free -g || true
-          mkdir -p /tmp/logpush && cd /tmp/logpush && git init -q -b build-log && git config user.email "ci@localhost" && git config user.name "ci" && git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          mkdir -p /tmp/logpush && cd /tmp/logpush && (git rev-parse --git-dir >/dev/null 2>&1 || git init -q -b build-log) && git config user.email "ci@localhost" && git config user.name "ci" && (git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git")
           cd $GITHUB_WORKSPACE/lineage
           ( while true; do sleep 180; cp build.log /tmp/logpush/build.log 2>/dev/null || true; { echo "== STATS $(date -u +%H:%M:%SZ)"; df -h /; free -m; } >> /tmp/logpush/build.log; cd /tmp/logpush && git add build.log && git commit -q -m "build log $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true; cd $GITHUB_WORKSPACE/lineage; echo "[keepalive] $(date -u +%H:%M:%SZ)"; done ) &
           LOGPID=$!
           set -o pipefail
+          set +e
           mka ${{ github.event.inputs.target }} -j4 2>&1 | tee build.log
           EXITCODE=$?
+          set -e
           kill $LOGPID 2>/dev/null || true
           cp build.log /tmp/logpush/build.log 2>/dev/null || true
           { echo "== STATS FINAL $(date -u +%H:%M:%SZ)"; df -h /; free -m; } >> /tmp/logpush/build.log
