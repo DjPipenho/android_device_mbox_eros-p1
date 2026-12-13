@@ -3,10 +3,14 @@ name: Compilar LineageOS (H_BOX_TS)
 "on":
   workflow_dispatch:
     inputs:
-      manifest_branch:
-        description: 'Rama del manifiesto LineageOS'
+      manifest_url:
+        description: 'URL del manifiesto a sincronizar'
         required: true
-        default: 'lineage-20.0'
+        default: 'https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp.git'
+      manifest_branch:
+        description: 'Rama del manifiesto'
+        required: true
+        default: 'twrp-12.1'
       target:
         description: 'Objetivo(s) de build'
         required: true
@@ -59,7 +63,14 @@ jobs:
           git config --global user.email "ci@localhost"
           git config --global color.ui false
           mkdir -p lineage && cd lineage
-          repo init --depth=1 -u https://github.com/LineageOS/android.git -b ${{ github.event.inputs.manifest_branch }}
+          repo init --depth=1 -u ${{ github.event.inputs.manifest_url }} -b ${{ github.event.inputs.manifest_branch }}
+          mkdir -p .repo/local_manifests
+          cat > .repo/local_manifests/hboxts.xml <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <manifest>
+            <project path="device/google/atv" name="platform/device/google/atv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+          </manifest>
+          EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
           df -h /
           du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
@@ -98,7 +109,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
           source build/envsetup.sh
-          lunch lineage_erosp1-userdebug
+          lunch aosp_erosp1-userdebug
           df -h /
           free -g || true
           mkdir -p /tmp/logpush && cd /tmp/logpush && (git rev-parse --git-dir >/dev/null 2>&1 || git init -q -b build-log) && git config user.email "ci@localhost" && git config user.name "ci" && (git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git")
