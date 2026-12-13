@@ -70,6 +70,10 @@ jobs:
           <manifest>
             <project path="device/google/atv" name="device/google/atv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/turbine" name="platform/external/turbine" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/jarjar" name="platform/external/jarjar" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/protobuf" name="platform/external/protobuf" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/guava" name="platform/external/guava" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/javapoet" name="platform/external/javapoet" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
