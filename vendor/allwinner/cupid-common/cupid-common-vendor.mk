@@ -102,8 +102,6 @@ PRODUCT_PACKAGES += \
 # Solo NO-ELF aca (xml, firmware, prop). Los ELF van por Android.bp y los
 # .ko por BOARD_VENDOR_KERNEL_MODULES.
 PRODUCT_COPY_FILES += \
-    vendor/allwinner/cupid-common/proprietary/vendor/bin/exitsu.sh:$(TARGET_COPY_OUT_VENDOR)/bin/exitsu.sh \
-    vendor/allwinner/cupid-common/proprietary/vendor/bin/rootsudaemon.sh:$(TARGET_COPY_OUT_VENDOR)/bin/rootsudaemon.sh \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/a2dp_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration.xml \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/ac100_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ac100_paths.xml \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
@@ -124,18 +122,8 @@ PRODUCT_COPY_FILES += \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/dispconfigs/device_t509_pluto.json:$(TARGET_COPY_OUT_VENDOR)/etc/dispconfigs/device_t509_pluto.json \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/dispconfigs/homlet-default.json:$(TARGET_COPY_OUT_VENDOR)/etc/dispconfigs/homlet-default.json \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/dispconfigs/lcd_and_hdmi.json:$(TARGET_COPY_OUT_VENDOR)/etc/dispconfigs/lcd_and_hdmi.json \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/etvshortadd/packa.txt:$(TARGET_COPY_OUT_VENDOR)/etc/etvshortadd/packa.txt \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/EXEC_KERNEL_IMAGE.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/EXEC_KERNEL_IMAGE.bin \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/OS_ROM.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/OS_ROM.bin \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8723bs_VQ0_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8723bs_VQ0_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8723bs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8723bs_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8723ds_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8723ds_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8761at_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8761at_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8761bt_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8761bt_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8821as_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8821as_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8821cs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8821cs_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8822bs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8822bs_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/UART_2M/rtl8822cs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/UART_2M/rtl8822cs_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/bcm20710a1.hcd:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/bcm20710a1.hcd \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/bcm2076b1.hcd:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/bcm2076b1.hcd \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/bcm40183b2.hcd:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/bcm40183b2.hcd \
@@ -218,17 +206,8 @@ PRODUCT_COPY_FILES += \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723d_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723d_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723ds_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723ds_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723ds_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723ds_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723f_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723f_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723f_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723f_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723fs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723fs_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8723fs_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8723fs_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8725a_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8725a_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8725a_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8725a_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8725as_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8725as_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8725as_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8725as_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761a_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761a_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761a_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761a_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761at8192er_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761at8192er_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761at_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761at_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761at_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761at_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761au8192ee_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761au8192ee_fw \
@@ -236,11 +215,6 @@ PRODUCT_COPY_FILES += \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761au_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761au_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761aw8192eu_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761aw8192eu_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761aw8192eu_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761aw8192eu_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761b_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761b_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761b_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761b_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761bs_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761bs_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761bt_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761bt_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8761bt_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8761bt_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8821a_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8821a_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8821a_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8821a_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8821as_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8821as_config \
@@ -253,19 +227,11 @@ PRODUCT_COPY_FILES += \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822b_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822b_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822bs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822bs_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822bs_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822bs_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822c_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822c_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822c_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822c_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822cs_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822cs_config \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8822cs_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8822cs_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8852as_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8852as_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8852as_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8852as_fw \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8852au_config:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8852au_config \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/rtl8852au_fw:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/rtl8852au_fw \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/sdd_xr819.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/sdd_xr819.bin \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/sdd_xr819s.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/sdd_xr819s.bin \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/sdd_xr829.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/sdd_xr829.bin \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/ssv6051/ssv6051-sw.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/ssv6051/ssv6051-sw.bin \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/ssv6051/ssv6051-wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/ssv6051/ssv6051-wifi.cfg \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/ssv6x5x/flash.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/ssv6x5x/flash.bin \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/ssv6x5x/ssv6x5x-sw.bin:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/ssv6x5x/ssv6x5x-sw.bin \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/firmware/ssv6x5x/ssv6x5x-wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/ssv6x5x/ssv6x5x-wifi.cfg \
@@ -282,7 +248,6 @@ PRODUCT_COPY_FILES += \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hostapd.android.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hostapd.android.rc \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hw/init.common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.common.rc \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hw/init.device.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.device.rc \
-    vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hw/init.root.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.root.rc \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hw/init.sun50iw9p1.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.sun50iw9p1.rc \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hw/init.sun50iw9p1.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.sun50iw9p1.usb.rc \
     vendor/allwinner/cupid-common/proprietary/vendor/etc/init/hwinfo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hwinfo.rc \
