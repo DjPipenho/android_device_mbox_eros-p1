@@ -74,6 +74,8 @@ jobs:
             <project path="external/guava" name="platform/external/guava" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/javapoet" name="platform/external/javapoet" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="prebuilts/tools" name="platform/prebuilts/tools" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="prebuilts/r8" name="platform/prebuilts/r8" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/desugar" name="platform/external/desugar" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
