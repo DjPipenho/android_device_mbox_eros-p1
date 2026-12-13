@@ -80,6 +80,7 @@ jobs:
             <project path="tools/base" name="platform/tools/base" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/rs" name="platform/frameworks/rs" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/llvm-project" name="toolchain/llvm-project" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
