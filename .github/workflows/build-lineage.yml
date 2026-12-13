@@ -107,6 +107,10 @@ jobs:
           LOGPID=$!
           set -o pipefail
           set +e
+          sudo sync || true
+          sudo sysctl vm.drop_caches=3 || true
+          export GOMEMLIMIT=10GiB
+          export GOGC=50
           mka ${{ github.event.inputs.target }} -j4 2>&1 | tee build.log
           EXITCODE=$?
           set -e
