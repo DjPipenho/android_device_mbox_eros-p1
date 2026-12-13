@@ -62,6 +62,24 @@ jobs:
           repo init --depth=1 -u https://github.com/LineageOS/android.git -b ${{ github.event.inputs.manifest_branch }}
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
           df -h /
+          du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
+
+      - name: Podar disco (sin .git ni proyectos prescindibles para bootimage)
+        run: |
+          cd lineage
+          {
+            echo "== antes de podar $(date -u +%H:%M:%SZ)"; df -h /
+            du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
+          } > /tmp/DISK.txt
+          rm -rf .repo
+          find . -name .git -exec rm -rf {} + 2>/dev/null || true
+          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 device/google development sdk
+          {
+            echo "== despues de podar $(date -u +%H:%M:%SZ)"; df -h /
+            du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
+          } >> /tmp/DISK.txt
+          cat /tmp/DISK.txt
+          mkdir -p /tmp/logpush && cd /tmp/logpush && git init -q -b build-log && git config user.email "ci@localhost" && git config user.name "ci" && git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" && cp /tmp/DISK.txt . && git add DISK.txt && git commit -q -m "disk usage pre-build $(date -u +%H:%M:%S)" && git push -q -f origin build-log || true
 
       - name: Colocar el device tree H_BOX_TS
         run: |
@@ -82,17 +100,12 @@ jobs:
           lunch lineage_erosp1-userdebug
           df -h /
           free -g || true
-          mkdir -p /tmp/logpush && cd /tmp/logpush && git init -q -b build-log && git config user.email "ci@localhost" && git config user.name "ci" && git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          cd $GITHUB_WORKSPACE/lineage
-          ( while true; do sleep 180; { echo "== $(date -u +%H:%M:%SZ)"; df -h /; free -m; tail -5 build.log 2>/dev/null; } > /tmp/logpush/stats.log; cp build.log /tmp/logpush/build.log 2>/dev/null || true; cd /tmp/logpush && git add build.log stats.log && git commit -q -m "build log $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true; cd $GITHUB_WORKSPACE/lineage; echo "[keepalive] $(date -u +%H:%M:%SZ)"; done ) &
+          ( while true; do sleep 60; echo "[keepalive] $(date -u +%H:%M:%SZ)"; df -h / | tail -1; free -m | head -2; done ) &
           LOGPID=$!
           set -o pipefail
           mka ${{ github.event.inputs.target }} -j2 2>&1 | tee build.log
           EXITCODE=$?
           kill $LOGPID 2>/dev/null || true
-          cp build.log /tmp/logpush/build.log 2>/dev/null || true
-          { echo "== FINAL $(date -u +%H:%M:%SZ)"; df -h /; free -m; } > /tmp/logpush/stats.log
-          cd /tmp/logpush && git add build.log stats.log && git commit -q -m "build log final $(date -u +%H:%M:%S)" --allow-empty && git push -q -f origin build-log 2>/dev/null || true
           exit $EXITCODE
 
       - name: Espacio tras compilar
@@ -102,6 +115,8 @@ jobs:
           O=lineage/out/target/product/eros-p1
           ls -lh $O/*.img 2>/dev/null || echo "sin imagenes en $O"
           du -sh lineage/out 2>/dev/null || true
+          echo "== cola del build.log =="
+          tail -30 lineage/build.log 2>/dev/null || true
 
       - name: Subir imagenes
         uses: actions/upload-artifact@v4
