@@ -24,8 +24,7 @@ DEVICE_PATH := device/mbox/eros-p1
 # Mientras no se escriba el propio, se usa el DTB de fabrica como prebuilt:
 # es la fuente de verdad de ESTA placa (PHY, eMMC, IR, LED, display).
 TARGET_KERNEL_CONFIG := sun50iw9p1smp_h616_android_defconfig
-TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilt/dtb.img
-BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
+BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt/dtb
 
 # --- Comun ----------------------------------------------------------------
 include device/allwinner/cupid-common/BoardConfigCommon.mk
