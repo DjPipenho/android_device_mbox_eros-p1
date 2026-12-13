@@ -69,6 +69,7 @@ jobs:
           <?xml version="1.0" encoding="UTF-8"?>
           <manifest>
             <project path="device/google/atv" name="device/google/atv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/turbine" name="platform/external/turbine" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
