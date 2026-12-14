@@ -104,7 +104,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
           source build/envsetup.sh
-          lunch aosp_erosp1-userdebug
+          lunch lineage_erosp1-userdebug
           df -h /
           free -g || true
           mkdir -p /tmp/logpush && cd /tmp/logpush && (git rev-parse --git-dir >/dev/null 2>&1 || git init -q -b build-log) && git config user.email "ci@localhost" && git config user.name "ci" && (git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git")
