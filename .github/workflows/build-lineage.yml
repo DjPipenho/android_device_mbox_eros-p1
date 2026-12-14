@@ -97,6 +97,8 @@ jobs:
             <project path="frameworks/libs/systemui" name="platform/frameworks/libs/systemui" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/opt/net/wifi" name="platform/frameworks/opt/net/wifi" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
