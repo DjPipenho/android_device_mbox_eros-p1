@@ -125,6 +125,9 @@ jobs:
             <project path="external/gemmlowp" name="platform/external/gemmlowp" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/harfbuzz_ng" name="platform/external/harfbuzz_ng" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/minikin" name="platform/frameworks/minikin" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/giflib" name="platform/external/giflib" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libjpeg-turbo" name="platform/external/libjpeg-turbo" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/pdfium" name="platform/external/pdfium" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
