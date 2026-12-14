@@ -87,6 +87,9 @@ jobs:
             <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/libs/modules-utils" name="platform/frameworks/libs/modules-utils" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="tools/apifinder" name="platform/tools/apifinder" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/xz-java" name="platform/external/xz-java" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/apache-commons-compress" name="platform/external/apache-commons-compress" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/error_prone" name="platform/external/error_prone" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
