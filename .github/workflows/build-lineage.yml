@@ -106,6 +106,8 @@ jobs:
             <project path="external/sonivox" name="platform/external/sonivox" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/flac" name="platform/external/flac" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libdivsufsort" name="platform/external/libdivsufsort" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/apache-commons-bcel" name="platform/external/apache-commons-bcel" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/testng" name="platform/external/testng" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
