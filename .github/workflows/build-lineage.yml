@@ -93,6 +93,7 @@ jobs:
             <project path="packages/services/Car" name="platform/packages/services/Car" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/kotlinc" name="platform/external/kotlinc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="packages/apps/Launcher3" name="platform/packages/apps/Launcher3" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/apps/Car/libs" name="platform/packages/apps/Car/libs" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
