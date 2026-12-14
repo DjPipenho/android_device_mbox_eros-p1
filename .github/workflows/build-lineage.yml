@@ -145,7 +145,7 @@ jobs:
           rm -rf .repo
           find . -name .git -exec rm -rf {} + 2>/dev/null || true
           rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 sdk cts platform_testing
-          find development -mindepth 1 -maxdepth 1 ! -name sdk -exec rm -rf {} + 2>/dev/null || true
+          find development -mindepth 1 -maxdepth 1 ! -name sdk ! -name Android.bp -exec rm -rf {} + 2>/dev/null || true
           find device/google -mindepth 1 -maxdepth 1 ! -name atv -exec rm -rf {} + 2>/dev/null || true
           {
             echo "== despues de podar $(date -u +%H:%M:%SZ)"; df -h /
