@@ -120,6 +120,7 @@ jobs:
             <project path="system/libsysprop" name="platform/system/libsysprop" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/ims" name="platform/external/ims" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="system/server_configurable_flags" name="platform/system/server_configurable_flags" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/kotlinx.atomicfu" name="platform/external/kotlinx.atomicfu" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
