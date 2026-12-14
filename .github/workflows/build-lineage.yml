@@ -85,7 +85,6 @@ jobs:
             <project path="external/llvm-project" name="toolchain/llvm-project" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="packages/modules/common" name="platform/packages/modules/common" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="frameworks/libs/modules-utils" name="platform/frameworks/libs/modules-utils" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
