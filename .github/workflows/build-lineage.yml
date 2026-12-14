@@ -110,6 +110,9 @@ jobs:
             <project path="external/testng" name="platform/external/testng" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="system/bpf" name="platform/system/bpf" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/bcc" name="platform/external/bcc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/auto" name="platform/external/auto" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/google-java-format" name="platform/external/google-java-format" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/kotlinx.metadata" name="platform/external/kotlinx.metadata" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
