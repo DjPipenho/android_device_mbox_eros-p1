@@ -118,6 +118,7 @@ jobs:
             <project path="external/libphonenumber" name="platform/external/libphonenumber" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/tagsoup" name="platform/external/tagsoup" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="system/libsysprop" name="platform/system/libsysprop" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/ims" name="platform/external/ims" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
