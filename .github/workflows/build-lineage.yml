@@ -6,11 +6,11 @@ name: Compilar LineageOS (H_BOX_TS)
       manifest_url:
         description: 'URL del manifiesto a sincronizar'
         required: true
-        default: 'https://github.com/LineageOS/android.git'
+        default: 'https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp.git'
       manifest_branch:
         description: 'Rama del manifiesto'
         required: true
-        default: 'lineage-20.0'
+        default: 'twrp-12.1'
       target:
         description: 'Objetivo(s) de build'
         required: true
@@ -67,6 +67,46 @@ jobs:
           git config --global color.ui false
           mkdir -p lineage && cd lineage
           repo init --depth=1 -u ${{ github.event.inputs.manifest_url }} -b ${{ github.event.inputs.manifest_branch }}
+          mkdir -p .repo/local_manifests
+          cat > .repo/local_manifests/hboxts.xml <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <manifest>
+            <project path="device/google/atv" name="device/google/atv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/turbine" name="platform/external/turbine" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/jarjar" name="platform/external/jarjar" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/guava" name="platform/external/guava" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/javapoet" name="platform/external/javapoet" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="prebuilts/tools" name="platform/prebuilts/tools" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="prebuilts/r8" name="platform/prebuilts/r8" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/desugar" name="platform/external/desugar" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="prebuilts/manifest-merger" name="platform/prebuilts/manifest-merger" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="tools/base" name="platform/tools/base" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/rs" name="platform/frameworks/rs" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/llvm-project" name="toolchain/llvm-project" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/libs/modules-utils" name="platform/frameworks/libs/modules-utils" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="tools/apifinder" name="platform/tools/apifinder" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/xz-java" name="platform/external/xz-java" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/apache-commons-compress" name="platform/external/apache-commons-compress" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/error_prone" name="platform/external/error_prone" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/services/Car" name="platform/packages/services/Car" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/kotlinc" name="platform/external/kotlinc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/apps/Launcher3" name="platform/packages/apps/Launcher3" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/apps/Car/libs" name="platform/packages/apps/Car/libs" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/libs/systemui" name="platform/frameworks/libs/systemui" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/opt/net/wifi" name="platform/frameworks/opt/net/wifi" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/modules/NetworkStack" name="platform/packages/modules/NetworkStack" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/libs/net" name="platform/frameworks/libs/net" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="frameworks/proto_logging" name="platform/frameworks/proto_logging" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/kotlinx.coroutines" name="platform/external/kotlinx.coroutines" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/dagger2" name="platform/external/dagger2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/jsr330" name="platform/external/jsr330" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+          </manifest>
+          EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
           df -h /
           du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
@@ -80,7 +120,8 @@ jobs:
           } > /tmp/DISK.txt
           rm -rf .repo
           find . -name .git -exec rm -rf {} + 2>/dev/null || true
-          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64
+          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 development sdk cts platform_testing
+          find device/google -mindepth 1 -maxdepth 1 ! -name atv -exec rm -rf {} + 2>/dev/null || true
           {
             echo "== despues de podar $(date -u +%H:%M:%SZ)"; df -h /
             du -sh .[!.]* * 2>/dev/null | sort -hr | head -25
@@ -104,7 +145,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
           source build/envsetup.sh
-          lunch lineage_erosp1-userdebug
+          lunch aosp_erosp1-userdebug
           df -h /
           free -g || true
           mkdir -p /tmp/logpush && cd /tmp/logpush && (git rev-parse --git-dir >/dev/null 2>&1 || git init -q -b build-log) && git config user.email "ci@localhost" && git config user.name "ci" && (git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git")
