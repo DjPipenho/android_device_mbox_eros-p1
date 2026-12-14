@@ -99,6 +99,9 @@ jobs:
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/kotlinx.coroutines" name="platform/external/kotlinx.coroutines" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/dagger2" name="platform/external/dagger2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/jsr330" name="platform/external/jsr330" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
           </manifest>
           EOF
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
