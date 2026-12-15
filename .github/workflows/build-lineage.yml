@@ -175,8 +175,9 @@ jobs:
           cp -r device_tree/vendor/mbox/eros-p1 lineage/vendor/mbox/
           ls -la lineage/device/mbox/eros-p1
           ls lineage/vendor/mbox/eros-p1/proprietary/etc/firmware | head
-          python3 -c "p='lineage/bootable/recovery/applypatch/Android.bp'; s=open(p).read(); s=s.replace('\"include\",', '\"include\", \"..\",', 1); open(p,'w').write(s)"
-          grep -n -A3 'local_include_dirs' lineage/bootable/recovery/applypatch/Android.bp | head -8
+          mkdir -p lineage/bootable/recovery/applypatch/include/bmlutils lineage/bootable/recovery/applypatch/include/mtdutils
+          cp lineage/bootable/recovery/bmlutils/bmlutils.h lineage/bootable/recovery/applypatch/include/bmlutils/
+          cp lineage/bootable/recovery/mtdutils/mtdutils.h lineage/bootable/recovery/applypatch/include/mtdutils/
 
       - name: Compilar
         run: |
