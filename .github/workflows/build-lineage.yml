@@ -169,6 +169,7 @@ jobs:
             <project path="external/rust/crates/itoa" name="platform/external/rust/crates/itoa" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/crates/ryu" name="platform/external/rust/crates/ryu" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libyuv" name="platform/external/libyuv" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/OpenCSD" name="platform/external/OpenCSD" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
