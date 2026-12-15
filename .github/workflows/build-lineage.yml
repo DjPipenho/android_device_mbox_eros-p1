@@ -151,6 +151,7 @@ jobs:
             <project path="external/dng_sdk" name="platform/external/dng_sdk" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/piex" name="platform/external/piex" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libutf" name="platform/external/libutf" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="tools/dexter" name="platform/tools/dexter" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
