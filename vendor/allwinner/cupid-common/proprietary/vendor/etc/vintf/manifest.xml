@@ -244,6 +244,6 @@
         <fqname>@1.2::ISupplicant/default</fqname>
     </hal>
     <sepolicy>
-        <version>26.0</version>
+        <version>32.0</version>
     </sepolicy>
 </manifest>
