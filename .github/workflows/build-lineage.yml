@@ -162,6 +162,9 @@ jobs:
             <project path="external/rust/crates/num-integer" name="platform/external/rust/crates/num-integer" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/crates/num-traits" name="platform/external/rust/crates/num-traits" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/cxx" name="platform/external/rust/cxx" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/codespan-reporting" name="platform/external/rust/crates/codespan-reporting" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/termcolor" name="platform/external/rust/crates/termcolor" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/unicode-width" name="platform/external/rust/crates/unicode-width" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
