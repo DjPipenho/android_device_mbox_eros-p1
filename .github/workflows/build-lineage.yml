@@ -144,6 +144,7 @@ jobs:
             <project path="external/libmpeg2" name="platform/external/libmpeg2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libopus" name="platform/external/libopus" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/tremolo" name="platform/external/tremolo" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libvpx" name="platform/external/libvpx" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
