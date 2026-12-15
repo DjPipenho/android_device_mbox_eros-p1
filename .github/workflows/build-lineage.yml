@@ -135,6 +135,7 @@ jobs:
             <project path="external/webrtc" name="platform/external/webrtc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/speex" name="platform/external/speex" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/eigen" name="platform/external/eigen" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/jsmn" name="platform/external/jsmn" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
