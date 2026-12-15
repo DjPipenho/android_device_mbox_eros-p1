@@ -56,7 +56,7 @@
         <version>1.0</version>
     </hal>
     <vendor-ndk>
-        <version>29</version>
+        <version>32</version>
     </vendor-ndk>
     <system-sdk>
         <version>29</version>
