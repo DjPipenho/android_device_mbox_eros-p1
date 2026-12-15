@@ -178,6 +178,28 @@ jobs:
           mkdir -p lineage/bootable/recovery/applypatch/include/bmlutils lineage/bootable/recovery/applypatch/include/mtdutils
           cp lineage/bootable/recovery/bmlutils/bmlutils.h lineage/bootable/recovery/applypatch/include/bmlutils/
           cp lineage/bootable/recovery/mtdutils/mtdutils.h lineage/bootable/recovery/applypatch/include/mtdutils/
+          python3 - <<'PYEOF'
+          p='lineage/bootable/recovery/applypatch/applypatch.cpp'
+          s=open(p).read()
+          broken="    const char* partition = pieces[1].c_str();\n\n        PLOG(ERROR) << \"Failed to verify-read \" << partition << \" at \" << p;\n"
+          fixed_lines=[
+              "    unsigned char buffer[4096];",
+              "    start = len;",
+              "    for (size_t p = 0; p < len; p += sizeof(buffer)) {",
+              "      size_t to_read = len - p;",
+              "      if (to_read > sizeof(buffer)) {",
+              "        to_read = sizeof(buffer);",
+              "      }",
+              "",
+              "      if (!android::base::ReadFully(fd, buffer, to_read)) {",
+              "        PLOG(ERROR) << \"Failed to verify-read \" << partition << \" at \" << p;",
+          ]
+          fixed="\n".join(fixed_lines)+"\n"
+          assert broken in s, 'broken snippet not found'
+          s=s.replace(broken,fixed,1)
+          open(p,'w').write(s)
+          print('applypatch verify block restored')
+          PYEOF
 
       - name: Compilar
         run: |
