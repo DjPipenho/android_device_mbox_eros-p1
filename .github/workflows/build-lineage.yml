@@ -153,6 +153,12 @@ jobs:
             <project path="external/libutf" name="platform/external/libutf" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="tools/dexter" name="platform/tools/dexter" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/fdlibm" name="platform/external/fdlibm" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/chrono" name="platform/external/rust/crates/chrono" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/macaddr" name="platform/external/rust/crates/macaddr" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/serde" name="platform/external/rust/crates/serde" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/serde_json" name="platform/external/rust/crates/serde_json" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/uuid" name="platform/external/rust/crates/uuid" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rust/crates/zip" name="platform/external/rust/crates/zip" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
