@@ -141,6 +141,7 @@ jobs:
             <project path="external/libavc" name="platform/external/libavc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libgsm" name="platform/external/libgsm" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libhevc" name="platform/external/libhevc" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libmpeg2" name="platform/external/libmpeg2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
