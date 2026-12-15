@@ -178,6 +178,7 @@ jobs:
             <project path="external/rust/crates/libz-sys" name="platform/external/rust/crates/libz-sys" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/okio" name="platform/external/okio" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="prebuilts/gradle-plugin" name="platform/prebuilts/gradle-plugin" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libpcap" name="platform/external/libpcap" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
