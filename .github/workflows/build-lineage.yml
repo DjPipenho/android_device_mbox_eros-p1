@@ -131,6 +131,7 @@ jobs:
             <project path="external/tinyalsa" name="platform/external/tinyalsa" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/cpu_features" name="platform/external/cpu_features" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/vixl" name="platform/external/vixl" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="system/libartpalette" name="platform/system/libartpalette" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
