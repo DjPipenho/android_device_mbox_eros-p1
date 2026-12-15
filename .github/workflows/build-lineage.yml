@@ -175,7 +175,6 @@ jobs:
             <project path="external/rust/crates/byteorder" name="platform/external/rust/crates/byteorder" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/crates/crc32fast" name="platform/external/rust/crates/crc32fast" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/crates/flate2" name="platform/external/rust/crates/flate2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
-            <project path="external/rust/crates/cfg-if" name="platform/external/rust/crates/cfg-if" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/rust/crates/libz-sys" name="platform/external/rust/crates/libz-sys" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
