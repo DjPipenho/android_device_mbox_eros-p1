@@ -183,6 +183,8 @@ jobs:
             <project path="cts" name="platform/cts" remote="aosp" revision="refs/tags/android-12.1.0_r4" clone-depth="1" />
             <project path="external/jacoco" name="platform/external/jacoco" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="tools/apksig" name="platform/tools/apksig" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/modules/CellBroadcastService" name="platform/packages/modules/CellBroadcastService" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="packages/services/Telephony" name="platform/packages/services/Telephony" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
