@@ -190,6 +190,11 @@ jobs:
             <project path="external/guice" name="platform/external/guice" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/exoplayer" name="platform/external/exoplayer" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/nist-sip" name="platform/external/nist-sip" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/rnnoise" name="platform/external/rnnoise" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/pffft" name="platform/external/pffft" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libaom" name="platform/external/libaom" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/libsrtp2" name="platform/external/libsrtp2" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/usrsctp" name="platform/external/usrsctp" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
