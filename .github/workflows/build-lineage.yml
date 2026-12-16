@@ -188,6 +188,7 @@ jobs:
             <project path="external/jcommander" name="platform/external/jcommander" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/snakeyaml" name="platform/external/snakeyaml" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/guice" name="platform/external/guice" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/exoplayer" name="platform/external/exoplayer" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
