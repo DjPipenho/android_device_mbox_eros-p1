@@ -179,6 +179,8 @@ jobs:
             <project path="external/okio" name="platform/external/okio" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="prebuilts/gradle-plugin" name="platform/prebuilts/gradle-plugin" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/libpcap" name="platform/external/libpcap" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/javaparser" name="platform/external/javaparser" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="cts" name="platform/cts" remote="aosp" revision="refs/tags/android-12.1.0_r4" clone-depth="1" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
@@ -200,8 +202,10 @@ jobs:
           } > /tmp/DISK.txt
           rm -rf .repo
           find . -name .git -exec rm -rf {} + 2>/dev/null || true
-          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 sdk cts platform_testing
+          rm -rf prebuilts/android-emulator external/chromium-webview/prebuilt/arm64 external/chromium-webview/prebuilt/x86 external/chromium-webview/prebuilt/x86_64 sdk platform_testing
           find development -mindepth 1 -maxdepth 1 ! -name sdk ! -name Android.bp -exec rm -rf {} + 2>/dev/null || true
+          find cts -mindepth 1 -maxdepth 1 ! -name libs -exec rm -rf {} + 2>/dev/null || true
+          find cts/libs -mindepth 1 -maxdepth 1 ! -name json -exec rm -rf {} + 2>/dev/null || true
           find device/google -mindepth 1 -maxdepth 1 ! -name atv -exec rm -rf {} + 2>/dev/null || true
           {
             echo "== despues de podar $(date -u +%H:%M:%SZ)"; df -h /
