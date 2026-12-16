@@ -181,6 +181,7 @@ jobs:
             <project path="external/libpcap" name="platform/external/libpcap" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/javaparser" name="platform/external/javaparser" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="cts" name="platform/cts" remote="aosp" revision="refs/tags/android-12.1.0_r4" clone-depth="1" />
+            <project path="external/jacoco" name="platform/external/jacoco" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
