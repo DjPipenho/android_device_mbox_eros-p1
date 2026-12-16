@@ -1,11 +1,11 @@
 on init
     # Load persistent dm-verity state
-    verity_load_state
+    # verity_load_state removed: keyword dropped in AOSP 12 init parser
     write /sys/block/zram0/backing_dev /dev/block/by-name/zram_back
 
 on early-boot
     # Update dm-verity state and set partition.*.verified properties
-    verity_update_state
+    # verity_update_state removed: keyword dropped in AOSP 12 init parser
 
 on verity-logging
 	exec u:r:slideshow:s0 -- /sbin/slideshow warning/verity_red_1 warning/verity_red_2
