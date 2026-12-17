@@ -160,7 +160,7 @@ TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 # prescindible del ramdisk de recovery (~2,8 MB descomprimido): shell bash
 # (recovery usa mksh/toybox), nano, fastbootd (flash dinamico; se usa
 # TWRP/ADB) y tzdata (fallback UTC), mas los idiomas twres/ excepto en.
-BOARD_RECOVERY_IMAGE_PREPARE := \
+BOARD_RECOVERY_IMAGE_PREPARE = \
     rm -f $(TARGET_RECOVERY_ROOT_OUT)/system/bin/bash \
           $(TARGET_RECOVERY_ROOT_OUT)/system/bin/nano \
           $(TARGET_RECOVERY_ROOT_OUT)/system/bin/fastbootd \
