@@ -264,6 +264,8 @@ jobs:
           open(p,'w').write(s)
           print('applypatch verify block restored')
           PYEOF
+          sed -i 's/"libfscrypttwrp"/"libfscrypt"/' lineage/system/core/fs_mgr/Android.bp
+          grep -n libfscrypt lineage/system/core/fs_mgr/Android.bp | head -5
 
       - name: Compilar
         run: |
