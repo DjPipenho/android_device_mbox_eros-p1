@@ -155,6 +155,17 @@ BOARD_AVB_ENABLE := false
 TARGET_NO_RECOVERY := false
 BOARD_USES_RECOVERY_AS_BOOT := false
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
+# [MEDIDO run133] recovery.img 34584576 > 33554432 (particion de 32 MiB):
+# el ramdisk AOSP 12 + kernel de stock (18,4 MB) no entra. Se poda lo
+# prescindible del ramdisk de recovery (~2,8 MB descomprimido): shell bash
+# (recovery usa mksh/toybox), nano, fastbootd (flash dinamico; se usa
+# TWRP/ADB) y tzdata (fallback UTC), mas los idiomas twres/ excepto en.
+BOARD_RECOVERY_IMAGE_PREPARE := \
+    rm -f $(TARGET_RECOVERY_ROOT_OUT)/system/bin/bash \
+          $(TARGET_RECOVERY_ROOT_OUT)/system/bin/nano \
+          $(TARGET_RECOVERY_ROOT_OUT)/system/bin/fastbootd \
+          $(TARGET_RECOVERY_ROOT_OUT)/system/usr/share/zoneinfo/tzdata; \
+    find $(TARGET_RECOVERY_ROOT_OUT)/twres/languages -type f ! -name 'en.xml' -delete 2>/dev/null; true
 # [MEDIDO] El panel reporta 1280x720 pero Android corre a 1920x1080
 # (init=1280x720 160dpi base=1920x1080 320dpi en los parametros de display).
 TARGET_SCREEN_WIDTH := 1920
