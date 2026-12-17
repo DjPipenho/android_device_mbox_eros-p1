@@ -280,6 +280,16 @@ jobs:
           open(p,'w').write(s)
           print('removed duplicate fscrypt_is_native from vold')
           PYEOF2
+          python3 - <<'PYEOF3'
+          p='lineage/system/vold/Android.bp'
+          s=open(p).read()
+          broken='"libkeyutils",\n        "liblogwrap",'
+          fixed='"libkeyutils",\n        "liblog",\n        "liblogwrap",'
+          assert broken in s, 'liblog insertion point not found'
+          s=s.replace(broken,fixed,1)
+          open(p,'w').write(s)
+          print('restored liblog to vold_default_libs')
+          PYEOF3
 
       - name: Compilar
         run: |
