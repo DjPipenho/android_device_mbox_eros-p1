@@ -266,6 +266,20 @@ jobs:
           PYEOF
           sed -i 's/"libfscrypttwrp"/"libfscrypt"/' lineage/system/core/fs_mgr/Android.bp
           grep -n libfscrypt lineage/system/core/fs_mgr/Android.bp | head -5
+          python3 - <<'PYEOF2'
+          p='lineage/system/vold/fscrypt_policy.cpp'
+          s=open(p).read()
+          dup='''bool fscrypt_is_native() {
+              char value[PROPERTY_VALUE_MAX];
+              property_get("ro.crypto.type", value, "none");
+              return !strcmp(value, "file");
+          }
+          '''
+          assert dup in s, 'duplicate fscrypt_is_native not found'
+          s=s.replace(dup,'',1)
+          open(p,'w').write(s)
+          print('removed duplicate fscrypt_is_native from vold')
+          PYEOF2
 
       - name: Compilar
         run: |
