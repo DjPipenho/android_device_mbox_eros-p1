@@ -71559,9 +71559,1574 @@ warning: macro replacement list should be enclosed in parentheses [bugprone-macr
 [ 92% 65264/70835] //system/core/libvndksupport:libvndksupport clang stub.c
 [ 92% 65265/70835] //system/core/libvndksupport:libvndksupport link libvndksupport.so
 [ 92% 65266/70835] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
-== STATS 18:50:12Z
+[ 92% 65267/70835] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils link libstagefright_framecapture_utils.so
+[ 92% 65268/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libstagefright_framecapture_utils.so
+[ 92% 65269/70835] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils strip libstagefright_framecapture_utils.so
+[ 92% 65270/70835] target Prebuilt: libstagefright_framecapture_utils (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_framecapture_utils_intermediates/libstagefright_framecapture_utils.so)
+[ 92% 65271/70835] Install: out/target/product/eros-p1/system/lib/libstagefright_framecapture_utils.so
+[ 92% 65272/70835] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils generate toc libstagefright_framecapture_utils.so
+[ 92% 65273/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx link libstagefright_omx.so
+[ 92% 65274/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libstagefright_omx.so
+[ 92% 65275/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx strip libstagefright_omx.so
+[ 92% 65276/70835] target Prebuilt: libstagefright_omx (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_omx_intermediates/libstagefright_omx.so)
+[ 92% 65277/70835] Install: out/target/product/eros-p1/system/lib/libstagefright_omx.so
+[ 92% 65278/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx generate toc libstagefright_omx.so
+[ 92% 65279/70835] //system/core/libvndksupport:libvndksupport generate stubs libvndksupport.map.txt
+[ 92% 65280/70835] //system/core/libvndksupport:libvndksupport clang stub.c
+[ 92% 65281/70835] //system/core/libvndksupport:libvndksupport link libvndksupport.so
+[ 92% 65282/70835] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
+[ 92% 65283/70835] //hardware/libhardware:libhardware link libhardware.so [apex29]
+[ 92% 65284/70835] //hardware/libhardware:libhardware strip libhardware.so [apex29]
+[ 92% 65285/70835] //hardware/libhardware:libhardware generate toc libhardware.so [apex29]
+[ 92% 65286/70835] //system/core/libutils:libutils link libutils.so [apex29]
+[ 92% 65287/70835] //system/core/libutils:libutils strip libutils.so [apex29]
+[ 92% 65288/70835] //system/core/libutils:libutils generate toc libutils.so [apex29]
+[ 92% 65289/70835] //system/libfmq:libfmq link libfmq.so [apex29]
+[ 92% 65290/70835] //system/libfmq:libfmq strip libfmq.so [apex29]
+[ 92% 65291/70835] //system/libfmq:libfmq generate toc libfmq.so [apex29]
+[ 92% 65292/70835] //system/libhidl:libhidlbase link libhidlbase.so [apex29]
+[ 92% 65293/70835] //system/libhidl:libhidlbase strip libhidlbase.so [apex29]
+[ 92% 65294/70835] //system/libhidl:libhidlbase generate toc libhidlbase.so [apex29]
+[ 92% 65295/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 link android.hardware.graphics.common@1.0.so [apex29]
+[ 92% 65296/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 strip android.hardware.graphics.common@1.0.so [apex29]
+[ 92% 65297/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 generate toc android.hardware.graphics.common@1.0.so [apex29]
+[ 92% 65298/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 link android.hardware.graphics.common@1.1.so [apex29]
+[ 92% 65299/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 strip android.hardware.graphics.common@1.1.so [apex29]
+[ 92% 65300/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 generate toc android.hardware.graphics.common@1.1.so [apex29]
+[ 92% 65301/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 link android.hardware.graphics.common@1.2.so [apex29]
+[ 92% 65302/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 strip android.hardware.graphics.common@1.2.so [apex29]
+[ 92% 65303/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 generate toc android.hardware.graphics.common@1.2.so [apex29]
+[ 92% 65304/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 link android.hardware.graphics.bufferqueue@2.0.so [apex29]
+[ 92% 65305/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 strip android.hardware.graphics.bufferqueue@2.0.so [apex29]
+[ 92% 65306/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 generate toc android.hardware.graphics.bufferqueue@2.0.so [apex29]
+[ 92% 65307/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 link android.hardware.graphics.mapper@2.0.so [apex29]
+[ 92% 65308/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 strip android.hardware.graphics.mapper@2.0.so [apex29]
+[ 92% 65309/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 generate toc android.hardware.graphics.mapper@2.0.so [apex29]
+[ 92% 65310/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 link android.hardware.graphics.allocator@2.0.so [apex29]
+[ 92% 65311/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 strip android.hardware.graphics.allocator@2.0.so [apex29]
+[ 92% 65312/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 generate toc android.hardware.graphics.allocator@2.0.so [apex29]
+[ 92% 65313/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 link android.hardware.graphics.mapper@2.1.so [apex29]
+[ 92% 65314/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 strip android.hardware.graphics.mapper@2.1.so [apex29]
+[ 92% 65315/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 generate toc android.hardware.graphics.mapper@2.1.so [apex29]
+[ 92% 65316/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 link android.hardware.graphics.mapper@3.0.so [apex29]
+[ 92% 65317/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 strip android.hardware.graphics.mapper@3.0.so [apex29]
+[ 92% 65318/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 generate toc android.hardware.graphics.mapper@3.0.so [apex29]
+[ 92% 65319/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 link android.hardware.graphics.allocator@3.0.so [apex29]
+[ 92% 65320/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 strip android.hardware.graphics.allocator@3.0.so [apex29]
+[ 92% 65321/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 generate toc android.hardware.graphics.allocator@3.0.so [apex29]
+[ 92% 65322/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 link android.hardware.graphics.mapper@4.0.so [apex29]
+[ 92% 65323/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 strip android.hardware.graphics.mapper@4.0.so [apex29]
+[ 92% 65324/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 generate toc android.hardware.graphics.mapper@4.0.so [apex29]
+[ 92% 65325/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 link android.hardware.graphics.allocator@4.0.so [apex29]
+[ 92% 65326/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 strip android.hardware.graphics.allocator@4.0.so [apex29]
+[ 92% 65327/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 generate toc android.hardware.graphics.allocator@4.0.so [apex29]
+[ 92% 65328/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 link android.hardware.media.bufferpool@2.0.so [apex29]
+[ 92% 65329/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 strip android.hardware.media.bufferpool@2.0.so [apex29]
+[ 92% 65330/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 generate toc android.hardware.media.bufferpool@2.0.so [apex29]
+[ 92% 65331/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 link android.hardware.media@1.0.so [apex29]
+[ 92% 65332/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 strip android.hardware.media@1.0.so [apex29]
+[ 92% 65333/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 generate toc android.hardware.media@1.0.so [apex29]
+[ 92% 65334/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 link android.hardware.graphics.bufferqueue@1.0.so [apex29]
+[ 92% 65335/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 strip android.hardware.graphics.bufferqueue@1.0.so [apex29]
+[ 92% 65336/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 generate toc android.hardware.graphics.bufferqueue@1.0.so [apex29]
+[ 92% 65337/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 link android.hardware.media.omx@1.0.so [apex29]
+[ 92% 65338/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 strip android.hardware.media.omx@1.0.so [apex29]
+[ 92% 65339/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 generate toc android.hardware.media.omx@1.0.so [apex29]
+[ 92% 65340/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 link android.hidl.memory.token@1.0.so [apex29]
+[ 92% 65341/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 strip android.hidl.memory.token@1.0.so [apex29]
+[ 92% 65342/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 generate toc android.hidl.memory.token@1.0.so [apex29]
+[ 92% 65343/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 link android.hidl.memory@1.0.so [apex29]
+[ 92% 65344/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 strip android.hidl.memory@1.0.so [apex29]
+[ 92% 65345/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 generate toc android.hidl.memory@1.0.so [apex29]
+[ 92% 65346/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 link android.hidl.safe_union@1.0.so [apex29]
+[ 92% 65347/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 strip android.hidl.safe_union@1.0.so [apex29]
+[ 92% 65348/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 generate toc android.hidl.safe_union@1.0.so [apex29]
+[ 92% 65349/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 link android.hardware.media.c2@1.0.so [apex29]
+[ 92% 65350/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 strip android.hardware.media.c2@1.0.so [apex29]
+[ 92% 65351/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 generate toc android.hardware.media.c2@1.0.so [apex29]
+[ 92% 65352/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 link android.hardware.media.c2@1.1.so [apex29]
+[ 92% 65353/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 strip android.hardware.media.c2@1.1.so [apex29]
+[ 92% 65354/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 generate toc android.hardware.media.c2@1.1.so [apex29]
+[ 92% 65355/70835] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc link libcodec2_soft_hevcenc.so
+[ 92% 65356/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcodec2_soft_hevcenc.so
+[ 92% 65357/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 link android.hardware.media.c2@1.2.so [apex29]
+[ 92% 65358/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so [apex29]
+[ 92% 65359/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 strip android.hidl.token@1.0.so [apex29]
+[ 92% 65360/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 strip android.hardware.media.c2@1.2.so [apex29]
+[ 92% 65361/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so [apex29]
+[ 92% 65362/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 generate toc android.hardware.media.c2@1.2.so [apex29]
+[ 92% 65363/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils link android.hidl.token@1.0-utils.so [apex29]
+[ 92% 65364/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils strip android.hidl.token@1.0-utils.so [apex29]
+[ 92% 65365/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils generate toc android.hidl.token@1.0-utils.so [apex29]
+[ 92% 65366/70835] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc strip libcodec2_soft_hevcenc.so
+[ 92% 65367/70835] target Prebuilt: libcodec2_soft_hevcenc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_soft_hevcenc_intermediates/libcodec2_soft_hevcenc.so)
+[ 92% 65368/70835] //frameworks/native/libs/gralloc/types:libgralloctypes link libgralloctypes.so [com.android.media.swcodec]
+[ 92% 65369/70835] Install: out/target/product/eros-p1/system/lib/libcodec2_soft_hevcenc.so
+[ 92% 65370/70835] //frameworks/native/libs/gralloc/types:libgralloctypes strip libgralloctypes.so [com.android.media.swcodec]
+[ 92% 65371/70835] //system/libhidl/libhidlmemory:libhidlmemory link libhidlmemory.so [apex29]
+[ 92% 65372/70835] //frameworks/native/libs/gralloc/types:libgralloctypes generate toc libgralloctypes.so [com.android.media.swcodec]
+[ 92% 65373/70835] //system/libhidl/libhidlmemory:libhidlmemory strip libhidlmemory.so [apex29]
+[ 92% 65374/70835] //system/libhidl/libhidlmemory:libhidlmemory generate toc libhidlmemory.so [apex29]
+[ 92% 65375/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper link libmediaformatshaper.so [apex29]
+[ 92% 65376/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/libmediaformatshaper.so
+[ 92% 65377/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper strip libmediaformatshaper.so [apex29]
+[ 92% 65378/70835] target Prebuilt: libmediaformatshaper.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediaformatshaper.com.android.media_intermediates/libmediaformatshaper.so)
+[ 92% 65379/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/libmediaformatshaper.so
+[ 92% 65380/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 link libstagefright_bufferpool@2.0.1.so [apex29]
+[ 92% 65381/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 strip libstagefright_bufferpool@2.0.1.so [apex29]
+[ 92% 65382/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 generate toc libstagefright_bufferpool@2.0.1.so [apex29]
+[ 92% 65383/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder link libmediatranscoder.so [apex29]
+[ 92% 65384/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/libmediatranscoder.so
+[ 92% 65385/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder strip libmediatranscoder.so [apex29]
+[ 92% 65386/70835] target Prebuilt: libmediatranscoder.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediatranscoder.com.android.media_intermediates/libmediatranscoder.so)
+[ 92% 65387/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/libmediatranscoder.so
+[ 92% 65388/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder generate toc libmediatranscoder.so [apex29]
+[ 92% 65389/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec link libsfplugin_ccodec.so
+[ 92% 65390/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libsfplugin_ccodec.so
+[ 92% 65391/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec strip libsfplugin_ccodec.so
+[ 92% 65392/70835] target Prebuilt: libsfplugin_ccodec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsfplugin_ccodec_intermediates/libsfplugin_ccodec.so)
+[ 92% 65393/70835] Install: out/target/product/eros-p1/system/lib/libsfplugin_ccodec.so
+[ 92% 65394/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation link libstagefright_foundation.so [apex29]
+[ 92% 65395/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media.swcodec/lib/libstagefright_foundation.so
+[ 92% 65396/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec generate toc libsfplugin_ccodec.so
+[ 92% 65397/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation strip libstagefright_foundation.so [apex29]
+[ 92% 65398/70835] target Prebuilt: libstagefright_foundation.com.android.media.swcodec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_foundation.com.android.media.swcodec_intermediates/libstagefright_foundation.so)
+[ 92% 65399/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/lib/libstagefright_foundation.so
+[ 92% 65400/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation generate toc libstagefright_foundation.so [apex29]
+[ 92% 65401/70835] //frameworks/native/libs/ui:libui link libui.so [com.android.media.swcodec]
+[ 92% 65402/70835] //system/core/libvndksupport:libvndksupport link libvndksupport.so
+[ 92% 65403/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libvndksupport.so
+[ 92% 65404/70835] //system/core/libvndksupport:libvndksupport strip libvndksupport.so
+[ 92% 65405/70835] target Prebuilt: libvndksupport.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvndksupport.recovery_intermediates/libvndksupport.recovery.so)
+[ 92% 65406/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libvndksupport.so
+[ 92% 65407/70835] //frameworks/native/libs/ui:libui strip libui.so [com.android.media.swcodec]
+[ 92% 65408/70835] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
+[ 92% 65409/70835] //frameworks/native/libs/ui:libui generate toc libui.so [com.android.media.swcodec]
+[ 92% 65410/70835] //system/core/libutils:libutils link libutils.so
+[ 92% 65411/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libutils.so
+[ 92% 65412/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk link libcodec2_vndk.so [com.android.media.swcodec]
+[ 92% 65413/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk strip libcodec2_vndk.so [com.android.media.swcodec]
+[ 92% 65414/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk generate toc libcodec2_vndk.so [com.android.media.swcodec]
+[ 92% 65415/70835] //system/core/libutils:libutils strip libutils.so
+[ 92% 65416/70835] target Prebuilt: libutils.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libutils.recovery_intermediates/libutils.recovery.so)
+[ 92% 65417/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libutils.so
+[ 92% 65418/70835] //system/core/libutils:libutils generate toc libutils.so
+[ 92% 65419/70835] //system/libhidl:libhidlbase link libhidlbase.so
+[ 92% 65420/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libhidlbase.so
+[ 92% 65421/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding link libmediatranscoding.so [com.android.media]
+[ 92% 65422/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/libmediatranscoding.so
+[ 92% 65423/70835] //system/libhidl:libhidlbase strip libhidlbase.so
+[ 92% 65424/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding strip libmediatranscoding.so [com.android.media]
+[ 92% 65425/70835] target Prebuilt: libhidlbase.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhidlbase.recovery_intermediates/libhidlbase.recovery.so)
+[ 92% 65426/70835] target Prebuilt: libmediatranscoding.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediatranscoding.com.android.media_intermediates/libmediatranscoding.so)
+[ 92% 65427/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libhidlbase.so
+[ 92% 65428/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/libmediatranscoding.so
+[ 92% 65429/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding generate toc libmediatranscoding.so [com.android.media]
+[ 92% 65430/70835] //system/libhidl:libhidlbase generate toc libhidlbase.so
+[ 92% 65431/70835] //frameworks/av/services/mediatranscoding:libmediatranscodingservice link libmediatranscodingservice.so [com.android.media]
+[ 92% 65432/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/libmediatranscodingservice.so
+[ 92% 65433/70835] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 link android.hardware.boot@1.0.so
+[ 92% 65434/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.boot@1.0.so
+[ 92% 65435/70835] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 link android.hardware.fastboot@1.0.so
+[ 92% 65436/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.fastboot@1.0.so
+[ 92% 65437/70835] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 strip android.hardware.boot@1.0.so
+[ 92% 65438/70835] target Prebuilt: android.hardware.boot@1.0.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.boot@1.0.recovery_intermediates/android.hardware.boot@1.0.recovery.so)
+[ 92% 65439/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.boot@1.0.so
+[ 92% 65440/70835] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 strip android.hardware.fastboot@1.0.so
+[ 92% 65441/70835] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 generate toc android.hardware.boot@1.0.so
+[ 92% 65442/70835] target Prebuilt: android.hardware.fastboot@1.0.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.fastboot@1.0.recovery_intermediates/android.hardware.fastboot@1.0.recovery.so)
+[ 92% 65443/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.fastboot@1.0.so
+[ 92% 65444/70835] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 link android.hardware.boot@1.1.so
+[ 92% 65445/70835] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 generate toc android.hardware.fastboot@1.0.so
+[ 92% 65446/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.boot@1.1.so
+[ 92% 65447/70835] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 strip android.hardware.boot@1.1.so
+[ 92% 65448/70835] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 link android.hardware.fastboot@1.1.so
+[ 92% 65449/70835] target Prebuilt: android.hardware.boot@1.1.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.boot@1.1.recovery_intermediates/android.hardware.boot@1.1.recovery.so)
+[ 92% 65450/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.fastboot@1.1.so
+[ 92% 65451/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.boot@1.1.so
+[ 92% 65452/70835] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 generate toc android.hardware.boot@1.1.so
+[ 92% 65453/70835] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 strip android.hardware.fastboot@1.1.so
+[ 92% 65454/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 link android.hardware.health@1.0.so
+[ 92% 65455/70835] target Prebuilt: android.hardware.fastboot@1.1.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.fastboot@1.1.recovery_intermediates/android.hardware.fastboot@1.1.recovery.so)
+[ 92% 65456/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.health@1.0.so
+[ 92% 65457/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.fastboot@1.1.so
+[ 92% 65458/70835] //hardware/interfaces/fastboot/1.1:android.hardware.fastboot@1.1 generate toc android.hardware.fastboot@1.1.so
+[ 92% 65459/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so
+[ 92% 65460/70835] target Prebuilt: android.hardware.health@1.0.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@1.0.recovery_intermediates/android.hardware.health@1.0.recovery.so)
+[ 92% 65461/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.health@1.0.so
+[ 92% 65462/70835] //frameworks/av/services/mediatranscoding:libmediatranscodingservice strip libmediatranscodingservice.so [com.android.media]
+[ 92% 65463/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so
+[ 92% 65464/70835] target Prebuilt: libmediatranscodingservice.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediatranscodingservice.com.android.media_intermediates/libmediatranscodingservice.so)
+[ 92% 65465/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/libmediatranscodingservice.so
+[ 92% 65466/70835] //frameworks/av/services/mediatranscoding:libmediatranscodingservice generate toc libmediatranscodingservice.so [com.android.media]
+[ 92% 65467/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 link android.hardware.health@2.0.so
+[ 92% 65468/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.health@2.0.so
+[ 92% 65469/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so
+[ 92% 65470/70835] target Prebuilt: android.hardware.health@2.0.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.0.recovery_intermediates/android.hardware.health@2.0.recovery.so)
+[ 92% 65471/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.health@2.0.so
+[ 92% 65472/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so
+[ 92% 65473/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl-default link android.hardware.health@2.0-impl-default.so
+[ 92% 65474/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/hw/android.hardware.health@2.0-impl-default.so
+[ 92% 65475/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl-default strip android.hardware.health@2.0-impl-default.so
+[ 92% 65476/70835] target Prebuilt: android.hardware.health@2.0-impl-default.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.0-impl-default.recovery_intermediates/android.hardware.health@2.0-impl-default.recovery.so)
+[ 92% 65477/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/hw/android.hardware.health@2.0-impl-default.so
+[ 92% 65478/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so
+[ 92% 65479/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/android.hardware.health@2.1.so
+[ 92% 65480/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk link libstagefright_bufferqueue_helper_novndk.so [com.android.media.swcodec]
+[ 92% 65481/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so
+[ 92% 65482/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk strip libstagefright_bufferqueue_helper_novndk.so [com.android.media.swcodec]
+[ 92% 65483/70835] target Prebuilt: android.hardware.health@2.1.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.1.recovery_intermediates/android.hardware.health@2.1.recovery.so)
+[ 92% 65484/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/android.hardware.health@2.1.so
+[ 92% 65485/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so
+[ 92% 65486/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk generate toc libstagefright_bufferqueue_helper_novndk.so [com.android.media.swcodec]
+[ 92% 65487/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-impl link android.hardware.health@2.0-impl-2.1.so
+[ 92% 65488/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/hw/android.hardware.health@2.0-impl-2.1.so
+[ 92% 65489/70835] //system/core/healthd:charger link charger
+[ 92% 65490/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/charger
+[ 92% 65491/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-impl strip android.hardware.health@2.0-impl-2.1.so
+[ 92% 65492/70835] target Prebuilt: android.hardware.health@2.1-impl.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.1-impl.recovery_intermediates/android.hardware.health@2.1-impl.recovery.so)
+[ 92% 65493/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/hw/android.hardware.health@2.0-impl-2.1.so
+[ 92% 65494/70835] //system/core/healthd:charger strip charger
+[ 92% 65495/70835] target Prebuilt: charger.recovery (out/target/product/eros-p1/obj/EXECUTABLES/charger.recovery_intermediates/charger)
+[ 92% 65496/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/charger
+[ 92% 65497/70835] //external/tremolo:libvorbisidec link libvorbisidec.so
+[ 92% 65498/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libvorbisidec.so
+[ 92% 65499/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 link libcodec2_hidl@1.0.so [com.android.media.swcodec]
+[ 92% 65500/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.0.so
+[ 92% 65501/70835] //external/tremolo:libvorbisidec strip libvorbisidec.so
+[ 92% 65502/70835] target Prebuilt: libvorbisidec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvorbisidec.vendor_intermediates/libvorbisidec.vendor.so)
+[ 92% 65503/70835] Install: out/target/product/eros-p1/vendor/lib/libvorbisidec.so
+[ 92% 65504/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 strip libcodec2_hidl@1.0.so [com.android.media.swcodec]
+[ 92% 65505/70835] //external/tremolo:libvorbisidec generate toc libvorbisidec.so
+[ 92% 65506/70835] target Prebuilt: libcodec2_hidl@1.0.com.android.media.swcodec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_hidl@1.0.com.android.media.swcodec_intermediates/libcodec2_hidl@1.0.so)
+[ 92% 65507/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.0.so
+[ 92% 65508/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 generate toc libcodec2_hidl@1.0.so [com.android.media.swcodec]
+[ 92% 65509/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 link libcodec2_hidl@1.1.so [com.android.media.swcodec]
+[ 92% 65510/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.1.so
+[ 92% 65511/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 strip libcodec2_hidl@1.1.so [com.android.media.swcodec]
+[ 92% 65512/70835] target Prebuilt: libcodec2_hidl@1.1.com.android.media.swcodec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_hidl@1.1.com.android.media.swcodec_intermediates/libcodec2_hidl@1.1.so)
+[ 92% 65513/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.1.so
+[ 92% 65514/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 generate toc libcodec2_hidl@1.1.so [com.android.media.swcodec]
+[ 92% 65515/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 link libcodec2_hidl@1.2.so [com.android.media.swcodec]
+[ 92% 65516/70835] //system/core/libvndksupport:libvndksupport generate stubs libvndksupport.map.txt
+[ 92% 65517/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.2.so
+[ 92% 65518/70835] //system/core/libvndksupport:libvndksupport clang stub.c
+[ 92% 65519/70835] //system/core/libvndksupport:libvndksupport link libvndksupport.so
+[ 92% 65520/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 strip libcodec2_hidl@1.2.so [com.android.media.swcodec]
+[ 92% 65521/70835] target Prebuilt: libcodec2_hidl@1.2.com.android.media.swcodec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_hidl@1.2.com.android.media.swcodec_intermediates/libcodec2_hidl@1.2.so)
+[ 92% 65522/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/lib/libcodec2_hidl@1.2.so
+[ 92% 65523/70835] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
+[ 92% 65524/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 generate toc libcodec2_hidl@1.2.so [com.android.media.swcodec]
+[ 92% 65525/70835] //hardware/libhardware:libhardware link libhardware.so
+[ 92% 65526/70835] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant link libmedia_codecserviceregistrant.so [com.android.media.swcodec]
+[ 92% 65527/70835] //hardware/libhardware:libhardware strip libhardware.so
+[ 92% 65528/70835] //hardware/libhardware:libhardware generate toc libhardware.so
+[ 92% 65529/70835] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant strip libmedia_codecserviceregistrant.so [com.android.media.swcodec]
+[ 92% 65530/70835] //system/core/libutils:libutils link libutils.so
+[ 92% 65531/70835] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant generate toc libmedia_codecserviceregistrant.so [com.android.media.swcodec]
+[ 92% 65532/70835] //system/core/libutils:libutils strip libutils.so
+[ 92% 65533/70835] target Prebuilt: libutils.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libutils.vendor_intermediates/libutils.vendor.so)
+[ 92% 65534/70835] //system/core/libutils:libutils generate toc libutils.so
+[ 92% 65535/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libutils.vendor_intermediates/libutils.vendor.so.toc
+[ 92% 65536/70835] //frameworks/av/media/libeffects/preprocessing:libaudiopreprocessing link libaudiopreprocessing.so
+[ 92% 65537/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/soundfx/libaudiopreprocessing.so
+[ 92% 65538/70835] //frameworks/av/media/libeffects/preprocessing:libaudiopreprocessing strip libaudiopreprocessing.so
+[ 92% 65539/70835] target Prebuilt: libaudiopreprocessing (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiopreprocessing_intermediates/libaudiopreprocessing.so)
+[ 92% 65540/70835] Install: out/target/product/eros-p1/vendor/lib/soundfx/libaudiopreprocessing.so
+[ 92% 65541/70835] //frameworks/native/libs/binder:libbinder link libbinder.so
+[ 92% 65542/70835] //frameworks/native/libs/binder:libbinder strip libbinder.so
+[ 92% 65543/70835] //frameworks/native/libs/binder:libbinder generate toc libbinder.so
+[ 92% 65544/70835] //frameworks/native/libs/binderdebug:libbinderdebug link libbinderdebug.so
+[ 92% 65545/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libbinderdebug.so
+[ 92% 65546/70835] //frameworks/native/libs/binderdebug:libbinderdebug strip libbinderdebug.so
+[ 92% 65547/70835] target Prebuilt: libbinderdebug.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinderdebug.vendor_intermediates/libbinderdebug.vendor.so)
+[ 92% 65548/70835] Install: out/target/product/eros-p1/vendor/lib/libbinderdebug.so
+[ 92% 65549/70835] //frameworks/native/libs/binderdebug:libbinderdebug generate toc libbinderdebug.so
+[ 92% 65550/70835] //frameworks/native/cmds/dumpsys:dumpsys_vendor link dumpsys
+[ 92% 65551/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/dumpsys
+[ 92% 65552/70835] //frameworks/native/cmds/dumpsys:dumpsys_vendor strip dumpsys
+[ 92% 65553/70835] target Prebuilt: dumpsys_vendor (out/target/product/eros-p1/obj/EXECUTABLES/dumpsys_vendor_intermediates/dumpsys)
+[ 92% 65554/70835] Install: out/target/product/eros-p1/vendor/bin/dumpsys
+[ 92% 65555/70835] //system/libhidl:libhidlbase link libhidlbase.so
+[ 92% 65556/70835] //system/libhidl:libhidlbase strip libhidlbase.so
+[ 92% 65557/70835] target Prebuilt: libhidlbase.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhidlbase.vendor_intermediates/libhidlbase.vendor.so)
+[ 92% 65558/70835] //system/libhidl:libhidlbase generate toc libhidlbase.so
+[ 92% 65559/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhidlbase.vendor_intermediates/libhidlbase.vendor.so.toc
+[ 92% 65560/70835] //hardware/interfaces/audio/common/all-versions/default/service:android.hardware.audio.service link android.hardware.audio.service
+[ 92% 65561/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.audio.service
+[ 92% 65562/70835] //hardware/interfaces/audio/common/all-versions/default/service:android.hardware.audio.service strip android.hardware.audio.service
+[ 92% 65563/70835] target Prebuilt: android.hardware.audio.service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.audio.service_intermediates/android.hardware.audio.service)
+[ 92% 65564/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.audio.service
+[ 92% 65565/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.audio@2.0-service
+[ 92% 65566/70835] //hardware/interfaces/cas/1.0:android.hardware.cas@1.0 link android.hardware.cas@1.0.so
+[ 92% 65567/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.cas@1.0.so
+[ 92% 65568/70835] //hardware/interfaces/cas/1.0:android.hardware.cas@1.0 strip android.hardware.cas@1.0.so
+[ 92% 65569/70835] target Prebuilt: android.hardware.cas@1.0.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.cas@1.0.vendor_intermediates/android.hardware.cas@1.0.vendor.so)
+[ 92% 65570/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.cas@1.0.so
+[ 92% 65571/70835] //hardware/interfaces/cas/1.0:android.hardware.cas@1.0 generate toc android.hardware.cas@1.0.so
+[ 92% 65572/70835] //hardware/interfaces/cas/native/1.0:android.hardware.cas.native@1.0 link android.hardware.cas.native@1.0.so
+[ 92% 65573/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.cas.native@1.0.so
+[ 92% 65574/70835] //hardware/interfaces/cas/native/1.0:android.hardware.cas.native@1.0 strip android.hardware.cas.native@1.0.so
+[ 92% 65575/70835] target Prebuilt: android.hardware.cas.native@1.0.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.cas.native@1.0.vendor_intermediates/android.hardware.cas.native@1.0.vendor.so)
+[ 92% 65576/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.cas.native@1.0.so
+[ 92% 65577/70835] //hardware/interfaces/cas/native/1.0:android.hardware.cas.native@1.0 generate toc android.hardware.cas.native@1.0.so
+[ 92% 65578/70835] //hardware/interfaces/cas/1.1:android.hardware.cas@1.1 link android.hardware.cas@1.1.so
+[ 92% 65579/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.cas@1.1.so
+[ 92% 65580/70835] //hardware/interfaces/cas/1.1:android.hardware.cas@1.1 strip android.hardware.cas@1.1.so
+[ 92% 65581/70835] target Prebuilt: android.hardware.cas@1.1.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.cas@1.1.vendor_intermediates/android.hardware.cas@1.1.vendor.so)
+[ 92% 65582/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.cas@1.1.so
+[ 92% 65583/70835] //hardware/interfaces/cas/1.1:android.hardware.cas@1.1 generate toc android.hardware.cas@1.1.so
+[ 92% 65584/70835] //hardware/interfaces/cas/1.2:android.hardware.cas@1.2 link android.hardware.cas@1.2.so
+[ 92% 65585/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.cas@1.2.so
+[ 92% 65586/70835] //hardware/interfaces/cas/1.2:android.hardware.cas@1.2 strip android.hardware.cas@1.2.so
+[ 92% 65587/70835] target Prebuilt: android.hardware.cas@1.2.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.cas@1.2.vendor_intermediates/android.hardware.cas@1.2.vendor.so)
+[ 92% 65588/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.cas@1.2.so
+[ 92% 65589/70835] //hardware/interfaces/cas/1.2:android.hardware.cas@1.2 generate toc android.hardware.cas@1.2.so
+[ 92% 65590/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore@1.0 link android.hardware.configstore@1.0.so
+[ 92% 65591/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore@1.0 strip android.hardware.configstore@1.0.so
+[ 92% 65592/70835] Checking VNDK vendor variant:  out/soong/.intermediates/hardware/interfaces/configstore/1.0/android.hardware.configstore@1.0/android_vendor.32_arm_armv8-a_cortex-a53_shared/android.hardware.configstore@1.0.so
+[ 92% 65593/70835] target Prebuilt: android.hardware.configstore@1.0.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.configstore@1.0.vendor_intermediates/android.hardware.configstore@1.0.vendor.so)
+[ 92% 65594/70835] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor link libmpeg2extractor.so [com.android.media]
+[ 92% 65595/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore@1.0 generate toc android.hardware.configstore@1.0.so
+[ 92% 65596/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.configstore@1.0.vendor_intermediates/android.hardware.configstore@1.0.vendor.so.toc
+[ 92% 65597/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/extractors/libmpeg2extractor.so
+[ 92% 65598/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 link android.hardware.graphics.common@1.0.so
+[ 92% 65599/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore@1.1 link android.hardware.configstore@1.1.so
+[ 92% 65600/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 strip android.hardware.graphics.common@1.0.so
+[ 92% 65601/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore@1.1 strip android.hardware.configstore@1.1.so
+[ 92% 65602/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 generate toc android.hardware.graphics.common@1.0.so
+[ 92% 65603/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore@1.1 generate toc android.hardware.configstore@1.1.so
+[ 92% 65604/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 link android.hardware.graphics.common@1.1.so
+[ 92% 65605/70835] Checking VNDK vendor variant:  out/soong/.intermediates/hardware/interfaces/configstore/1.1/android.hardware.configstore@1.1/android_vendor.32_arm_armv8-a_cortex-a53_shared/android.hardware.configstore@1.1.so
+[ 92% 65606/70835] target Prebuilt: android.hardware.configstore@1.1.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.configstore@1.1.vendor_intermediates/android.hardware.configstore@1.1.vendor.so)
+[ 92% 65607/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.configstore@1.1.vendor_intermediates/android.hardware.configstore@1.1.vendor.so.toc
+[ 92% 65608/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 strip android.hardware.graphics.common@1.1.so
+[ 92% 65609/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 generate toc android.hardware.graphics.common@1.1.so
+[ 92% 65610/70835] target Executable: android.hardware.configstore@1.1-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.configstore@1.1-service_intermediates/LINKED/android.hardware.configstore@1.1-service)
+[ 92% 65611/70835] target Symbolic: android.hardware.configstore@1.1-service (out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.configstore@1.1-service)
+[ 92% 65612/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 link android.hardware.graphics.common@1.2.so
+[ 92% 65613/70835] target Strip: android.hardware.configstore@1.1-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.configstore@1.1-service_intermediates/android.hardware.configstore@1.1-service)
+[ 92% 65614/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 strip android.hardware.graphics.common@1.2.so
+[ 92% 65615/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.configstore@1.1-service
+[ 92% 65616/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 generate toc android.hardware.graphics.common@1.2.so
+[ 92% 65617/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 link android.hardware.graphics.mapper@2.0.so
+[ 92% 65618/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 link android.hardware.graphics.bufferqueue@2.0.so
+[ 92% 65619/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 strip android.hardware.graphics.mapper@2.0.so
+[ 92% 65620/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 strip android.hardware.graphics.bufferqueue@2.0.so
+[ 92% 65621/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 generate toc android.hardware.graphics.mapper@2.0.so
+[ 92% 65622/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 generate toc android.hardware.graphics.bufferqueue@2.0.so
+[ 92% 65623/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 link android.hardware.graphics.allocator@2.0.so
+[ 92% 65624/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 link android.hardware.graphics.mapper@2.1.so
+[ 92% 65625/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 strip android.hardware.graphics.allocator@2.0.so
+[ 92% 65626/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 strip android.hardware.graphics.mapper@2.1.so
+[ 92% 65627/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 generate toc android.hardware.graphics.allocator@2.0.so
+[ 92% 65628/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 generate toc android.hardware.graphics.mapper@2.1.so
+[ 92% 65629/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 link android.hardware.graphics.mapper@3.0.so
+[ 92% 65630/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 link android.hardware.graphics.mapper@4.0.so
+[ 92% 65631/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 strip android.hardware.graphics.mapper@3.0.so
+[ 92% 65632/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 strip android.hardware.graphics.mapper@4.0.so
+[ 92% 65633/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 generate toc android.hardware.graphics.mapper@3.0.so
+[ 92% 65634/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 generate toc android.hardware.graphics.mapper@4.0.so
+[ 92% 65635/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 link android.hardware.graphics.allocator@3.0.so
+[ 92% 65636/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 link android.hardware.graphics.allocator@4.0.so
+[ 92% 65637/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 strip android.hardware.graphics.allocator@3.0.so
+[ 92% 65638/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 strip android.hardware.graphics.allocator@4.0.so
+[ 92% 65639/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 generate toc android.hardware.graphics.allocator@4.0.so
+[ 92% 65640/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 generate toc android.hardware.graphics.allocator@3.0.so
+[ 92% 65641/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 link android.hardware.health@1.0.so
+[ 92% 65642/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 link android.hardware.media@1.0.so
+[ 92% 65643/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.health@1.0.so
+[ 92% 65644/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so
+[ 92% 65645/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 strip android.hardware.media@1.0.so
+[ 92% 65646/70835] target Prebuilt: android.hardware.health@1.0.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@1.0.vendor_intermediates/android.hardware.health@1.0.vendor.so)
+[ 92% 65647/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.health@1.0.so
+[ 92% 65648/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so
+[ 92% 65649/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 generate toc android.hardware.media@1.0.so
+[ 92% 65650/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 link android.hardware.health@2.0.so
+[ 92% 65651/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 link android.hardware.graphics.bufferqueue@1.0.so
+[ 92% 65652/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.health@2.0.so
+[ 92% 65653/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so
+[ 92% 65654/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 strip android.hardware.graphics.bufferqueue@1.0.so
+[ 92% 65655/70835] target Prebuilt: android.hardware.health@2.0.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.0.vendor_intermediates/android.hardware.health@2.0.vendor.so)
+[ 92% 65656/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.health@2.0.so
+[ 92% 65657/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 generate toc android.hardware.graphics.bufferqueue@1.0.so
+[ 92% 65658/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so
+[ 92% 65659/70835] //system/core/healthd:android.hardware.health@2.0-service link android.hardware.health@2.0-service
+[ 92% 65660/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.health@2.0-service
+[ 92% 65661/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 link android.hardware.media.omx@1.0.so
+[ 92% 65662/70835] //system/core/healthd:android.hardware.health@2.0-service strip android.hardware.health@2.0-service
+[ 92% 65663/70835] target Prebuilt: android.hardware.health@2.0-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.health@2.0-service_intermediates/android.hardware.health@2.0-service)
+[ 92% 65664/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so
+[ 92% 65665/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.health@2.0-service
+[ 92% 65666/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/android.hardware.health@2.1.so
+[ 92% 65667/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so
+[ 92% 65668/70835] target Prebuilt: android.hardware.health@2.1.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/android.hardware.health@2.1.vendor_intermediates/android.hardware.health@2.1.vendor.so)
+[ 92% 65669/70835] Install: out/target/product/eros-p1/vendor/lib/android.hardware.health@2.1.so
+[ 92% 65670/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so
+[ 92% 65671/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 strip android.hardware.media.omx@1.0.so
+[ 92% 65672/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 generate toc android.hardware.media.omx@1.0.so
+[ 92% 65673/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service link android.hardware.health@2.1-service
+[ 92% 65674/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.health@2.1-service
+[ 92% 65675/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 link android.hidl.memory.token@1.0.so
+[ 92% 65676/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service strip android.hardware.health@2.1-service
+[ 92% 65677/70835] target Prebuilt: android.hardware.health@2.1-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.health@2.1-service_intermediates/android.hardware.health@2.1-service)
+[ 92% 65678/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 strip android.hidl.memory.token@1.0.so
+[ 92% 65679/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.health@2.1-service
+[ 92% 65680/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 generate toc android.hidl.memory.token@1.0.so
+[ 92% 65681/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 link android.hidl.memory@1.0.so
+[ 92% 65682/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so
+[ 92% 65683/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 strip android.hidl.memory@1.0.so
+[ 92% 65684/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 strip android.hidl.token@1.0.so
+[ 92% 65685/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 generate toc android.hidl.memory@1.0.so
+[ 92% 65686/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so
+[ 92% 65687/70835] //frameworks/native/libs/gralloc/types:libgralloctypes link libgralloctypes.so
+[ 92% 65688/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils link android.hidl.token@1.0-utils.so
+[ 92% 65689/70835] //frameworks/native/libs/gralloc/types:libgralloctypes strip libgralloctypes.so
+[ 92% 65690/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils strip android.hidl.token@1.0-utils.so
+[ 92% 65691/70835] //frameworks/native/libs/gralloc/types:libgralloctypes generate toc libgralloctypes.so
+[ 92% 65692/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils generate toc android.hidl.token@1.0-utils.so
+[ 92% 65693/70835] //system/libhidl/libhidlmemory:libhidlmemory link libhidlmemory.so
+[ 92% 65694/70835] //frameworks/av/media/libmediahelper:libmedia_helper link libmedia_helper.so
+[ 92% 65695/70835] //system/libhidl/libhidlmemory:libhidlmemory strip libhidlmemory.so
+[ 92% 65696/70835] //frameworks/av/media/libmediahelper:libmedia_helper strip libmedia_helper.so
+[ 92% 65697/70835] //system/libhidl/libhidlmemory:libhidlmemory generate toc libhidlmemory.so
+[ 92% 65698/70835] //frameworks/av/media/libmediahelper:libmedia_helper generate toc libmedia_helper.so
+[ 92% 65699/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service link android.hardware.cas@1.2-service
+[ 92% 65700/70835] //frameworks/av/media/libeffects/config:libeffectsconfig link libeffectsconfig.so
+[ 92% 65701/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.cas@1.2-service
+[ 92% 65702/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libeffectsconfig.so
+[ 92% 65703/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service strip android.hardware.cas@1.2-service
+[ 92% 65704/70835] //frameworks/av/media/libeffects/config:libeffectsconfig strip libeffectsconfig.so
+[ 92% 65705/70835] target Prebuilt: android.hardware.cas@1.2-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.cas@1.2-service_intermediates/android.hardware.cas@1.2-service)
+[ 92% 65706/70835] target Prebuilt: libeffectsconfig.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libeffectsconfig.vendor_intermediates/libeffectsconfig.vendor.so)
+[ 92% 65707/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.cas@1.2-service
+[ 92% 65708/70835] Install: out/target/product/eros-p1/vendor/lib/libeffectsconfig.so
+[ 92% 65709/70835] //frameworks/av/media/libeffects/config:libeffectsconfig generate toc libeffectsconfig.so
+[ 92% 65710/70835] //frameworks/av/media/libeffects/factory:libeffects link libeffects.so
+[ 92% 65711/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libeffects.so
+[ 92% 65712/70835] //frameworks/av/media/libeffects/factory:libeffects strip libeffects.so
+[ 92% 65713/70835] target Prebuilt: libeffects (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libeffects_intermediates/libeffects.so)
+[ 92% 65714/70835] Install: out/target/product/eros-p1/vendor/lib/libeffects.so
+[ 92% 65715/70835] //frameworks/av/media/libeffects/factory:libeffects generate toc libeffects.so
+[ 92% 65716/70835] //frameworks/av/media/libeffects/proxy:libeffectproxy link libeffectproxy.so
+[ 92% 65717/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/soundfx/libeffectproxy.so
+[ 92% 65718/70835] //frameworks/av/media/libeffects/proxy:libeffectproxy strip libeffectproxy.so
+[ 92% 65719/70835] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor strip libmpeg2extractor.so [com.android.media]
+[ 92% 65720/70835] target Prebuilt: libeffectproxy (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libeffectproxy_intermediates/libeffectproxy.so)
+[ 92% 65721/70835] target Prebuilt: libmpeg2extractor.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmpeg2extractor.com.android.media_intermediates/libmpeg2extractor.so)
+[ 92% 65722/70835] Install: out/target/product/eros-p1/vendor/lib/soundfx/libeffectproxy.so
+[ 92% 65723/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/extractors/libmpeg2extractor.so
+[ 92% 65724/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation link libstagefright_foundation.so
+[ 92% 65725/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation strip libstagefright_foundation.so
+[ 92% 65726/70835] //frameworks/native/libs/ui:libui link libui.so
+[ 92% 65727/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation generate toc libstagefright_foundation.so
+[ 92% 65728/70835] //frameworks/native/libs/ui:libui strip libui.so
+[ 92% 65729/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin link libdrmclearkeyplugin.so
+[ 92% 65730/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/mediadrm/libdrmclearkeyplugin.so
+[ 92% 65731/70835] //frameworks/native/libs/ui:libui generate toc libui.so
+[ 92% 65732/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin strip libdrmclearkeyplugin.so
+[ 92% 65733/70835] target Prebuilt: libdrmclearkeyplugin (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdrmclearkeyplugin_intermediates/libdrmclearkeyplugin.so)
+[ 92% 65734/70835] Install: out/target/product/eros-p1/vendor/lib/mediadrm/libdrmclearkeyplugin.so
+[ 92% 65735/70835] //frameworks/av/media/libmedia:libmedia_omx link libmedia_omx.so
+[ 92% 65736/70835] //frameworks/av/media/libmedia:libmedia_omx strip libmedia_omx.so
+[ 92% 65737/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper link libstagefright_bufferqueue_helper.so
+[ 92% 65738/70835] //frameworks/av/media/libmedia:libmedia_omx generate toc libmedia_omx.so
+[ 92% 65739/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils link libstagefright_omx_utils.so
+[ 92% 65740/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper strip libstagefright_bufferqueue_helper.so
+[ 92% 65741/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils strip libstagefright_omx_utils.so
+[ 92% 65742/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper generate toc libstagefright_bufferqueue_helper.so
+[ 92% 65743/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils generate toc libstagefright_omx_utils.so
+[ 92% 65744/70835] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser link libstagefright_xmlparser.so
+[ 92% 65745/70835] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser strip libstagefright_xmlparser.so
+[ 92% 65746/70835] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser generate toc libstagefright_xmlparser.so
+[ 92% 65747/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx link libstagefright_omx.so
+[ 92% 65748/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx strip libstagefright_omx.so
+[ 92% 65749/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx generate toc libstagefright_omx.so
+[ 92% 65750/70835] //frameworks/av/services/mediacodec:android.hardware.media.omx@1.0-service link android.hardware.media.omx@1.0-service
+[ 92% 65751/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/hw/android.hardware.media.omx@1.0-service
+[ 92% 65752/70835] //frameworks/av/services/mediacodec:android.hardware.media.omx@1.0-service strip android.hardware.media.omx@1.0-service
+[ 92% 65753/70835] target Prebuilt: android.hardware.media.omx@1.0-service (out/target/product/eros-p1/obj/EXECUTABLES/android.hardware.media.omx@1.0-service_intermediates/android.hardware.media.omx@1.0-service)
+[ 92% 65754/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx link libstagefright_softomx.so
+[ 92% 65755/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_softomx.so
+[ 92% 65756/70835] //frameworks/native/libs/vibrator:libvibrator link libvibrator.so
+[ 92% 65757/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libvibrator.so
+[ 92% 65758/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx strip libstagefright_softomx.so
+[ 92% 65759/70835] target Prebuilt: libstagefright_softomx.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_softomx.vendor_intermediates/libstagefright_softomx.vendor.so)
+[ 92% 65760/70835] //frameworks/native/libs/vibrator:libvibrator strip libvibrator.so
+[ 92% 65761/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_softomx.so
+[ 92% 65762/70835] target Prebuilt: libvibrator.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvibrator.vendor_intermediates/libvibrator.vendor.so)
+[ 92% 65763/70835] Install: out/target/product/eros-p1/vendor/lib/libvibrator.so
+[ 92% 65764/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx generate toc libstagefright_softomx.so
+[ 92% 65765/70835] //frameworks/native/libs/vibrator:libvibrator generate toc libvibrator.so
+[ 92% 65766/70835] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator link libhapticgenerator.so
+[ 92% 65767/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/soundfx/libhapticgenerator.so
+[ 92% 65768/70835] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator strip libhapticgenerator.so
+[ 92% 65769/70835] target Prebuilt: libhapticgenerator (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhapticgenerator_intermediates/libhapticgenerator.so)
+[ 92% 65770/70835] Install: out/target/product/eros-p1/vendor/lib/soundfx/libhapticgenerator.so
+[ 92% 65771/70835] //frameworks/av/media/libstagefright/codecs/aacenc:libstagefright_soft_aacenc link libstagefright_soft_aacenc.so
+[ 92% 65772/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_aacenc.so
+[ 92% 65773/70835] //frameworks/av/media/libstagefright/codecs/aacenc:libstagefright_soft_aacenc strip libstagefright_soft_aacenc.so
+[ 92% 65774/70835] target Prebuilt: libstagefright_soft_aacenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_aacenc.vendor_intermediates/libstagefright_soft_aacenc.vendor.so)
+[ 92% 65775/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_aacenc.so
+[ 92% 65776/70835] //frameworks/av/media/libstagefright/codecs/amrnb/dec:libstagefright_soft_amrdec link libstagefright_soft_amrdec.so
+[ 92% 65777/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_amrdec.so
+[ 92% 65778/70835] //frameworks/av/media/libstagefright/codecs/amrnb/dec:libstagefright_soft_amrdec strip libstagefright_soft_amrdec.so
+[ 92% 65779/70835] target Prebuilt: libstagefright_soft_amrdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_amrdec.vendor_intermediates/libstagefright_soft_amrdec.vendor.so)
+[ 92% 65780/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_amrdec.so
+[ 92% 65781/70835] //frameworks/av/media/libstagefright/codecs/amrnb/enc:libstagefright_soft_amrnbenc link libstagefright_soft_amrnbenc.so
+[ 92% 65782/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_amrnbenc.so
+[ 92% 65783/70835] //frameworks/av/media/libstagefright/codecs/amrnb/enc:libstagefright_soft_amrnbenc strip libstagefright_soft_amrnbenc.so
+[ 92% 65784/70835] target Prebuilt: libstagefright_soft_amrnbenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_amrnbenc.vendor_intermediates/libstagefright_soft_amrnbenc.vendor.so)
+[ 92% 65785/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_amrnbenc.so
+[ 92% 65786/70835] //frameworks/av/media/libstagefright/codecs/aacdec:libstagefright_soft_aacdec link libstagefright_soft_aacdec.so
+[ 92% 65787/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_aacdec.so
+[ 92% 65788/70835] //frameworks/av/media/libstagefright/codecs/aacdec:libstagefright_soft_aacdec strip libstagefright_soft_aacdec.so
+[ 92% 65789/70835] target Prebuilt: libstagefright_soft_aacdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_aacdec.vendor_intermediates/libstagefright_soft_aacdec.vendor.so)
+[ 92% 65790/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_aacdec.so
+[ 92% 65791/70835] //frameworks/av/media/libstagefright/codecs/amrwbenc:libstagefright_soft_amrwbenc link libstagefright_soft_amrwbenc.so
+[ 92% 65792/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_amrwbenc.so
+[ 92% 65793/70835] //frameworks/av/media/libstagefright/codecs/amrwbenc:libstagefright_soft_amrwbenc strip libstagefright_soft_amrwbenc.so
+[ 92% 65794/70835] target Prebuilt: libstagefright_soft_amrwbenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_amrwbenc.vendor_intermediates/libstagefright_soft_amrwbenc.vendor.so)
+[ 92% 65795/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_amrwbenc.so
+[ 92% 65796/70835] //frameworks/av/media/libstagefright/codecs/avcdec:libstagefright_soft_avcdec link libstagefright_soft_avcdec.so
+[ 92% 65797/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_avcdec.so
+[ 92% 65798/70835] //frameworks/av/media/libstagefright/codecs/avcdec:libstagefright_soft_avcdec strip libstagefright_soft_avcdec.so
+[ 92% 65799/70835] target Prebuilt: libstagefright_soft_avcdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_avcdec.vendor_intermediates/libstagefright_soft_avcdec.vendor.so)
+[ 92% 65800/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_avcdec.so
+[ 92% 65801/70835] //frameworks/av/media/libstagefright/codecs/avcenc:libstagefright_soft_avcenc link libstagefright_soft_avcenc.so
+[ 92% 65802/70835] //frameworks/av/media/libstagefright/codecs/flac/dec:libstagefright_soft_flacdec link libstagefright_soft_flacdec.so
+[ 92% 65803/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_avcenc.so
+[ 92% 65804/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_flacdec.so
+[ 92% 65805/70835] //frameworks/av/media/libstagefright/codecs/flac/dec:libstagefright_soft_flacdec strip libstagefright_soft_flacdec.so
+[ 92% 65806/70835] //frameworks/av/media/libstagefright/codecs/avcenc:libstagefright_soft_avcenc strip libstagefright_soft_avcenc.so
+[ 92% 65807/70835] target Prebuilt: libstagefright_soft_flacdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_flacdec.vendor_intermediates/libstagefright_soft_flacdec.vendor.so)
+[ 92% 65808/70835] target Prebuilt: libstagefright_soft_avcenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_avcenc.vendor_intermediates/libstagefright_soft_avcenc.vendor.so)
+[ 92% 65809/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_flacdec.so
+[ 92% 65810/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_avcenc.so
+[ 92% 65811/70835] //frameworks/av/media/libstagefright/codecs/g711/dec:libstagefright_soft_g711dec link libstagefright_soft_g711dec.so
+[ 92% 65812/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_g711dec.so
+[ 92% 65813/70835] //frameworks/av/media/libstagefright/codecs/g711/dec:libstagefright_soft_g711dec strip libstagefright_soft_g711dec.so
+[ 92% 65814/70835] target Prebuilt: libstagefright_soft_g711dec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_g711dec.vendor_intermediates/libstagefright_soft_g711dec.vendor.so)
+[ 92% 65815/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_g711dec.so
+[ 92% 65816/70835] //frameworks/av/media/libstagefright/codecs/gsm/dec:libstagefright_soft_gsmdec link libstagefright_soft_gsmdec.so
+[ 92% 65817/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_gsmdec.so
+[ 92% 65818/70835] //frameworks/av/media/libstagefright/codecs/gsm/dec:libstagefright_soft_gsmdec strip libstagefright_soft_gsmdec.so
+[ 92% 65819/70835] target Prebuilt: libstagefright_soft_gsmdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_gsmdec.vendor_intermediates/libstagefright_soft_gsmdec.vendor.so)
+[ 92% 65820/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_gsmdec.so
+[ 92% 65821/70835] //frameworks/av/media/libstagefright/codecs/flac/enc:libstagefright_soft_flacenc link libstagefright_soft_flacenc.so
+[ 92% 65822/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_flacenc.so
+[ 92% 65823/70835] //frameworks/av/media/libstagefright/codecs/flac/enc:libstagefright_soft_flacenc strip libstagefright_soft_flacenc.so
+[ 92% 65824/70835] target Prebuilt: libstagefright_soft_flacenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_flacenc.vendor_intermediates/libstagefright_soft_flacenc.vendor.so)
+[ 92% 65825/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_flacenc.so
+[ 92% 65826/70835] //external/libvpx:libvpx link libvpx.so
+[ 92% 65827/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libvpx.so
+[ 92% 65828/70835] //frameworks/av/media/libstagefright/codecs/mp3dec:libstagefright_soft_mp3dec link libstagefright_soft_mp3dec.so
+[ 92% 65829/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_mp3dec.so
+[ 92% 65830/70835] //frameworks/av/media/libstagefright/codecs/mp3dec:libstagefright_soft_mp3dec strip libstagefright_soft_mp3dec.so
+[ 92% 65831/70835] target Prebuilt: libstagefright_soft_mp3dec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_mp3dec.vendor_intermediates/libstagefright_soft_mp3dec.vendor.so)
+[ 92% 65832/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_mp3dec.so
+[ 92% 65833/70835] //external/libvpx:libvpx link libvpx.so
+[ 92% 65834/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libvpx.so
+[ 92% 65835/70835] //frameworks/av/media/libstagefright/codecs/mpeg2dec:libstagefright_soft_mpeg2dec link libstagefright_soft_mpeg2dec.so
+[ 92% 65836/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_mpeg2dec.so
+[ 92% 65837/70835] //frameworks/av/media/libstagefright/codecs/mpeg2dec:libstagefright_soft_mpeg2dec strip libstagefright_soft_mpeg2dec.so
+[ 92% 65838/70835] target Prebuilt: libstagefright_soft_mpeg2dec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_mpeg2dec.vendor_intermediates/libstagefright_soft_mpeg2dec.vendor.so)
+[ 92% 65839/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_mpeg2dec.so
+[ 92% 65840/70835] //frameworks/av/media/libstagefright/codecs/opus/dec:libstagefright_soft_opusdec link libstagefright_soft_opusdec.so
+[ 92% 65841/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_opusdec.so
+[ 92% 65842/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/dec:libstagefright_soft_mpeg4dec link libstagefright_soft_mpeg4dec.so
+[ 92% 65843/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_mpeg4dec.so
+[ 92% 65844/70835] //frameworks/av/media/libstagefright/codecs/opus/dec:libstagefright_soft_opusdec strip libstagefright_soft_opusdec.so
+[ 92% 65845/70835] target Prebuilt: libstagefright_soft_opusdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_opusdec.vendor_intermediates/libstagefright_soft_opusdec.vendor.so)
+[ 92% 65846/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_opusdec.so
+[ 92% 65847/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/dec:libstagefright_soft_mpeg4dec strip libstagefright_soft_mpeg4dec.so
+[ 92% 65848/70835] target Prebuilt: libstagefright_soft_mpeg4dec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_mpeg4dec.vendor_intermediates/libstagefright_soft_mpeg4dec.vendor.so)
+[ 92% 65849/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_mpeg4dec.so
+[ 92% 65850/70835] //frameworks/av/media/libstagefright/codecs/raw:libstagefright_soft_rawdec link libstagefright_soft_rawdec.so
+[ 92% 65851/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_rawdec.so
+[ 92% 65852/70835] //frameworks/av/media/libstagefright/codecs/raw:libstagefright_soft_rawdec strip libstagefright_soft_rawdec.so
+[ 92% 65853/70835] target Prebuilt: libstagefright_soft_rawdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_rawdec.vendor_intermediates/libstagefright_soft_rawdec.vendor.so)
+[ 92% 65854/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_rawdec.so
+[ 92% 65855/70835] //frameworks/av/media/libstagefright/codecs/vorbis/dec:libstagefright_soft_vorbisdec link libstagefright_soft_vorbisdec.so
+[ 92% 65856/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_vorbisdec.so
+[ 92% 65857/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx_plugin link libstagefright_softomx_plugin.so
+[ 92% 65858/70835] //frameworks/av/media/libstagefright/codecs/vorbis/dec:libstagefright_soft_vorbisdec strip libstagefright_soft_vorbisdec.so
+[ 92% 65859/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_softomx_plugin.so
+[ 92% 65860/70835] target Prebuilt: libstagefright_soft_vorbisdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_vorbisdec.vendor_intermediates/libstagefright_soft_vorbisdec.vendor.so)
+[ 92% 65861/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_vorbisdec.so
+[ 92% 65862/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx_plugin strip libstagefright_softomx_plugin.so
+[ 92% 65863/70835] target Prebuilt: libstagefright_softomx_plugin.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_softomx_plugin.vendor_intermediates/libstagefright_softomx_plugin.vendor.so)
+[ 92% 65864/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_softomx_plugin.so
+[ 92% 65865/70835] //external/libvpx:libvpx strip libvpx.so
+[ 92% 65866/70835] target Prebuilt: libvpx (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvpx_intermediates/libvpx.so)
+[ 92% 65867/70835] Install: out/target/product/eros-p1/system/lib/libvpx.so
+[ 92% 65868/70835] //external/libvpx:libvpx strip libvpx.so
+[ 92% 65869/70835] //external/libvpx:libvpx generate toc libvpx.so
+[ 92% 65870/70835] target Prebuilt: libvpx.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvpx.vendor_intermediates/libvpx.vendor.so)
+[ 92% 65871/70835] Install: out/target/product/eros-p1/vendor/lib/libvpx.so
+[ 92% 65872/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/enc:libstagefright_soft_mpeg4enc link libstagefright_soft_mpeg4enc.so
+[ 92% 65873/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_mpeg4enc.so
+[ 92% 65874/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec link libcodec2_soft_vp8dec.so
+[ 92% 65875/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcodec2_soft_vp8dec.so
+[ 92% 65876/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec strip libcodec2_soft_vp8dec.so
+[ 93% 65877/70835] target Prebuilt: libcodec2_soft_vp8dec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_soft_vp8dec_intermediates/libcodec2_soft_vp8dec.so)
+[ 93% 65878/70835] Install: out/target/product/eros-p1/system/lib/libcodec2_soft_vp8dec.so
+[ 93% 65879/70835] //frameworks/av/media/libstagefright/codecs/hevcdec:libstagefright_soft_hevcdec link libstagefright_soft_hevcdec.so
+[ 93% 65880/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc link libcodec2_soft_vp8enc.so
+[ 93% 65881/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_hevcdec.so
+[ 93% 65882/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcodec2_soft_vp8enc.so
+[ 93% 65883/70835] //frameworks/av/media/libstagefright/codecs/hevcdec:libstagefright_soft_hevcdec strip libstagefright_soft_hevcdec.so
+[ 93% 65884/70835] target Prebuilt: libstagefright_soft_hevcdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_hevcdec.vendor_intermediates/libstagefright_soft_hevcdec.vendor.so)
+[ 93% 65885/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc strip libcodec2_soft_vp8enc.so
+[ 93% 65886/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_hevcdec.so
+[ 93% 65887/70835] target Prebuilt: libcodec2_soft_vp8enc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_soft_vp8enc_intermediates/libcodec2_soft_vp8enc.so)
+[ 93% 65888/70835] Install: out/target/product/eros-p1/system/lib/libcodec2_soft_vp8enc.so
+[ 93% 65889/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/enc:libstagefright_soft_mpeg4enc strip libstagefright_soft_mpeg4enc.so
+[ 93% 65890/70835] //external/libvpx:libvpx generate toc libvpx.so
+[ 93% 65891/70835] target Prebuilt: libstagefright_soft_mpeg4enc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_mpeg4enc.vendor_intermediates/libstagefright_soft_mpeg4enc.vendor.so)
+[ 93% 65892/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_mpeg4enc.so
+[ 93% 65893/70835] //frameworks/av/media/libstagefright/codecs/on2/dec:libstagefright_soft_vpxdec link libstagefright_soft_vpxdec.so
+[ 93% 65894/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_vpxdec.so
+[ 93% 65895/70835] //frameworks/av/media/libstagefright/codecs/on2/dec:libstagefright_soft_vpxdec strip libstagefright_soft_vpxdec.so
+[ 93% 65896/70835] target Prebuilt: libstagefright_soft_vpxdec.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_vpxdec.vendor_intermediates/libstagefright_soft_vpxdec.vendor.so)
+[ 93% 65897/70835] //frameworks/av/media/libstagefright/codecs/on2/enc:libstagefright_soft_vpxenc link libstagefright_soft_vpxenc.so
+[ 93% 65898/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_vpxdec.so
+[ 93% 65899/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libstagefright_soft_vpxenc.so
+[ 93% 65900/70835] //frameworks/av/media/libstagefright/codecs/on2/enc:libstagefright_soft_vpxenc strip libstagefright_soft_vpxenc.so
+[ 93% 65901/70835] target Prebuilt: libstagefright_soft_vpxenc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_soft_vpxenc.vendor_intermediates/libstagefright_soft_vpxenc.vendor.so)
+[ 93% 65902/70835] Install: out/target/product/eros-p1/vendor/lib/libstagefright_soft_vpxenc.so
+[ 93% 65903/70835] Install: out/target/product/eros-p1/vendor/bin/hw/android.hardware.media.omx@1.0-service
+[ 93% 65904/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec link libcodec2_soft_vp9dec.so
+[ 93% 65905/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcodec2_soft_vp9dec.so
+[ 93% 65906/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec strip libcodec2_soft_vp9dec.so
+[ 93% 65907/70835] target Prebuilt: libcodec2_soft_vp9dec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_soft_vp9dec_intermediates/libcodec2_soft_vp9dec.so)
+[ 93% 65908/70835] Install: out/target/product/eros-p1/system/lib/libcodec2_soft_vp9dec.so
+[ 93% 65909/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.media.omx@1.0-service.rc
+[ 93% 65910/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc link libcodec2_soft_vp9enc.so
+[ 93% 65911/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcodec2_soft_vp9enc.so
+[ 93% 65912/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc strip libcodec2_soft_vp9enc.so
+[ 93% 65913/70835] target Prebuilt: libcodec2_soft_vp9enc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcodec2_soft_vp9enc_intermediates/libcodec2_soft_vp9enc.so)
+[ 93% 65914/70835] Install: out/target/product/eros-p1/system/lib/libcodec2_soft_vp9enc.so
+[ 93% 65915/70835] Install: out/target/product/eros-p1/system/lib/libmedia_codecserviceregistrant.so
+[ 93% 65916/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65917/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65918/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65919/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65920/70835] target Prebuilt: libvulkan.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.24_intermediates/libvulkan.so)
+[ 93% 65921/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libvulkan.so
+[ 93% 65922/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65923/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65924/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65925/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65926/70835] target Prebuilt: libvulkan.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.26_intermediates/libvulkan.so)
+[ 93% 65927/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libvulkan.so
+[ 93% 65928/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65929/70835] target Prebuilt: libvulkan.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.25_intermediates/libvulkan.so)
+[ 93% 65930/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libvulkan.so
+[ 93% 65931/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65932/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65933/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65934/70835] target Prebuilt: libvulkan.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.27_intermediates/libvulkan.so)
+[ 93% 65935/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libvulkan.so
+[ 93% 65936/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65937/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65938/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65939/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65940/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65941/70835] target Prebuilt: libvulkan.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.28_intermediates/libvulkan.so)
+[ 93% 65942/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libvulkan.so
+[ 93% 65943/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65944/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65945/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65946/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65947/70835] target Prebuilt: libvulkan.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.29_intermediates/libvulkan.so)
+[ 93% 65948/70835] target Prebuilt: libvulkan.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.30_intermediates/libvulkan.so)
+[ 93% 65949/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libvulkan.so
+[ 93% 65950/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libvulkan.so
+[ 93% 65951/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65952/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65953/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65954/70835] target Prebuilt: libvulkan.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.31_intermediates/libvulkan.so)
+[ 93% 65955/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libvulkan.so
+[ 93% 65956/70835] //frameworks/av/media/extractors/wav:libwavextractor link libwavextractor.so [apex29]
+[ 93% 65957/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/lib/extractors/libwavextractor.so
+[ 93% 65958/70835] //frameworks/av/media/extractors/wav:libwavextractor strip libwavextractor.so [apex29]
+[ 93% 65959/70835] target Prebuilt: libwavextractor.com.android.media (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libwavextractor.com.android.media_intermediates/libwavextractor.so)
+[ 93% 65960/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/lib/extractors/libwavextractor.so
+[ 93% 65961/70835] //frameworks/base/native/webview/loader:libwebviewchromium_loader link libwebviewchromium_loader.so
+[ 93% 65962/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65963/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libwebviewchromium_loader.so
+[ 93% 65964/70835] //frameworks/base/native/webview/loader:libwebviewchromium_loader strip libwebviewchromium_loader.so
+[ 93% 65965/70835] target Prebuilt: libwebviewchromium_loader (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libwebviewchromium_loader_intermediates/libwebviewchromium_loader.so)
+[ 93% 65966/70835] Install: out/target/product/eros-p1/system/lib/libwebviewchromium_loader.so
+[ 93% 65967/70835] //frameworks/opt/net/wifi/libwifi_system_iface:libwifi-system-iface link libwifi-system-iface.so
+[ 93% 65968/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65969/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libwifi-system-iface.so
+[ 93% 65970/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65971/70835] target Prebuilt: libvulkan.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.32_intermediates/libvulkan.so)
+[ 93% 65972/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65973/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libvulkan.so
+[ 93% 65974/70835] //frameworks/opt/net/wifi/libwifi_system_iface:libwifi-system-iface strip libwifi-system-iface.so
+[ 93% 65975/70835] target Prebuilt: libwifi-system-iface (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libwifi-system-iface_intermediates/libwifi-system-iface.so)
+[ 93% 65976/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk generate stubs libvulkan.map.txt
+[ 93% 65977/70835] Install: out/target/product/eros-p1/system/lib/libwifi-system-iface.so
+[ 93% 65978/70835] //frameworks/opt/net/wifi/libwifi_system_iface:libwifi-system-iface generate toc libwifi-system-iface.so
+[ 93% 65979/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65980/70835] //external/zlib:libz link libz.so
+[ 93% 65981/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libz.so
+[ 93% 65982/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65983/70835] //external/libxml2:libxml2 link libxml2.so
+[ 93% 65984/70835] target Prebuilt: libvulkan.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.current_intermediates/libvulkan.so)
+[ 93% 65985/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk clang stub.c
+[ 93% 65986/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libxml2.so
+[ 93% 65987/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libvulkan.so
+[ 93% 65988/70835] //frameworks/native/vulkan/libvulkan:libvulkan.ndk link libvulkan.so
+[ 93% 65989/70835] //external/zlib:libz strip libz.so
+[ 93% 65990/70835] target Prebuilt: libvulkan.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan.ndk.REL_intermediates/libvulkan.so)
+[ 93% 65991/70835] target Prebuilt: libz (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz_intermediates/libz.so)
+[ 93% 65992/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libvulkan.so
+[ 93% 65993/70835] Install: out/target/product/eros-p1/system/lib/libz.so
+[ 93% 65994/70835] //external/zlib:libz generate toc libz.so
+[ 93% 65995/70835] //external/zlib:libz link libz.so
+[ 93% 65996/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz_intermediates/libz.so.toc
+[ 93% 65997/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libz.so
+[ 93% 65998/70835] //external/libxml2:libxml2 strip libxml2.so
+[ 93% 65999/70835] target Prebuilt: libxml2 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libxml2_intermediates/libxml2.so)
+[ 93% 66000/70835] target SharedLib: libtwadbbu (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwadbbu_intermediates/LINKED/libtwadbbu.so)
+[ 93% 66001/70835] target SharedLib: libtar (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtar_intermediates/LINKED/libtar.so)
+[ 93% 66002/70835] target Symbolic: libtwadbbu (out/target/product/eros-p1/symbols/system/lib/libtwadbbu.so)
+[ 93% 66003/70835] target Symbolic: libtar (out/target/product/eros-p1/symbols/system/lib/libtar.so)
+[ 93% 66004/70835] target Strip: libtwadbbu (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwadbbu_intermediates/libtwadbbu.so)
+[ 93% 66005/70835] target Strip: libtar (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtar_intermediates/libtar.so)
+[ 93% 66006/70835] target SharedLib: libtwrpmtp-ffs (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/LINKED/libtwrpmtp-ffs.so)
+[ 93% 66007/70835] build out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwadbbu_intermediates/libtwadbbu.so.toc
+[ 93% 66008/70835] target Symbolic: libtwrpmtp-ffs (out/target/product/eros-p1/symbols/system/lib/libtwrpmtp-ffs.so)
+[ 93% 66009/70835] build out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtar_intermediates/libtar.so.toc
+[ 93% 66010/70835] Install: out/target/product/eros-p1/system/lib/libtar.so
+[ 93% 66011/70835] Install: out/target/product/eros-p1/system/lib/libxml2.so
+[ 93% 66012/70835] Install: out/target/product/eros-p1/system/lib/libtwadbbu.so
+[ 93% 66013/70835] target Executable: twrpbu (out/target/product/eros-p1/obj/RECOVERY_EXECUTABLES/twrpbu_intermediates/LINKED/bu)
+[ 93% 66014/70835] target Executable: pigz (out/target/product/eros-p1/obj/RECOVERY_EXECUTABLES/pigz_intermediates/LINKED/pigz)
+[ 93% 66015/70835] target Strip: libtwrpmtp-ffs (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/libtwrpmtp-ffs.so)
+[ 93% 66016/70835] target Symbolic: twrpbu (out/target/product/eros-p1/symbols/recovery/root/system/bin/bu)
+[ 93% 66017/70835] target Symbolic: pigz (out/target/product/eros-p1/symbols/recovery/root/system/bin/pigz)
+[ 93% 66018/70835] Install: out/target/product/eros-p1/system/lib/libtwrpmtp-ffs.so
+[ 93% 66019/70835] build out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/libtwrpmtp-ffs.so.toc
+[ 93% 66020/70835] target Strip: twrpbu (out/target/product/eros-p1/obj/RECOVERY_EXECUTABLES/twrpbu_intermediates/bu)
+[ 93% 66021/70835] target Strip: pigz (out/target/product/eros-p1/obj/RECOVERY_EXECUTABLES/pigz_intermediates/pigz)
+[ 93% 66022/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/bu
+[ 93% 66023/70835] //frameworks/native/cmds/atrace:atrace link atrace
+[ 93% 66024/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/pigz
+[ 93% 66025/70835] Copy: out/target/product/eros-p1/symbols/system/bin/atrace
+[ 93% 66026/70835] //frameworks/native/cmds/atrace:atrace strip atrace
+[ 93% 66027/70835] target Prebuilt: atrace (out/target/product/eros-p1/obj/EXECUTABLES/atrace_intermediates/atrace)
+[ 93% 66028/70835] Install: out/target/product/eros-p1/system/bin/atrace
+[ 93% 66029/70835] //frameworks/base/libs/androidfw:libandroidfw link libandroidfw.so
+[ 93% 66030/70835] //system/extras/ext4_utils:libext4_utils link libext4_utils.so
+[ 93% 66031/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libext4_utils.so
+[ 93% 66032/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libandroidfw.so
+[ 93% 66033/70835] //external/dng_sdk:libdng_sdk link libdng_sdk.so
+[ 93% 66034/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libdng_sdk.so
+[ 93% 66035/70835] //system/extras/ext4_utils:libext4_utils strip libext4_utils.so
+[ 93% 66036/70835] target Prebuilt: libext4_utils (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libext4_utils_intermediates/libext4_utils.so)
+[ 93% 66037/70835] Install: out/target/product/eros-p1/system/lib/libext4_utils.so
+[ 93% 66038/70835] //frameworks/base/libs/androidfw:libandroidfw strip libandroidfw.so
+[ 93% 66039/70835] //external/dng_sdk:libdng_sdk strip libdng_sdk.so
+[ 93% 66040/70835] target Prebuilt: libandroidfw (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroidfw_intermediates/libandroidfw.so)
+[ 93% 66041/70835] target Prebuilt: libdng_sdk (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdng_sdk_intermediates/libdng_sdk.so)
+[ 93% 66042/70835] Install: out/target/product/eros-p1/system/lib/libandroidfw.so
+[ 93% 66043/70835] Install: out/target/product/eros-p1/system/lib/libdng_sdk.so
+[ 93% 66044/70835] //system/extras/ext4_utils:libext4_utils generate toc libext4_utils.so
+[ 93% 66045/70835] //system/extras/libfec:libfec link libfec.so
+[ 93% 66046/70835] //external/dng_sdk:libdng_sdk generate toc libdng_sdk.so
+[ 93% 66047/70835] //frameworks/base/libs/androidfw:libandroidfw generate toc libandroidfw.so
+[ 93% 66048/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libfec.so
+[ 93% 66049/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroidfw_intermediates/libandroidfw.so.toc
+[ 93% 66050/70835] //frameworks/base/cmds/idmap2:libidmap2_policies link libidmap2_policies.so
+[ 93% 66051/70835] //system/extras/libfec:libfec strip libfec.so
+[ 93% 66052/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libidmap2_policies.so
+[ 93% 66053/70835] target Prebuilt: libfec (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfec_intermediates/libfec.so)
+[ 93% 66054/70835] Install: out/target/product/eros-p1/system/lib/libfec.so
+[ 93% 66055/70835] //system/extras/libfec:libfec generate toc libfec.so
+[ 93% 66056/70835] //frameworks/base/cmds/idmap2:libidmap2_policies strip libidmap2_policies.so
+[ 93% 66057/70835] target Prebuilt: libidmap2_policies (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libidmap2_policies_intermediates/libidmap2_policies.so)
+[ 93% 66058/70835] Install: out/target/product/eros-p1/system/lib/libidmap2_policies.so
+[ 93% 66059/70835] //frameworks/base/cmds/idmap2:libidmap2_policies generate toc libidmap2_policies.so
+[ 93% 66060/70835] //external/rust/crates/libz-sys:liblibz_sys rustc src/lib.rs
+[ 93% 66061/70835] Copy: out/target/product/eros-p1/symbols/system/lib/liblibz_sys.dylib.so
+[ 93% 66062/70835] //external/libpng:libpng link libpng.so
+[ 93% 66063/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libpng.so
+[ 93% 66064/70835] //frameworks/base/tools/lock_agent:liblockagent link liblockagent.so
+[ 93% 66065/70835] //external/rust/crates/libz-sys:liblibz_sys strip liblibz_sys.dylib.so
+[ 93% 66066/70835] Copy: out/target/product/eros-p1/symbols/system/lib/liblockagent.so
+[ 93% 66067/70835] target Prebuilt: liblibz_sys (out/target/product/eros-p1/obj/DYLIB_LIBRARIES/liblibz_sys_intermediates/liblibz_sys.dylib.so)
+[ 93% 66068/70835] Install: out/target/product/eros-p1/system/lib/liblibz_sys.dylib.so
+[ 93% 66069/70835] //external/libpng:libpng strip libpng.so
+[ 93% 66070/70835] target Prebuilt: libpng (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libpng_intermediates/libpng.so)
+[ 93% 66071/70835] Install: out/target/product/eros-p1/system/lib/libpng.so
+[ 93% 66072/70835] //frameworks/base/tools/lock_agent:liblockagent strip liblockagent.so
+[ 93% 66073/70835] target Prebuilt: liblockagent (out/target/product/eros-p1/obj/SHARED_LIBRARIES/liblockagent_intermediates/liblockagent.so)
+[ 93% 66074/70835] //external/libpng:libpng generate toc libpng.so
+[ 93% 66075/70835] Install: out/target/product/eros-p1/system/lib/liblockagent.so
+[ 93% 66076/70835] //system/core/healthd:charger link charger
+[ 93% 66077/70835] //external/freetype:libft2 link libft2.so
+[ 93% 66078/70835] Copy: out/target/product/eros-p1/symbols/system/bin/charger
+[ 93% 66079/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libft2.so
+[ 93% 66080/70835] //system/core/healthd:charger strip charger
+[ 93% 66081/70835] //external/freetype:libft2 strip libft2.so
+[ 93% 66082/70835] target Prebuilt: libft2 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libft2_intermediates/libft2.so)
+[ 93% 66083/70835] target Prebuilt: charger (out/target/product/eros-p1/obj/EXECUTABLES/charger_intermediates/charger)
+[ 93% 66084/70835] Install: out/target/product/eros-p1/system/lib/libft2.so
+[ 93% 66085/70835] Install: out/target/product/eros-p1/system/bin/charger
+[ 93% 66086/70835] //external/freetype:libft2 generate toc libft2.so
+[ 93% 66087/70835] //external/zlib:libz generate stubs libz.map.txt
+[ 93% 66088/70835] //bootable/recovery/minuitwrp:libminuitwrp link libminuitwrp.so
+[ 93% 66089/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libminuitwrp.so
+[ 93% 66090/70835] //bootable/recovery/minuitwrp:libminuitwrp strip libminuitwrp.so
+[ 93% 66091/70835] target Prebuilt: libminuitwrp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libminuitwrp_intermediates/libminuitwrp.so)
+[ 93% 66092/70835] Install: out/target/product/eros-p1/system/lib/libminuitwrp.so
+[ 93% 66093/70835] //bootable/recovery/minuitwrp:libminuitwrp generate toc libminuitwrp.so
+[ 93% 66094/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libminuitwrp_intermediates/libminuitwrp.so.toc
+[ 93% 66095/70835] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so
+[ 93% 66096/70835] //system/core/libsparse:libsparse link libsparse.so
+[ 93% 66097/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libsparse.so
+[ 93% 66098/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libprotobuf-cpp-full.so
+[ 93% 66099/70835] //system/core/libsparse:libsparse strip libsparse.so
+[ 93% 66100/70835] target Prebuilt: libsparse (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsparse_intermediates/libsparse.so)
+[ 93% 66101/70835] Install: out/target/product/eros-p1/system/lib/libsparse.so
+[ 93% 66102/70835] //system/core/libsparse:libsparse generate toc libsparse.so
+[ 93% 66103/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsparse_intermediates/libsparse.so.toc
+[ 93% 66104/70835] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so
+[ 93% 66105/70835] target Prebuilt: libprotobuf-cpp-full (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libprotobuf-cpp-full_intermediates/libprotobuf-cpp-full.so)
+[ 93% 66106/70835] target Executable: simg2img_twrp (out/target/product/eros-p1/obj/EXECUTABLES/simg2img_twrp_intermediates/LINKED/simg2img)
+[ 93% 66107/70835] target Symbolic: simg2img_twrp (out/target/product/eros-p1/symbols/recovery/root/system/bin/simg2img)
+[ 93% 66108/70835] Install: out/target/product/eros-p1/system/lib/libprotobuf-cpp-full.so
+[ 93% 66109/70835] target Strip: simg2img_twrp (out/target/product/eros-p1/obj/EXECUTABLES/simg2img_twrp_intermediates/simg2img)
+[ 93% 66110/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/simg2img
+[ 93% 66111/70835] //external/f2fs-tools:fsck.f2fs link fsck.f2fs
+[ 93% 66112/70835] Copy: out/target/product/eros-p1/symbols/system/bin/fsck.f2fs
+[ 93% 66113/70835] //external/pdfium:libpdfium link libpdfium.so
+[ 93% 66114/70835] //external/f2fs-tools:fsck.f2fs strip fsck.f2fs
+[ 93% 66115/70835] //external/e2fsprogs/lib/ext2fs:libext2fs link libext2fs.so
+[ 93% 66116/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libext2fs.so
+[ 93% 66117/70835] target Prebuilt: fsck.f2fs (out/target/product/eros-p1/obj/EXECUTABLES/fsck.f2fs_intermediates/fsck.f2fs)
+[ 93% 66118/70835] Install: out/target/product/eros-p1/system/bin/fsck.f2fs
+[ 93% 66119/70835] Symlink: out/target/product/eros-p1/system/bin/defrag.f2fs -> fsck.f2fs
+[ 93% 66120/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libpdfium.so
+[ 93% 66121/70835] Symlink: out/target/product/eros-p1/system/bin/dump.f2fs -> fsck.f2fs
+[ 93% 66122/70835] Symlink: out/target/product/eros-p1/system/bin/resize.f2fs -> fsck.f2fs
+[ 93% 66123/70835] //external/e2fsprogs/lib/ext2fs:libext2fs strip libext2fs.so
+[ 93% 66124/70835] target Prebuilt: libext2fs (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libext2fs_intermediates/libext2fs.so)
+[ 93% 66125/70835] Install: out/target/product/eros-p1/system/lib/libext2fs.so
+[ 93% 66126/70835] //system/core/fs_mgr/liblp:liblp link liblp.so
+[ 93% 66127/70835] Copy: out/target/product/eros-p1/symbols/system/lib/liblp.so
+[ 93% 66128/70835] //external/e2fsprogs/lib/ext2fs:libext2fs generate toc libext2fs.so
+[ 93% 66129/70835] //external/e2fsprogs/misc:badblocks link badblocks
+[ 93% 66130/70835] //system/core/fs_mgr/liblp:liblp strip liblp.so
+[ 93% 66131/70835] Copy: out/target/product/eros-p1/symbols/system/bin/badblocks
+[ 93% 66132/70835] target Prebuilt: liblp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/liblp_intermediates/liblp.so)
+[ 93% 66133/70835] Install: out/target/product/eros-p1/system/lib/liblp.so
+[ 93% 66134/70835] //external/e2fsprogs/misc:badblocks strip badblocks
+[ 93% 66135/70835] //external/e2fsprogs/misc:blkid link blkid
+[ 93% 66136/70835] Copy: out/target/product/eros-p1/symbols/system/bin/blkid
+[ 93% 66137/70835] target Prebuilt: badblocks (out/target/product/eros-p1/obj/EXECUTABLES/badblocks_intermediates/badblocks)
+[ 93% 66138/70835] Install: out/target/product/eros-p1/system/bin/badblocks
+[ 93% 66139/70835] //external/e2fsprogs/misc:blkid strip blkid
+[ 93% 66140/70835] //external/e2fsprogs/misc:e2freefrag link e2freefrag
+[ 93% 66141/70835] target Prebuilt: blkid (out/target/product/eros-p1/obj/EXECUTABLES/blkid_intermediates/blkid)
+[ 93% 66142/70835] Copy: out/target/product/eros-p1/symbols/system/bin/e2freefrag
+[ 93% 66143/70835] Install: out/target/product/eros-p1/system/bin/blkid
+[ 93% 66144/70835] //external/e2fsprogs/misc:e2freefrag strip e2freefrag
+[ 93% 66145/70835] //external/e2fsprogs/lib/support:libext2_quota link libext2_quota.so
+[ 93% 66146/70835] target Prebuilt: e2freefrag (out/target/product/eros-p1/obj/EXECUTABLES/e2freefrag_intermediates/e2freefrag)
+[ 93% 66147/70835] //external/rust/crates/flate2:libflate2 rustc src/lib.rs
+[ 93% 66148/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libext2_quota.so
+[ 93% 66149/70835] Install: out/target/product/eros-p1/system/bin/e2freefrag
+[ 93% 66150/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libflate2.dylib.so
+[ 93% 66151/70835] //external/e2fsprogs/lib/support:libext2_quota strip libext2_quota.so
+[ 93% 66152/70835] //system/core/fs_mgr/liblp:liblp generate toc liblp.so
+[ 93% 66153/70835] target Prebuilt: libext2_quota (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libext2_quota_intermediates/libext2_quota.so)
+[ 93% 66154/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/liblp_intermediates/liblp.so.toc
+[ 93% 66155/70835] Install: out/target/product/eros-p1/system/lib/libext2_quota.so
+[ 93% 66156/70835] //external/rust/crates/flate2:libflate2 strip libflate2.dylib.so
+[ 93% 66157/70835] target Prebuilt: libflate2 (out/target/product/eros-p1/obj/DYLIB_LIBRARIES/libflate2_intermediates/libflate2.dylib.so)
+[ 93% 66158/70835] //external/e2fsprogs/lib/support:libext2_quota generate toc libext2_quota.so
+[ 93% 66159/70835] Install: out/target/product/eros-p1/system/lib/libflate2.dylib.so
+[ 93% 66160/70835] //external/e2fsprogs/misc:libext2_misc link libext2_misc.so
+[ 93% 66161/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libext2_misc.so
+[ 93% 66162/70835] //external/pdfium:libpdfium strip libpdfium.so
+[ 93% 66163/70835] //external/e2fsprogs/e2fsck:e2fsck link e2fsck
+[ 93% 66164/70835] target Prebuilt: libpdfium (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libpdfium_intermediates/libpdfium.so)
+[ 93% 66165/70835] Copy: out/target/product/eros-p1/symbols/system/bin/e2fsck
+[ 93% 66166/70835] //system/core/fs_mgr:libfs_mgr link libfs_mgr.so
+[ 93% 66167/70835] Install: out/target/product/eros-p1/system/lib/libpdfium.so
+[ 93% 66168/70835] //external/e2fsprogs/misc:libext2_misc strip libext2_misc.so
+[ 93% 66169/70835] target Prebuilt: libext2_misc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libext2_misc_intermediates/libext2_misc.so)
+[ 93% 66170/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libfs_mgr.so
+[ 93% 66171/70835] Install: out/target/product/eros-p1/system/lib/libext2_misc.so
+[ 93% 66172/70835] //external/e2fsprogs/e2fsck:e2fsck strip e2fsck
+[ 93% 66173/70835] //external/e2fsprogs/misc:libext2_misc generate toc libext2_misc.so
+[ 93% 66174/70835] target Prebuilt: e2fsck (out/target/product/eros-p1/obj/EXECUTABLES/e2fsck_intermediates/e2fsck)
+[ 93% 66175/70835] Install: out/target/product/eros-p1/system/bin/e2fsck
+[ 93% 66176/70835] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so
+[ 93% 66177/70835] //external/e2fsprogs/contrib/android:e2fsdroid link e2fsdroid
+[ 93% 66178/70835] target Prebuilt: libfs_mgr (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so)
+[ 93% 66179/70835] Copy: out/target/product/eros-p1/symbols/system/bin/e2fsdroid
+[ 93% 66180/70835] //external/pdfium:libpdfium generate toc libpdfium.so
+[ 93% 66181/70835] //system/core/fs_mgr:libfs_mgr_binder link libfs_mgr_binder.so
+[ 93% 66182/70835] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid
+[ 93% 66183/70835] //system/core/fs_mgr:libfs_mgr generate toc libfs_mgr.so
+[ 93% 66184/70835] target Prebuilt: e2fsdroid (out/target/product/eros-p1/obj/EXECUTABLES/e2fsdroid_intermediates/e2fsdroid)
+[ 93% 66185/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libfs_mgr_binder.so
+[ 93% 66186/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so.toc
+[ 93% 66187/70835] Install: out/target/product/eros-p1/system/bin/e2fsdroid
+[ 93% 66188/70835] Install: out/target/product/eros-p1/system/lib/libfs_mgr.so
+[ 93% 66189/70835] //external/protobuf:libprotobuf-cpp-full generate toc libprotobuf-cpp-full.so
+[ 93% 66190/70835] //system/core/fs_mgr:libfs_mgr_binder strip libfs_mgr_binder.so
+[ 93% 66191/70835] target Prebuilt: libfs_mgr_binder (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfs_mgr_binder_intermediates/libfs_mgr_binder.so)
+[ 93% 66192/70835] Install: out/target/product/eros-p1/system/lib/libfs_mgr_binder.so
+[ 93% 66193/70835] //system/extras/partition_tools:liblpdump link liblpdump.so
+[ 93% 66194/70835] Copy: out/target/product/eros-p1/symbols/system/lib/liblpdump.so
+[ 93% 66195/70835] //system/core/fs_mgr:libfs_mgr_binder generate toc libfs_mgr_binder.so
+[ 93% 66196/70835] //system/extras/partition_tools:liblpdump strip liblpdump.so
+[ 93% 66197/70835] //system/core/fs_mgr:clean_scratch_files link clean_scratch_files
+[ 93% 66198/70835] //system/libvintf:libvintf link libvintf.so
+[ 93% 66199/70835] target Prebuilt: liblpdump (out/target/product/eros-p1/obj/SHARED_LIBRARIES/liblpdump_intermediates/liblpdump.so)
+[ 93% 66200/70835] Copy: out/target/product/eros-p1/symbols/system/bin/clean_scratch_files
+[ 93% 66201/70835] Install: out/target/product/eros-p1/system/lib/liblpdump.so
+[ 93% 66202/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libvintf.so
+[ 93% 66203/70835] //system/core/fs_mgr:clean_scratch_files strip clean_scratch_files
+[ 93% 66204/70835] //system/extras/partition_tools:liblpdump generate toc liblpdump.so
+[ 93% 66205/70835] target Prebuilt: clean_scratch_files (out/target/product/eros-p1/obj/EXECUTABLES/clean_scratch_files_intermediates/clean_scratch_files)
+[ 93% 66206/70835] Install: out/target/product/eros-p1/system/bin/clean_scratch_files
+[ 93% 66207/70835] //external/libxml2:libxml2 generate toc libxml2.so
+[ 93% 66208/70835] //external/zlib:libz clang stub.c
+[ 93% 66209/70835] //system/core/init:init_second_stage link init
+[ 93% 66210/70835] //system/libvintf:libvintf strip libvintf.so
+[ 93% 66211/70835] //external/zlib:libz link libz.so
+[ 93% 66212/70835] target Prebuilt: libvintf (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvintf_intermediates/libvintf.so)
+[ 93% 66213/70835] //external/zlib:libz strip libz.so
+[ 93% 66214/70835] Install: out/target/product/eros-p1/system/lib/libvintf.so
+[ 93% 66215/70835] target Prebuilt: libz.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.recovery_intermediates/libz.recovery.so)
+[ 93% 66216/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libz.so
+[ 93% 66217/70835] Copy: out/target/product/eros-p1/symbols/system/bin/init
+[ 93% 66218/70835] //system/libvintf:libvintf generate toc libvintf.so
+[ 93% 66219/70835] //external/zlib:libz generate toc libz.so
+[ 93% 66220/70835] //external/zlib:libz generate toc libz.so
+[ 93% 66221/70835] //system/hwservicemanager:hwservicemanager link hwservicemanager
+[ 93% 66222/70835] //system/extras/ext4_utils:libext4_utils link libext4_utils.so
+[ 93% 66223/70835] Copy: out/target/product/eros-p1/symbols/system/bin/hwservicemanager
+[ 93% 66224/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libext4_utils.so
+[ 93% 66225/70835] //libcore:libjavacore link libjavacore.so [apex31]
+[ 93% 66226/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libjavacore.so
+[ 93% 66227/70835] //system/extras/ext4_utils:libext4_utils strip libext4_utils.so
+[ 93% 66228/70835] target Prebuilt: libext4_utils.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libext4_utils.recovery_intermediates/libext4_utils.recovery.so)
+[ 93% 66229/70835] //system/hwservicemanager:hwservicemanager strip hwservicemanager
+[ 93% 66230/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libext4_utils.so
+[ 93% 66231/70835] target Prebuilt: hwservicemanager (out/target/product/eros-p1/obj/EXECUTABLES/hwservicemanager_intermediates/hwservicemanager)
+[ 93% 66232/70835] Install: out/target/product/eros-p1/system/bin/hwservicemanager
+[ 93% 66233/70835] //libcore:libjavacore strip libjavacore.so [apex31]
+[ 93% 66234/70835] target Prebuilt: libjavacore.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libjavacore.com.android.art_intermediates/libjavacore.so)
+[ 93% 66235/70835] //system/extras/ext4_utils:libext4_utils generate toc libext4_utils.so
+[ 93% 66236/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libjavacore.so
+[ 93% 66237/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_bindgen rustc bindings.rs
+[ 93% 66238/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_cpp link libkeystore2_vintf_cpp.so
+[ 93% 66239/70835] //system/extras/libfec:libfec link libfec.so
+[ 93% 66240/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libkeystore2_vintf_cpp.so
+[ 93% 66241/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libfec.so
+[ 93% 66242/70835] //system/core/init:init_second_stage strip init
+[ 93% 66243/70835] //system/extras/libfec:libfec strip libfec.so
+[ 93% 66244/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_cpp strip libkeystore2_vintf_cpp.so
+[ 93% 66245/70835] target Prebuilt: libfec.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfec.recovery_intermediates/libfec.recovery.so)
+[ 93% 66246/70835] target Prebuilt: init_second_stage (out/target/product/eros-p1/obj/EXECUTABLES/init_second_stage_intermediates/init)
+[ 93% 66247/70835] target Prebuilt: libkeystore2_vintf_cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libkeystore2_vintf_cpp_intermediates/libkeystore2_vintf_cpp.so)
+[ 93% 66248/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libfec.so
+[ 93% 66249/70835] Install: out/target/product/eros-p1/system/lib/libkeystore2_vintf_cpp.so
+[ 93% 66250/70835] //system/extras/libfec:libfec generate toc libfec.so
+[ 93% 66251/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_cpp generate toc libkeystore2_vintf_cpp.so
+[ 93% 66252/70835] //system/core/libsparse:libsparse link libsparse.so
+[ 93% 66253/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libsparse.so
+[ 93% 66254/70835] //external/zlib:libz link libz.so
+[ 93% 66255/70835] //system/core/libsparse:libsparse strip libsparse.so
+[ 93% 66256/70835] target Prebuilt: libsparse.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsparse.recovery_intermediates/libsparse.recovery.so)
+[ 93% 66257/70835] //external/zlib:libz strip libz.so
+[ 93% 66258/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_rust clippy lib.rs
+[ 93% 66259/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libsparse.so
+[ 93% 66260/70835] //system/core/libsparse:libsparse generate toc libsparse.so
+[ 93% 66261/70835] //external/zlib:libz generate toc libz.so
+[ 93% 66262/70835] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so [apex10000]
+[ 93% 66263/70835] //system/core/fs_mgr/liblp:liblp link liblp.so
+[ 93% 66264/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/liblp.so
+[ 93% 66265/70835] //system/core/fs_mgr/liblp:liblp strip liblp.so
+[ 93% 66266/70835] target Prebuilt: liblp.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/liblp.recovery_intermediates/liblp.recovery.so)
+[ 93% 66267/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/liblp.so
+[ 93% 66268/70835] //system/core/fs_mgr/liblp:liblp generate toc liblp.so
+[ 93% 66269/70835] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so [apex10000]
+[ 93% 66270/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_rust rustc lib.rs
+[ 93% 66271/70835] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full-3.9.1.so
+[ 93% 66272/70835] //system/core/fs_mgr:libfs_mgr link libfs_mgr.so
+[ 93% 66273/70835] //external/protobuf:libprotobuf-cpp-full generate toc libprotobuf-cpp-full.so [apex10000]
+[ 93% 66274/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libfs_mgr.so
+[ 93% 66275/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libprotobuf-cpp-full-3.9.1.so
+[ 93% 66276/70835] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so
+[ 93% 66277/70835] target Prebuilt: libfs_mgr.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfs_mgr.recovery_intermediates/libfs_mgr.recovery.so)
+[ 93% 66278/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libfs_mgr.so
+[ 93% 66279/70835] //system/core/fs_mgr:libfs_mgr generate toc libfs_mgr.so
+[ 93% 66280/70835] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full-3.9.1.so
+[ 93% 66281/70835] target Prebuilt: libprotobuf-cpp-full.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libprotobuf-cpp-full.vendor_intermediates/libprotobuf-cpp-full.vendor.so)
+[ 93% 66282/70835] //external/icing:libicing link libicing.so [apex10000]
+[ 93% 66283/70835] Install: out/target/product/eros-p1/vendor/lib/libprotobuf-cpp-full-3.9.1.so
+[ 93% 66284/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.appsearch/lib/libicing.so
+[ 93% 66285/70835] //system/core/fastboot:fastbootd link fastbootd
+[ 93% 66286/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/fastbootd
+[ 93% 66287/70835] //external/icing:libicing strip libicing.so [apex10000]
+[ 93% 66288/70835] //system/core/fastboot:fastbootd strip fastbootd
+[ 93% 66289/70835] target Prebuilt: libicing.com.android.appsearch (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libicing.com.android.appsearch_intermediates/libicing.so)
+[ 93% 66290/70835] target Prebuilt: fastbootd (out/target/product/eros-p1/obj/EXECUTABLES/fastbootd_intermediates/fastbootd)
+[ 93% 66291/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/lib/libicing.so
+[ 93% 66292/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/fastbootd
+[ 93% 66293/70835] //system/core/init:init_second_stage link init
+[ 93% 66294/70835] //external/protobuf:libprotobuf-cpp-full generate toc libprotobuf-cpp-full-3.9.1.so
+[ 93% 66295/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/init
+[ 93% 66296/70835] //external/openssh:libssh link libssh.so
+[ 93% 66297/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libssh.so
+[ 93% 66298/70835] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin link libclearkeycasplugin.so
+[ 93% 66299/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/mediacas/libclearkeycasplugin.so
+[ 93% 66300/70835] //external/openssh:libssh strip libssh.so
+[ 93% 66301/70835] target Prebuilt: libssh (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libssh_intermediates/libssh.so)
+[ 93% 66302/70835] Install: out/target/product/eros-p1/vendor/lib/libssh.so
+[ 93% 66303/70835] //frameworks/av/drm/mediacas/plugins/clearkey:libclearkeycasplugin strip libclearkeycasplugin.so
+[ 93% 66304/70835] target Prebuilt: libclearkeycasplugin (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libclearkeycasplugin_intermediates/libclearkeycasplugin.so)
+[ 93% 66305/70835] Install: out/target/product/eros-p1/vendor/lib/mediacas/libclearkeycasplugin.so
+[ 93% 66306/70835] //system/core/init:init_second_stage strip init
+[ 93% 66307/70835] target Prebuilt: init_second_stage.recovery (out/target/product/eros-p1/obj/EXECUTABLES/init_second_stage.recovery_intermediates/init)
+[ 93% 66308/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66309/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66310/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66311/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66312/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66313/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66314/70835] target Prebuilt: libz.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.17_intermediates/libz.so)
+[ 93% 66315/70835] target Prebuilt: libz.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.16_intermediates/libz.so)
+[ 93% 66316/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libz.so
+[ 93% 66317/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libz.so
+[ 93% 66318/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66319/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66320/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66321/70835] target Prebuilt: libz.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.18_intermediates/libz.so)
+[ 93% 66322/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libz.so
+[ 93% 66323/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66324/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66325/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66326/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66327/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66328/70835] target Prebuilt: libz.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.19_intermediates/libz.so)
+[ 93% 66329/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66330/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libz.so
+[ 93% 66331/70835] target Prebuilt: libz.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.20_intermediates/libz.so)
+[ 93% 66332/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libz.so
+[ 93% 66333/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66334/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66335/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66336/70835] target Prebuilt: libz.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.21_intermediates/libz.so)
+[ 93% 66337/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libz.so
+[ 93% 66338/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66339/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66340/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66341/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66342/70835] target Prebuilt: libz.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.23_intermediates/libz.so)
+[ 93% 66343/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libz.so
+[ 93% 66344/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66345/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66346/70835] target Prebuilt: libz.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.22_intermediates/libz.so)
+[ 93% 66347/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libz.so
+[ 93% 66348/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66349/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66350/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66351/70835] target Prebuilt: libz.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.24_intermediates/libz.so)
+[ 93% 66352/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libz.so
+[ 93% 66353/70835] //system/security/keystore2:libkeystore2 clippy src/lib.rs
+[ 93% 66354/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66355/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66356/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66357/70835] target Prebuilt: libz.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.25_intermediates/libz.so)
+[ 93% 66358/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libz.so
+[ 93% 66359/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66360/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66361/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66362/70835] target Prebuilt: libz.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.26_intermediates/libz.so)
+[ 93% 66363/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libz.so
+[ 93% 66364/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66365/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66366/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66367/70835] target Prebuilt: libz.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.27_intermediates/libz.so)
+[ 93% 66368/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libz.so
+[ 93% 66369/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66370/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66371/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66372/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66373/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66374/70835] target Prebuilt: libz.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.28_intermediates/libz.so)
+[ 93% 66375/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66376/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libz.so
+[ 93% 66377/70835] target Prebuilt: libz.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.29_intermediates/libz.so)
+[ 93% 66378/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libz.so
+[ 93% 66379/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66380/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66381/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66382/70835] target Prebuilt: libz.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.30_intermediates/libz.so)
+[ 93% 66383/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libz.so
+[ 93% 66384/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66385/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66386/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66387/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66388/70835] target Prebuilt: libz.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.32_intermediates/libz.so)
+[ 93% 66389/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66390/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libz.so
+[ 93% 66391/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66392/70835] target Prebuilt: libz.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.31_intermediates/libz.so)
+[ 93% 66393/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libz.so
+[ 93% 66394/70835] //external/zlib:libz_stable link libz_stable.so
+[ 93% 66395/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/libz_stable.so
+[ 93% 66396/70835] //external/zlib:libz_stable strip libz_stable.so
+[ 93% 66397/70835] target Prebuilt: libz_stable.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz_stable.vendor_intermediates/libz_stable.vendor.so)
+[ 93% 66398/70835] Install: out/target/product/eros-p1/vendor/lib/libz_stable.so
+[ 93% 66399/70835] //external/zlib:libz_stable generate toc libz_stable.so
+[ 93% 66400/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66401/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66402/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66403/70835] target Prebuilt: libz.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.REL_intermediates/libz.so)
+[ 93% 66404/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libz.so
+[ 93% 66405/70835] //system/libziparchive:libziparchive link libziparchive.so
+[ 93% 66406/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libziparchive.so
+[ 93% 66407/70835] //system/libziparchive:libziparchive strip libziparchive.so
+[ 93% 66408/70835] target Prebuilt: libziparchive (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so)
+[ 93% 66409/70835] Install: out/target/product/eros-p1/system/lib/libziparchive.so
+[ 93% 66410/70835] //system/libziparchive:libziparchive generate toc libziparchive.so
+[ 93% 66411/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.toc
+[ 93% 66412/70835] //system/apex/apexd:apexd link apexd
+[ 93% 66413/70835] Copy: out/target/product/eros-p1/symbols/system/bin/apexd
+[ 93% 66414/70835] //system/apex/apexd:apexd strip apexd
+[ 93% 66415/70835] target Prebuilt: apexd (out/target/product/eros-p1/obj/EXECUTABLES/apexd_intermediates/apexd)
+[ 93% 66416/70835] Install: out/target/product/eros-p1/system/bin/apexd
+[ 93% 66417/70835] //frameworks/native/cmds/dumpstate:dumpstate link dumpstate
+[ 93% 66418/70835] Copy: out/target/product/eros-p1/symbols/system/bin/dumpstate
+[ 93% 66419/70835] //frameworks/native/cmds/dumpstate:dumpstate strip dumpstate
+[ 93% 66420/70835] target Prebuilt: dumpstate (out/target/product/eros-p1/obj/EXECUTABLES/dumpstate_intermediates/dumpstate)
+[ 93% 66421/70835] //external/zlib:libz.ndk generate stubs libz.map.txt
+[ 93% 66422/70835] //frameworks/base/cmds/idmap2:libidmap2 link libidmap2.so
+[ 93% 66423/70835] //bootable/recovery:libaosprecovery link libaosprecovery.so
+[ 93% 66424/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libidmap2.so
+[ 93% 66425/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaosprecovery.so
+[ 93% 66426/70835] //bootable/recovery:libaosprecovery strip libaosprecovery.so
+[ 93% 66427/70835] //frameworks/base/cmds/idmap2:libidmap2 strip libidmap2.so
+[ 93% 66428/70835] target Prebuilt: libaosprecovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaosprecovery_intermediates/libaosprecovery.so)
+[ 93% 66429/70835] target Prebuilt: libidmap2 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libidmap2_intermediates/libidmap2.so)
+[ 93% 66430/70835] Install: out/target/product/eros-p1/system/lib/libidmap2.so
+[ 93% 66431/70835] //frameworks/base/cmds/idmap2:libidmap2 generate toc libidmap2.so
+[ 93% 66432/70835] //bootable/recovery:libaosprecovery generate toc libaosprecovery.so
+[ 93% 66433/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaosprecovery_intermediates/libaosprecovery.so.toc
+[ 93% 66434/70835] //frameworks/base/cmds/idmap2:idmap2 link idmap2
+[ 93% 66435/70835] Copy: out/target/product/eros-p1/symbols/system/bin/idmap2
+[ 93% 66436/70835] //frameworks/base/cmds/idmap2:idmap2 strip idmap2
+[ 93% 66437/70835] target Prebuilt: idmap2 (out/target/product/eros-p1/obj/EXECUTABLES/idmap2_intermediates/idmap2)
+[ 93% 66438/70835] Install: out/target/product/eros-p1/system/bin/idmap2
+[ 93% 66439/70835] //frameworks/base/cmds/idmap2:idmap2d link idmap2d
+[ 93% 66440/70835] Copy: out/target/product/eros-p1/symbols/system/bin/idmap2d
+[ 93% 66441/70835] target Executable: recovery (out/target/product/eros-p1/obj/EXECUTABLES/recovery_intermediates/LINKED/recovery)
+[ 93% 66442/70835] //frameworks/base/cmds/idmap2:idmap2d strip idmap2d
+[ 93% 66443/70835] target Symbolic: recovery (out/target/product/eros-p1/symbols/recovery/root/system/bin/recovery)
+[ 93% 66444/70835] target Prebuilt: idmap2d (out/target/product/eros-p1/obj/EXECUTABLES/idmap2d_intermediates/idmap2d)
+[ 93% 66445/70835] Install: out/target/product/eros-p1/system/bin/idmap2d
+[ 93% 66446/70835] target Strip: recovery (out/target/product/eros-p1/obj/EXECUTABLES/recovery_intermediates/recovery)
+[ 93% 66447/70835] //frameworks/native/vulkan/libvulkan:libvulkan link libvulkan.so
+[ 93% 66448/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libvulkan.so
+[ 93% 66449/70835] //external/rust/crates/zip:libzip rustc src/lib.rs
+[ 93% 66450/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libzip.dylib.so
+[ 93% 66451/70835] //system/extras/simpleperf:libsimpleperf_profcollect link libsimpleperf_profcollect.so
+[ 93% 66452/70835] //frameworks/native/vulkan/libvulkan:libvulkan strip libvulkan.so
+[ 93% 66453/70835] target Prebuilt: libvulkan (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvulkan_intermediates/libvulkan.so)
+[ 93% 66454/70835] Install: out/target/product/eros-p1/system/lib/libvulkan.so
+[ 93% 66455/70835] //external/zlib:libz.ndk clang stub.c
+[ 93% 66456/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libsimpleperf_profcollect.so
+[ 93% 66457/70835] //external/zlib:libz.ndk link libz.so
+[ 93% 66458/70835] //frameworks/native/vulkan/libvulkan:libvulkan generate toc libvulkan.so
+[ 93% 66459/70835] target Prebuilt: libz.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libz.ndk.current_intermediates/libz.so)
+[ 93% 66460/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libz.so
+[ 93% 66461/70835] //frameworks/native/vulkan/vkjson:libvkjson link libvkjson.so
+[ 93% 66462/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libvkjson.so
+[ 93% 66463/70835] //external/rust/crates/zip:libzip strip libzip.dylib.so
+[ 93% 66464/70835] target Prebuilt: libzip (out/target/product/eros-p1/obj/DYLIB_LIBRARIES/libzip_intermediates/libzip.dylib.so)
+[ 93% 66465/70835] Install: out/target/product/eros-p1/system/lib/libzip.dylib.so
+[ 93% 66466/70835] //frameworks/native/vulkan/vkjson:libvkjson strip libvkjson.so
+[ 93% 66467/70835] target Prebuilt: libvkjson (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libvkjson_intermediates/libvkjson.so)
+[ 93% 66468/70835] //system/libziparchive:libziparchive link libziparchive.so [apex31]
+[ 93% 66469/70835] //system/extras/simpleperf:libsimpleperf_profcollect strip libsimpleperf_profcollect.so
+[ 93% 66470/70835] Install: out/target/product/eros-p1/system/lib/libvkjson.so
+[ 93% 66471/70835] target Prebuilt: libsimpleperf_profcollect (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsimpleperf_profcollect_intermediates/libsimpleperf_profcollect.so)
+[ 93% 66472/70835] Install: out/target/product/eros-p1/system/lib/libsimpleperf_profcollect.so
+[ 93% 66473/70835] //frameworks/native/vulkan/vkjson:libvkjson generate toc libvkjson.so
+[ 93% 66474/70835] //system/libziparchive:libziparchive strip libziparchive.so [apex31]
+[ 93% 66475/70835] //system/extras/simpleperf:libsimpleperf_profcollect generate toc libsimpleperf_profcollect.so
+[ 93% 66476/70835] //system/libziparchive:libziparchive generate toc libziparchive.so [apex31]
+[ 93% 66477/70835] //system/extras/simpleperf:libsimpleperf_profcollect_rust clippy rust/lib.rs
+[ 93% 66478/70835] //art/libartbase:libartbase link libartbase.so [apex31]
+[ 93% 66479/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libartbase.so
+[ 93% 66480/70835] //art/libartbase:libartbase strip libartbase.so [apex31]
+[ 93% 66481/70835] target Prebuilt: libartbase.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libartbase.com.android.art_intermediates/libartbase.so)
+[ 93% 66482/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libartbase.so
+[ 93% 66483/70835] //frameworks/native/services/gpuservice:libgpuservice link libgpuservice.so
+[ 93% 66484/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libgpuservice.so
+[ 93% 66485/70835] //art/libartbase:libartbase generate toc libartbase.so [apex31]
+[ 93% 66486/70835] //system/extras/simpleperf:libsimpleperf_profcollect_rust rustc rust/lib.rs
+[ 93% 66487/70835] //frameworks/native/services/gpuservice:libgpuservice strip libgpuservice.so
+[ 93% 66488/70835] target Prebuilt: libgpuservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libgpuservice_intermediates/libgpuservice.so)
+[ 93% 66489/70835] Install: out/target/product/eros-p1/system/lib/libgpuservice.so
+[ 93% 66490/70835] //system/libziparchive:libziparchive link libziparchive.so
+[ 93% 66491/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libziparchive.so
+[ 93% 66492/70835] //art/libdexfile:libdexfile link libdexfile.so [apex31]
+[ 93% 66493/70835] //frameworks/native/services/gpuservice:libgpuservice generate toc libgpuservice.so
+[ 93% 66494/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libdexfile.so
+[ 93% 66495/70835] //system/libziparchive:libziparchive strip libziparchive.so
+[ 93% 66496/70835] //frameworks/native/services/gpuservice:gpuservice link gpuservice
+[ 93% 66497/70835] target Prebuilt: libziparchive.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libziparchive.recovery_intermediates/libziparchive.recovery.so)
+[ 93% 66498/70835] Copy: out/target/product/eros-p1/symbols/system/bin/gpuservice
+[ 93% 66499/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libziparchive.so
+[ 93% 66500/70835] //art/libdexfile:libdexfile strip libdexfile.so [apex31]
+[ 93% 66501/70835] target Prebuilt: libdexfile.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdexfile.com.android.art_intermediates/libdexfile.so)
+[ 93% 66502/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libdexfile.so
+[ 93% 66503/70835] //frameworks/native/services/gpuservice:gpuservice strip gpuservice
+[ 93% 66504/70835] //system/libziparchive:libziparchive generate toc libziparchive.so
+[ 93% 66505/70835] target Prebuilt: gpuservice (out/target/product/eros-p1/obj/EXECUTABLES/gpuservice_intermediates/gpuservice)
+[ 93% 66506/70835] //art/libdexfile:libdexfile generate toc libdexfile.so [apex31]
+[ 93% 66507/70835] Install: out/target/product/eros-p1/system/bin/gpuservice
+[ 93% 66508/70835] //system/libziparchive:libziparchive link libziparchive.so
+[ 93% 66509/70835] //art/dexlist:dexlist link dexlist [apex31]
+[ 93% 66510/70835] //art/dexdump:dexdump link dexdump [apex31]
+[ 93% 66511/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/dexlist
+[ 93% 66512/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/dexdump
+[ 93% 66513/70835] //art/libprofile:libprofile link libprofile.so [apex31]
+[ 93% 66514/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libprofile.so
+[ 93% 66515/70835] //art/dexdump:dexdump strip dexdump [apex31]
+[ 93% 66516/70835] //art/dexlist:dexlist strip dexlist [apex31]
+[ 93% 66517/70835] target Prebuilt: dexdump.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/dexdump.com.android.art_intermediates/dexdump)
+[ 93% 66518/70835] target Prebuilt: dexlist.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/dexlist.com.android.art_intermediates/dexlist)
+[ 93% 66519/70835] //art/libprofile:libprofile strip libprofile.so [apex31]
+[ 93% 66520/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/dexdump
+[ 93% 66521/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/dexlist
+[ 93% 66522/70835] target Prebuilt: libprofile.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libprofile.com.android.art_intermediates/libprofile.so)
+[ 93% 66523/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libprofile.so
+[ 93% 66524/70835] //art/libprofile:libprofile generate toc libprofile.so [apex31]
+[ 93% 66525/70835] //system/libziparchive:libziparchive strip libziparchive.so
+[ 93% 66526/70835] //system/core/llkd:llkd link llkd
+[ 93% 66527/70835] Copy: out/target/product/eros-p1/symbols/system/bin/llkd
+[ 93% 66528/70835] //system/libziparchive:libziparchive generate toc libziparchive.so
+[ 93% 66529/70835] //bootable/recovery/applypatch:applypatch link applypatch
+[ 93% 66530/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/applypatch
+[ 93% 66531/70835] //bootable/recovery/applypatch:applypatch strip applypatch
+[ 93% 66532/70835] target Prebuilt: applypatch (out/target/product/eros-p1/obj/EXECUTABLES/applypatch_intermediates/applypatch)
+[ 93% 66533/70835] Install: out/target/product/eros-p1/vendor/bin/applypatch
+[ 93% 66534/70835] //system/core/llkd:llkd strip llkd
+[ 93% 66535/70835] target Prebuilt: llkd (out/target/product/eros-p1/obj/EXECUTABLES/llkd_intermediates/llkd)
+[ 93% 66536/70835] Install: out/target/product/eros-p1/system/bin/llkd
+[ 93% 66537/70835] //system/memory/lmkd:lmkd link lmkd
+[ 93% 66538/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lmkd
+[ 93% 66539/70835] //system/memory/lmkd:lmkd strip lmkd
+[ 93% 66540/70835] target Prebuilt: lmkd (out/target/product/eros-p1/obj/EXECUTABLES/lmkd_intermediates/lmkd)
+[ 93% 66541/70835] Install: out/target/product/eros-p1/system/bin/lmkd
+[ 93% 66542/70835] //hardware/libhardware/modules/local_time:local_time.default link local_time.default.so
+[ 93% 66543/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/hw/local_time.default.so
+[ 93% 66544/70835] //hardware/libhardware/modules/local_time:local_time.default strip local_time.default.so
+[ 93% 66545/70835] target Prebuilt: local_time.default (out/target/product/eros-p1/obj/SHARED_LIBRARIES/local_time.default_intermediates/local_time.default.so)
+[ 93% 66546/70835] Install: out/target/product/eros-p1/vendor/lib/hw/local_time.default.so
+[ 93% 66547/70835] //frameworks/base/tools/lock_agent:lockagent_crasher link lockagent_crasher
+[ 93% 66548/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lockagent_crasher
+[ 93% 66549/70835] //frameworks/base/tools/lock_agent:lockagent_crasher strip lockagent_crasher
+[ 93% 66550/70835] target Prebuilt: lockagent_crasher (out/target/product/eros-p1/obj/EXECUTABLES/lockagent_crasher_intermediates/lockagent_crasher)
+[ 93% 66551/70835] Install: out/target/product/eros-p1/system/bin/lockagent_crasher
+[ 93% 66552/70835] //system/logging/logcat:logcat link logcat
+[ 93% 66553/70835] Copy: out/target/product/eros-p1/symbols/system/bin/logcat
+[ 93% 66554/70835] //system/logging/logcat:logcat strip logcat
+[ 93% 66555/70835] target Prebuilt: logcat (out/target/product/eros-p1/obj/EXECUTABLES/logcat_intermediates/logcat)
+[ 93% 66556/70835] Install: out/target/product/eros-p1/system/bin/logcat
+[ 93% 66557/70835] //art/dexlayout:libart-dexlayout link libart-dexlayout.so [apex31]
+[ 93% 66558/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libart-dexlayout.so
+[ 93% 66559/70835] //art/dexlayout:libart-dexlayout strip libart-dexlayout.so [apex31]
+[ 93% 66560/70835] target Prebuilt: libart-dexlayout.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libart-dexlayout.com.android.art_intermediates/libart-dexlayout.so)
+[ 93% 66561/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libart-dexlayout.so
+[ 93% 66562/70835] //art/dexlayout:libart-dexlayout generate toc libart-dexlayout.so [apex31]
+[ 93% 66563/70835] //system/logging/logwrapper:logwrapper link logwrapper
+[ 93% 66564/70835] Copy: out/target/product/eros-p1/symbols/system/bin/logwrapper
+[ 93% 66565/70835] //system/logging/logwrapper:logwrapper strip logwrapper
+[ 93% 66566/70835] target Prebuilt: logwrapper (out/target/product/eros-p1/obj/EXECUTABLES/logwrapper_intermediates/logwrapper)
+[ 93% 66567/70835] Install: out/target/product/eros-p1/system/bin/logwrapper
+[ 93% 66568/70835] //system/logging/logwrapper:logwrapper_vendor link logwrapper
+[ 93% 66569/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/logwrapper
+[ 93% 66570/70835] //system/logging/logwrapper:logwrapper_vendor strip logwrapper
+[ 93% 66571/70835] target Prebuilt: logwrapper_vendor (out/target/product/eros-p1/obj/EXECUTABLES/logwrapper_vendor_intermediates/logwrapper)
+[ 93% 66572/70835] Install: out/target/product/eros-p1/vendor/bin/logwrapper
+[ 93% 66573/70835] //system/extras/partition_tools:lpdump link lpdump
+[ 93% 66574/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lpdump
+[ 93% 66575/70835] //system/extras/partition_tools:lpdump strip lpdump
+[ 93% 66576/70835] target Prebuilt: lpdump (out/target/product/eros-p1/obj/EXECUTABLES/lpdump_intermediates/lpdump)
+[ 93% 66577/70835] //system/extras/partition_tools:lpdumpd link lpdumpd
+[ 93% 66578/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lpdumpd
+[ 93% 66579/70835] //system/extras/partition_tools:lpdumpd strip lpdumpd
+[ 93% 66580/70835] target Prebuilt: lpdumpd (out/target/product/eros-p1/obj/EXECUTABLES/lpdumpd_intermediates/lpdumpd)
+[ 93% 66581/70835] Install: out/target/product/eros-p1/system/bin/lpdumpd
+[ 93% 66582/70835] Install: out/target/product/eros-p1/system/bin/lpdump
+[ 93% 66583/70835] //external/lptools:lptools link lptools
+[ 93% 66584/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lptools
+[ 94% 66585/70835] //external/lptools:lptools strip lptools
+[ 94% 66586/70835] target Prebuilt: lptools (out/target/product/eros-p1/obj/EXECUTABLES/lptools_intermediates/lptools)
+[ 94% 66587/70835] Install: out/target/product/eros-p1/system/bin/lptools
+[ 94% 66588/70835] //frameworks/native/cmds/lshal:lshal link lshal
+[ 94% 66589/70835] Copy: out/target/product/eros-p1/symbols/system/bin/lshal
+[ 94% 66590/70835] //frameworks/native/cmds/lshal:lshal strip lshal
+[ 94% 66591/70835] target Prebuilt: lshal (out/target/product/eros-p1/obj/EXECUTABLES/lshal_intermediates/lshal)
+[ 94% 66592/70835] Install: out/target/product/eros-p1/system/bin/lshal
+[ 94% 66593/70835] //external/f2fs-tools:make_f2fs link make_f2fs
+[ 94% 66594/70835] Copy: out/target/product/eros-p1/symbols/system/bin/make_f2fs
+[ 94% 66595/70835] //external/f2fs-tools:make_f2fs strip make_f2fs
+[ 94% 66596/70835] target Prebuilt: make_f2fs (out/target/product/eros-p1/obj/EXECUTABLES/make_f2fs_intermediates/make_f2fs)
+[ 94% 66597/70835] Install: out/target/product/eros-p1/system/bin/make_f2fs
+[ 94% 66598/70835] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp link mediametricsservice-aidl-cpp.so
+[ 94% 66599/70835] Copy: out/target/product/eros-p1/symbols/system/lib/mediametricsservice-aidl-cpp.so
+[ 94% 66600/70835] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp strip mediametricsservice-aidl-cpp.so
+[ 94% 66601/70835] target Prebuilt: mediametricsservice-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/mediametricsservice-aidl-cpp_intermediates/mediametricsservice-aidl-cpp.so)
+[ 94% 66602/70835] Install: out/target/product/eros-p1/system/lib/mediametricsservice-aidl-cpp.so
+[ 94% 66603/70835] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp generate toc mediametricsservice-aidl-cpp.so
+[ 94% 66604/70835] //frameworks/av/media/libmediametrics:libmediametrics link libmediametrics.so
+[ 94% 66605/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediametrics.so
+[ 94% 66606/70835] //frameworks/av/media/libmediametrics:libmediametrics strip libmediametrics.so
+[ 94% 66607/70835] target Prebuilt: libmediametrics (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediametrics_intermediates/libmediametrics.so)
+[ 94% 66608/70835] Install: out/target/product/eros-p1/system/lib/libmediametrics.so
+[ 94% 66609/70835] //frameworks/av/media/libmediametrics:libmediametrics generate toc libmediametrics.so
+[ 94% 66610/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full link libmediadrmmetrics_full.so
+[ 94% 66611/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediadrmmetrics_full.so
+[ 94% 66612/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full strip libmediadrmmetrics_full.so
+[ 94% 66613/70835] target Prebuilt: libmediadrmmetrics_full (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediadrmmetrics_full_intermediates/libmediadrmmetrics_full.so)
+[ 94% 66614/70835] Install: out/target/product/eros-p1/system/lib/libmediadrmmetrics_full.so
+[ 94% 66615/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full generate toc libmediadrmmetrics_full.so
+[ 94% 66616/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite link libmediadrmmetrics_lite.so
+[ 94% 66617/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediadrmmetrics_lite.so
+[ 94% 66618/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite strip libmediadrmmetrics_lite.so
+[ 94% 66619/70835] target Prebuilt: libmediadrmmetrics_lite (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediadrmmetrics_lite_intermediates/libmediadrmmetrics_lite.so)
+[ 94% 66620/70835] Install: out/target/product/eros-p1/system/lib/libmediadrmmetrics_lite.so
+[ 94% 66621/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite generate toc libmediadrmmetrics_lite.so
+[ 94% 66622/70835] //frameworks/av/media/libnblog:libnblog link libnblog.so
+[ 94% 66623/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libnblog.so
+[ 94% 66624/70835] //frameworks/av/media/libnblog:libnblog strip libnblog.so
+[ 94% 66625/70835] target Prebuilt: libnblog (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libnblog_intermediates/libnblog.so)
+[ 94% 66626/70835] Install: out/target/product/eros-p1/system/lib/libnblog.so
+[ 94% 66627/70835] //frameworks/av/media/libnblog:libnblog generate toc libnblog.so
+[ 94% 66628/70835] //frameworks/av/services/mediacodec:mediaswcodec link mediaswcodec [com.android.media.swcodec]
+[ 94% 66629/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media.swcodec/bin/mediaswcodec
+[ 94% 66630/70835] //frameworks/av/services/mediacodec:mediaswcodec strip mediaswcodec [com.android.media.swcodec]
+[ 94% 66631/70835] target Prebuilt: mediaswcodec.com.android.media.swcodec (out/target/product/eros-p1/obj/EXECUTABLES/mediaswcodec.com.android.media.swcodec_intermediates/mediaswcodec)
+[ 94% 66632/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/bin/mediaswcodec
+[ 94% 66633/70835] //frameworks/av/services/mediatranscoding:mediatranscoding link mediatranscoding [com.android.media]
+[ 94% 66634/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.media/bin/mediatranscoding
+[ 94% 66635/70835] //frameworks/av/services/mediatranscoding:mediatranscoding strip mediatranscoding [com.android.media]
+[ 94% 66636/70835] target Prebuilt: mediatranscoding.com.android.media (out/target/product/eros-p1/obj/EXECUTABLES/mediatranscoding.com.android.media_intermediates/mediatranscoding)
+[ 94% 66637/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/bin/mediatranscoding
+[ 94% 66638/70835] //bootable/recovery/minadbd:minadbd link minadbd
+[ 94% 66639/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/minadbd
+[ 94% 66640/70835] //bootable/recovery/minadbd:minadbd strip minadbd
+[ 94% 66641/70835] target Prebuilt: minadbd (out/target/product/eros-p1/obj/EXECUTABLES/minadbd_intermediates/minadbd)
+[ 94% 66642/70835] //system/core/mini_keyctl:mini-keyctl link mini-keyctl
+[ 94% 66643/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mini-keyctl
+[ 94% 66644/70835] //system/core/mini_keyctl:mini-keyctl strip mini-keyctl
+[ 94% 66645/70835] target Prebuilt: mini-keyctl (out/target/product/eros-p1/obj/EXECUTABLES/mini-keyctl_intermediates/mini-keyctl)
+[ 94% 66646/70835] Install: out/target/product/eros-p1/system/bin/mini-keyctl
+[ 94% 66647/70835] //external/e2fsprogs/misc:mke2fs link mke2fs
+[ 94% 66648/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mke2fs
+[ 94% 66649/70835] //external/e2fsprogs/misc:mke2fs strip mke2fs
+[ 94% 66650/70835] target Prebuilt: mke2fs (out/target/product/eros-p1/obj/EXECUTABLES/mke2fs_intermediates/mke2fs)
+[ 94% 66651/70835] Install: out/target/product/eros-p1/system/bin/mke2fs
+[ 94% 66652/70835] Symlink: out/target/product/eros-p1/system/bin/mkfs.ext2 -> mke2fs
+[ 94% 66653/70835] Symlink: out/target/product/eros-p1/system/bin/mkfs.ext3 -> mke2fs
+[ 94% 66654/70835] Symlink: out/target/product/eros-p1/system/bin/mkfs.ext4 -> mke2fs
+[ 94% 66655/70835] Install: out/target/product/eros-p1/system/bin/gsid
+[ 94% 66656/70835] Copy init script: out/target/product/eros-p1/system/etc/init/gsid.rc
+[ 94% 66657/70835] //system/logging/logd:logd link logd
+[ 94% 66658/70835] Copy: out/target/product/eros-p1/symbols/system/bin/logd
+[ 94% 66659/70835] //system/logging/logd:logd strip logd
+[ 94% 66660/70835] target Prebuilt: logd (out/target/product/eros-p1/obj/EXECUTABLES/logd_intermediates/logd)
+[ 94% 66661/70835] Install: out/target/product/eros-p1/system/bin/logd
+[ 94% 66662/70835] //system/netd/server:netd_aidl_interface-V6-cpp link netd_aidl_interface-V6-cpp.so
+[ 94% 66663/70835] Copy: out/target/product/eros-p1/symbols/system/lib/netd_aidl_interface-V6-cpp.so
+[ 94% 66664/70835] //system/netd/server:netd_aidl_interface-V6-cpp strip netd_aidl_interface-V6-cpp.so
+[ 94% 66665/70835] target Prebuilt: netd_aidl_interface-V6-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/netd_aidl_interface-V6-cpp_intermediates/netd_aidl_interface-V6-cpp.so)
+[ 94% 66666/70835] Install: out/target/product/eros-p1/system/lib/netd_aidl_interface-V6-cpp.so
+[ 94% 66667/70835] //system/netd/server:netd_aidl_interface-V6-cpp generate toc netd_aidl_interface-V6-cpp.so
+[ 94% 66668/70835] //system/netd/server:netd_aidl_interface-V7-cpp link netd_aidl_interface-V7-cpp.so
+[ 94% 66669/70835] Copy: out/target/product/eros-p1/symbols/system/lib/netd_aidl_interface-V7-cpp.so
+[ 94% 66670/70835] //system/netd/server:netd_aidl_interface-V7-cpp strip netd_aidl_interface-V7-cpp.so
+[ 94% 66671/70835] target Prebuilt: netd_aidl_interface-V7-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/netd_aidl_interface-V7-cpp_intermediates/netd_aidl_interface-V7-cpp.so)
+[ 94% 66672/70835] Install: out/target/product/eros-p1/system/lib/netd_aidl_interface-V7-cpp.so
+[ 94% 66673/70835] //system/netd/server:netd_aidl_interface-V7-cpp generate toc netd_aidl_interface-V7-cpp.so
+[ 94% 66674/70835] //system/netd/server:netd_event_listener_interface-V1-cpp link netd_event_listener_interface-V1-cpp.so
+[ 94% 66675/70835] Copy: out/target/product/eros-p1/symbols/system/lib/netd_event_listener_interface-V1-cpp.so
+[ 94% 66676/70835] //system/netd/server:netd_event_listener_interface-V1-cpp strip netd_event_listener_interface-V1-cpp.so
+[ 94% 66677/70835] target Prebuilt: netd_event_listener_interface-V1-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/netd_event_listener_interface-V1-cpp_intermediates/netd_event_listener_interface-V1-cpp.so)
+[ 94% 66678/70835] Install: out/target/product/eros-p1/system/lib/netd_event_listener_interface-V1-cpp.so
+[ 94% 66679/70835] //system/netd/server:netd_event_listener_interface-V1-cpp generate toc netd_event_listener_interface-V1-cpp.so
+[ 94% 66680/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp link dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 66681/70835] Copy: out/target/product/eros-p1/symbols/system/lib/dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 66682/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp strip dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 66683/70835] target Prebuilt: dnsresolver_aidl_interface-V7-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/dnsresolver_aidl_interface-V7-cpp_intermediates/dnsresolver_aidl_interface-V7-cpp.so)
+[ 94% 66684/70835] Install: out/target/product/eros-p1/system/lib/dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 66685/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V7-cpp generate toc dnsresolver_aidl_interface-V7-cpp.so
+[ 94% 66686/70835] //system/netd/server:ndc link ndc
+[ 94% 66687/70835] Copy: out/target/product/eros-p1/symbols/system/bin/ndc
+[ 94% 66688/70835] //system/netd/server:ndc strip ndc
+[ 94% 66689/70835] target Prebuilt: ndc (out/target/product/eros-p1/obj/EXECUTABLES/ndc_intermediates/ndc)
+[ 94% 66690/70835] Install: out/target/product/eros-p1/system/bin/ndc
+[ 94% 66691/70835] //system/security/ondevice-signing:odsign link odsign
+[ 94% 66692/70835] Copy: out/target/product/eros-p1/symbols/system/bin/odsign
+[ 94% 66693/70835] //system/security/ondevice-signing:odsign strip odsign
+[ 94% 66694/70835] target Prebuilt: odsign (out/target/product/eros-p1/obj/EXECUTABLES/odsign_intermediates/odsign)
+[ 94% 66695/70835] Install: out/target/product/eros-p1/system/bin/odsign
+[ 94% 66696/70835] //system/netd/server:oemnetd_aidl_interface-cpp link oemnetd_aidl_interface-cpp.so
+[ 94% 66697/70835] Copy: out/target/product/eros-p1/symbols/system/lib/oemnetd_aidl_interface-cpp.so
+[ 94% 66698/70835] //system/netd/server:oemnetd_aidl_interface-cpp strip oemnetd_aidl_interface-cpp.so
+[ 94% 66699/70835] target Prebuilt: oemnetd_aidl_interface-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/oemnetd_aidl_interface-cpp_intermediates/oemnetd_aidl_interface-cpp.so)
+[ 94% 66700/70835] Install: out/target/product/eros-p1/system/lib/oemnetd_aidl_interface-cpp.so
+[ 94% 66701/70835] //system/netd/server:oemnetd_aidl_interface-cpp generate toc oemnetd_aidl_interface-cpp.so
+[ 94% 66702/70835] //system/netd/server:netd link netd
+[ 94% 66703/70835] Copy: out/target/product/eros-p1/symbols/system/bin/netd
+[ 94% 66704/70835] //system/netd/server:netd strip netd
+[ 94% 66705/70835] target Prebuilt: netd (out/target/product/eros-p1/obj/EXECUTABLES/netd_intermediates/netd)
+[ 94% 66706/70835] Install: out/target/product/eros-p1/system/bin/netd
+[ 94% 66707/70835] //external/perfetto:perfetto link perfetto
+[ 94% 66708/70835] Copy: out/target/product/eros-p1/symbols/system/bin/perfetto
+[ 94% 66709/70835] //external/perfetto:perfetto strip perfetto
+[ 94% 66710/70835] target Prebuilt: perfetto (out/target/product/eros-p1/obj/EXECUTABLES/perfetto_intermediates/perfetto)
+[ 94% 66711/70835] Install: out/target/product/eros-p1/system/bin/perfetto
+[ 94% 66712/70835] //system/memory/libmeminfo/tools:procrank link procrank
+[ 94% 66713/70835] Copy: out/target/product/eros-p1/symbols/system/bin/procrank
+[ 94% 66714/70835] //system/memory/libmeminfo/tools:procrank strip procrank
+[ 94% 66715/70835] target Prebuilt: procrank (out/target/product/eros-p1/obj/EXECUTABLES/procrank_intermediates/procrank)
+[ 94% 66716/70835] Install: out/target/product/eros-p1/system/bin/procrank
+[ 94% 66717/70835] //system/extras/profcollectd/libprofcollectd:profcollectd_aidl_interface-rust rustc profcollectd_aidl_interface.rs
+[ 94% 66718/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libprofcollectd_aidl_interface.dylib.so
+[ 94% 66719/70835] //system/extras/profcollectd/libprofcollectd:profcollectd_aidl_interface-rust strip libprofcollectd_aidl_interface.dylib.so
+[ 94% 66720/70835] target Prebuilt: profcollectd_aidl_interface-rust (out/target/product/eros-p1/obj/DYLIB_LIBRARIES/profcollectd_aidl_interface-rust_intermediates/libprofcollectd_aidl_interface.dylib.so)
+[ 94% 66721/70835] Install: out/target/product/eros-p1/system/lib/libprofcollectd_aidl_interface.dylib.so
+[ 94% 66722/70835] //art/profman:profman link profman [apex31]
+[ 94% 66723/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/profman
+[ 94% 66724/70835] //art/profman:profman strip profman [apex31]
+[ 94% 66725/70835] target Prebuilt: profman.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/profman.com.android.art_intermediates/profman)
+[ 94% 66726/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/profman
+[ 94% 66727/70835] //system/core/reboot:reboot link reboot
+[ 94% 66728/70835] Copy: out/target/product/eros-p1/symbols/system/bin/reboot
+[ 94% 66729/70835] //system/core/reboot:reboot strip reboot
+[ 94% 66730/70835] target Prebuilt: reboot (out/target/product/eros-p1/obj/EXECUTABLES/reboot_intermediates/reboot)
+[ 94% 66731/70835] Install: out/target/product/eros-p1/system/bin/reboot
+[ 94% 66732/70835] //system/core/reboot:reboot link reboot
+[ 94% 66733/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/reboot
+[ 94% 66734/70835] //system/core/reboot:reboot strip reboot
+[ 94% 66735/70835] target Prebuilt: reboot.recovery (out/target/product/eros-p1/obj/EXECUTABLES/reboot.recovery_intermediates/reboot)
+[ 94% 66736/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/reboot
+[ 94% 66737/70835] Install: out/target/product/eros-p1/fake_packages/adbd_system_api_recovery-timestamp
+[ 94% 66738/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/minadbd
+[ 94% 66739/70835] //system/core/fs_mgr:remount link remount
+[ 94% 66740/70835] Copy: out/target/product/eros-p1/symbols/system/bin/remount
+[ 94% 66741/70835] //system/core/fs_mgr:remount strip remount
+[ 94% 66742/70835] target Prebuilt: remount (out/target/product/eros-p1/obj/EXECUTABLES/remount_intermediates/remount)
+[ 94% 66743/70835] Install: out/target/product/eros-p1/system/bin/remount
+[ 94% 66744/70835] //external/e2fsprogs/resize:resize2fs link resize2fs
+[ 94% 66745/70835] Copy: out/target/product/eros-p1/symbols/system/bin/resize2fs
+[ 94% 66746/70835] //external/e2fsprogs/resize:resize2fs strip resize2fs
+[ 94% 66747/70835] target Prebuilt: resize2fs (out/target/product/eros-p1/obj/EXECUTABLES/resize2fs_intermediates/resize2fs)
+[ 94% 66748/70835] Install: out/target/product/eros-p1/system/bin/resize2fs
+[ 94% 66749/70835] //frameworks/native/cmds/rss_hwm_reset:rss_hwm_reset link rss_hwm_reset
+[ 94% 66750/70835] Copy: out/target/product/eros-p1/symbols/system/bin/rss_hwm_reset
+[ 94% 66751/70835] //frameworks/native/cmds/rss_hwm_reset:rss_hwm_reset strip rss_hwm_reset
+[ 94% 66752/70835] target Prebuilt: rss_hwm_reset (out/target/product/eros-p1/obj/EXECUTABLES/rss_hwm_reset_intermediates/rss_hwm_reset)
+[ 94% 66753/70835] Install: out/target/product/eros-p1/system/bin/rss_hwm_reset
+[ 94% 66754/70835] //system/core/run-as:run-as link run-as
+[ 94% 66755/70835] Copy: out/target/product/eros-p1/symbols/system/bin/run-as
+[ 94% 66756/70835] //system/core/run-as:run-as strip run-as
+[ 94% 66757/70835] target Prebuilt: run-as (out/target/product/eros-p1/obj/EXECUTABLES/run-as_intermediates/run-as)
+[ 94% 66758/70835] Install: out/target/product/eros-p1/system/bin/run-as
+[ 94% 66759/70835] //system/extras/tests/schedtest:schedtest link schedtest
+[ 94% 66760/70835] Copy: out/target/product/eros-p1/symbols/system/bin/schedtest
+[ 94% 66761/70835] //system/extras/tests/schedtest:schedtest strip schedtest
+[ 94% 66762/70835] target Prebuilt: schedtest (out/target/product/eros-p1/obj/EXECUTABLES/schedtest_intermediates/schedtest)
+[ 94% 66763/70835] Install: out/target/product/eros-p1/system/bin/schedtest
+[ 94% 66764/70835] //system/core/sdcard:sdcard link sdcard
+[ 94% 66765/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sdcard
+[ 94% 66766/70835] //system/core/sdcard:sdcard strip sdcard
+[ 94% 66767/70835] target Prebuilt: sdcard (out/target/product/eros-p1/obj/EXECUTABLES/sdcard_intermediates/sdcard)
+[ 94% 66768/70835] Install: out/target/product/eros-p1/system/bin/sdcard
+[ 94% 66769/70835] //system/vold:secdiscard link secdiscard
+[ 94% 66770/70835] Copy: out/target/product/eros-p1/symbols/system/bin/secdiscard
+[ 94% 66771/70835] //system/vold:secdiscard strip secdiscard
+[ 94% 66772/70835] target Prebuilt: secdiscard (out/target/product/eros-p1/obj/EXECUTABLES/secdiscard_intermediates/secdiscard)
+[ 94% 66773/70835] Install: out/target/product/eros-p1/system/bin/secdiscard
+[ 94% 66774/70835] //frameworks/native/services/sensorservice:sensorservice link sensorservice
+[ 94% 66775/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sensorservice
+[ 94% 66776/70835] //frameworks/native/services/sensorservice:sensorservice strip sensorservice
+[ 94% 66777/70835] target Prebuilt: sensorservice (out/target/product/eros-p1/obj/EXECUTABLES/sensorservice_intermediates/sensorservice)
+[ 94% 66778/70835] Install: out/target/product/eros-p1/system/bin/sensorservice
+[ 94% 66779/70835] //system/server_configurable_flags/libflags:server_configurable_flags link server_configurable_flags.so
+[ 94% 66780/70835] Copy: out/target/product/eros-p1/symbols/system/lib/server_configurable_flags.so
+[ 94% 66781/70835] //system/server_configurable_flags/libflags:server_configurable_flags strip server_configurable_flags.so
+[ 94% 66782/70835] target Prebuilt: server_configurable_flags (out/target/product/eros-p1/obj/SHARED_LIBRARIES/server_configurable_flags_intermediates/server_configurable_flags.so)
+[ 94% 66783/70835] Install: out/target/product/eros-p1/system/lib/server_configurable_flags.so
+[ 94% 66784/70835] //system/server_configurable_flags/libflags:server_configurable_flags generate toc server_configurable_flags.so
+[ 94% 66785/70835] //system/server_configurable_flags/disaster_recovery:flags_health_check link flags_health_check
+[ 94% 66786/70835] Copy: out/target/product/eros-p1/symbols/system/bin/flags_health_check
+[ 94% 66787/70835] //system/server_configurable_flags/disaster_recovery:flags_health_check strip flags_health_check
+[ 94% 66788/70835] target Prebuilt: flags_health_check (out/target/product/eros-p1/obj/EXECUTABLES/flags_health_check_intermediates/flags_health_check)
+[ 94% 66789/70835] Install: out/target/product/eros-p1/system/bin/flags_health_check
+[ 94% 66790/70835] //frameworks/native/cmds/installd:installd link installd
+[ 94% 66791/70835] Copy: out/target/product/eros-p1/symbols/system/bin/installd
+[ 94% 66792/70835] //frameworks/native/cmds/installd:installd strip installd
+[ 94% 66793/70835] target Prebuilt: installd (out/target/product/eros-p1/obj/EXECUTABLES/installd_intermediates/installd)
+[ 94% 66794/70835] Install: out/target/product/eros-p1/system/bin/installd
+[ 94% 66795/70835] //system/iorap:iorap.cmd.compiler link iorap.cmd.compiler
+[ 94% 66796/70835] Copy: out/target/product/eros-p1/symbols/system/bin/iorap.cmd.compiler
+[ 94% 66797/70835] //system/iorap:iorap.cmd.compiler strip iorap.cmd.compiler
+[ 94% 66798/70835] target Prebuilt: iorap.cmd.compiler (out/target/product/eros-p1/obj/EXECUTABLES/iorap.cmd.compiler_intermediates/iorap.cmd.compiler)
+[ 94% 66799/70835] //system/iorap:iorap.cmd.maintenance link iorap.cmd.maintenance
+[ 94% 66800/70835] Copy: out/target/product/eros-p1/symbols/system/bin/iorap.cmd.maintenance
+[ 94% 66801/70835] //system/iorap:iorap.cmd.maintenance strip iorap.cmd.maintenance
+[ 94% 66802/70835] target Prebuilt: iorap.cmd.maintenance (out/target/product/eros-p1/obj/EXECUTABLES/iorap.cmd.maintenance_intermediates/iorap.cmd.maintenance)
+[ 94% 66803/70835] Install: out/target/product/eros-p1/system/bin/iorap.cmd.maintenance
+[ 94% 66804/70835] //system/iorap:iorap.inode2filename link iorap.inode2filename
+[ 94% 66805/70835] Copy: out/target/product/eros-p1/symbols/system/bin/iorap.inode2filename
+[ 94% 66806/70835] //system/iorap:iorap.inode2filename strip iorap.inode2filename
+[ 94% 66807/70835] target Prebuilt: iorap.inode2filename (out/target/product/eros-p1/obj/EXECUTABLES/iorap.inode2filename_intermediates/iorap.inode2filename)
+[ 94% 66808/70835] Install: out/target/product/eros-p1/system/bin/iorap.inode2filename
+[ 94% 66809/70835] Install: out/target/product/eros-p1/system/bin/iorap.cmd.compiler
+[ 94% 66810/70835] //system/iorap:iorap.prefetcherd link iorap.prefetcherd
+[ 94% 66811/70835] Copy: out/target/product/eros-p1/symbols/system/bin/iorap.prefetcherd
+[ 94% 66812/70835] //system/iorap:iorap.prefetcherd strip iorap.prefetcherd
+[ 94% 66813/70835] target Prebuilt: iorap.prefetcherd (out/target/product/eros-p1/obj/EXECUTABLES/iorap.prefetcherd_intermediates/iorap.prefetcherd)
+[ 94% 66814/70835] Install: out/target/product/eros-p1/system/bin/iorap.prefetcherd
+[ 94% 66815/70835] Copy init script: out/target/product/eros-p1/system/etc/init/iorapd.rc
+[ 94% 66816/70835] //system/iorap:iorapd link iorapd
+[ 94% 66817/70835] Copy: out/target/product/eros-p1/symbols/system/bin/iorapd
+[ 94% 66818/70835] //system/iorap:iorapd strip iorapd
+[ 94% 66819/70835] target Prebuilt: iorapd (out/target/product/eros-p1/obj/EXECUTABLES/iorapd_intermediates/iorapd)
+[ 94% 66820/70835] Install: out/target/product/eros-p1/system/bin/iorapd
+[ 94% 66821/70835] //frameworks/native/services/inputflinger:libinputflinger link libinputflinger.so
+[ 94% 66822/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libinputflinger.so
+[ 94% 66823/70835] //frameworks/native/services/inputflinger:libinputflinger strip libinputflinger.so
+[ 94% 66824/70835] target Prebuilt: libinputflinger (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libinputflinger_intermediates/libinputflinger.so)
+[ 94% 66825/70835] Install: out/target/product/eros-p1/system/lib/libinputflinger.so
+[ 94% 66826/70835] //frameworks/native/services/inputflinger:libinputflinger generate toc libinputflinger.so
+[ 94% 66827/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags_rust clippy lib.rs
+[ 94% 66828/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags_rust rustc lib.rs
+[ 94% 66829/70835] //system/security/keystore2:libkeystore2 rustc src/lib.rs
+[ 94% 66830/70835] //system/security/keystore2/legacykeystore:liblegacykeystore-rust clippy lib.rs
+[ 94% 66831/70835] //system/extras/profcollectd/libprofcollectd:libprofcollectd clippy lib.rs
+== STATS 18:53:14Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   97G   49G  67% /
+/dev/root       146G   99G   47G  68% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4092         460          52       11435       11563
+Mem:           15988        8035         773          52        7179        7575
 Swap:              0           0           0
