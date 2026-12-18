@@ -1,0 +1,56 @@
+== antes de podar 15:44:37Z
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   79G   68G  54% /
+26G	prebuilts
+14G	.repo
+4.4G	external
+2.0G	cts
+1.8G	frameworks
+782M	system
+747M	tools
+342M	packages
+163M	development
+94M	art
+91M	libcore
+65M	hardware
+64M	bionic
+32M	bootable
+26M	dalvik
+26M	build
+12M	sdk
+9.9M	device
+6.7M	test
+2.6M	vendor
+656K	kernel
+592K	libnativehelper
+4.0K	Makefile
+0	bootstrap.bash
+0	WORKSPACE
+== despues de podar 15:44:49Z
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   63G   84G  43% /
+26G	prebuilts
+4.4G	external
+1.8G	frameworks
+782M	system
+747M	tools
+342M	packages
+94M	art
+91M	libcore
+65M	hardware
+64M	bionic
+32M	bootable
+26M	dalvik
+26M	build
+9.9M	device
+6.7M	test
+4.2M	development
+2.5M	vendor
+656K	kernel
+592K	libnativehelper
+104K	cts
+4.0K	Makefile
+0	bootstrap.bash
+0	WORKSPACE
+0	BUILD
+0	Android.bp
