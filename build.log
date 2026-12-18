@@ -63971,9 +63971,287 @@ int t3540f109 = TEMP_FAILURE_RETRY(open("file179", O_RDONLY|O_LARGEFILE));
 [ 81% 57808/70835] //system/vold:libvold clang++ fs/Exfat.cpp
 [ 81% 57809/70835] //system/vold:libvold clang-tidy fs/Exfat.cpp
 [ 81% 57810/70835] //system/vold:libvold clang++ fs/Ext4.cpp
-== STATS 18:19:48Z
+[ 81% 57811/70835] //system/vold:libvold clang-tidy VoldNativeService.cpp
+[ 81% 57812/70835] //system/vold:libvold clang++ fs/F2fs.cpp
+[ 81% 57813/70835] //system/vold:libvold clang-tidy fs/Ext4.cpp
+[ 81% 57814/70835] //system/vold:libvold clang-tidy fs/F2fs.cpp
+[ 81% 57815/70835] //system/vold:libvold clang++ fs/Vfat.cpp
+[ 81% 57816/70835] //system/vold:libvold clang++ model/Disk.cpp
+[ 81% 57817/70835] //system/vold:libvold clang-tidy fs/Vfat.cpp
+[ 81% 57818/70835] //system/vold:libvold clang++ model/EmulatedVolume.cpp
+[ 81% 57819/70835] //system/vold:libvold clang-tidy model/Disk.cpp
+[ 81% 57820/70835] //system/vold:libvold clang-tidy VolumeManager.cpp
+[ 81% 57821/70835] //system/vold:libvold clang++ model/ObbVolume.cpp
+[ 81% 57822/70835] //system/vold:libvold clang-tidy model/EmulatedVolume.cpp
+[ 81% 57823/70835] //system/vold:libvold clang++ model/PrivateVolume.cpp
+[ 81% 57824/70835] //system/vold:libvold clang++ model/PublicVolume.cpp
+[ 81% 57825/70835] //system/vold:libvold clang-tidy model/ObbVolume.cpp
+[ 81% 57826/70835] //system/vold:libvold clang++ model/StubVolume.cpp
+[ 81% 57827/70835] //system/vold:libvold clang-tidy model/StubVolume.cpp
+[ 81% 57828/70835] //system/vold:libvold clang++ model/VolumeBase.cpp
+[ 81% 57829/70835] //system/vold:libvold clang-tidy model/PublicVolume.cpp
+[ 81% 57830/70835] //system/vold:libvold clang++ model/VolumeEncryption.cpp
+[ 81% 57831/70835] //system/vold:libvold clang-tidy model/PrivateVolume.cpp
+[ 81% 57832/70835] //system/vold:libvold clang-tidy model/VolumeBase.cpp
+[ 81% 57833/70835] //external/lottie:lottie overlay resource file list
+[ 81% 57834/70835] //frameworks/base/tools/locked_region_code_injection:lockedregioncodeinjection javac [linux_glibc common]
+[ 81% 57835/70835] //frameworks/base/tools/locked_region_code_injection:lockedregioncodeinjection for javac [linux_glibc common]
+[ 81% 57836/70835] //system/vold:libvold clang-tidy model/VolumeEncryption.cpp
+[ 81% 57837/70835] //system/vold:libvold clang-tidy Utils.cpp
+[ 81% 57838/70835] //system/vold:libvold static link libvold.a
+[ 81% 57839/70835] target Prebuilt: libvold (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libvold_intermediates/libvold.a)
+[ 81% 57840/70835] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk javac [apex29]
+[ 81% 57841/70835] //external/lottie:lottie aapt2 link
+[ 81% 57842/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference overlay resource file list
+[ 81% 57843/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference aapt2 link
+[ 81% 57844/70835] //frameworks/base/packages/SettingsLib:SettingsLib overlay resource file list
+[ 81% 57845/70835] //frameworks/base/packages/SettingsLib:SettingsLib aapt2 link
+[ 81% 57846/70835] //frameworks/base/packages/SystemUI:SystemUI-core overlay resource file list
+[ 81% 57847/70835] //frameworks/base/tools/sdkparcelables:sdkparcelables kotlinc [linux_glibc common]
+[ 81% 57848/70835] //frameworks/base/tools/sdkparcelables:sdkparcelables for javac [linux_glibc common]
+[ 81% 57849/70835] //frameworks/base/tools/sdkparcelables:sdkparcelables install sdkparcelables.jar [linux_glibc common]
+[ 81% 57850/70835] //frameworks/base/tools/sdkparcelables:sdkparcelables install sdkparcelables [linux_glibc]
+[ 81% 57851/70835] //build/make/tools/signapk:signapk javac [linux_glibc common]
+[ 81% 57852/70835] //build/make/tools/signapk:signapk for javac [linux_glibc common]
+[ 81% 57853/70835] Copy: out/host/common/obj/JAVA_LIBRARIES/signapk_intermediates/classes.jar
+[ 81% 57854/70835] Copy: out/host/common/obj/JAVA_LIBRARIES/signapk_intermediates/javalib.jar
+[ 81% 57855/70835] Install: out/host/linux-x86/framework/signapk.jar
+[ 81% 57856/70835] //build/make/tools/signapk:signapk install signapk.jar [linux_glibc common]
+[ 81% 57857/70835] target Prebuilt: framework-res__auto_generated_rro_vendor (out/target/product/eros-p1/obj/APPS/framework-res__auto_generated_rro_vendor_intermediates/package.apk)
+[ 81% 57858/70835] Install: out/target/product/eros-p1/vendor/overlay/framework-res__auto_generated_rro_vendor/framework-res__auto_generated_rro_vendor.apk
+[ 81% 57859/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources signapk [apex30]
+[ 81% 57860/70835] Copy: out/target/product/eros-p1/obj/ETC/ServiceConnectivityResources.com.android.tethering_intermediates/package.apk
+[ 81% 57861/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/priv-app/ServiceConnectivityResources/ServiceConnectivityResources.apk
+[ 81% 57862/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources signapk [apex30]
+[ 81% 57863/70835] Copy: out/target/product/eros-p1/obj/ETC/ServiceWifiResources.com.android.wifi_intermediates/package.apk
+[ 81% 57864/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/priv-app/ServiceWifiResources/ServiceWifiResources.apk
+[ 81% 57865/70835] //device/google/atv/overlay/TvFrameworkOverlay:TvFrameworkOverlay signapk
+[ 81% 57866/70835] //device/google/atv/overlay/TvSettingsProviderOverlay:TvSettingsProviderOverlay signapk
+[ 81% 57867/70835] //device/google/atv/overlay/TvWifiOverlay:TvWifiOverlay signapk
+[ 81% 57868/70835] //frameworks/base/core/res:framework-res signapk
+[ 81% 57869/70835] Copy: out/target/product/eros-p1/obj/APPS/framework-res_intermediates/package.apk
+[ 81% 57870/70835] Install: out/target/product/eros-p1/system/framework/framework-res.apk
+[ 81% 57871/70835] //build/make/tools/signapk:signapk install signapk [linux_glibc]
+[ 81% 57872/70835] host Prebuilt: signapk (out/host/linux-x86/obj/EXECUTABLES/signapk_intermediates/signapk)
+[ 81% 57873/70835] Install: out/host/linux-x86/bin/signapk
+[ 81% 57874/70835] Install: out/host/linux-x86/bin/build_image
+[ 81% 57875/70835] Install: out/host/linux-x86/bin/build_super_image
+[ 81% 57876/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 link
+warn: removing resource com.android.systemui:string/car_add_user without required default value.
+warn: removing resource com.android.systemui:string/car_guest without required default value.
+warn: removing resource com.android.systemui:string/car_new_user without required default value.
+warn: removing resource com.android.systemui:string/start_guest_session without required default value.
+warn: removing resource com.android.systemui:string/user_add_user_message_setup without required default value.
+warn: removing resource com.android.systemui:string/user_add_user_message_update without required default value.
+[ 81% 57877/70835] //frameworks/base/packages/SystemUI:SystemUI overlay resource file list
+[ 81% 57878/70835] //external/snakeyaml:snakeyaml javac [linux_glibc common]
+[ 81% 57879/70835] //frameworks/base/tools/processors/staledataclass:staledataclass-annotation-processor kotlinc [linux_glibc common]
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linux_glibc_common/combined/codegen-version-info.jar: warning: library has Kotlin runtime bundled into it
+[ 81% 57880/70835] //frameworks/base/tools/processors/staledataclass:staledataclass-annotation-processor for javac [linux_glibc common]
+[ 81% 57881/70835] //frameworks/base/tools/processors/staledataclass:staledataclass-annotation-processor for resources [linux_glibc common]
+[ 81% 57882/70835] //frameworks/base/packages/SystemUI:SystemUI aapt2 link
+[ 81% 57883/70835] //tools/metalava:stub-annotations javac [linux_glibc common]
+[ 81% 57884/70835] Copy: out/target/common/obj/APPS/SystemUI_intermediates/package-export.apk
+[ 81% 57885/70835] //frameworks/opt/telephony:telephony-common jarjar
+[ 81% 57886/70835] //external/testng:testng javac [linux_glibc common]
+[ 81% 57887/70835] //external/testng:testng for javac [linux_glibc common]
+[ 81% 57888/70835] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklistlib javac [linux_glibc common]
+[ 81% 57889/70835] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklistlib for javac [linux_glibc common]
+[ 81% 57890/70835] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist for javac [linux_glibc common]
+[ 81% 57891/70835] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist install class2nonsdklist.jar [linux_glibc common]
+[ 81% 57892/70835] //tools/platform-compat/java/com/android/class2nonsdklist:class2nonsdklist install class2nonsdklist [linux_glibc]
+[ 81% 57893/70835] //external/turbine:turbine javac [linux_glibc common]
+[ 81% 57894/70835] //external/turbine:turbine for javac [linux_glibc common]
+[ 81% 57895/70835] //external/turbine:turbine install turbine.jar [linux_glibc common]
+[ 81% 57896/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources turbine [apex30]
+[ 81% 57897/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources for turbine [apex30]
+[ 81% 57898/70835] //tools/platform-compat/java/android/processor/compat/unsupportedappusage:unsupportedappusage-annotation-processor-lib javac [linux_glibc common]
+[ 81% 57899/70835] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-java turbine
+[ 81% 57900/70835] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-java for turbine
+[ 81% 57901/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental turbine
+[ 81% 57902/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for turbine
+[ 81% 57903/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental turbine [apex30]
+[ 81% 57904/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for turbine [apex30]
+[ 81% 57905/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime turbine
+[ 81% 57906/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for turbine
+[ 81% 57907/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime turbine [apex30]
+[ 81% 57908/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for turbine [apex30]
+[ 81% 57909/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter turbine
+[ 81% 57910/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for turbine
+[ 81% 57911/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter turbine [apex30]
+[ 81% 57912/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for turbine [apex30]
+[ 81% 57913/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile turbine
+[ 81% 57914/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for turbine
+[ 81% 57915/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile turbine [apex30]
+[ 81% 57916/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for turbine [apex30]
+[ 81% 57917/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface turbine
+[ 81% 57918/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface for turbine
+[ 81% 57919/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator turbine
+[ 81% 57920/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for turbine
+[ 81% 57921/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator turbine [apex30]
+[ 81% 57922/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for turbine [apex30]
+[ 81% 57923/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core turbine
+[ 81% 57924/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core for turbine
+[ 81% 57925/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core javac
+[ 81% 57926/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata turbine
+[ 81% 57927/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata for turbine
+[ 81% 57928/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core for javac
+[ 81% 57929/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core turbine [apex30]
+[ 81% 57930/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core for turbine [apex30]
+[ 81% 57931/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata javac
+[ 81% 57932/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata for javac
+[ 81% 57933/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata turbine [apex30]
+[ 81% 57934/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata for turbine [apex30]
+[ 81% 57935/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata javac [apex30]
+[ 81% 57936/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core javac [apex30]
+[ 81% 57937/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core for javac [apex30]
+[ 81% 57938/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata for javac [apex30]
+[ 81% 57939/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx turbine [apex30]
+[ 81% 57940/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx for turbine [apex30]
+[ 81% 57941/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx javac [apex30]
+[ 81% 57942/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx for javac [apex30]
+[ 81% 57943/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime turbine
+[ 81% 57944/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime for turbine
+[ 81% 57945/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process turbine
+[ 81% 57946/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process for turbine
+[ 81% 57947/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime javac
+[ 81% 57948/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime for javac
+[ 81% 57949/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime turbine [apex30]
+[ 81% 57950/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime for turbine [apex30]
+[ 81% 57951/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process javac
+[ 81% 57952/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process for javac
+[ 81% 57953/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process turbine [apex30]
+[ 81% 57954/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process for turbine [apex30]
+[ 81% 57955/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process javac [apex30]
+[ 81% 57956/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime javac [apex30]
+[ 81% 57957/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime for javac [apex30]
+[ 81% 57958/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process for javac [apex30]
+[ 81% 57959/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx turbine [apex30]
+[ 81% 57960/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx for turbine [apex30]
+[ 81% 57961/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx javac [apex30]
+[ 81% 57962/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service turbine
+[ 81% 57963/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service for turbine
+[ 81% 57964/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx for javac [apex30]
+[ 81% 57965/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service turbine [apex30]
+[ 81% 57966/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service for turbine [apex30]
+[ 81% 57967/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service javac
+[ 81% 57968/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service for javac
+[ 81% 57969/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel turbine
+[ 81% 57970/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for turbine
+[ 81% 57971/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service javac [apex30]
+[ 81% 57972/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service for javac [apex30]
+[ 81% 57973/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel turbine [apex30]
+[ 81% 57974/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for turbine [apex30]
+[ 81% 57975/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager turbine
+[ 81% 57976/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx turbine [apex30]
+[ 81% 57977/70835] //tools/metalava:metalava kotlinc [linux_glibc common]
+[ 81% 57978/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for turbine
+[ 81% 57979/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx for turbine [apex30]
+[ 81% 57980/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx javac [apex30]
+[ 81% 57981/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx for javac [apex30]
+[ 81% 57982/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager turbine [apex30]
+[ 81% 57983/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for turbine [apex30]
+[ 81% 57984/70835] //prebuilts/sdk/current/androidx:androidx.print_print turbine
+[ 81% 57985/70835] //prebuilts/sdk/current/androidx:androidx.print_print for turbine
+[ 81% 57986/70835] //prebuilts/sdk/current/androidx:androidx.print_print turbine [apex30]
+[ 81% 57987/70835] //prebuilts/sdk/current/androidx:androidx.print_print for turbine [apex30]
+[ 81% 57988/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback turbine
+[ 81% 57989/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback for turbine
+[ 81% 57990/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate turbine
+[ 81% 57991/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for turbine
+[ 81% 57992/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate turbine [apex30]
+[ 81% 57993/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite turbine
+[ 81% 57994/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for turbine [apex30]
+[ 81% 57995/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate turbine
+[ 81% 57996/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate for turbine
+[ 81% 57997/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate turbine [apex30]
+[ 81% 57998/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate for turbine [apex30]
+[ 81% 57999/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate javac
+[ 81% 58000/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate for javac
+[ 81% 58001/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate javac [apex30]
+[ 81% 58002/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate for javac [apex30]
+[ 81% 58003/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite for turbine
+[ 81% 58004/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx turbine [apex30]
+[ 81% 58005/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx for turbine [apex30]
+[ 81% 58006/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework turbine
+[ 81% 58007/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework for turbine
+[ 81% 58008/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx javac [apex30]
+[ 81% 58009/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework javac
+[ 81% 58010/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx for javac [apex30]
+[ 81% 58011/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework for javac
+[ 81% 58012/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime turbine
+[ 81% 58013/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime for turbine
+[ 81% 58014/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing turbine
+[ 81% 58015/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for turbine
+[ 81% 58016/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime javac
+[ 81% 58017/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime for javac
+[ 81% 58018/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing turbine [apex30]
+[ 81% 58019/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for turbine [apex30]
+[ 81% 58020/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable turbine [apex30]
+[ 81% 58021/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for turbine [apex30]
+[ 81% 58022/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable turbine
+[ 81% 58023/70835] //system/apex/apexd:apex_aidl_interface-java turbine
+[ 81% 58024/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for turbine
+[ 81% 58025/70835] //prebuilts/sdk/current/androidx:androidx.core_core turbine [apex30]
+[ 81% 58026/70835] //prebuilts/sdk/current/androidx:androidx.core_core turbine
+[ 81% 58027/70835] //prebuilts/sdk/current/androidx:androidx.core_core for turbine
+[ 81% 58028/70835] //prebuilts/sdk/current/androidx:androidx.core_core javac [apex30]
+[ 81% 58029/70835] //prebuilts/sdk/current/androidx:androidx.core_core javac
+[ 81% 58030/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity turbine
+[ 81% 58031/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity for turbine
+[ 81% 58032/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity javac
+[ 81% 58033/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater turbine
+[ 81% 58034/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater for turbine
+[ 81% 58035/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater javac
+[ 81% 58036/70835] //prebuilts/sdk/current/androidx:androidx.core_core for javac
+[ 81% 58037/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview turbine
+[ 81% 58038/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity for javac
+[ 81% 58039/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater for javac
+[ 81% 58040/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview for turbine
+[ 81% 58041/70835] //prebuilts/sdk/current/androidx:androidx.core_core for turbine [apex30]
+[ 81% 58042/70835] //prebuilts/sdk/current/androidx:androidx.core_core for javac [apex30]
+[ 81% 58043/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview javac
+[ 81% 58044/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity turbine [apex30]
+[ 81% 58045/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity for turbine [apex30]
+[ 81% 58046/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity javac [apex30]
+[ 81% 58047/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater turbine [apex30]
+[ 81% 58048/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater for turbine [apex30]
+[ 81% 58049/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity for javac [apex30]
+[ 81% 58050/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview for javac
+[ 81% 58051/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview turbine [apex30]
+[ 81% 58052/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater javac [apex30]
+[ 81% 58053/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview for turbine [apex30]
+[ 81% 58054/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater for javac [apex30]
+[ 81% 58055/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview javac [apex30]
+[ 81% 58056/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview for javac [apex30]
+[ 81% 58057/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx turbine [apex30]
+[ 81% 58058/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx for turbine [apex30]
+[ 81% 58059/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview turbine
+[ 81% 58060/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx javac [apex30]
+[ 81% 58061/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx for javac [apex30]
+[ 81% 58062/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview for turbine
+[ 81% 58063/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx turbine [apex30]
+[ 81% 58064/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx for turbine [apex30]
+[ 81% 58065/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout turbine
+[ 81% 58066/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout for turbine
+[ 81% 58067/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx javac [apex30]
+[ 81% 58068/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx for javac [apex30]
+[ 81% 58069/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout javac
+[ 81% 58070/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview javac
+[ 81% 58071/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview for javac
+[ 81% 58072/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout for javac
+[ 81% 58073/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview turbine [apex30]
+[ 81% 58074/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview for turbine [apex30]
+[ 81% 58075/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout turbine
+[ 81% 58076/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview javac [apex30]
+[ 81% 58077/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview for javac [apex30]
+[ 81% 58078/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout for turbine
+[ 81% 58079/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout turbine [apex30]
+[ 81% 58080/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout for turbine [apex30]
+== STATS 18:22:51Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   90G   56G  62% /
+/dev/root       146G   91G   55G  63% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3993         565          52       11430       11538
+Mem:           15988        5647        1418          52        8922       10008
 Swap:              0           0           0
