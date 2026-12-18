@@ -76442,9 +76442,324 @@ Missing class org.jetbrains.annotations.Nullable (referenced from: com.android.s
 [ 98% 69697/70835] //packages/services/Car/car-lib:android.car turbine
 [ 98% 69698/70835] //packages/services/Car/car-lib:android.car for turbine
 [ 98% 69699/70835] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java turbine
-== STATS 19:20:38Z
+[ 98% 69700/70835] //frameworks/base/packages/SettingsLib:SettingsLib kotlinc
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/frameworks/base/packages/SettingsLib/IllustrationPreference/SettingsLibIllustrationPreference/android_common/turbine-combined/SettingsLibIllustrationPreference.jar: warning: library has Kotlin runtime bundled into it
+[ 98% 69701/70835] //frameworks/base:android-non-updatable.stubs.test javac
+[ 98% 69702/70835] //frameworks/base/packages/SettingsLib:SettingsLib turbine
+[ 98% 69703/70835] //frameworks/base/packages/SettingsLib:SettingsLib for turbine
+[ 98% 69704/70835] //frameworks/base:android-non-updatable.stubs.test for javac
+[ 98% 69705/70835] //packages/services/Car/car-lib:android.car-stubs-docs metalava merged
+
+packages/services/Car/car-lib/src/android/car/CarAppFocusManager.java:36: warning: Public class android.car.CarAppFocusManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/CarInfoManager.java:31: warning: Public class android.car.CarInfoManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/CarOccupantZoneManager.java:49: warning: Public class android.car.CarOccupantZoneManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/content/pm/CarPackageManager.java:42: warning: Public class android.car.content.pm.CarPackageManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictionsManager.java:41: warning: Public class android.car.drivingstate.CarUxRestrictionsManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/hardware/CarSensorManager.java:42: warning: Public class android.car.hardware.CarSensorManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/hardware/power/CarPowerManager.java:42: warning: Public class android.car.hardware.power.CarPowerManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/hardware/property/CarPropertyManager.java:49: warning: Public class android.car.hardware.property.CarPropertyManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/media/CarAudioManager.java:50: warning: Public class android.car.media.CarAudioManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:50: warning: Public class android.car.watchdog.CarWatchdogManager stripped of unavailable superclass android.car.CarManagerBase [HiddenSuperclass]
+packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:167: warning: Builder must be final: android.car.drivingstate.CarUxRestrictions.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/drivingstate/CarUxRestrictions.java:186: warning: android.car.drivingstate.CarUxRestrictions does not declare a `getMaxStringLength()` method matching method android.car.drivingstate.CarUxRestrictions.Builder.setMaxStringLength(int) [MissingGetterMatchingBuilder]
+[ 98% 69706/70835] //packages/services/Car/car-lib:android.car-stub-docs metalava merged
+[ 98% 69707/70835] //packages/services/Car/car-lib:android.car-stubs turbine
+[ 98% 69708/70835] //packages/services/Car/car-lib:android.car-stubs for turbine
+[ 98% 69709/70835] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java for turbine
+[ 98% 69710/70835] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java javac
+[ 98% 69711/70835] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java turbine
+[ 98% 69712/70835] //hardware/interfaces/gnss/aidl:android.hardware.gnss-V1-java for turbine
+[ 98% 69713/70835] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java turbine
+[ 98% 69714/70835] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java for turbine
+[ 98% 69715/70835] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java turbine
+[ 98% 69716/70835] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for turbine
+[ 98% 69717/70835] //frameworks/base/packages/SettingsLib:SettingsLib javac
+[ 98% 69718/70835] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java javac
+[ 98% 69719/70835] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java turbine
+[ 98% 69720/70835] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for turbine
+[ 98% 69721/70835] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java javac
+[ 98% 69722/70835] //hardware/interfaces/keymaster/aidl:android.hardware.keymaster-V3-java javac
+[ 98% 69723/70835] //hardware/interfaces/biometrics/face/aidl:android.hardware.biometrics.face-V1-java for javac
+[ 98% 69724/70835] //hardware/interfaces/biometrics/fingerprint/aidl:android.hardware.biometrics.fingerprint-V1-java for javac
+[ 98% 69725/70835] //frameworks/base:android-non-updatable.stubs.test d8
+[ 98% 69726/70835] //hardware/interfaces/power/aidl:android.hardware.power-V1-java turbine
+[ 98% 69727/70835] //hardware/interfaces/power/aidl:android.hardware.power-V1-java for turbine
+[ 98% 69728/70835] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java turbine
+[ 98% 69729/70835] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java for turbine
+[ 98% 69730/70835] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java turbine
+[ 98% 69731/70835] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java for turbine
+[ 98% 69732/70835] //packages/services/Car/car-lib:android.car-system-stubs-docs metalava merged
+
+packages/services/Car/car-lib/src/android/car/evs/CarEvsManager.java:518: lint: Documentation mentions 'TODO' [Todo]
+packages/services/Car/car-lib/src/android/car/input/CarInputManager.java:292: lint: Method 'requestInputEventCapture' documentation mentions permissions already declared by @RequiresPermission [RequiresPermission]
+packages/services/Car/car-lib/src/android/car/admin/CarDevicePolicyManager.java:122: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:240: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:283: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/cluster/renderer/InstrumentClusterRenderingService.java:650: warning: If implemented by developer, should follow the on<Something> style; otherwise consider marking final [OnNameExpected]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:192: warning: Builder must be final: android.car.diagnostic.CarDiagnosticEvent.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:207: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newLiveFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:212: warning: Builder methods names should use setFoo() / addFoo() / clearFoo() style: method android.car.diagnostic.CarDiagnosticEvent.Builder.newFreezeFrameBuilder() [BuilderSetStyle]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:227: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getTimeStamp()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setTimeStamp(long) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:247: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getIntValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setIntValue(int,int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:268: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getFloatValue()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setFloatValue(int,float) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/diagnostic/CarDiagnosticEvent.java:289: warning: android.car.diagnostic.CarDiagnosticEvent does not declare a `getDtc()` method matching method android.car.diagnostic.CarDiagnosticEvent.Builder.setDtc(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:510: warning: Builder must be final: android.car.hardware.CarPropertyConfig.Builder [StaticFinalBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:539: warning: android.car.hardware.CarPropertyConfig does not declare a getter method matching method android.car.hardware.CarPropertyConfig.Builder.addAreas(int[]) (expected one of: [getAreas(), getAreases()]) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:551: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreas()` method matching method android.car.hardware.CarPropertyConfig.Builder.addArea(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:560: warning: android.car.hardware.CarPropertyConfig does not declare a `getAreaConfigs()` method matching method android.car.hardware.CarPropertyConfig.Builder.addAreaConfig(int,T,T) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/CarPropertyConfig.java:605: warning: android.car.hardware.CarPropertyConfig does not declare a `getConfigString()` method matching method android.car.hardware.CarPropertyConfig.Builder.setConfigString(String) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/hardware/power/CarPowerManager.java:252: warning: Registration methods should have overload that accepts delivery Executor: `setListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: Registration methods should have overload that accepts delivery Executor: `addMediaSourceListener` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:111: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.addMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/media/CarMediaManager.java:136: warning: SAM-compatible parameters (such as parameter 1, "callback", in android.car.media.CarMediaManager.removeMediaSourceListener) should be last to improve Kotlin interoperability; see https://kotlinlang.org/docs/reference/java-interop.html#sam-conversions [SamShouldBeLast]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:203: warning: android.car.projection.ProjectionStatus does not declare a `getProjectionTransport()` method matching method android.car.projection.ProjectionStatus.Builder.setProjectionTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:215: warning: android.car.projection.ProjectionStatus does not declare a `getMobileDevices()` method matching method android.car.projection.ProjectionStatus.Builder.addMobileDevice(android.car.projection.ProjectionStatus.MobileDevice) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/projection/ProjectionStatus.java:383: warning: android.car.projection.ProjectionStatus.MobileDevice does not declare a `getTransports()` method matching method android.car.projection.ProjectionStatus.MobileDevice.Builder.addTransport(int) [MissingGetterMatchingBuilder]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:242: warning: Registration methods should have overload that accepts delivery Executor: `tellClientAlive` [ExecutorRegistration]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:410: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:631: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:658: warning: When a method overload is needed to target a specific UserHandle, callers should be directed to use Context.createPackageContextAsUser() and re-obtain the relevant Manager, and no new API should be added [UserHandle]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:186: warning: Listeners should always be at end of argument list (method `registerClient`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:254: warning: Listeners should always be at end of argument list (method `tellClientAlive`) [ListenerLast]
+packages/services/Car/car-lib/src/android/car/watchdog/CarWatchdogManager.java:713: warning: Return type of method android.car.watchdog.CarWatchdogManager.getResourceOveruseConfigurations(int) is a nullable collection (`java.util.List`); must be non-null [NullableCollection]
+[ 98% 69733/70835] //hardware/interfaces/power/stats/aidl:android.hardware.power.stats-V1-java javac
+[ 98% 69734/70835] //hardware/interfaces/rebootescrow/aidl:android.hardware.rebootescrow-V1-java javac
+[ 98% 69735/70835] //frameworks/base/test-base:android.test.base turbine
+[ 98% 69736/70835] //frameworks/base/test-base:android.test.base for turbine
+[ 98% 69737/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes-header.jar
+[ 98% 69738/70835] //frameworks/base/test-base:android.test.base javac
+[ 98% 69739/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/classes.jar
+[ 98% 69740/70835] //frameworks/base/test-mock:android.test.mock turbine
+[ 98% 69741/70835] //frameworks/base/test-mock:android.test.mock for turbine
+[ 98% 69742/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes-header.jar
+[ 98% 69743/70835] //frameworks/base/test-base:android.test.base d8
+[ 98% 69744/70835] //frameworks/base/test-base:android.test.base align
+[ 98% 69745/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 69746/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.test.base_intermediates/javalib.jar
+[ 98% 69747/70835] Install: out/target/product/eros-p1/system/framework/android.test.base.jar
+[ 98% 69748/70835] //frameworks/base:android_test_stubs_current for javac
+[ 98% 69749/70835] //frameworks/base/test-base:android.test.base.stubs.source.system metalava merged
+[ 98% 69750/70835] //frameworks/base/test-mock:android.test.mock javac
+[ 98% 69751/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/classes.jar
+[ 98% 69752/70835] //frameworks/base/test-base:android.test.base.stubs.system turbine
+[ 98% 69753/70835] //frameworks/base/test-base:android.test.base.stubs.system for turbine
+[ 98% 69754/70835] //frameworks/base/cmds/appwidget:appwidget turbine
+[ 98% 69755/70835] //frameworks/base/cmds/appwidget:appwidget for turbine
+[ 98% 69756/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes-header.jar
+[ 98% 69757/70835] //frameworks/base/cmds/appwidget:appwidget javac
+[ 98% 69758/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/classes.jar
+[ 98% 69759/70835] //frameworks/base/cmds/appwidget:appwidget d8
+[ 98% 69760/70835] //frameworks/base/cmds/appwidget:appwidget align
+[ 98% 69761/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 69762/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/appwidget_intermediates/javalib.jar
+[ 98% 69763/70835] Install: out/target/product/eros-p1/system/framework/appwidget.jar
+[ 98% 69764/70835] Install: out/target/product/eros-p1/system/bin/appwidget
+[ 98% 69765/70835] //frameworks/base/test-mock:android.test.mock d8
+[ 98% 69766/70835] //frameworks/base/test-mock:android.test.mock align
+[ 98% 69767/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 69768/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.test.mock_intermediates/javalib.jar
+[ 98% 69769/70835] Install: out/target/product/eros-p1/system/framework/android.test.mock.jar
+[ 98% 69770/70835] //frameworks/base/cmds/bmgr:bmgr turbine
+[ 98% 69771/70835] //frameworks/base/cmds/bmgr:bmgr for turbine
+[ 98% 69772/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes-header.jar
+[ 98% 69773/70835] //frameworks/base/cmds/bu:bu turbine
+[ 98% 69774/70835] //frameworks/base/cmds/bu:bu for turbine
+[ 98% 69775/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes-header.jar
+[ 98% 69776/70835] //frameworks/base/cmds/bmgr:bmgr javac
+[ 98% 69777/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/classes.jar
+[ 98% 69778/70835] //frameworks/base/cmds/bu:bu javac
+[ 98% 69779/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/classes.jar
+[ 98% 69780/70835] //frameworks/base/test-mock:android.test.mock.stubs.source.system metalava merged
+[ 98% 69781/70835] //frameworks/base/test-mock:android.test.mock.stubs.system turbine
+[ 98% 69782/70835] //frameworks/base/test-mock:android.test.mock.stubs.system for turbine
+[ 98% 69783/70835] //frameworks/base/cmds/bmgr:bmgr d8
+[ 98% 69784/70835] //frameworks/base/cmds/bu:bu d8
+[ 98% 69785/70835] //frameworks/base:android_test_stubs_current d8
+[ 98% 69786/70835] //frameworks/base/cmds/bmgr:bmgr align
+[ 98% 69787/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 69788/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/bmgr_intermediates/javalib.jar
+[ 98% 69789/70835] Install: out/target/product/eros-p1/system/framework/bmgr.jar
+[ 98% 69790/70835] Install: out/target/product/eros-p1/system/bin/bmgr
+[ 98% 69791/70835] //frameworks/base/cmds/bu:bu align
+[ 98% 69792/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 69793/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/bu_intermediates/javalib.jar
+[ 98% 69794/70835] Install: out/target/product/eros-p1/system/framework/bu.jar
+[ 98% 69795/70835] Install: out/target/product/eros-p1/system/bin/bu
+[ 98% 69796/70835] //frameworks/base/test-runner:android.test.runner turbine
+[ 98% 69797/70835] //frameworks/base/test-runner:android.test.runner for turbine
+[ 98% 69798/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes-header.jar
+[ 98% 69799/70835] //frameworks/base/test-runner:android.test.runner javac
+[ 98% 69800/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/classes.jar
+[ 98% 69801/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib turbine [apex30]
+[ 98% 69802/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for turbine [apex30]
+[ 98% 69803/70835] //frameworks/base/test-runner:android.test.runner d8
+[ 98% 69804/70835] //frameworks/base/test-runner:android.test.runner align
+[ 98% 69805/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 69806/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.test.runner_intermediates/javalib.jar
+[ 98% 69807/70835] Install: out/target/product/eros-p1/system/framework/android.test.runner.jar
+[ 98% 69808/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib javac [apex30]
+[ 98% 69809/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib for javac [apex30]
+[ 98% 69810/70835] //frameworks/base/test-runner:android.test.runner.stubs.source.system metalava merged
+[ 98% 69811/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory turbine
+[ 98% 69812/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory for turbine
+[ 98% 69813/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes-header.jar
+[ 98% 69814/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi stub flags [apex10000]
+[ 98% 69815/70835] //frameworks/base/test-runner:android.test.runner.stubs.system turbine
+[ 98% 69816/70835] //frameworks/base/test-runner:android.test.runner.stubs.system for turbine
+[ 98% 69817/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi annotation flags [apex10000]
+[ 98% 69818/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory javac
+[ 98% 69819/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/classes.jar
+[ 98% 69820/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi all flags [apex10000]
+[ 98% 69821/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment hiddenapi encode dex [apex10000]
+[ 98% 69822/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment align [apex10000]
+[ 98% 69823/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 98% 69824/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 98% 69825/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/javalib/framework-appsearch.jar
+[ 98% 69826/70835] //frameworks/base/location/lib:com.android.location.provider turbine
+[ 98% 69827/70835] //frameworks/base/location/lib:com.android.location.provider for turbine
+[ 98% 69828/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes-header.jar
+[ 98% 69829/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory d8
+[ 98% 69830/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory align
+[ 98% 69831/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 69832/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/com.android.future.usb.accessory_intermediates/javalib.jar
+[ 98% 69833/70835] Install: out/target/product/eros-p1/system/framework/com.android.future.usb.accessory.jar
+[ 98% 69834/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi stub flags [com.android.ipsec]
+[ 98% 69835/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi annotation flags [com.android.ipsec]
+[ 98% 69836/70835] //frameworks/base/packages/FusedLocation:FusedLocation javac
+[ 98% 69837/70835] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 69838/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/classes.jar
+[ 98% 69839/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi all flags [com.android.ipsec]
+[ 98% 69840/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment hiddenapi encode dex [com.android.ipsec]
+[ 98% 69841/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment align [com.android.ipsec]
+[ 98% 69842/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/javalib.jar
+[ 98% 69843/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/javalib.jar
+[ 98% 69844/70835] Install: out/target/product/eros-p1/system/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar
+[ 98% 69845/70835] //frameworks/base/location/lib:com.android.location.provider javac
+[ 98% 69846/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/classes.jar
+[ 98% 69847/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay turbine
+[ 98% 69848/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay for turbine
+[ 98% 69849/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes-header.jar
+[ 98% 69850/70835] //frameworks/base/location/lib:com.android.location.provider d8
+[ 98% 69851/70835] //frameworks/base/location/lib:com.android.location.provider align
+[ 98% 69852/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 69853/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/com.android.location.provider_intermediates/javalib.jar
+[ 98% 69854/70835] Install: out/target/product/eros-p1/system/framework/com.android.location.provider.jar
+[ 98% 69855/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay javac
+[ 98% 69856/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/classes.jar
+[ 98% 69857/70835] //frameworks/base/media/lib/tvremote:com.android.media.tv.remoteprovider turbine
+[ 98% 69858/70835] //frameworks/base/media/lib/tvremote:com.android.media.tv.remoteprovider for turbine
+[ 98% 69859/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.tv.remoteprovider_intermediates/classes-header.jar
+[ 98% 69860/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay d8
+[ 98% 69861/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay align
+[ 98% 69862/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 69863/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/com.android.media.remotedisplay_intermediates/javalib.jar
+[ 98% 69864/70835] Install: out/target/product/eros-p1/system/framework/com.android.media.remotedisplay.jar
+[ 98% 69865/70835] //frameworks/base/media/lib/tvremote:com.android.media.tv.remoteprovider javac
+[ 98% 69866/70835] //frameworks/base/media/lib/tvremote:com.android.media.tv.remoteprovider for javac
+[ 98% 69867/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.tv.remoteprovider_intermediates/classes.jar
+[ 98% 69868/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer turbine
+[ 98% 69869/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer for turbine
+[ 98% 69870/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes-header.jar
+[ 98% 69871/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer javac
+[ 98% 69872/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/classes.jar
+[ 98% 69873/70835] //frameworks/base/media/lib/tvremote:com.android.media.tv.remoteprovider d8
+[ 98% 69874/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.media.tv.remoteprovider_intermediates/javalib.jar
+[ 98% 69875/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/com.android.media.tv.remoteprovider_intermediates/javalib.jar
+[ 98% 69876/70835] Install: out/target/product/eros-p1/system/framework/com.android.media.tv.remoteprovider.jar
+[ 98% 69877/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer d8
+[ 98% 69878/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer align
+[ 98% 69879/70835] //frameworks/base/packages/FusedLocation:FusedLocation r8
+[ 98% 69880/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 69881/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 69882/70835] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/proguard_dictionary
+[ 98% 69883/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/FusedLocation_intermediates/proguard_usage.zip
+[ 98% 69884/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/com.android.mediadrm.signer_intermediates/javalib.jar
+[ 98% 69885/70835] //frameworks/base/packages/FusedLocation:FusedLocation align
+[ 98% 69886/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/FusedLocation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/aligned/FusedLocation.jar out/soong/.intermediates/frameworks/base/packages/FusedLocation/FusedLocation/android_common/package-res.apk
+[ 98% 69887/70835] Install: out/target/product/eros-p1/system/framework/com.android.mediadrm.signer.jar
+[ 98% 69888/70835] //frameworks/base/packages/FusedLocation:FusedLocation signapk
+[ 98% 69889/70835] Copy: out/target/product/eros-p1/obj/APPS/FusedLocation_intermediates/package.apk
+[ 98% 69890/70835] Install: out/target/product/eros-p1/system/priv-app/FusedLocation/FusedLocation.apk
+[ 98% 69891/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 98% 69892/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 98% 69893/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 98% 69894/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 98% 69895/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69896/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment align [apex30]
+[ 98% 69897/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 98% 69898/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 98% 69899/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/javalib/framework-statsd.jar
+[ 98% 69900/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 98% 69901/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 98% 69902/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69903/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment align [apex30]
+[ 98% 69904/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/javalib.jar
+[ 98% 69905/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/javalib.jar
+[ 98% 69906/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi stub flags [apex10000]
+[ 98% 69907/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/javalib/framework-permission.jar
+[ 98% 69908/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69909/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment align [apex30]
+[ 98% 69910/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/javalib.jar
+[ 98% 69911/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/javalib.jar
+[ 98% 69912/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/javalib/framework-permission-s.jar
+[ 98% 69913/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi annotation flags [apex10000]
+[ 98% 69914/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi all flags [apex10000]
+[ 98% 69915/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment hiddenapi encode dex [apex10000]
+[ 98% 69916/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment align [apex10000]
+[ 98% 69917/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 98% 69918/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 98% 69919/70835] Install: out/target/product/eros-p1/system/apex/com.android.scheduling/javalib/framework-scheduling.jar
+[ 98% 69920/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 98% 69921/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 98% 69922/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 98% 69923/70835] //packages/modules/Permission/PermissionController:PermissionController kapt [apex30]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+[ 98% 69924/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 98% 69925/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69926/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment align [apex30]
+[ 98% 69927/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 98% 69928/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 98% 69929/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/javalib/framework-connectivity.jar
+[ 98% 69930/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69931/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment align [apex30]
+[ 98% 69932/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/javalib.jar
+[ 98% 69933/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/javalib.jar
+[ 98% 69934/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/javalib/framework-tethering.jar
+[ 98% 69935/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 98% 69936/70835] //frameworks/base/api:combined-removed-dex generate combined-removed-dex.txt
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.temp/sbox/d472402c55a516c35feaba1eaf4287f5a5ca3343/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 98% 69937/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 98% 69938/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 98% 69939/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment align [apex30]
+[ 98% 69940/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/javalib.jar
+[ 98% 69941/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/javalib.jar
+[ 98% 69942/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/javalib/framework-wifi.jar
+[ 98% 69943/70835] //frameworks/base/cmds/content:content turbine
+[ 98% 69944/70835] //frameworks/base/cmds/content:content for turbine
+[ 98% 69945/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes-header.jar
+== STATS 19:23:41Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  104G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4878        5565          52        5544       10730
+Mem:           15988        3614        6422          52        5951       11995
 Swap:              0           0           0
