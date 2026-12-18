@@ -65156,9 +65156,261 @@ out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_
 [ 83% 58871/70835] //system/core/init:libinit clang++ snapuserd_transition.cpp
 [ 83% 58872/70835] //system/core/init:libinit clang++ cpp/com_android_apex.cpp
 [ 83% 58873/70835] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp
-== STATS 18:38:02Z
+[ 83% 58874/70835] //system/core/init:libinit clang++ ueventd.cpp
+[ 83% 58875/70835] //external/protobuf:libprotobuf-java-lite turbine
+[ 83% 58876/70835] //external/protobuf:libprotobuf-java-lite for turbine
+[ 83% 58877/70835] //system/core/init:libinit clang++ ueventd_parser.cpp
+[ 83% 58878/70835] //system/core/init:libinit static link libinit.a
+[ 83% 58879/70835] target Prebuilt: libinit (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libinit_intermediates/libinit.a)
+[ 83% 58880/70835] //external/protobuf:libprotobuf-java-lite turbine [apex10000]
+[ 83% 58881/70835] //external/protobuf:libprotobuf-java-lite for turbine [apex10000]
+[ 83% 58882/70835] //external/protobuf:libprotobuf-java-lite turbine [apex30]
+[ 83% 58883/70835] //external/icing/proto:icing-java-proto-lite turbine [apex10000]
+[ 83% 58884/70835] //external/icing/proto:icing-java-proto-lite for turbine [apex10000]
+[ 83% 58885/70835] //external/protobuf:libprotobuf-java-lite for turbine [apex30]
+[ 83% 58886/70835] //external/protobuf:libprotobuf-java-lite javac
+[ 83% 58887/70835] //external/protobuf:libprotobuf-java-lite javac [apex10000]
+[ 83% 58888/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/apex.cc
+[ 83% 58889/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/basecontext.cc
+[ 83% 58890/70835] //external/icing/proto:icing-java-proto-lite javac [apex10000]
+[ 83% 58891/70835] //external/icing/proto:icing-java-proto-lite for javac [apex10000]
+[ 83% 58892/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configuration.cc
+[ 83% 58893/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configparser.cc
+[ 83% 58894/70835] //external/protobuf:libprotobuf-java-lite javac [apex30]
+[ 83% 58895/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configwriter.cc
+[ 83% 58896/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/environment.cc
+[ 83% 58897/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/link.cc
+[ 83% 58898/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/stringutil.cc
+[ 83% 58899/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/variables.cc
+[ 83% 58900/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex_enums.cpp
+[ 83% 58901/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/namespace.cc
+[ 83% 58902/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex.cpp
+[ 83% 58903/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/section.cc
+[ 83% 58904/70835] //system/linkerconfig:linkerconfig_modules static link linkerconfig_modules.a
+[ 83% 58905/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/basecontext.cc [apex10000]
+[ 83% 58906/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configparser.cc [apex10000]
+[ 83% 58907/70835] //system/linkerconfig:linkerconfig link linkerconfig
+[ 83% 58908/70835] Copy: out/target/product/eros-p1/symbols/system/bin/bootstrap/linkerconfig
+[ 83% 58909/70835] //system/linkerconfig:linkerconfig strip linkerconfig
+[ 83% 58910/70835] target Prebuilt: linkerconfig (out/target/product/eros-p1/obj/EXECUTABLES/linkerconfig_intermediates/linkerconfig)
+[ 83% 58911/70835] Install: out/target/product/eros-p1/system/bin/bootstrap/linkerconfig
+[ 83% 58912/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configwriter.cc [apex10000]
+[ 83% 58913/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/environment.cc [apex10000]
+[ 83% 58914/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/apex.cc [apex10000]
+[ 83% 58915/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configuration.cc [apex10000]
+[ 83% 58916/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/link.cc [apex10000]
+[ 83% 58917/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/stringutil.cc [apex10000]
+[ 83% 58918/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/variables.cc [apex10000]
+[ 83% 58919/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex_enums.cpp [apex10000]
+[ 83% 58920/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/namespace.cc [apex10000]
+[ 83% 58921/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex.cpp [apex10000]
+[ 83% 58922/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/section.cc [apex10000]
+[ 83% 58923/70835] //system/linkerconfig:linkerconfig_modules static link linkerconfig_modules.a [apex10000]
+[ 83% 58924/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/basecontext.cc [linux_glibc]
+[ 83% 58925/70835] //system/linkerconfig:linkerconfig link linkerconfig [apex10000]
+[ 83% 58926/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.runtime/bin/linkerconfig
+[ 83% 58927/70835] //system/linkerconfig:linkerconfig strip linkerconfig [apex10000]
+[ 83% 58928/70835] target Prebuilt: linkerconfig.com.android.runtime (out/target/product/eros-p1/obj/EXECUTABLES/linkerconfig.com.android.runtime_intermediates/linkerconfig)
+[ 83% 58929/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/bin/linkerconfig
+[ 83% 58930/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configparser.cc [linux_glibc]
+[ 83% 58931/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/environment.cc [linux_glibc]
+[ 83% 58932/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configwriter.cc [linux_glibc]
+[ 83% 58933/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/apex.cc [linux_glibc]
+[ 83% 58934/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/configuration.cc [linux_glibc]
+[ 83% 58935/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/link.cc [linux_glibc]
+[ 83% 58936/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/stringutil.cc [linux_glibc]
+[ 83% 58937/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/variables.cc [linux_glibc]
+[ 83% 58938/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex_enums.cpp [linux_glibc]
+[ 83% 58939/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/namespace.cc [linux_glibc]
+[ 83% 58940/70835] //system/linkerconfig:linkerconfig_modules clang++ cpp/com_android_apex.cpp [linux_glibc]
+[ 83% 58941/70835] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos turbine
+[ 83% 58942/70835] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos for turbine
+[ 83% 58943/70835] //system/linkerconfig:linkerconfig_modules clang++ modules/section.cc [linux_glibc]
+[ 83% 58944/70835] //system/linkerconfig:linkerconfig_modules static link linkerconfig_modules.a [linux_glibc]
+[ 83% 58945/70835] //system/linkerconfig:linkerconfig link linkerconfig [linux_glibc]
+[ 83% 58946/70835] //system/linkerconfig:generate_recovery_linker_config generate ld.config.txt
+[ 83% 58947/70835] cp out/soong/.intermediates/system/linkerconfig/ld.config.recovery.txt/android_recovery_arm_armv8-a_cortex-a53/ld.config.txt
+[ 83% 58948/70835] target Prebuilt: ld.config.recovery.txt (out/target/product/eros-p1/obj/ETC/ld.config.recovery.txt_intermediates/ld.config.recovery.txt)
+[ 83% 58949/70835] Install: out/target/product/eros-p1/recovery/root/system/etc/ld.config.txt
+[ 83% 58950/70835] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos javac
+[ 83% 58951/70835] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos for javac
+[ 83% 58952/70835] //external/nist-sip:nist-sip turbine
+[ 83% 58953/70835] //external/nist-sip:nist-sip for turbine
+[ 83% 58954/70835] //art/odrefresh:odrefresh clang++ odr_compilation_log.cc [apex31]
+[ 83% 58955/70835] //art/odrefresh:odrefresh clang++ odr_fs_utils.cc [apex31]
+[ 83% 58956/70835] //art/odrefresh:odrefresh clang++ odrefresh.cc [apex31]
+[ 83% 58957/70835] //art/odrefresh:odrefresh clang-tidy odr_fs_utils.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58958/70835] //art/odrefresh:odrefresh clang-tidy odr_compilation_log.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58959/70835] //art/odrefresh:odrefresh clang++ odr_metrics.cc [apex31]
+[ 83% 58960/70835] //external/nist-sip:nist-sip javac
+[ 83% 58961/70835] //art/odrefresh:odrefresh clang++ odr_metrics_record.cc [apex31]
+[ 83% 58962/70835] //art/odrefresh:odrefresh clang++ cpp/com_android_apex.cpp [apex31]
+[ 83% 58963/70835] //art/odrefresh:odrefresh clang-tidy odr_metrics_record.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58964/70835] //art/odrefresh:odrefresh clang++ cpp/com_android_apex_enums.cpp [apex31]
+[ 83% 58965/70835] //art/odrefresh:odrefresh clang-tidy odr_metrics.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58966/70835] //art/odrefresh:odrefresh clang-tidy cpp/com_android_apex.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58967/70835] //art/odrefresh:odrefresh clang++ cpp/com_android_art_enums.cpp [apex31]
+[ 83% 58968/70835] //art/odrefresh:odrefresh clang-tidy cpp/com_android_apex_enums.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58969/70835] //art/odrefresh:odrefresh clang-tidy odrefresh.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58970/70835] //art/odrefresh:odrefresh clang++ cpp/com_android_art.cpp [apex31]
+[ 83% 58971/70835] //art/odrefresh:odrefresh clang++ gensrcs/art/odrefresh/odr_metrics.operator_out.cc [apex31]
+[ 83% 58972/70835] //art/odrefresh:odrefresh clang-tidy cpp/com_android_art_enums.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58973/70835] //external/okhttp:okhttp turbine [apex31]
+[ 83% 58974/70835] //external/okhttp:okhttp for turbine [apex31]
+[ 83% 58975/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/classes-header.jar
+[ 83% 58976/70835] //frameworks/base/services/core/xsd:platform-compat-config xsdc frameworks/base/services/core/xsd/platform-compat/config/platform-compat-config.xsd
+[ 83% 58977/70835] //art/odrefresh:odrefresh clang-tidy gensrcs/art/odrefresh/odr_metrics.operator_out.cc [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58978/70835] //frameworks/base/services/core/xsd:platform-compat-overrides xsdc frameworks/base/services/core/xsd/platform-compat/overrides/platform-compat-overrides.xsd
+[ 83% 58979/70835] //art/odrefresh:odrefresh clang-tidy cpp/com_android_art.cpp [apex31]
+warning: macro replacement list should be enclosed in parentheses [bugprone-macro-parentheses]
+[ 83% 58980/70835] //tools/metalava:private-stub-annotations-jar turbine
+[ 83% 58981/70835] //tools/metalava:private-stub-annotations-jar for turbine
+[ 83% 58982/70835] //tools/metalava:private-stub-annotations-jar javac
+[ 83% 58983/70835] //external/rappor:rappor turbine
+[ 83% 58984/70835] //external/rappor:rappor for turbine
+[ 83% 58985/70835] //packages/modules/Scheduling/service/reboot-stats-parser:reboot-stats-parser xsdc packages/modules/Scheduling/service/reboot-stats-parser/reboot_stats_manifest.xsd
+[ 83% 58986/70835] //external/okhttp:okhttp javac [apex31]
+[ 83% 58987/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/classes.jar
+[ 83% 58988/70835] //frameworks/base/tools/protologtool:protologtool-lib javac [linux_glibc common]
+[ 83% 58989/70835] //external/rappor:rappor javac
+[ 83% 58990/70835] //frameworks/base/tools/protologtool:protologtool-lib for javac [linux_glibc common]
+[ 83% 58991/70835] //frameworks/base/tools/protologtool:protologtool for javac [linux_glibc common]
+[ 83% 58992/70835] //packages/modules/NetworkStack:statsprotos turbine
+[ 83% 58993/70835] //packages/modules/NetworkStack:statsprotos for turbine
+[ 83% 58994/70835] //system/tools/sysprop:sysprop-library-stub-platform turbine
+[ 83% 58995/70835] //system/tools/sysprop:sysprop-library-stub-platform for turbine
+[ 83% 58996/70835] //system/libsysprop/srcs:PlatformProperties turbine
+[ 83% 58997/70835] //system/libsysprop/srcs:PlatformProperties for turbine
+[ 83% 58998/70835] //packages/modules/NetworkStack:statsprotos javac
+[ 83% 58999/70835] //external/okhttp:okhttp d8 [apex31]
+[ 83% 59000/70835] //system/libsysprop/srcs:PlatformProperties_public turbine
+[ 83% 59001/70835] //system/libsysprop/srcs:PlatformProperties_public for turbine
+[ 83% 59002/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties turbine
+[ 83% 59003/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties for turbine
+[ 83% 59004/70835] //system/libsysprop/srcs:PlatformProperties javac
+[ 83% 59005/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex turbine
+[ 83% 59006/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex for turbine
+[ 83% 59007/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties javac
+[ 83% 59008/70835] //system/libsysprop/srcs:PlatformProperties_public javac
+[ 83% 59009/70835] //system/core/init/sysprop:com.android.sysprop.init turbine
+[ 83% 59010/70835] //system/core/init/sysprop:com.android.sysprop.init for turbine
+[ 83% 59011/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex javac
+[ 83% 59012/70835] //system/core/init/sysprop:com.android.sysprop.init javac
+[ 83% 59013/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization turbine
+[ 83% 59014/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization for turbine
+[ 83% 59015/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog turbine
+[ 83% 59016/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog for turbine
+[ 83% 59017/70835] //external/okhttp:okhttp align [apex31]
+[ 83% 59018/70835] //packages/modules/NetworkStack:statsprotos for javac
+[ 83% 59019/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization javac
+[ 83% 59020/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog javac
+[ 83% 59021/70835] //external/tagsoup:tagsoup turbine
+[ 83% 59022/70835] //external/tagsoup:tagsoup for turbine
+[ 83% 59023/70835] //tools/platform-compat/java/android/compat/annotation:unsupportedappusage turbine
+[ 83% 59024/70835] //tools/platform-compat/java/android/compat/annotation:unsupportedappusage for turbine
+[ 83% 59025/70835] //frameworks/base/graphics/proto:updatable-driver-protos turbine
+[ 83% 59026/70835] //external/tagsoup:tagsoup javac
+[ 83% 59027/70835] //external/conscrypt:conscrypt turbine [apex29]
+[ 83% 59028/70835] //external/bouncycastle:bouncycastle turbine [apex31]
+[ 83% 59029/70835] //external/conscrypt:conscrypt for turbine [apex29]
+[ 83% 59030/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes-header.jar
+[ 83% 59031/70835] //external/bouncycastle:bouncycastle for turbine [apex31]
+[ 83% 59032/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/classes-header.jar
+[ 83% 59033/70835] //external/icu/android_icu4j:core-repackaged-icu4j turbine
+[ 83% 59034/70835] //external/icu/android_icu4j:core-repackaged-icu4j for turbine
+[ 83% 59035/70835] //external/conscrypt:conscrypt javac [apex29]
+[ 83% 59036/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/classes.jar
+[ 83% 59037/70835] //external/icu/android_icu4j:core-icu4j javac
+[ 83% 59038/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source metalava merged
+[ 83% 59039/70835] //external/bouncycastle:bouncycastle javac [apex31]
+[ 83% 59040/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/classes.jar
+[ 83% 59041/70835] //external/conscrypt:conscrypt d8 [apex29]
+[ 83% 59042/70835] //external/conscrypt:conscrypt align [apex29]
+[ 83% 59043/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi stub flags [apex29]
+[ 83% 59044/70835] //external/icu/android_icu4j:core-repackaged-icu4j turbine [apex10000]
+[ 83% 59045/70835] //external/icu/android_icu4j:core-repackaged-icu4j for turbine [apex10000]
+[ 83% 59046/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi annotation flags [apex29]
+[ 83% 59047/70835] //external/icu/android_icu4j:core-icu4j turbine [apex10000]
+[ 83% 59048/70835] //external/icu/android_icu4j:core-icu4j for turbine [apex10000]
+[ 83% 59049/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi all flags [apex29]
+[ 83% 59050/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment hiddenapi encode dex [apex29]
+[ 83% 59051/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment align [apex29]
+[ 83% 59052/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 83% 59053/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/conscrypt.com.android.conscrypt_intermediates/javalib.jar
+[ 83% 59054/70835] Install: out/target/product/eros-p1/system/apex/com.android.conscrypt/javalib/conscrypt.jar
+[ 83% 59055/70835] //external/icu/android_icu4j:core-icu4j jarjar [apex10000]
+[ 83% 59056/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes-header.jar
+[ 83% 59057/70835] //external/icu/android_icu4j:core-icu4j javac [apex10000]
+[ 83% 59058/70835] //external/bouncycastle:bouncycastle d8 [apex31]
+[ 83% 59059/70835] //external/bouncycastle:bouncycastle align [apex31]
+[ 83% 59060/70835] //external/libphonenumber:libphonenumber-platform turbine
+[ 83% 59061/70835] //external/libphonenumber:libphonenumber-platform for turbine
+[ 83% 59062/70835] //frameworks/base:ext for turbine
+[ 83% 59063/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes-header.jar
+[ 83% 59064/70835] //art/build/boot:art-bootclasspath-fragment modular hiddenapi stub flags [apex31]
+[ 83% 59065/70835] //external/icu/android_icu4j:core-repackaged-icu4j javac
+[ 83% 59066/70835] //external/icu/android_icu4j:core-icu4j for javac
+[ 83% 59067/70835] //external/libphonenumber:libphonenumber-platform javac
+[ 83% 59068/70835] //frameworks/base:ext for javac
+[ 83% 59069/70835] //frameworks/base:ext for resources
+[ 83% 59070/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/classes.jar
+[ 83% 59071/70835] //art/build/boot:art-bootclasspath-fragment modular hiddenapi annotation flags [apex31]
+[ 83% 59072/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs turbine
+[ 83% 59073/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs for turbine
+[ 83% 59074/70835] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for turbine
+[ 83% 59075/70835] //external/icu/android_icu4j:core-icu4j jarjar
+[ 83% 59076/70835] //art/build/boot:art-bootclasspath-fragment modular hiddenapi all flags [apex31]
+[ 83% 59077/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano turbine
+[ 83% 59078/70835] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [apex31]
+[ 83% 59079/70835] //art/build/boot:art-bootclasspath-fragment align [apex31]
+[ 83% 59080/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 83% 59081/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/javalib.jar
+[ 83% 59082/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/apache-xml.jar
+[ 83% 59083/70835] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [apex31]
+[ 83% 59084/70835] //art/build/boot:art-bootclasspath-fragment align [apex31]
+[ 83% 59085/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 83% 59086/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/bouncycastle.com.android.art_intermediates/javalib.jar
+[ 83% 59087/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/bouncycastle.jar
+[ 83% 59088/70835] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [apex31]
+[ 83% 59089/70835] //art/build/boot:art-bootclasspath-fragment align [apex31]
+[ 83% 59090/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 83% 59091/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/javalib.jar
+[ 83% 59092/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/core-libart.jar
+[ 83% 59093/70835] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [apex31]
+[ 83% 59094/70835] //art/build/boot:art-bootclasspath-fragment align [apex31]
+[ 83% 59095/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 83% 59096/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/javalib.jar
+[ 83% 59097/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/core-oj.jar
+[ 83% 59098/70835] //art/build/boot:art-bootclasspath-fragment hiddenapi encode dex [apex31]
+[ 83% 59099/70835] //art/build/boot:art-bootclasspath-fragment align [apex31]
+[ 83% 59100/70835] cp out/soong/eros-p1/dex_artjars_input/apache-xml.jar
+[ 83% 59101/70835] cp out/soong/eros-p1/dex_artjars_input/bouncycastle.jar
+[ 83% 59102/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 83% 59103/70835] cp out/soong/eros-p1/dex_artjars_input/core-libart.jar
+[ 83% 59104/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/okhttp.com.android.art_intermediates/javalib.jar
+[ 83% 59105/70835] cp out/soong/eros-p1/dex_artjars_input/core-oj.jar
+[ 83% 59106/70835] cp out/soong/eros-p1/dex_artjars_input/okhttp.jar
+[ 83% 59107/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/okhttp.jar
+[ 83% 59108/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for turbine
+[ 83% 59109/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar
+[ 83% 59110/70835] //art/build/boot:art-bootclasspath-fragment profile boot jars [apex31]
+[ 83% 59111/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano javac
+[ 83% 59112/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano for javac
+[ 83% 59113/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar
+[ 83% 59114/70835] //external/icu/android_icu4j:core-repackaged-icu4j javac [apex10000]
+[ 83% 59115/70835] //external/icu/android_icu4j:core-icu4j for javac [apex10000]
+== STATS 18:41:05Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   92G   54G  64% /
+/dev/root       146G   93G   53G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3713        4814          52        7460       11942
+Mem:           15988        4397        3543          52        8047       11258
 Swap:              0           0           0
