@@ -291,6 +291,16 @@ jobs:
           open(p,'w').write(s)
           print('restored liblog to vold_default_libs')
           PYEOF3
+          python3 - <<'PYEOF4'
+          p='lineage/frameworks/base/services/core/java/com/android/server/StorageManagerService.java'
+          s=open(p).read()
+          broken='mVold.fdeChangePassword(type, password)'
+          fixed='mVold.fdeChangePassword(type, "", password)'
+          assert broken in s, 'fdeChangePassword call not found'
+          s=s.replace(broken,fixed,1)
+          open(p,'w').write(s)
+          print('patched fdeChangePassword call site for TWRP IVold')
+          PYEOF4
 
       - name: Compilar
         run: |
