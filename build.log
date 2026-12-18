@@ -58014,9 +58014,340 @@ out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_
 [ 74% 52786/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaDataSource.cpp
 [ 74% 52787/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaCodecList.cpp
 [ 74% 52788/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaDescrambler.cpp
-== STATS 18:01:34Z
+[ 74% 52789/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaCodec.cpp
+[ 74% 52790/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaDrm.cpp
+[ 74% 52791/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaHTTPConnection.cpp
+[ 74% 52792/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaMetadataRetriever.cpp
+[ 74% 52793/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaMuxer.cpp
+[ 74% 52794/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaExtractor.cpp
+[ 74% 52795/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaProfiles.cpp
+[ 74% 52796/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaRecorder.cpp
+[ 74% 52797/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaPlayer.cpp
+[ 74% 52798/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_Streams.cpp
+[ 74% 52799/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_ResampleInputStream.cpp
+[ 74% 52800/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_SyncParams.cpp
+[ 74% 52801/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_media_MediaSync.cpp
+[ 74% 52802/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_mtp_MtpServer.cpp
+[ 74% 52803/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_mtp_MtpDevice.cpp
+[ 74% 52804/70835] //frameworks/base/media/jni:libmedia_jni clang++ android_mtp_MtpDatabase.cpp
+[ 74% 52805/70835] //frameworks/av/services/mediaextractor:libmediaextractorservice clang++ MediaExtractorService.cpp
+[ 74% 52806/70835] //frameworks/av/media/libmedia:libmedia_omx_client clang++ omx/1.0/WOmx.cpp
+[ 74% 52807/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ CodecSeeding.cpp [apex29]
+[ 74% 52808/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ CodecProperties.cpp [apex29]
+[ 74% 52809/70835] //frameworks/base/media/jni:libmedia_jni clang++ JetPlayer.cpp
+[ 74% 52810/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ FormatShaper.cpp [apex29]
+[ 74% 52811/70835] //system/incremental_delivery/incfs:libincfs clang-tidy incfs.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:58:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+using namespace android::incfs;
+^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:59:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+using namespace android::sysprop;
+^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:1131:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+    using namespace std::chrono;
+    ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:1131:26: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+    using namespace std::chrono;
+                         ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:1667:42: warning: operator has equivalent nested operands [misc-redundant-expression]
+            checkFullyLoaded == -ENOTSUP || checkFullyLoaded == -ENOENT) {
+                                         ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:1883:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+    using namespace std::chrono;
+    ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/incfs/incfs.cpp:1964:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+    using namespace std::chrono;
+    ^
+[ 74% 52812/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkJavaVMHelper.cpp
+[ 74% 52813/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ ManageShapingCodecs.cpp [apex29]
+[ 74% 52814/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ VideoShaper.cpp [apex29]
+[ 74% 52815/70835] //frameworks/av/media/libmediaformatshaper:libmediaformatshaper clang++ VQApply.cpp [apex29]
+[ 74% 52816/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaCrypto.cpp
+[ 74% 52817/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaDataSource.cpp
+[ 74% 52818/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaFormat.cpp
+[ 74% 52819/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaCodec.cpp
+[ 74% 52820/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaExtractor.cpp
+[ 74% 52821/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaMuxer.cpp
+[ 74% 52822/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkImage.cpp
+[ 74% 52823/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ ActivityManager.cpp
+[ 74% 52824/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkMediaDrm.cpp
+[ 74% 52825/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ DeathNotifier.cpp
+[ 74% 52826/70835] //frameworks/av/media/ndk:libmediandk clang++ NdkImageReader.cpp
+[ 74% 52827/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ MediaPlayerFactory.cpp
+[ 74% 52828/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ MetadataRetrieverClient.cpp
+[ 74% 52829/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ StagefrightMetadataRetriever.cpp
+[ 74% 52830/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ MediaRecorderClient.cpp
+[ 74% 52831/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ TestPlayerStub.cpp
+[ 74% 52832/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ MediaSampleQueue.cpp [apex29]
+[ 74% 52833/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ MediaPlayerService.cpp
+[ 74% 52834/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ MediaSampleReaderNDK.cpp [apex29]
+[ 74% 52835/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ MediaTrackTranscoder.cpp [apex29]
+[ 74% 52836/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice clang++ StagefrightRecorder.cpp
+[ 74% 52837/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ MediaSampleWriter.cpp [apex29]
+[ 74% 52838/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ NdkCommon.cpp [apex29]
+[ 74% 52839/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ PassthroughTrackTranscoder.cpp [apex29]
+[ 74% 52840/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ MediaTranscoder.cpp [apex29]
+[ 74% 52841/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingLogger.cpp [com.android.media]
+[ 74% 52842/70835] //frameworks/av/media/libmediatranscoding/transcoder:libmediatranscoder clang++ VideoTrackTranscoder.cpp [apex29]
+[ 74% 52843/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingClientManager.cpp [com.android.media]
+[ 74% 52844/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingResourcePolicy.cpp [com.android.media]
+[ 74% 52845/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscoderWrapper.cpp [com.android.media]
+[ 74% 52846/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingThermalPolicy.cpp [com.android.media]
+[ 74% 52847/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingUidPolicy.cpp [com.android.media]
+[ 74% 52848/70835] //frameworks/av/services/mediatranscoding:libmediatranscodingservice clang++ MediaTranscodingService.cpp [com.android.media]
+[ 74% 52849/70835] //frameworks/av/media/extractors/midi:libmidiextractor clang++ MidiExtractor.cpp [apex29]
+[ 74% 52850/70835] //frameworks/av/services/mediatranscoding:libmediatranscodingservice clang++ SimulatedTranscoder.cpp [com.android.media]
+[ 74% 52851/70835] //frameworks/av/media/extractors/mp3:libmp3extractor clang++ VBRISeeker.cpp [apex29]
+[ 74% 52852/70835] //frameworks/av/media/libmediatranscoding:libmediatranscoding clang++ TranscodingSessionController.cpp [com.android.media]
+[ 74% 52853/70835] //frameworks/av/media/extractors/mp3:libmp3extractor clang++ MP3Extractor.cpp [apex29]
+[ 74% 52854/70835] //frameworks/av/media/extractors/mkv:libmkvextractor clang++ MatroskaExtractor.cpp [com.android.media]
+[ 74% 52855/70835] //frameworks/av/media/extractors/mp3:libmp3extractor clang++ XINGSeeker.cpp [apex29]
+[ 74% 52856/70835] //frameworks/av/media/extractors/mp4:libmp4extractor clang++ AC4Parser.cpp [apex29]
+[ 74% 52857/70835] //frameworks/av/media/extractors/mp4:libmp4extractor clang++ SampleIterator.cpp [apex29]
+[ 74% 52858/70835] //frameworks/av/media/extractors/mp4:libmp4extractor clang++ SampleTable.cpp [apex29]
+[ 74% 52859/70835] //frameworks/av/media/extractors/mp4:libmp4extractor clang++ ItemTable.cpp [apex29]
+[ 74% 52860/70835] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor clang++ ExtractorBundle.cpp [com.android.media]
+[ 74% 52861/70835] //frameworks/av/media/extractors/mp4:libmp4extractor clang++ MPEG4Extractor.cpp [apex29]
+[ 74% 52862/70835] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor clang++ MPEG2PSExtractor.cpp [com.android.media]
+[ 74% 52863/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ AChoreographer.cpp
+[ 74% 52864/70835] //frameworks/av/media/extractors/mpeg2:libmpeg2extractor clang++ MPEG2TSExtractor.cpp [com.android.media]
+[ 74% 52865/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ ADisplay.cpp
+[ 74% 52866/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/surface_texture.cpp
+[ 74% 52867/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/ImageConsumer.cpp
+[ 74% 52868/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/SurfaceTexture.cpp
+[ 74% 52869/70835] //art/libnativeloader:libnativeloader clang++ native_loader.cpp [apex31]
+[ 74% 52870/70835] //art/libnativeloader:libnativeloader clang++ native_loader_namespace.cpp [apex31]
+[ 74% 52871/70835] //frameworks/native/libs/nativedisplay:libnativedisplay clang++ surfacetexture/EGLConsumer.cpp
+[ 74% 52872/70835] //frameworks/av/media/extractors/ogg:liboggextractor clang++ OggExtractor.cpp [com.android.media]
+[ 74% 52873/70835] //frameworks/native/libs/renderengine:librenderengine clang++ Description.cpp
+[ 74% 52874/70835] //frameworks/native/libs/renderengine:librenderengine clang++ Mesh.cpp
+[ 74% 52875/70835] //art/libnativeloader:libnativeloader clang++ library_namespaces.cpp [apex31]
+[ 74% 52876/70835] //frameworks/native/libs/renderengine:librenderengine clang++ ExternalTexture.cpp
+[ 74% 52877/70835] //frameworks/native/libs/renderengine:librenderengine clang++ Texture.cpp
+[ 74% 52878/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLExtensions.cpp
+[ 74% 52879/70835] //frameworks/native/libs/renderengine:librenderengine clang++ RenderEngine.cpp
+[ 74% 52880/70835] //art/libnativeloader:libnativeloader clang++ public_libraries.cpp [apex31]
+[ 74% 52881/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLShadowTexture.cpp
+[ 74% 52882/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLFramebuffer.cpp
+[ 74% 52883/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLShadowVertexGenerator.cpp
+[ 74% 52884/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLVertexBuffer.cpp
+[ 74% 52885/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLImage.cpp
+[ 74% 52886/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLSkiaShadowPort.cpp
+[ 74% 52887/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/GLESRenderEngine.cpp
+[ 74% 52888/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/Program.cpp
+[ 74% 52889/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/ImageManager.cpp
+[ 74% 52890/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/ProgramCache.cpp
+[ 74% 52891/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/filters/BlurFilter.cpp
+[ 74% 52892/70835] //frameworks/native/libs/renderengine:librenderengine clang++ gl/filters/GenericProgram.cpp
+[ 74% 52893/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/AutoBackendTexture.cpp
+[ 74% 52894/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/ColorSpaces.cpp
+[ 74% 52895/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/Cache.cpp
+[ 74% 52896/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/SkiaRenderEngine.cpp
+[ 74% 52897/70835] //frameworks/native/libs/renderengine:librenderengine clang++ threaded/RenderEngineThreaded.cpp
+[ 74% 52898/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/debug/CaptureTimer.cpp
+[ 74% 52899/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/debug/CommonPool.cpp
+[ 74% 52900/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/debug/SkiaMemoryReporter.cpp
+[ 74% 52901/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/filters/BlurFilter.cpp
+[ 74% 52902/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/filters/StretchShaderFactory.cpp
+[ 74% 52903/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/debug/SkiaCapture.cpp
+[ 74% 52904/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/JavaRef.cpp
+[ 74% 52905/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/filters/LinearEffect.cpp
+[ 74% 52906/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/NativeCallbackThread.cpp
+[ 74% 52907/70835] //frameworks/native/libs/renderengine:librenderengine clang++ skia/SkiaGLRenderEngine.cpp
+[ 74% 52908/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/Tuner.cpp
+[ 74% 52909/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/BroadcastRadioService.cpp
+[ 74% 52910/70835] //frameworks/native/libs/renderengine:librenderengine static link librenderengine.a
+[ 74% 52911/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/regions.cpp
+[ 74% 52912/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/TunerCallback.cpp
+[ 74% 52913/70835] //frameworks/base/services/core/jni:libservices.core clang++ BroadcastRadio/convert.cpp
+[ 74% 52914/70835] //frameworks/base/services/core/jni:libservices.core clang++ gnss/GnssConfiguration.cpp
+[ 74% 52915/70835] //frameworks/base/services/core/jni:libservices.core clang++ gnss/GnssMeasurement.cpp
+[ 74% 52916/70835] //frameworks/base/services/core/jni:libservices.core clang++ gnss/GnssMeasurementCallback.cpp
+[ 74% 52917/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_adb_AdbDebuggingManager.cpp
+[ 74% 52918/70835] //frameworks/base/services/core/jni:libservices.core clang++ gnss/Utils.cpp
+[ 74% 52919/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_ConsumerIrService.cpp
+[ 74% 52920/70835] //frameworks/base/services/core/jni:libservices.core clang++ stats/SurfaceFlingerPuller.cpp
+[ 74% 52921/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_am_BatteryStatsService.cpp
+[ 74% 52922/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_connectivity_Vpn.cpp
+[ 74% 52923/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_devicepolicy_CryptoTestHelper.cpp
+[ 74% 52924/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_biometrics_SurfaceToNativeHandleConverter.cpp
+[ 74% 52925/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_gpu_GpuService.cpp
+[ 74% 52926/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_lights_LightsService.cpp
+[ 74% 52927/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_HardwarePropertiesManagerService.cpp
+[ 74% 52928/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_locksettings_SyntheticPasswordManager.cpp
+[ 74% 52929/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_net_NetworkStatsService.cpp
+[ 74% 52930/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_powerstats_PowerStatsService.cpp
+[ 74% 52931/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_power_PowerManagerService.cpp
+[ 74% 52932/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_location_GnssLocationProvider.cpp
+[ 74% 52933/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_SerialService.cpp
+[ 74% 52934/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_input_InputManagerService.cpp
+[ 74% 52935/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_hint_HintManagerService.cpp
+[ 74% 52936/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_stats_pull_StatsPullAtomService.cpp
+[ 74% 52937/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_storage_AppFuseBridge.cpp
+[ 74% 52938/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_soundtrigger_middleware_ExternalCaptureStateTracker.cpp
+[ 74% 52939/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_soundtrigger_middleware_AudioSessionProviderImpl.cpp
+[ 74% 52940/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_tv_TvUinputBridge.cpp
+[ 74% 52941/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_SystemServer.cpp
+[ 74% 52942/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_UsbAlsaJackDetector.cpp
+[ 74% 52943/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_vr_VrManagerService.cpp
+[ 74% 52944/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_UsbDescriptorParser.cpp
+[ 74% 52945/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_UsbDeviceManager.cpp
+[ 74% 52946/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_UsbMidiDevice.cpp
+[ 74% 52947/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_UsbHostManager.cpp
+[ 74% 52948/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_PersistentDataBlockService.cpp
+[ 74% 52949/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_am_LowMemDetector.cpp
+[ 74% 52950/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_tv_TvInputHal.cpp
+[ 74% 52951/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_vibrator_VibratorManagerService.cpp
+[ 74% 52952/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_sensor_SensorService.cpp
+[ 74% 52953/70835] //frameworks/base/services/core/jni:libservices.core clang++ onload.cpp
+[ 74% 52954/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_vibrator_VibratorController.cpp
+[ 74% 52955/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_pm_PackageManagerShellCommandDataLoader.cpp
+[ 74% 52956/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_am_CachedAppOptimizer.cpp
+[ 74% 52957/70835] //frameworks/base/services/core/jni:libservices.core clang++ com_android_server_net_NetworkStatsFactory.cpp
+[ 74% 52958/70835] //frameworks/base/services/core/jni:libservices.core static link libservices.core.a
+[ 74% 52959/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ C2OMXNode.cpp
+[ 74% 52960/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ CCodecBufferChannel.cpp
+[ 74% 52961/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ CCodecBuffers.cpp
+[ 74% 52962/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ Codec2Buffer.cpp
+[ 74% 52963/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ FrameReassembler.cpp
+[ 74% 52964/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ CCodec.cpp
+[ 74% 52965/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ Codec2InfoBuilder.cpp
+[ 74% 52966/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ PipelineWatcher.cpp
+[ 74% 52967/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ Sound.cpp
+[ 74% 52968/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ ReflectedParamUpdater.cpp
+[ 74% 52969/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ android_media_SoundPool.cpp
+[ 74% 52970/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ SoundDecoder.cpp
+[ 74% 52971/70835] //frameworks/av/media/codec2/sfplugin:libsfplugin_ccodec clang++ CCodecConfig.cpp
+[ 74% 52972/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy Sound.cpp
+[ 74% 52973/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ SoundManager.cpp
+[ 74% 52974/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ SoundPool.cpp
+[ 74% 52975/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy android_media_SoundPool.cpp
+[ 74% 52976/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ Stream.cpp
+[ 74% 52977/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy SoundDecoder.cpp
+[ 74% 52978/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy SoundManager.cpp
+[ 74% 52979/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy SoundPool.cpp
+[ 74% 52980/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang++ StreamManager.cpp
+[ 74% 52981/70835] //frameworks/av/media/libstagefright:libstagefright clang++ AACWriter.cpp
+[ 74% 52982/70835] //frameworks/av/media/libstagefright:libstagefright clang++ ACodecBufferChannel.cpp
+[ 74% 52983/70835] //frameworks/av/media/libstagefright:libstagefright clang++ AHierarchicalStateMachine.cpp
+[ 74% 52984/70835] //frameworks/av/media/libstagefright:libstagefright clang++ ACodec.cpp
+[ 74% 52985/70835] //frameworks/av/media/libstagefright:libstagefright clang++ AMRWriter.cpp
+[ 74% 52986/70835] //frameworks/av/media/libstagefright:libstagefright clang++ BufferImpl.cpp
+[ 74% 52987/70835] //frameworks/av/media/libstagefright:libstagefright clang++ CallbackDataSource.cpp
+[ 74% 52988/70835] //frameworks/av/media/libstagefright:libstagefright clang++ CallbackMediaSource.cpp
+[ 74% 52989/70835] //frameworks/av/media/libstagefright:libstagefright clang++ AudioSource.cpp
+[ 74% 52990/70835] //frameworks/av/media/libstagefright:libstagefright clang++ CameraSourceTimeLapse.cpp
+[ 74% 52991/70835] //frameworks/av/media/libstagefright:libstagefright clang++ CameraSource.cpp
+[ 74% 52992/70835] //frameworks/av/media/libstagefright:libstagefright clang++ DataConverter.cpp
+[ 74% 52993/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy Stream.cpp
+[ 74% 52994/70835] //frameworks/av/media/libstagefright:libstagefright clang++ HevcUtils.cpp
+[ 74% 52995/70835] //frameworks/av/media/libstagefright:libstagefright clang++ FrameDecoder.cpp
+[ 74% 52996/70835] //frameworks/av/media/libstagefright:libstagefright clang++ JPEGSource.cpp
+[ 74% 52997/70835] //frameworks/av/media/libstagefright:libstagefright clang++ InterfaceUtils.cpp
+[ 74% 52998/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaAdapter.cpp
+[ 74% 52999/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MPEG2TSWriter.cpp
+[ 74% 53000/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaClock.cpp
+[ 74% 53001/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MPEG4Writer.cpp
+[ 74% 53002/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaAppender.cpp
+[ 74% 53003/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaCodecListOverrides.cpp
+[ 74% 53004/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaCodecList.cpp
+[ 74% 53005/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaExtractor.cpp
+[ 74% 53006/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaCodec.cpp
+[ 74% 53007/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaCodecSource.cpp
+[ 74% 53008/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaSource.cpp
+[ 74% 53009/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaExtractorFactory.cpp
+[ 74% 53010/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaTrack.cpp
+[ 74% 53011/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaMuxer.cpp
+[ 74% 53012/70835] //frameworks/av/media/libstagefright:libstagefright clang++ MediaSync.cpp
+[ 74% 53013/70835] //frameworks/av/media/libstagefright:libstagefright clang++ NuMediaExtractor.cpp
+[ 74% 53014/70835] //frameworks/av/media/libstagefright:libstagefright clang++ OMXClient.cpp
+[ 74% 53015/70835] //frameworks/av/media/libstagefright:libstagefright clang++ OggWriter.cpp
+[ 74% 53016/70835] //frameworks/av/media/libstagefright:libstagefright clang++ RemoteMediaExtractor.cpp
+[ 74% 53017/70835] //frameworks/av/media/libstagefright:libstagefright clang++ RemoteMediaSource.cpp
+[ 74% 53018/70835] //frameworks/av/media/libstagefright:libstagefright clang++ OmxInfoBuilder.cpp
+[ 74% 53019/70835] //frameworks/base/media/jni/soundpool:libsoundpool clang-tidy StreamManager.cpp
+[ 74% 53020/70835] //frameworks/av/media/libstagefright:libstagefright clang++ StagefrightMediaScanner.cpp
+[ 74% 53021/70835] //frameworks/av/media/libstagefright:libstagefright clang++ ThrottledSource.cpp
+[ 74% 53022/70835] //frameworks/av/media/libstagefright:libstagefright clang++ VideoFrameSchedulerBase.cpp
+[ 74% 53023/70835] //frameworks/av/media/libstagefright:libstagefright clang++ SurfaceUtils.cpp
+[ 74% 53024/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper clang++ FrameDropper.cpp
+[ 74% 53025/70835] //frameworks/av/media/libstagefright:libstagefright clang++ SimpleDecodingSource.cpp
+[ 74% 53026/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper clang++ FrameDropper.cpp
+[ 74% 53027/70835] //frameworks/av/media/libstagefright:libstagefright clang++ VideoFrameScheduler.cpp
+[ 74% 53028/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk clang++ FrameDropper.cpp
+[ 74% 53029/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper clang++ GraphicBufferSource.cpp
+[ 74% 53030/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk clang++ FrameDropper.cpp [com.android.media.swcodec]
+[ 74% 53031/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper clang++ GraphicBufferSource.cpp
+[ 74% 53032/70835] //frameworks/av/media/libstagefright:libstagefright clang++ Utils.cpp
+[ 74% 53033/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk clang++ GraphicBufferSource.cpp
+[ 74% 53034/70835] //frameworks/av/media/libstagefright:libstagefright_codecbase clang++ CodecBase.cpp
+[ 74% 53035/70835] //frameworks/av/media/libstagefright:libstagefright_codecbase clang++ MediaCodecListWriter.cpp
+[ 74% 53036/70835] //frameworks/av/media/libstagefright:libstagefright_codecbase clang++ SkipCutBuffer.cpp
+[ 74% 53037/70835] //frameworks/av/media/libstagefright:libstagefright_codecbase clang++ FrameRenderTracker.cpp
+[ 74% 53038/70835] //frameworks/av/media/libstagefright/bqhelper:libstagefright_bufferqueue_helper_novndk clang++ GraphicBufferSource.cpp [com.android.media.swcodec]
+[ 74% 53039/70835] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils clang++ FrameCaptureProcessor.cpp
+[ 74% 53040/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive clang++ LiveDataSource.cpp
+[ 74% 53041/70835] //frameworks/av/media/libstagefright:libstagefright_framecapture_utils clang++ FrameCaptureLayer.cpp
+[ 74% 53042/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive clang++ HTTPDownloader.cpp
+[ 74% 53043/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ ColorConvert.cpp
+[ 74% 53044/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive clang++ M3UParser.cpp
+[ 74% 53045/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ GraphicBufferListener.cpp
+[ 74% 53046/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive clang++ LiveSession.cpp
+[ 74% 53047/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ IntrinsicBlurFilter.cpp
+[ 74% 53048/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive clang++ PlaylistFetcher.cpp
+[ 74% 53049/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ rs/ScriptC_saturationARGB.cpp
+[ 74% 53050/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ RSFilter.cpp
+[ 74% 53051/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ SaturationFilter.cpp
+[ 74% 53052/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ SimpleFilter.cpp
+[ 74% 53053/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ ZeroFilter.cpp
+[ 74% 53054/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ AWakeLock.cpp
+[ 74% 53055/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter clang++ MediaFilter.cpp
+[ 74% 53056/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter static link libstagefright_mediafilter.a
+[ 74% 53057/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ HTTPLiveSource.cpp
+[ 74% 53058/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ GenericSource.cpp
+[ 74% 53059/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerCCDecoder.cpp
+[ 74% 53060/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayer.cpp
+[ 74% 53061/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerDecoderBase.cpp
+[ 74% 53062/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerDecoder.cpp
+[ 74% 53063/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerDecoderPassThrough.cpp
+[ 74% 53064/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerDrm.cpp
+[ 74% 53065/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerDriver.cpp
+[ 74% 53066/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerStreamListener.cpp
+[ 74% 53067/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ NuPlayerRenderer.cpp
+[ 74% 53068/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ RTSPSource.cpp
+[ 74% 53069/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ api.cpp
+[ 74% 53070/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ RTPSource.cpp
+[ 74% 53071/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer clang++ StreamingSource.cpp
+[ 74% 53072/70835] //frameworks/av/media/libmediaplayerservice/nuplayer:libstagefright_nuplayer static link libstagefright_nuplayer.a
+[ 74% 53073/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ debug_report.cpp
+[ 74% 53074/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ api_gen.cpp
+[ 74% 53075/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ driver_gen.cpp
+[ 74% 53076/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ stubhal.cpp
+[ 74% 53077/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ driver.cpp
+[ 74% 53078/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ layers_extensions.cpp
+[ 74% 53079/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_functor.cpp
+[ 74% 53080/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ functor_utils.cpp
+[ 74% 53081/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ jni_entry_point.cpp
+[ 74% 53082/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ draw_gl_functor.cpp
+[ 74% 53083/70835] //frameworks/av/media/extractors/wav:libwavextractor clang++ WAVExtractor.cpp [apex29]
+[ 74% 53084/70835] //frameworks/wilhelm/src:libwilhelm clang++ OpenSLES_IID.cpp
+[ 74% 53085/70835] //frameworks/wilhelm/src:libwilhelm clang++ assert.cpp
+[ 74% 53086/70835] //frameworks/native/vulkan/libvulkan:libvulkan clang++ swapchain.cpp
+[ 74% 53087/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphic_buffer_impl.cpp
+[ 74% 53088/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support clang++ graphics_utils.cpp
+[ 74% 53089/70835] //frameworks/wilhelm/src:libwilhelm clang++ classes.cpp
+[ 74% 53090/70835] //frameworks/wilhelm/src:libwilhelm clang++ data.cpp
+[ 74% 53091/70835] //frameworks/wilhelm/src:libwilhelm clang++ devices.cpp
+[ 74% 53092/70835] //frameworks/wilhelm/src:libwilhelm clang++ entry.cpp
+[ 74% 53093/70835] //frameworks/wilhelm/src:libwilhelm clang++ handler_bodies.cpp
+[ 74% 53094/70835] //frameworks/wilhelm/src:libwilhelm clang++ trace.cpp
+[ 74% 53095/70835] //frameworks/wilhelm/src:libwilhelm clang++ locks.cpp
+[ 74% 53096/70835] //frameworks/wilhelm/src:libwilhelm clang++ sles.cpp
+[ 74% 53097/70835] //frameworks/wilhelm/src:libwilhelm clang++ sl_iid.cpp
+[ 74% 53098/70835] //frameworks/wilhelm/src:libwilhelm clang++ sllog.cpp
+== STATS 18:04:36Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   86G   60G  60% /
+/dev/root       146G   87G   59G  60% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3768         894          52       11325       11887
+Mem:           15988        3903         771          52       11313       11752
 Swap:              0           0           0
