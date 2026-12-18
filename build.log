@@ -74846,9 +74846,123 @@ out/target/product/eros-p1/recovery/root/twres/languages/uk.xml
 [ 96% 68441/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch d8 [apex10000]
 [ 96% 68442/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch align [apex10000]
 [ 96% 68443/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl aidl
-== STATS 18:59:20Z
+[ 96% 68444/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl turbine
+[ 96% 68445/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl for turbine
+[ 96% 68446/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl jarjar
+[ 96% 68447/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source aidl
+[ 96% 68448/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source metalava merged
+[ 96% 68449/70835] Construct recovery from boot
+[ 96% 68450/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs turbine
+[ 96% 68451/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs for turbine
+[ 96% 68452/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib aidl
+[ 96% 68453/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs javac
+[ 96% 68454/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs d8
+[ 96% 68455/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system aidl
+[ 96% 68456/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.module_lib metalava merged
+[ 96% 68457/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib turbine
+[ 96% 68458/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.module_lib for turbine
+[ 96% 68459/70835] //packages/modules/Connectivity/framework:framework-connectivity aidl [apex30]
+[ 96% 68460/70835] //frameworks/native/services/surfaceflinger:surfaceflinger link surfaceflinger
+[ 96% 68461/70835] //packages/modules/Connectivity/framework:framework-connectivity.impl aidl
+[ 96% 68462/70835] Copy: out/target/product/eros-p1/symbols/system/bin/surfaceflinger
+[ 96% 68463/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.source.system metalava merged
+[ 96% 68464/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment modular hiddenapi removed dex signatures [apex10000]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68465/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source aidl
+[ 96% 68466/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib aidl
+[ 96% 68467/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system turbine
+[ 96% 68468/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system for turbine
+[ 96% 68469/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system javac
+[ 96% 68470/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.stubs.system d8
+[ 96% 68471/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system aidl
+[ 96% 68472/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source metalava merged
+[ 96% 68473/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.module_lib metalava merged
+[ 96% 68474/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs turbine
+[ 96% 68475/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs for turbine
+[ 96% 68476/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib turbine
+[ 96% 68477/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib for turbine
+[ 96% 68478/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs javac
+[ 96% 68479/70835] //packages/modules/IPsec:android.net.ipsec.ike turbine [com.android.ipsec]
+[ 96% 68480/70835] //packages/modules/IPsec:android.net.ipsec.ike for turbine [com.android.ipsec]
+[ 96% 68481/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.source.system metalava merged
+[ 96% 68482/70835] //packages/modules/IPsec:android.net.ipsec.ike jarjar [com.android.ipsec]
+[ 96% 68483/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes-header.jar
+[ 96% 68484/70835] //packages/modules/IPsec:android.net.ipsec.ike javac [com.android.ipsec]
+[ 96% 68485/70835] //packages/modules/IPsec:android.net.ipsec.ike for javac [com.android.ipsec]
+[ 96% 68486/70835] //packages/modules/IPsec:android.net.ipsec.ike jarjar [com.android.ipsec]
+[ 96% 68487/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.net.ipsec.ike.com.android.ipsec_intermediates/classes.jar
+[ 96% 68488/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source metalava merged
+[ 96% 68489/70835] //packages/modules/IPsec:android.net.ipsec.ike d8 [com.android.ipsec]
+[ 96% 68490/70835] //packages/modules/IPsec:android.net.ipsec.ike align [com.android.ipsec]
+[ 96% 68491/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.module_lib metalava merged
+[ 96% 68492/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs turbine
+[ 96% 68493/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs for turbine
+[ 96% 68494/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib turbine
+[ 96% 68495/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.module_lib for turbine
+[ 96% 68496/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs javac
+[ 96% 68497/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs d8
+[ 96% 68498/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs d8
+[ 96% 68499/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system turbine
+[ 96% 68500/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system for turbine
+[ 96% 68501/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib javac
+[ 96% 68502/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system javac
+[ 96% 68503/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.module_lib d8
+[ 96% 68504/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source aidl
+[ 96% 68505/70835] //packages/modules/Connectivity/framework:framework-connectivity.stubs.system d8
+[ 96% 68506/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib aidl
+[ 96% 68507/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.source.system metalava merged
+[ 96% 68508/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system turbine
+[ 96% 68509/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system for turbine
+[ 96% 68510/70835] //frameworks/base:system-api-stubs-docs-non-updatable metalava merged
+[ 96% 68511/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment modular hiddenapi removed dex signatures [com.android.ipsec]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68512/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source.system aidl
+[ 96% 68513/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system javac
+[ 96% 68514/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source metalava merged
+[ 96% 68515/70835] //packages/modules/IPsec:android.net.ipsec.ike.stubs.system d8
+[ 96% 68516/70835] //frameworks/base/apex/media/framework:framework-media.stubs turbine
+[ 96% 68517/70835] //frameworks/base/apex/media/framework:framework-media.stubs for turbine
+[ 96% 68518/70835] //packages/modules/Permission/framework-s:framework-permission-s aidl [apex30]
+[ 96% 68519/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared aidl
+[ 96% 68520/70835] //frameworks/base/apex/media/framework:framework-media.stubs javac
+[ 96% 68521/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source.module_lib metalava merged
+[ 96% 68522/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared turbine
+[ 96% 68523/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared for turbine
+[ 96% 68524/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared aidl [apex30]
+[ 96% 68525/70835] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib turbine
+[ 96% 68526/70835] //frameworks/base/apex/media/framework:framework-media.stubs.module_lib for turbine
+[ 96% 68527/70835] //frameworks/base/apex/media/framework:framework-media.stubs d8
+[ 96% 68528/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared turbine [apex30]
+[ 96% 68529/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider turbine [apex30]
+[ 96% 68530/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider for turbine [apex30]
+[ 96% 68531/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes-header.jar
+[ 96% 68532/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl turbine
+[ 96% 68533/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.impl for turbine
+[ 96% 68534/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider javac [apex30]
+[ 96% 68535/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/classes.jar
+[ 96% 68536/70835] //frameworks/base/apex/media/framework:framework-media.stubs.source.system metalava merged
+[ 96% 68537/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi removed dex signatures [apex29]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68538/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider d8 [apex30]
+[ 96% 68539/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system turbine
+[ 96% 68540/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system for turbine
+[ 96% 68541/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [apex30]
+[ 96% 68542/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system javac
+== STATS 19:02:23Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  101G   45G  70% /
+/dev/root       146G  102G   44G  70% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        7370         520          52        8098        8241
+Mem:           15988        4460        4450          52        7078       11149
 Swap:              0           0           0
