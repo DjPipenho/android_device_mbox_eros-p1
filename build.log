@@ -33210,9 +33210,1566 @@ depmod: WARNING: could not open modules.builtin at /home/runner/work/android_dev
 [ 46% 32913/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/GrGradientBitmapCache.cpp
 [ 46% 32914/70835] //external/skia:libskia_renderengine clang++ src/gpu/glsl/GrGLSLVarying.cpp
 [ 46% 32915/70835] //external/skia:libskia_renderengine clang++ src/gpu/glsl/GrGLSLVertexGeoBuilder.cpp
-== STATS 16:27:25Z
+[ 46% 32916/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/GrGradientShader.cpp
+[ 46% 32917/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrClampedGradientEffect.cpp
+[ 46% 32918/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrDualIntervalGradientColorizer.cpp
+[ 46% 32919/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrLinearGradientLayout.cpp
+[ 46% 32920/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrRadialGradientLayout.cpp
+[ 46% 32921/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrSingleIntervalGradientColorizer.cpp
+[ 46% 32922/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrSweepGradientLayout.cpp
+[ 46% 32923/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrTiledGradientEffect.cpp
+[ 46% 32924/70835] //external/skia:libskia_renderengine clang++ src/gpu/mock/GrMockCaps.cpp
+[ 46% 32925/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrTwoPointConicalGradientLayout.cpp
+[ 46% 32926/70835] //external/skia:libskia_renderengine clang++ src/gpu/gradients/generated/GrUnrolledBinaryGradientColorizer.cpp
+[ 46% 32927/70835] //external/skia:libskia_renderengine clang++ src/gpu/mock/GrMockTypes.cpp
+[ 46% 32928/70835] //external/skia:libskia_renderengine clang++ src/gpu/mock/GrMockGpu.cpp
+[ 46% 32929/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrAAConvexTessellator.cpp
+[ 46% 32930/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrAAConvexPathRenderer.cpp
+[ 46% 32931/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrAALinearizingConvexPathRenderer.cpp
+[ 46% 32932/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrAAHairLinePathRenderer.cpp
+[ 46% 32933/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrAtlasTextOp.cpp
+[ 46% 32934/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrClearOp.cpp
+[ 46% 32935/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDashLinePathRenderer.cpp
+[ 46% 32936/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDashOp.cpp
+[ 46% 32937/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDefaultPathRenderer.cpp
+[ 46% 32938/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDrawAtlasOp.cpp
+[ 46% 32939/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDrawableOp.cpp
+[ 46% 32940/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrDrawVerticesOp.cpp
+[ 46% 32941/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrFillRRectOp.cpp
+[ 46% 32942/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrFillRectOp.cpp
+[ 46% 32943/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrMeshDrawOp.cpp
+[ 46% 32944/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrLatticeOp.cpp
+[ 46% 32945/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrOp.cpp
+[ 46% 32946/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrRegionOp.cpp
+[ 46% 32947/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrQuadPerEdgeAA.cpp
+[ 46% 32948/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrOvalOpFactory.cpp
+[ 46% 32949/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrShadowRRectOp.cpp
+[ 46% 32950/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrSimpleMeshDrawOpHelper.cpp
+[ 46% 32951/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrSimpleMeshDrawOpHelperWithStencil.cpp
+[ 46% 32952/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrSmallPathAtlasMgr.cpp
+[ 46% 32953/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrSmallPathShapeData.cpp
+[ 46% 32954/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrSmallPathRenderer.cpp
+[ 46% 32955/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrStrokeRectOp.cpp
+[ 46% 32956/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrTextureOp.cpp
+[ 46% 32957/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrDrawAtlasPathOp.cpp
+[ 46% 32958/70835] //external/skia:libskia_renderengine clang++ src/gpu/ops/GrTriangulatingPathRenderer.cpp
+[ 46% 32959/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrFillPathShader.cpp
+[ 46% 32960/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrPathInnerTriangulateOp.cpp
+[ 46% 32961/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrPathStencilFillOp.cpp
+[ 46% 32962/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrPathTessellator.cpp
+[ 46% 32963/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStencilPathShader.cpp
+[ 46% 32964/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStrokeFixedCountTessellator.cpp
+[ 46% 32965/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStrokeHardwareTessellator.cpp
+[ 46% 32966/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStrokeTessellateOp.cpp
+[ 46% 32967/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStrokeIndirectTessellator.cpp
+[ 46% 32968/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrDistanceFieldAdjustTable.cpp
+[ 46% 32969/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrStrokeTessellateShader.cpp
+[ 46% 32970/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrAtlasManager.cpp
+[ 46% 32971/70835] //external/skia:libskia_renderengine clang++ src/gpu/tessellate/GrTessellationPathRenderer.cpp
+[ 46% 32972/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrSDFMaskFilter.cpp
+[ 46% 32973/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrSDFTControl.cpp
+[ 46% 32974/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrStrikeCache.cpp
+[ 46% 32975/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkAMDMemoryAllocator.cpp
+[ 46% 32976/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrTextBlobCache.cpp
+[ 46% 32977/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkAttachment.cpp
+[ 46% 32978/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkBuffer.cpp
+[ 46% 32979/70835] //external/skia:libskia_renderengine clang++ src/gpu/text/GrTextBlob.cpp
+[ 46% 32980/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkCaps.cpp
+[ 46% 32981/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkCommandPool.cpp
+[ 46% 32982/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkDescriptorPool.cpp
+[ 46% 32983/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkCommandBuffer.cpp
+[ 46% 32984/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkDescriptorSet.cpp
+[ 46% 32985/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkExtensions.cpp
+[ 46% 32986/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkDescriptorSetManager.cpp
+[ 46% 32987/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkFramebuffer.cpp
+[ 46% 32988/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkImage.cpp
+[ 46% 32989/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkGpu.cpp
+[ 46% 32990/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkInterface.cpp
+[ 46% 32991/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkImageView.cpp
+[ 46% 32992/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkMSAALoadManager.cpp
+[ 46% 32993/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkMemory.cpp
+[ 46% 32994/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkPipeline.cpp
+[ 46% 32995/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkOpsRenderPass.cpp
+[ 46% 32996/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkPipelineState.cpp
+[ 46% 32997/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkPipelineStateBuilder.cpp
+[ 46% 32998/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkPipelineStateCache.cpp
+[ 46% 32999/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkPipelineStateDataManager.cpp
+[ 46% 33000/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkRenderPass.cpp
+[ 46% 33001/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkSampler.cpp
+[ 46% 33002/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkRenderTarget.cpp
+[ 46% 33003/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkResourceProvider.cpp
+[ 46% 33004/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkSamplerYcbcrConversion.cpp
+[ 46% 33005/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkSecondaryCBDrawContext.cpp
+[ 46% 33006/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkSemaphore.cpp
+[ 46% 33007/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkTypesPriv.cpp
+[ 46% 33008/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkTexture.cpp
+[ 46% 33009/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkTextureRenderTarget.cpp
+[ 46% 33010/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkVaryingHandler.cpp
+[ 46% 33011/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkUniformHandler.cpp
+[ 46% 33012/70835] //external/skia:libskia_renderengine clang++ src/gpu/vk/GrVkUtil.cpp
+[ 46% 33013/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage.cpp
+[ 46% 33014/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage_GpuBase.cpp
+[ 46% 33015/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage_Gpu.cpp
+[ 46% 33016/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage_GpuYUVA.cpp
+[ 46% 33017/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage_Lazy.cpp
+[ 46% 33018/70835] //external/skia:libskia_renderengine clang++ src/image/SkRescaleAndReadPixels.cpp
+[ 46% 33019/70835] //external/skia:libskia_renderengine clang++ src/image/SkImage_Raster.cpp
+[ 46% 33020/70835] //external/skia:libskia_renderengine clang++ src/image/SkSurface.cpp
+[ 46% 33021/70835] //external/skia:libskia_renderengine clang++ src/image/SkSurface_Raster.cpp
+[ 46% 33022/70835] //external/skia:libskia_renderengine clang++ src/images/SkImageEncoder.cpp
+[ 46% 33023/70835] //external/skia:libskia_renderengine clang++ src/lazy/SkDiscardableMemoryPool.cpp
+[ 46% 33024/70835] //external/skia:libskia_renderengine clang++ src/images/SkPngEncoder.cpp
+[ 46% 33025/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkAddIntersections.cpp
+[ 46% 33026/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkDConicLineIntersection.cpp
+[ 46% 33027/70835] //external/skia:libskia_renderengine clang++ src/image/SkSurface_Gpu.cpp
+[ 46% 33028/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkDCubicToQuads.cpp
+[ 46% 33029/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkDCubicLineIntersection.cpp
+[ 46% 33030/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkDLineIntersection.cpp
+[ 46% 33031/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkDQuadLineIntersection.cpp
+[ 46% 33032/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkIntersections.cpp
+[ 46% 33033/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpAngle.cpp
+[ 46% 33034/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpBuilder.cpp
+[ 46% 33035/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpContour.cpp
+[ 46% 33036/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpCoincidence.cpp
+[ 46% 33037/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpCubicHull.cpp
+[ 46% 33038/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpSpan.cpp
+[ 46% 33039/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpEdgeBuilder.cpp
+[ 46% 33040/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkOpSegment.cpp
+[ 46% 33041/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsAsWinding.cpp
+[ 46% 33042/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsConic.cpp
+[ 46% 33043/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsCommon.cpp
+[ 46% 33044/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsCubic.cpp
+[ 46% 33045/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsCurve.cpp
+[ 46% 33046/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsLine.cpp
+[ 46% 33047/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsDebug.cpp
+[ 46% 33048/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsQuad.cpp
+[ 46% 33049/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsOp.cpp
+[ 46% 33050/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsRect.cpp
+[ 46% 33051/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsSimplify.cpp
+[ 46% 33052/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsTightBounds.cpp
+[ 46% 33053/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsTypes.cpp
+[ 46% 33054/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsTSect.cpp
+[ 46% 33055/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathOpsWinding.cpp
+[ 46% 33056/70835] //external/skia:libskia_renderengine clang++ src/ports/SkDebug_android.cpp
+[ 46% 33057/70835] //external/skia:libskia_renderengine clang++ src/ports/SkDiscardableMemory_none.cpp
+[ 46% 33058/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkPathWriter.cpp
+[ 46% 33059/70835] //external/skia:libskia_renderengine clang++ src/pathops/SkReduceOrder.cpp
+[ 46% 33060/70835] //external/skia:libskia_renderengine clang++ src/pdf/SkDocument_PDF_None.cpp
+[ 46% 33061/70835] //external/skia:libskia_renderengine clang++ src/ports/SkFontMgr_empty_factory.cpp
+[ 46% 33062/70835] //external/skia:libskia_renderengine clang++ src/ports/SkMemory_malloc.cpp
+[ 46% 33063/70835] //external/skia:libskia_renderengine clang++ src/ports/SkOSFile_stdio.cpp
+[ 46% 33064/70835] //external/skia:libskia_renderengine clang++ src/ports/SkImageGenerator_skia.cpp
+[ 46% 33065/70835] //external/skia:libskia_renderengine clang++ src/ports/SkOSFile_posix.cpp
+[ 46% 33066/70835] //external/skia:libskia_renderengine clang++ src/ports/SkOSLibrary_posix.cpp
+[ 46% 33067/70835] //external/skia:libskia_renderengine clang++ src/ports/SkGlobalInitialization_default.cpp
+[ 46% 33068/70835] //external/skia:libskia_renderengine clang++ src/sfnt/SkOTTable_name.cpp
+[ 46% 33069/70835] //external/skia:libskia_renderengine clang++ src/sfnt/SkOTUtils.cpp
+[ 46% 33070/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkBitmapProcShader.cpp
+[ 46% 33071/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkColorShader.cpp
+[ 46% 33072/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkColorFilterShader.cpp
+[ 46% 33073/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkComposeShader.cpp
+[ 46% 33074/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkImageShader.cpp
+[ 46% 33075/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkLocalMatrixShader.cpp
+[ 46% 33076/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkPerlinNoiseShader.cpp
+[ 46% 33077/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkPictureShader.cpp
+[ 46% 33078/70835] //external/skia:libskia_renderengine clang++ src/shaders/SkShader.cpp
+[ 46% 33079/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/Sk4fGradientBase.cpp
+[ 46% 33080/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/Sk4fLinearGradient.cpp
+[ 46% 33081/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/SkGradientShader.cpp
+[ 46% 33082/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/SkLinearGradient.cpp
+[ 46% 33083/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLASTNode.cpp
+[ 46% 33084/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/SkRadialGradient.cpp
+[ 46% 33085/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/SkSweepGradient.cpp
+[ 46% 33086/70835] //external/skia:libskia_renderengine clang++ src/shaders/gradients/SkTwoPointConicalGradient.cpp
+[ 46% 33087/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLBuiltinTypes.cpp
+[ 46% 33088/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLCPPUniformCTypes.cpp
+[ 46% 33089/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLAnalysis.cpp
+[ 46% 33090/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLContext.cpp
+[ 46% 33091/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLConstantFolder.cpp
+[ 46% 33092/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLDehydrator.cpp
+[ 46% 33093/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLLexer.cpp
+[ 46% 33094/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLMangler.cpp
+[ 46% 33095/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLCompiler.cpp
+[ 46% 33096/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLOperators.cpp
+[ 46% 33097/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLOutputStream.cpp
+[ 46% 33098/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLPool.cpp
+[ 46% 33099/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLInliner.cpp
+[ 46% 33100/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLIRGenerator.cpp
+[ 46% 33101/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLSampleUsage.cpp
+[ 46% 33102/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLParser.cpp
+[ 46% 33103/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLString.cpp
+[ 46% 33104/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLUtil.cpp
+[ 46% 33105/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLSectionAndParameterHelper.cpp
+[ 46% 33106/70835] //external/skia:libskia_renderengine clang++ src/sksl/SkSLRehydrator.cpp
+[ 46% 33107/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLCPPCodeGenerator.cpp
+[ 46% 33108/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLDSLCPPCodeGenerator.cpp
+[ 46% 33109/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLGLSLCodeGenerator.cpp
+[ 46% 33110/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLHCodeGenerator.cpp
+[ 46% 33111/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLSPIRVtoHLSL.cpp
+[ 46% 33112/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLPipelineStageCodeGenerator.cpp
+[ 46% 33113/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLBlock.cpp
+[ 46% 33114/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLMetalCodeGenerator.cpp
+[ 46% 33115/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLCase.cpp
+[ 46% 33116/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLVMCodeGenerator.cpp
+[ 46% 33117/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLCore.cpp
+[ 46% 33118/70835] //external/skia:libskia_renderengine clang++ src/sksl/codegen/SkSLSPIRVCodeGenerator.cpp
+[ 46% 33119/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLExpression.cpp
+[ 46% 33120/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLFunction.cpp
+[ 46% 33121/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLLayout.cpp
+[ 46% 33122/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLStatement.cpp
+[ 46% 33123/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLRuntimeEffects.cpp
+[ 46% 33124/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLType.cpp
+[ 46% 33125/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/priv/DSLFPs.cpp
+[ 46% 33126/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/DSLVar.cpp
+[ 46% 33127/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLBinaryExpression.cpp
+[ 46% 33128/70835] //external/skia:libskia_renderengine clang++ src/sksl/dsl/priv/DSLWriter.cpp
+[ 46% 33129/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLBlock.cpp
+[ 46% 33130/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructor.cpp
+[ 46% 33131/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorArray.cpp
+[ 46% 33132/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorCompound.cpp
+[ 46% 33133/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorCompoundCast.cpp
+[ 46% 33134/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorDiagonalMatrix.cpp
+[ 46% 33135/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorMatrixResize.cpp
+[ 46% 33136/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorScalarCast.cpp
+[ 46% 33137/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorSplat.cpp
+[ 46% 33138/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLDoStatement.cpp
+[ 46% 33139/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLConstructorStruct.cpp
+[ 46% 33140/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLFieldAccess.cpp
+[ 46% 33141/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLExpressionStatement.cpp
+[ 46% 33142/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLForStatement.cpp
+[ 46% 33143/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLIfStatement.cpp
+[ 46% 33144/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLPostfixExpression.cpp
+[ 46% 33145/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLFunctionDeclaration.cpp
+[ 46% 33146/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLIndexExpression.cpp
+[ 46% 33147/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLFunctionCall.cpp
+[ 46% 33148/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLPrefixExpression.cpp
+[ 46% 33149/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLSetting.cpp
+[ 46% 33150/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLSwitchStatement.cpp
+[ 46% 33151/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLSwizzle.cpp
+[ 46% 33152/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLTernaryExpression.cpp
+[ 46% 33153/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLSymbolTable.cpp
+[ 46% 33154/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLVarDeclarations.cpp
+[ 46% 33155/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLType.cpp
+[ 46% 33156/70835] //external/skia:libskia_renderengine clang++ src/utils/SkBase64.cpp
+[ 46% 33157/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLVariable.cpp
+[ 46% 33158/70835] //external/skia:libskia_renderengine clang++ src/utils/SkAnimCodecPlayer.cpp
+[ 46% 33159/70835] //external/skia:libskia_renderengine clang++ src/utils/SkCamera.cpp
+[ 46% 33160/70835] //external/skia:libskia_renderengine clang++ src/utils/SkCanvasStack.cpp
+[ 46% 33161/70835] //external/skia:libskia_renderengine clang++ src/utils/SkCharToGlyphCache.cpp
+[ 46% 33162/70835] //external/skia:libskia_renderengine clang++ src/sksl/ir/SkSLVariableReference.cpp
+[ 46% 33163/70835] //external/skia:libskia_renderengine clang++ src/utils/SkCanvasStateUtils.cpp
+[ 46% 33164/70835] //external/skia:libskia_renderengine clang++ src/utils/SkClipStackUtils.cpp
+[ 46% 33165/70835] //external/skia:libskia_renderengine clang++ src/utils/SkEventTracer.cpp
+[ 46% 33166/70835] //external/skia:libskia_renderengine clang++ src/utils/SkFloatToDecimal.cpp
+[ 46% 33167/70835] //external/skia:libskia_renderengine clang++ src/utils/SkDashPath.cpp
+[ 46% 33168/70835] //external/skia:libskia_renderengine clang++ src/utils/SkMatrix22.cpp
+[ 46% 33169/70835] //external/skia:libskia_renderengine clang++ src/utils/SkJSONWriter.cpp
+[ 46% 33170/70835] //external/skia:libskia_renderengine clang++ src/utils/SkCustomTypeface.cpp
+[ 46% 33171/70835] //external/skia:libskia_renderengine clang++ src/utils/SkJSON.cpp
+[ 46% 33172/70835] //external/skia:libskia_renderengine clang++ src/utils/SkNWayCanvas.cpp
+[ 46% 33173/70835] //external/skia:libskia_renderengine clang++ src/utils/SkMultiPictureDocument.cpp
+[ 46% 33174/70835] //external/skia:libskia_renderengine clang++ src/utils/SkNullCanvas.cpp
+[ 46% 33175/70835] //external/skia:libskia_renderengine clang++ src/utils/SkOSPath.cpp
+[ 46% 33176/70835] //external/skia:libskia_renderengine clang++ src/utils/SkParse.cpp
+[ 46% 33177/70835] //external/skia:libskia_renderengine clang++ src/utils/SkOrderedFontMgr.cpp
+[ 46% 33178/70835] //external/skia:libskia_renderengine clang++ src/utils/SkPaintFilterCanvas.cpp
+[ 46% 33179/70835] //external/skia:libskia_renderengine clang++ src/utils/SkParseColor.cpp
+[ 46% 33180/70835] //external/skia:libskia_renderengine clang++ src/utils/SkParsePath.cpp
+[ 46% 33181/70835] //external/skia:libskia_renderengine clang++ src/utils/SkPatchUtils.cpp
+[ 46% 33182/70835] //external/skia:libskia_renderengine clang++ src/utils/SkPolyUtils.cpp
+[ 46% 33183/70835] //external/skia:libskia_renderengine clang++ src/utils/SkShadowTessellator.cpp
+[ 46% 33184/70835] //external/skia:libskia_renderengine clang++ src/utils/SkThreadUtils_pthread.cpp
+[ 46% 33185/70835] //external/skia:libskia_renderengine clang++ src/utils/SkThreadUtils_win.cpp
+[ 46% 33186/70835] //external/skia:libskia_renderengine clang++ src/utils/SkUTF.cpp
+[ 46% 33187/70835] //external/skia:libskia_renderengine clang++ src/utils/mac/SkCTFont.cpp
+[ 46% 33188/70835] //external/skia:libskia_renderengine clang++ src/utils/mac/SkCreateCGImageRef.cpp
+[ 46% 33189/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkAutoCoInitialize.cpp
+[ 46% 33190/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkDWrite.cpp
+[ 46% 33191/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkDWriteFontFileStream.cpp
+[ 46% 33192/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkDWriteGeometrySink.cpp
+[ 46% 33193/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkHRESULT.cpp
+[ 46% 33194/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkIStream.cpp
+[ 46% 33195/70835] //external/skia:libskia_renderengine clang++ src/utils/win/SkWGL_win.cpp
+[ 46% 33196/70835] //external/skia:libskia_renderengine clang++ src/utils/SkTextUtils.cpp
+[ 46% 33197/70835] //external/skia:libskia_renderengine clang++ src/utils/SkShaperJSONWriter.cpp
+[ 46% 33198/70835] //external/skia:libskia_renderengine clang++ third_party/skcms/skcms.cc
+[ 46% 33199/70835] //external/skia:libskia_renderengine clang++ tools/SkSharingProc.cpp
+[ 46% 33200/70835] //external/skia:libskia_renderengine clang++ src/utils/SkShadowUtils.cpp
+[ 46% 33201/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_decompress.cpp
+[ 46% 33202/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_format.cpp
+[ 46% 33203/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_writer.cpp
+[ 46% 33204/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_reader.cpp
+[ 46% 33205/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow static link libsnapshot_cow.a
+[ 46% 33206/70835] target Prebuilt: libsnapshot_cow (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libsnapshot_cow_intermediates/libsnapshot_cow.a)
+[ 46% 33207/70835] //external/skia:libskia_renderengine clang++ third_party/vulkanmemoryallocator/GrVulkanMemoryAllocator.cpp
+[ 46% 33208/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_decompress.cpp
+[ 46% 33209/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_format.cpp
+[ 46% 33210/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_writer.cpp
+[ 46% 33211/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ cow_reader.cpp
+[ 46% 33212/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_cow static link libsnapshot_cow.a
+[ 46% 33213/70835] //system/media/audio_utils:libsndfile clang tinysndfile.c
+[ 46% 33214/70835] //system/media/audio_utils:libsndfile static link libsndfile.a
+[ 46% 33215/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_snapuserd clang++ snapuserd_client.cpp
+[ 46% 33216/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_data.c
+[ 46% 33217/70835] //system/keymaster:libsoft_attestation_cert clang++ contexts/soft_attestation_cert.cpp
+[ 46% 33218/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_dlssynth.c
+[ 46% 33219/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_flog.c
+[ 46% 33220/70835] //external/sonic:libsonic clang sonic.c
+[ 46% 33221/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_imelodydata.c
+[ 46% 33222/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_math.c
+[ 46% 33223/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_imelody.c
+[ 46% 33224/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_midi.c
+[ 46% 33225/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_mididata.c
+[ 46% 33226/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_mixbuf.c
+[ 46% 33227/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_mixer.c
+[ 46% 33228/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_mdls.c
+[ 46% 33229/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_otadata.c
+[ 46% 33230/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_ota.c
+[ 46% 33231/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_pan.c
+[ 46% 33232/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_pcm.c
+[ 46% 33233/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_snapuserd clang++ snapuserd_client.cpp
+[ 46% 33234/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_pcmdata.c
+[ 46% 33235/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_reverbdata.c
+[ 46% 33236/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_public.c
+[ 46% 33237/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_rtttldata.c
+[ 46% 33238/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_rtttl.c
+[ 46% 33239/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_reverb.c
+[ 46% 33240/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_smfdata.c
+[ 46% 33241/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_wtengine.c
+[ 46% 33242/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_smf.c
+[ 46% 33243/70835] //system/keymaster:libsoft_attestation_cert clang-tidy contexts/soft_attestation_cert.cpp
+[ 46% 33244/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_xmfdata.c
+[ 46% 33245/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_wtsynth.c
+[ 46% 33246/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_voicemgt.c
+[ 46% 33247/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/eas_xmf.c
+[ 46% 33248/70835] //external/sonivox/arm-wt-22k:libsonivox clang host_src/eas_config.c
+[ 46% 33249/70835] //external/sonivox/arm-wt-22k:libsonivox clang host_src/eas_report.c
+[ 46% 33250/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/ARM-E_filter_gnu.s
+[ 46% 33251/70835] //external/sonivox/arm-wt-22k:libsonivox clang host_src/eas_hostmm.c
+[ 46% 33252/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/ARM-E_mastergain_gnu.s
+[ 46% 33253/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_data.c [apex29]
+[ 46% 33254/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_flog.c [apex29]
+[ 46% 33255/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/jet.c
+[ 46% 33256/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_dlssynth.c [apex29]
+[ 46% 33257/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_imelodydata.c [apex29]
+[ 46% 33258/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_math.c [apex29]
+[ 46% 33259/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_midi.c [apex29]
+[ 46% 33260/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_mididata.c [apex29]
+[ 46% 33261/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_imelody.c [apex29]
+[ 46% 33262/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_mixbuf.c [apex29]
+[ 46% 33263/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_mixer.c [apex29]
+[ 46% 33264/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_otadata.c [apex29]
+[ 46% 33265/70835] //external/sonivox/arm-wt-22k:libsonivox clang lib_src/wt_22khz.c
+[ 46% 33266/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_pan.c [apex29]
+[ 46% 33267/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_pcm.c [apex29]
+[ 46% 33268/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_mdls.c [apex29]
+[ 46% 33269/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_ota.c [apex29]
+[ 46% 33270/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_reverbdata.c [apex29]
+[ 46% 33271/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_pcmdata.c [apex29]
+[ 46% 33272/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_rtttldata.c [apex29]
+[ 46% 33273/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_public.c [apex29]
+[ 46% 33274/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_smfdata.c [apex29]
+[ 46% 33275/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_rtttl.c [apex29]
+[ 46% 33276/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_reverb.c [apex29]
+[ 46% 33277/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_smf.c [apex29]
+[ 46% 33278/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_wtengine.c [apex29]
+[ 46% 33279/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_xmfdata.c [apex29]
+[ 46% 33280/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_wtsynth.c [apex29]
+[ 46% 33281/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_xmf.c [apex29]
+[ 46% 33282/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang host_src/eas_config.c [apex29]
+[ 46% 33283/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang host_src/eas_report.c [apex29]
+[ 46% 33284/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang host_src/eas_hostmm.c [apex29]
+[ 46% 33285/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/ARM-E_filter_gnu.s [apex29]
+[ 46% 33286/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/ARM-E_mastergain_gnu.s [apex29]
+[ 46% 33287/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/eas_voicemgt.c [apex29]
+[ 46% 33288/70835] //system/core/libsparse:libsparse clang++ backed_block.cpp
+[ 46% 33289/70835] //system/core/libsparse:libsparse clang++ sparse.cpp
+[ 46% 33290/70835] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp
+[ 46% 33291/70835] //system/core/libsparse:libsparse clang++ sparse_err.cpp
+[ 46% 33292/70835] //system/core/libsparse:libsparse clang++ backed_block.cpp
+[ 47% 33293/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet clang lib_src/wt_22khz.c [apex29]
+[ 47% 33294/70835] //system/core/libsparse:libsparse clang++ output_file.cpp
+[ 47% 33295/70835] //external/sonivox/arm-wt-22k:libsonivoxwithoutjet static link libsonivoxwithoutjet.a [apex29]
+[ 47% 33296/70835] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp
+[ 47% 33297/70835] //system/core/libsparse:libsparse clang++ sparse_err.cpp
+[ 47% 33298/70835] //system/core/libsparse:libsparse clang++ sparse.cpp
+[ 47% 33299/70835] //system/core/libsparse:libsparse clang++ backed_block.cpp [linux_glibc]
+[ 47% 33300/70835] //system/core/libsparse:libsparse clang++ sparse_read.cpp
+[ 47% 33301/70835] //system/core/libsparse:libsparse static link libsparse.a
+[ 47% 33302/70835] target Prebuilt: libsparse (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libsparse_intermediates/libsparse.a)
+[ 47% 33303/70835] //system/core/libsparse:libsparse clang++ output_file.cpp
+[ 47% 33304/70835] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp [linux_glibc]
+[ 47% 33305/70835] //system/core/libsparse:libsparse clang++ sparse.cpp [linux_glibc]
+[ 47% 33306/70835] //system/core/libsparse:libsparse clang++ sparse_err.cpp [linux_glibc]
+[ 47% 33307/70835] //system/core/libsparse:libsparse clang++ backed_block.cpp [linux_glibc x86]
+[ 47% 33308/70835] //system/core/libsparse:libsparse clang++ sparse_read.cpp
+[ 47% 33309/70835] //system/core/libsparse:libsparse clang++ output_file.cpp [linux_glibc]
+[ 47% 33310/70835] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp [linux_glibc x86]
+[ 47% 33311/70835] //system/core/libsparse:libsparse clang++ sparse_err.cpp [linux_glibc x86]
+[ 47% 33312/70835] //system/core/libsparse:libsparse clang++ sparse.cpp [linux_glibc x86]
+[ 47% 33313/70835] //system/core/libsparse:libsparse clang++ sparse_read.cpp [linux_glibc]
+[ 47% 33314/70835] //system/core/libsparse:libsparse static link libsparse.a [linux_glibc]
+[ 47% 33315/70835] //system/core/libsparse:libsparse clang++ output_file.cpp [linux_glibc x86]
+[ 47% 33316/70835] //external/speex:libspeexresampler clang libspeexdsp/resample.c
+[ 47% 33317/70835] //external/speex:libspeexresampler clang libspeexdsp/resample.c
+[ 47% 33318/70835] //system/core/libsparse:libsparse clang++ sparse_read.cpp [linux_glibc x86]
+[ 47% 33319/70835] //system/core/libsparse:libsparse static link libsparse.a [linux_glibc x86]
+[ 47% 33320/70835] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp
+[ 47% 33321/70835] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp
+[ 47% 33322/70835] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp
+[ 47% 33323/70835] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp [linux_glibc]
+[ 47% 33324/70835] //external/sqlite/android:libsqlite3_android static link libsqlite3_android.a
+[ 47% 33325/70835] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp [linux_glibc]
+[ 47% 33326/70835] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c
+[ 47% 33327/70835] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a
+[ 47% 33328/70835] target Prebuilt: libsquashfs_utils (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libsquashfs_utils_intermediates/libsquashfs_utils.a)
+[ 47% 33329/70835] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c
+[ 47% 33330/70835] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp [linux_glibc]
+[ 47% 33331/70835] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c [linux_glibc]
+[ 47% 33332/70835] //external/sqlite/android:libsqlite3_android static link libsqlite3_android.a [linux_glibc]
+[ 47% 33333/70835] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a [linux_glibc]
+[ 47% 33334/70835] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c [linux_glibc x86]
+[ 47% 33335/70835] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a [linux_glibc x86]
+[ 47% 33336/70835] //external/openssh:libssh clang addrmatch.c
+[ 47% 33337/70835] //external/openssh:libssh clang atomicio.c
+[ 47% 33338/70835] //external/openssh:libssh clang authfile.c
+[ 47% 33339/70835] //external/openssh:libssh clang authfd.c
+[ 47% 33340/70835] //external/openssh:libssh clang canohost.c
+[ 47% 33341/70835] //external/openssh:libssh clang bitmap.c
+[ 47% 33342/70835] //external/openssh:libssh clang chacha.c
+[ 47% 33343/70835] //external/openssh:libssh clang cipher-aes.c
+[ 47% 33344/70835] //external/openssh:libssh clang cipher-aesctr.c
+[ 47% 33345/70835] //external/openssh:libssh clang cipher-chachapoly.c
+[ 47% 33346/70835] //external/openssh:libssh clang cipher-ctr.c
+[ 47% 33347/70835] //external/openssh:libssh clang cipher.c
+[ 47% 33348/70835] //external/openssh:libssh clang cleanup.c
+[ 47% 33349/70835] //external/openssh:libssh clang compat.c
+[ 47% 33350/70835] //external/openssh:libssh clang dh.c
+[ 47% 33351/70835] //external/openssh:libssh clang digest-openssl.c
+[ 47% 33352/70835] //external/openssh:libssh clang channels.c
+[ 47% 33353/70835] //external/openssh:libssh clang dispatch.c
+[ 47% 33354/70835] //external/openssh:libssh clang dns.c
+[ 47% 33355/70835] //external/openssh:libssh clang entropy.c
+[ 47% 33356/70835] //external/openssh:libssh clang ed25519.c
+[ 47% 33357/70835] //external/openssh:libssh clang fatal.c
+[ 47% 33358/70835] //external/openssh:libssh clang fe25519.c
+[ 47% 33359/70835] //external/openssh:libssh clang gss-genr.c
+[ 47% 33360/70835] //external/openssh:libssh clang ge25519.c
+[ 47% 33361/70835] //external/openssh:libssh clang hash.c
+[ 47% 33362/70835] //external/openssh:libssh clang hmac.c
+[ 47% 33363/70835] //external/openssh:libssh clang hostfile.c
+[ 47% 33364/70835] //external/openssh:libssh clang kexc25519.c
+[ 47% 33365/70835] //external/openssh:libssh clang kex.c
+[ 47% 33366/70835] //external/openssh:libssh clang kexdh.c
+[ 47% 33367/70835] //external/openssh:libssh clang kexecdh.c
+[ 47% 33368/70835] //external/openssh:libssh clang kexgen.c
+[ 47% 33369/70835] //external/openssh:libssh clang kexgex.c
+[ 47% 33370/70835] //external/openssh:libssh clang kexsntrup4591761x25519.c
+[ 47% 33371/70835] //external/openssh:libssh clang kexgexc.c
+[ 47% 33372/70835] //external/openssh:libssh clang log.c
+[ 47% 33373/70835] //external/openssh:libssh clang mac.c
+[ 47% 33374/70835] //external/openssh:libssh clang match.c
+[ 47% 33375/70835] //external/openssh:libssh clang krl.c
+[ 47% 33376/70835] //external/openssh:libssh clang misc.c
+[ 47% 33377/70835] //external/openssh:libssh clang moduli.c
+[ 47% 33378/70835] //external/openssh:libssh clang monitor_fdpass.c
+[ 47% 33379/70835] //external/openssh:libssh clang msg.c
+[ 47% 33380/70835] //external/openssh:libssh clang nchan.c
+[ 47% 33381/70835] //external/openssh:libssh clang openbsd-compat/bcrypt_pbkdf.c
+[ 47% 33382/70835] //external/openssh:libssh clang openbsd-compat/bindresvport.c
+[ 47% 33383/70835] //external/openssh:libssh clang openbsd-compat/bsd-closefrom.c
+[ 47% 33384/70835] //external/openssh:libssh clang openbsd-compat/bsd-err.c
+[ 47% 33385/70835] //external/openssh:libssh clang openbsd-compat/blowfish.c
+[ 47% 33386/70835] //external/openssh:libssh clang openbsd-compat/bsd-getpagesize.c
+[ 47% 33387/70835] //external/openssh:libssh clang openbsd-compat/bsd-getpeereid.c
+[ 47% 33388/70835] //external/openssh:libssh clang openbsd-compat/bsd-malloc.c
+[ 47% 33389/70835] //external/openssh:libssh clang openbsd-compat/bsd-misc.c
+[ 47% 33390/70835] //external/openssh:libssh clang openbsd-compat/bsd-openpty.c
+[ 47% 33391/70835] //external/openssh:libssh clang openbsd-compat/bsd-statvfs.c
+[ 47% 33392/70835] //external/openssh:libssh clang openbsd-compat/bsd-signal.c
+[ 47% 33393/70835] //external/openssh:libssh clang openbsd-compat/explicit_bzero.c
+[ 47% 33394/70835] //external/openssh:libssh clang openbsd-compat/fmt_scaled.c
+[ 47% 33395/70835] //external/openssh:libssh clang openbsd-compat/freezero.c
+[ 47% 33396/70835] //external/openssh:libssh clang openbsd-compat/getopt_long.c
+[ 47% 33397/70835] //external/openssh:libssh clang openbsd-compat/libressl-api-compat.c
+[ 47% 33398/70835] //external/openssh:libssh clang openbsd-compat/openssl-compat.c
+[ 47% 33399/70835] //external/openssh:libssh clang openbsd-compat/glob.c
+[ 47% 33400/70835] //external/openssh:libssh clang openbsd-compat/port-linux.c
+[ 47% 33401/70835] //external/openssh:libssh clang openbsd-compat/port-net.c
+[ 47% 33402/70835] //external/openssh:libssh clang openbsd-compat/pwcache.c
+[ 47% 33403/70835] //external/openssh:libssh clang openbsd-compat/reallocarray.c
+[ 47% 33404/70835] //external/openssh:libssh clang openbsd-compat/readpassphrase.c
+[ 47% 33405/70835] //external/openssh:libssh clang openbsd-compat/recallocarray.c
+[ 47% 33406/70835] //external/openssh:libssh clang openbsd-compat/rresvport.c
+[ 47% 33407/70835] //external/openssh:libssh clang openbsd-compat/setproctitle.c
+[ 47% 33408/70835] //external/openssh:libssh clang openbsd-compat/strcasestr.c
+[ 47% 33409/70835] //external/openssh:libssh clang openbsd-compat/strmode.c
+[ 47% 33410/70835] //external/openssh:libssh clang openbsd-compat/strtonum.c
+[ 47% 33411/70835] //external/openssh:libssh clang openbsd-compat/timingsafe_bcmp.c
+[ 47% 33412/70835] //external/openssh:libssh clang openbsd-compat/vis.c
+[ 47% 33413/70835] //external/openssh:libssh clang platform-misc.c
+[ 47% 33414/70835] //external/openssh:libssh clang platform-pledge.c
+[ 47% 33415/70835] //external/openssh:libssh clang poly1305.c
+[ 47% 33416/70835] //external/openssh:libssh clang packet.c
+[ 47% 33417/70835] //external/openssh:libssh clang readpass.c
+[ 47% 33418/70835] //external/openssh:libssh clang rijndael.c
+[ 47% 33419/70835] //external/openssh:libssh clang sc25519.c
+[ 47% 33420/70835] //external/openssh:libssh clang sntrup4591761.c
+[ 47% 33421/70835] //external/openssh:libssh clang ssh-dss.c
+[ 47% 33422/70835] //external/openssh:libssh clang ssh-ecdsa.c
+[ 47% 33423/70835] //external/openssh:libssh clang ssh-ecdsa-sk.c
+[ 47% 33424/70835] //external/openssh:libssh clang ssh-ed25519.c
+[ 47% 33425/70835] //external/openssh:libssh clang ssh-ed25519-sk.c
+[ 47% 33426/70835] //external/openssh:libssh clang smult_curve25519_ref.c
+[ 47% 33427/70835] //external/openssh:libssh clang ssh-rsa.c
+[ 47% 33428/70835] //external/openssh:libssh clang sshbuf-io.c
+[ 47% 33429/70835] //external/openssh:libssh clang ssh-sk.c
+[ 47% 33430/70835] //external/openssh:libssh clang sshbuf-getput-crypto.c
+[ 47% 33431/70835] //external/openssh:libssh clang sshbuf-getput-basic.c
+[ 47% 33432/70835] //external/openssh:libssh clang sshbuf-misc.c
+[ 47% 33433/70835] //external/openssh:libssh clang ssherr.c
+[ 47% 33434/70835] //external/openssh:libssh clang sshbuf.c
+[ 47% 33435/70835] //external/openssh:libssh clang ttymodes.c
+[ 47% 33436/70835] //external/openssh:libssh clang uidswap.c
+[ 47% 33437/70835] //external/openssh:libssh clang umac.c
+[ 47% 33438/70835] //external/openssh:libssh clang umac128.c
+[ 47% 33439/70835] //external/openssh:libssh clang utf8.c
+[ 47% 33440/70835] //external/openssh:libssh clang verify.c
+[ 47% 33441/70835] //external/openssh:libssh clang sshkey.c
+[ 47% 33442/70835] //external/openssh:libssh clang xmalloc.c
+[ 47% 33443/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc
+[ 47% 33444/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc
+[ 47% 33445/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc
+[ 47% 33446/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc
+[ 47% 33447/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc
+[ 47% 33448/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc
+[ 47% 33449/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc
+[ 47% 33450/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc
+[ 47% 33451/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc
+[ 47% 33452/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc
+[ 47% 33453/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc
+[ 47% 33454/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc
+[ 47% 33455/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc
+[ 47% 33456/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc
+[ 47% 33457/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc
+[ 47% 33458/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc
+[ 47% 33459/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc
+[ 47% 33460/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc
+[ 47% 33461/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc
+[ 47% 33462/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc
+[ 47% 33463/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc
+[ 47% 33464/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc
+[ 47% 33465/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc
+[ 47% 33466/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc
+[ 47% 33467/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc
+[ 47% 33468/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc
+[ 47% 33469/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc
+[ 47% 33470/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc
+[ 47% 33471/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc
+[ 47% 33472/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc
+[ 47% 33473/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc
+[ 47% 33474/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc
+[ 47% 33475/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc
+[ 47% 33476/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc
+[ 47% 33477/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc
+[ 47% 33478/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc [apex10000]
+[ 47% 33479/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc
+[ 47% 33480/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc [apex10000]
+[ 47% 33481/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc [apex10000]
+[ 47% 33482/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc [apex10000]
+[ 47% 33483/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc [apex10000]
+[ 47% 33484/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc [apex10000]
+[ 47% 33485/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc [apex10000]
+[ 47% 33486/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc [apex10000]
+[ 47% 33487/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc [apex10000]
+[ 47% 33488/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc [apex10000]
+[ 47% 33489/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc [apex10000]
+[ 47% 33490/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc [apex10000]
+[ 47% 33491/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc [apex10000]
+[ 47% 33492/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc [apex10000]
+[ 47% 33493/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc [apex10000]
+[ 47% 33494/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc [apex10000]
+[ 47% 33495/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc [apex10000]
+[ 47% 33496/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc [apex10000]
+[ 47% 33497/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc [apex10000]
+[ 47% 33498/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc [apex10000]
+[ 47% 33499/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [apex10000]
+[ 47% 33500/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [apex10000]
+[ 47% 33501/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [apex10000]
+[ 47% 33502/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [apex10000]
+[ 47% 33503/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [apex10000]
+[ 47% 33504/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc [apex10000]
+[ 47% 33505/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc [apex10000]
+[ 47% 33506/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc [apex10000]
+[ 47% 33507/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc [apex10000]
+[ 47% 33508/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc [apex10000]
+[ 47% 33509/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc [apex10000]
+[ 47% 33510/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc [apex10000]
+[ 47% 33511/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc [apex10000]
+[ 47% 33512/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc [apex10000]
+[ 47% 33513/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc [apex10000]
+[ 47% 33514/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc [apex29]
+[ 47% 33515/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [apex10000]
+[ 47% 33516/70835] //external/boringssl:libssl static link libssl.a [apex10000]
+[ 47% 33517/70835] //external/sqlite/dist:libsqlite clang sqlite3.c
+[ 47% 33518/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc [apex29]
+[ 47% 33519/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc [apex29]
+[ 47% 33520/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc [apex29]
+[ 47% 33521/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc [apex29]
+[ 47% 33522/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc [apex29]
+[ 47% 33523/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc [apex29]
+[ 47% 33524/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc [apex29]
+[ 47% 33525/70835] //external/sqlite/dist:libsqlite clang sqlite3.c [linux_glibc]
+[ 47% 33526/70835] //external/sqlite/dist:libsqlite link libsqlite.so [linux_glibc]
+[ 47% 33527/70835] //external/sqlite/dist:libsqlite install libsqlite.so [linux_glibc]
+[ 47% 33528/70835] host Prebuilt: libsqlite (out/host/linux-x86/obj/SHARED_LIBRARIES/libsqlite_intermediates/libsqlite.so)
+[ 47% 33529/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc [apex29]
+[ 47% 33530/70835] Install: out/host/linux-x86/lib64/libsqlite.so
+[ 47% 33531/70835] //external/sqlite/dist:libsqlite static link libsqlite.a [linux_glibc]
+[ 47% 33532/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc [apex29]
+[ 47% 33533/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc [apex29]
+[ 47% 33534/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc [apex29]
+[ 47% 33535/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc [apex29]
+[ 47% 33536/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc [apex29]
+[ 47% 33537/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc [apex29]
+[ 47% 33538/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc [apex29]
+[ 47% 33539/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc [apex29]
+[ 47% 33540/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc [apex29]
+[ 47% 33541/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc [apex29]
+[ 47% 33542/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc [apex29]
+[ 47% 33543/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [apex29]
+[ 47% 33544/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [apex29]
+[ 47% 33545/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [apex29]
+[ 47% 33546/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [apex29]
+[ 47% 33547/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc [apex29]
+[ 47% 33548/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc [apex29]
+[ 47% 33549/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [apex29]
+[ 47% 33550/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc [apex29]
+[ 47% 33551/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc [apex29]
+[ 47% 33552/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc [apex29]
+[ 47% 33553/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc [apex29]
+[ 47% 33554/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc [apex29]
+[ 47% 33555/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc [apex29]
+[ 47% 33556/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc [apex29]
+[ 47% 33557/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc [apex29]
+[ 47% 33558/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc
+[ 47% 33559/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [apex29]
+[ 47% 33560/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc
+[ 47% 33561/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc
+[ 47% 33562/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc
+[ 47% 33563/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc
+[ 47% 33564/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc
+[ 47% 33565/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc
+[ 47% 33566/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc
+[ 47% 33567/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc
+[ 47% 33568/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc
+[ 47% 33569/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc
+[ 47% 33570/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc
+[ 47% 33571/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc
+[ 47% 33572/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc
+[ 47% 33573/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc
+[ 47% 33574/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc
+[ 47% 33575/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc
+[ 47% 33576/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc
+[ 47% 33577/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc
+[ 47% 33578/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc
+[ 47% 33579/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc
+[ 47% 33580/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc
+[ 47% 33581/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc
+[ 47% 33582/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc
+[ 47% 33583/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc
+[ 47% 33584/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc
+[ 47% 33585/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc
+[ 47% 33586/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc
+[ 47% 33587/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc
+[ 47% 33588/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc
+[ 47% 33589/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc
+[ 47% 33590/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc
+[ 47% 33591/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc
+[ 47% 33592/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc
+[ 47% 33593/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc
+[ 47% 33594/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc
+[ 47% 33595/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc
+[ 47% 33596/70835] //external/boringssl:libssl static link libssl.a
+[ 47% 33597/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc
+[ 47% 33598/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc
+[ 47% 33599/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc
+[ 47% 33600/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc
+[ 47% 33601/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc
+[ 47% 33602/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc
+[ 47% 33603/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc
+[ 47% 33604/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc
+[ 47% 33605/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc
+[ 47% 33606/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc
+[ 47% 33607/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc
+[ 47% 33608/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc
+[ 47% 33609/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc
+[ 47% 33610/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc
+[ 47% 33611/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc
+[ 47% 33612/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc
+[ 47% 33613/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc
+[ 47% 33614/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc
+[ 47% 33615/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc
+[ 47% 33616/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc
+[ 47% 33617/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc
+[ 47% 33618/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc
+[ 47% 33619/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc
+[ 47% 33620/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc
+[ 47% 33621/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc
+[ 47% 33622/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc
+[ 47% 33623/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc
+[ 47% 33624/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc
+[ 47% 33625/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc
+[ 47% 33626/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc
+[ 47% 33627/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc
+[ 47% 33628/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc
+[ 47% 33629/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc
+[ 47% 33630/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc
+[ 47% 33631/70835] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc [linux_glibc]
+[ 47% 33632/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc
+[ 47% 33633/70835] //external/boringssl:libssl clang++ src/ssl/d1_both.cc [linux_glibc]
+[ 47% 33634/70835] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc [linux_glibc]
+[ 47% 33635/70835] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc [linux_glibc]
+[ 47% 33636/70835] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc [linux_glibc]
+[ 47% 33637/70835] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc [linux_glibc]
+[ 47% 33638/70835] //external/boringssl:libssl clang++ src/ssl/dtls_record.cc [linux_glibc]
+[ 47% 33639/70835] //external/boringssl:libssl clang++ src/ssl/handshake.cc [linux_glibc]
+[ 47% 33640/70835] //external/boringssl:libssl clang++ src/ssl/handoff.cc [linux_glibc]
+[ 47% 33641/70835] //external/boringssl:libssl clang++ src/ssl/s3_lib.cc [linux_glibc]
+[ 47% 33642/70835] //external/boringssl:libssl clang++ src/ssl/s3_both.cc [linux_glibc]
+[ 47% 33643/70835] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc [linux_glibc]
+[ 47% 33644/70835] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc [linux_glibc]
+[ 47% 33645/70835] //external/boringssl:libssl clang++ src/ssl/s3_pkt.cc [linux_glibc]
+[ 47% 33646/70835] //external/boringssl:libssl clang++ src/ssl/ssl_buffer.cc [linux_glibc]
+[ 47% 33647/70835] //external/boringssl:libssl clang++ src/ssl/ssl_aead_ctx.cc [linux_glibc]
+[ 47% 33648/70835] //external/boringssl:libssl clang++ src/ssl/ssl_asn1.cc [linux_glibc]
+[ 47% 33649/70835] //external/boringssl:libssl clang++ src/ssl/ssl_file.cc [linux_glibc]
+[ 47% 33650/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cert.cc [linux_glibc]
+[ 47% 33651/70835] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [linux_glibc]
+[ 47% 33652/70835] //external/boringssl:libssl clang++ src/ssl/ssl_cipher.cc [linux_glibc]
+[ 47% 33653/70835] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [linux_glibc]
+[ 47% 33654/70835] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [linux_glibc]
+[ 47% 33655/70835] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [linux_glibc]
+[ 47% 33656/70835] //external/boringssl:libssl clang++ src/ssl/ssl_transcript.cc [linux_glibc]
+[ 47% 33657/70835] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [linux_glibc]
+[ 47% 33658/70835] //external/boringssl:libssl clang++ src/ssl/ssl_versions.cc [linux_glibc]
+[ 47% 33659/70835] //external/boringssl:libssl clang++ src/ssl/t1_enc.cc [linux_glibc]
+[ 47% 33660/70835] //external/boringssl:libssl clang++ src/ssl/ssl_x509.cc [linux_glibc]
+[ 47% 33661/70835] //external/boringssl:libssl clang++ src/ssl/tls13_both.cc [linux_glibc]
+[ 47% 33662/70835] //external/boringssl:libssl clang++ src/ssl/tls13_enc.cc [linux_glibc]
+[ 47% 33663/70835] //external/boringssl:libssl clang++ src/ssl/tls13_client.cc [linux_glibc]
+[ 47% 33664/70835] //external/boringssl:libssl clang++ src/ssl/t1_lib.cc [linux_glibc]
+[ 47% 33665/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/add.cpp
+[ 47% 33666/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/az_lsp.cpp
+[ 47% 33667/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bitno_tab.cpp
+[ 47% 33668/70835] //external/boringssl:libssl clang++ src/ssl/tls13_server.cc [linux_glibc]
+[ 47% 33669/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bitreorder_tab.cpp
+[ 47% 33670/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bits2prm.cpp
+[ 47% 33671/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/c2_9pf_tab.cpp
+[ 47% 33672/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/copy.cpp
+[ 47% 33673/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/div_32.cpp
+[ 47% 33674/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/div_s.cpp
+[ 47% 33675/70835] //external/boringssl:libssl clang++ src/ssl/tls_method.cc [linux_glibc]
+[ 47% 33676/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/extract_h.cpp
+[ 47% 33677/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gains_tbl.cpp
+[ 47% 33678/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/extract_l.cpp
+[ 47% 33679/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/grid_tbl.cpp
+[ 47% 33680/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gmed_n.cpp
+[ 47% 33681/70835] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [linux_glibc]
+[ 47% 33682/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gray_tbl.cpp
+[ 47% 33683/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gc_pred.cpp
+[ 47% 33684/70835] //external/boringssl:libssl static link libssl.a [linux_glibc]
+[ 47% 33685/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/int_lpc.cpp
+[ 47% 33686/70835] //external/boringssl:libssl link libssl-host.so [linux_glibc]
+[ 47% 33687/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/inv_sqrt.cpp
+[ 47% 33688/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/inv_sqrt_tbl.cpp
+[ 47% 33689/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_abs.cpp
+[ 47% 33690/70835] //external/boringssl:libssl generate toc libssl-host.so [linux_glibc]
+[ 47% 33691/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_deposit_h.cpp
+[ 47% 33692/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_deposit_l.cpp
+[ 47% 33693/70835] //external/conscrypt:conscrypt_generate_constants link conscrypt_generate_constants [linux_glibc]
+[ 47% 33694/70835] //external/conscrypt:libconscrypt_openjdk_jni link libconscrypt_openjdk_jni.so [linux_glibc]
+[ 47% 33695/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_shr_r.cpp
+[ 47% 33696/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2.cpp
+[ 47% 33697/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2_tbl.cpp
+[ 47% 33698/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2_norm.cpp
+[ 47% 33699/70835] //external/conscrypt:libconscrypt_openjdk_jni install libconscrypt_openjdk_jni.so [linux_glibc]
+[ 47% 33700/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsfwt.cpp
+[ 47% 33701/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_lsf.cpp
+[ 47% 33702/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_az.cpp
+[ 47% 33703/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_lsf_tbl.cpp
+[ 47% 33704/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp.cpp
+[ 47% 33705/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_tab.cpp
+[ 47% 33706/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/mult_r.cpp
+[ 47% 33707/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/norm_l.cpp
+[ 47% 33708/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/norm_s.cpp
+[ 47% 33709/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/ph_disp_tab.cpp
+[ 47% 33710/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pow2_tbl.cpp
+[ 47% 33711/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pow2.cpp
+[ 47% 33712/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf.cpp
+[ 47% 33713/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pred_lt.cpp
+[ 47% 33714/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_3_tbl.cpp
+[ 47% 33715/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_5_tbl.cpp
+[ 47% 33716/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/qua_gain_tbl.cpp
+[ 47% 33717/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/reorder.cpp
+[ 47% 33718/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_5.cpp
+[ 47% 33719/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/residu.cpp
+[ 47% 33720/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_3.cpp
+[ 47% 33721/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/round.cpp
+[ 47% 33722/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/set_zero.cpp
+[ 47% 33723/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/shr_r.cpp
+[ 47% 33724/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/shr.cpp
+[ 47% 33725/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sqrt_l_tbl.cpp
+[ 47% 33726/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sub.cpp
+[ 47% 33727/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sqrt_l.cpp
+[ 47% 33728/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/weight_a.cpp
+[ 47% 33729/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/window_tab.cpp
+[ 47% 33730/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/syn_filt.cpp
+[ 47% 33731/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/add.cpp
+[ 47% 33732/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bitno_tab.cpp
+[ 47% 33733/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bitreorder_tab.cpp
+[ 47% 33734/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/c2_9pf_tab.cpp
+[ 47% 33735/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/bits2prm.cpp
+[ 47% 33736/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/az_lsp.cpp
+[ 47% 33737/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/copy.cpp
+[ 47% 33738/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/div_32.cpp
+[ 47% 33739/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/div_s.cpp
+[ 47% 33740/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/extract_h.cpp
+[ 47% 33741/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/extract_l.cpp
+[ 47% 33742/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gains_tbl.cpp
+[ 47% 33743/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gmed_n.cpp
+[ 47% 33744/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/grid_tbl.cpp
+[ 47% 33745/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/vad1.cpp
+[ 47% 33746/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gray_tbl.cpp
+[ 47% 33747/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/inv_sqrt.cpp
+[ 47% 33748/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/gc_pred.cpp
+[ 47% 33749/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/inv_sqrt_tbl.cpp
+[ 47% 33750/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/int_lpc.cpp
+[ 47% 33751/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_deposit_l.cpp
+[ 47% 33752/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_deposit_h.cpp
+[ 47% 33753/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_abs.cpp
+[ 47% 33754/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2_tbl.cpp
+[ 47% 33755/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/l_shr_r.cpp
+[ 47% 33756/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2.cpp
+[ 47% 33757/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/log2_norm.cpp
+[ 47% 33758/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsfwt.cpp
+[ 47% 33759/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_lsf.cpp
+[ 47% 33760/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp.cpp
+[ 47% 33761/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_az.cpp
+[ 47% 33762/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_lsf_tbl.cpp
+[ 47% 33763/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/lsp_tab.cpp
+[ 47% 33764/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/mult_r.cpp
+[ 47% 33765/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/norm_l.cpp
+[ 47% 33766/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/norm_s.cpp
+[ 47% 33767/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/ph_disp_tab.cpp
+[ 47% 33768/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pow2_tbl.cpp
+[ 47% 33769/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pow2.cpp
+[ 47% 33770/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf.cpp
+[ 47% 33771/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/pred_lt.cpp
+[ 47% 33772/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_3_tbl.cpp
+[ 47% 33773/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_5_tbl.cpp
+[ 47% 33774/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/qua_gain_tbl.cpp
+[ 47% 33775/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/reorder.cpp
+[ 47% 33776/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_5.cpp
+[ 47% 33777/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/round.cpp
+[ 47% 33778/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/residu.cpp
+[ 47% 33779/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/set_zero.cpp
+[ 47% 33780/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/shr.cpp
+[ 47% 33781/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/q_plsf_3.cpp
+[ 47% 33782/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sqrt_l_tbl.cpp
+[ 47% 33783/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/shr_r.cpp
+[ 47% 33784/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sqrt_l.cpp
+[ 47% 33785/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/sub.cpp
+[ 47% 33786/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/window_tab.cpp
+[ 47% 33787/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/weight_a.cpp
+[ 47% 33788/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/syn_filt.cpp
+[ 47% 33789/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/a_refl.cpp
+[ 47% 33790/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/amrdecode.cpp
+[ 47% 33791/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/agc.cpp
+[ 47% 33792/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/b_cn_cod.cpp
+[ 47% 33793/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/bgnscd.cpp
+[ 47% 33794/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d1035pf.cpp
+[ 47% 33795/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/c_g_aver.cpp
+[ 47% 33796/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_11pf.cpp
+[ 47% 33797/70835] //frameworks/av/media/codecs/amrnb/common:libstagefright_amrnb_common clang++ src/vad1.cpp
+[ 47% 33798/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_9pf.cpp
+[ 47% 33799/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d3_14pf.cpp
+[ 47% 33800/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d4_17pf.cpp
+[ 47% 33801/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_p.cpp
+[ 47% 33802/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_c.cpp
+[ 47% 33803/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d8_31pf.cpp
+[ 47% 33804/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf.cpp
+[ 47% 33805/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_5.cpp
+[ 47% 33806/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_3.cpp
+[ 47% 33807/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_gain.cpp
+[ 47% 33808/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_input_format_tab.cpp
+[ 47% 33809/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag3.cpp
+[ 47% 33810/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag6.cpp
+[ 47% 33811/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ec_gains.cpp
+[ 47% 33812/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ex_ctrl.cpp
+[ 47% 33813/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_amr.cpp
+[ 47% 33814/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/if2_to_ets.cpp
+[ 47% 33815/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/int_lsf.cpp
+[ 47% 33816/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/lsp_avg.cpp
+[ 47% 33817/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dtx_dec.cpp
+[ 47% 33818/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/post_pro.cpp
+[ 47% 33819/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/preemph.cpp
+[ 47% 33820/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ph_disp.cpp
+[ 47% 33821/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/qgain475_tab.cpp
+[ 47% 33822/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/pstfilt.cpp
+[ 47% 33823/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/wmf_to_ets.cpp
+[ 47% 33824/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/sp_dec.cpp
+[ 47% 33825/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec static link libstagefright_amrnbdec.a
+[ 47% 33826/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/amrdecode.cpp
+[ 47% 33827/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/a_refl.cpp
+[ 47% 33828/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/agc.cpp
+[ 47% 33829/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/b_cn_cod.cpp
+[ 47% 33830/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/bgnscd.cpp
+[ 47% 33831/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d1035pf.cpp
+[ 47% 33832/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_11pf.cpp
+[ 47% 33833/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/c_g_aver.cpp
+[ 47% 33834/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_9pf.cpp
+[ 47% 33835/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d3_14pf.cpp
+[ 47% 33836/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d4_17pf.cpp
+[ 47% 33837/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_p.cpp
+[ 47% 33838/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d8_31pf.cpp
+[ 47% 33839/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_c.cpp
+[ 47% 33840/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf.cpp
+[ 47% 33841/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_3.cpp
+[ 47% 33842/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_5.cpp
+[ 47% 33843/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_gain.cpp
+[ 47% 33844/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_input_format_tab.cpp
+[ 47% 33845/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag3.cpp
+[ 47% 33846/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag6.cpp
+[ 47% 33847/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ec_gains.cpp
+[ 47% 33848/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ex_ctrl.cpp
+[ 47% 33849/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_amr.cpp
+[ 47% 33850/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/int_lsf.cpp
+[ 47% 33851/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/lsp_avg.cpp
+[ 47% 33852/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/if2_to_ets.cpp
+[ 47% 33853/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dtx_dec.cpp
+[ 47% 33854/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/preemph.cpp
+[ 47% 33855/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/post_pro.cpp
+[ 47% 33856/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ph_disp.cpp
+[ 47% 33857/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/qgain475_tab.cpp
+[ 47% 33858/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/sp_dec.cpp
+[ 47% 33859/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/wmf_to_ets.cpp
+[ 47% 33860/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/pstfilt.cpp
+[ 47% 33861/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec static link libstagefright_amrnbdec.a
+[ 47% 33862/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/amrdecode.cpp
+[ 47% 33863/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/a_refl.cpp
+[ 47% 33864/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/agc.cpp
+[ 47% 33865/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/b_cn_cod.cpp
+[ 47% 33866/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_11pf.cpp
+[ 47% 33867/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/bgnscd.cpp
+[ 47% 33868/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d1035pf.cpp
+[ 47% 33869/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/c_g_aver.cpp
+[ 47% 33870/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d3_14pf.cpp
+[ 47% 33871/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d4_17pf.cpp
+[ 47% 33872/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d2_9pf.cpp
+[ 47% 33873/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_p.cpp
+[ 47% 33874/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_gain_c.cpp
+[ 47% 33875/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d8_31pf.cpp
+[ 47% 33876/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf.cpp
+[ 47% 33877/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_gain.cpp
+[ 47% 33878/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_5.cpp
+[ 47% 33879/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/d_plsf_3.cpp
+[ 47% 33880/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_input_format_tab.cpp
+[ 47% 33881/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag3.cpp
+[ 47% 33882/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_lag6.cpp
+[ 47% 33883/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ex_ctrl.cpp
+[ 47% 33884/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ec_gains.cpp
+[ 47% 33885/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dec_amr.cpp
+[ 47% 33886/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/int_lsf.cpp
+[ 47% 33887/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/lsp_avg.cpp
+[ 47% 33888/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/if2_to_ets.cpp
+[ 47% 33889/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/post_pro.cpp
+[ 47% 33890/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/preemph.cpp
+[ 47% 33891/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/dtx_dec.cpp
+[ 47% 33892/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/ph_disp.cpp
+[ 47% 33893/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/qgain475_tab.cpp
+[ 47% 33894/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/wmf_to_ets.cpp
+[ 47% 33895/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/sp_dec.cpp
+[ 47% 33896/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec clang++ src/pstfilt.cpp
+[ 47% 33897/70835] //frameworks/av/media/codecs/amrnb/dec:libstagefright_amrnbdec static link libstagefright_amrnbdec.a
+[ 47% 33898/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/amrencode.cpp
+[ 47% 33899/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/autocorr.cpp
+[ 47% 33900/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c1035pf.cpp
+[ 47% 33901/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_9pf.cpp
+[ 47% 33902/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_11pf.cpp
+[ 47% 33903/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c3_14pf.cpp
+[ 47% 33904/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c4_17pf.cpp
+[ 47% 33905/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_cor.cpp
+[ 47% 33906/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c8_31pf.cpp
+[ 47% 33907/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cbsearch.cpp
+[ 47% 33908/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_en.cpp
+[ 47% 33909/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cl_ltp.cpp
+[ 47% 33910/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/convolve.cpp
+[ 47% 33911/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x.cpp
+[ 47% 33912/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cod_amr.cpp
+[ 47% 33913/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x2.cpp
+[ 47% 33914/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h.cpp
+[ 47% 33915/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/corrwght_tab.cpp
+[ 47% 33916/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag6.cpp
+[ 47% 33917/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag3.cpp
+[ 47% 33918/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_output_format_tab.cpp
+[ 47% 33919/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_wmf.cpp
+[ 47% 33920/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/dtx_enc.cpp
+[ 47% 33921/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_if2.cpp
+[ 47% 33922/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_adapt.cpp
+[ 47% 33923/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_code.cpp
+[ 47% 33924/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/hp_max.cpp
+[ 47% 33925/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_pitch.cpp
+[ 47% 33926/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/gain_q.cpp
+[ 47% 33927/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36.cpp
+[ 47% 33928/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36_tab.cpp
+[ 47% 33929/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_extract.cpp
+[ 47% 33930/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_comp.cpp
+[ 47% 33931/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_negate.cpp
+[ 47% 33932/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind_tab.cpp
+[ 47% 33933/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind.cpp
+[ 47% 33934/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ol_ltp.cpp
+[ 47% 33935/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lpc.cpp
+[ 47% 33936/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/levinson.cpp
+[ 47% 33937/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/p_ol_wgh.cpp
+[ 47% 33938/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_big.cpp
+[ 47% 33939/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_ol.cpp
+[ 47% 33940/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/prm2bits.cpp
+[ 47% 33941/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_proc.cpp
+[ 47% 33942/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_fr.cpp
+[ 47% 33943/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_c.cpp
+[ 47% 33944/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_p.cpp
+[ 47% 33945/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qua_gain.cpp
+[ 47% 33946/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain475.cpp
+[ 47% 33947/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/s10_8pf.cpp
+[ 47% 33948/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sid_sync.cpp
+[ 47% 33949/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/set_sign.cpp
+[ 47% 33950/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain795.cpp
+[ 47% 33951/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sp_enc.cpp
+[ 47% 33952/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spreproc.cpp
+[ 47% 33953/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spstproc.cpp
+[ 47% 33954/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/amrencode.cpp
+[ 47% 33955/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ton_stab.cpp
+[ 47% 33956/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/autocorr.cpp
+[ 47% 33957/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc static link libstagefright_amrnbenc.a
+[ 47% 33958/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c1035pf.cpp
+[ 47% 33959/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_11pf.cpp
+[ 47% 33960/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_9pf.cpp
+[ 47% 33961/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c3_14pf.cpp
+[ 47% 33962/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_cor.cpp
+[ 47% 33963/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c8_31pf.cpp
+[ 47% 33964/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c4_17pf.cpp
+[ 47% 33965/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cbsearch.cpp
+[ 47% 33966/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_en.cpp
+[ 47% 33967/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cl_ltp.cpp
+[ 47% 33968/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/convolve.cpp
+[ 47% 33969/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cod_amr.cpp
+[ 47% 33970/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x2.cpp
+[ 47% 33971/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x.cpp
+[ 47% 33972/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h.cpp
+[ 47% 33973/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/corrwght_tab.cpp
+[ 47% 33974/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag6.cpp
+[ 47% 33975/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/dtx_enc.cpp
+[ 47% 33976/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag3.cpp
+[ 47% 33977/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_output_format_tab.cpp
+[ 47% 33978/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_if2.cpp
+[ 47% 33979/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_code.cpp
+[ 47% 33980/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_wmf.cpp
+[ 47% 33981/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_pitch.cpp
+[ 47% 33982/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_adapt.cpp
+[ 47% 33983/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36_tab.cpp
+[ 47% 33984/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36.cpp
+[ 47% 33985/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/hp_max.cpp
+[ 47% 33986/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/gain_q.cpp
+[ 47% 33987/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_comp.cpp
+[ 47% 33988/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_extract.cpp
+[ 47% 33989/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_negate.cpp
+[ 47% 33990/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind_tab.cpp
+[ 47% 33991/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind.cpp
+[ 47% 33992/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lpc.cpp
+[ 47% 33993/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ol_ltp.cpp
+[ 47% 33994/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/levinson.cpp
+[ 47% 33995/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/p_ol_wgh.cpp
+[ 47% 33996/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_big.cpp
+[ 47% 33997/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_ol.cpp
+[ 47% 33998/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_fr.cpp
+[ 47% 33999/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/prm2bits.cpp
+[ 47% 34000/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_proc.cpp
+[ 48% 34001/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_c.cpp
+[ 48% 34002/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_p.cpp
+[ 48% 34003/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qua_gain.cpp
+[ 48% 34004/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain475.cpp
+[ 48% 34005/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/s10_8pf.cpp
+[ 48% 34006/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sid_sync.cpp
+[ 48% 34007/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/set_sign.cpp
+[ 48% 34008/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain795.cpp
+[ 48% 34009/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sp_enc.cpp
+[ 48% 34010/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spreproc.cpp
+[ 48% 34011/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spstproc.cpp
+[ 48% 34012/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ton_stab.cpp
+[ 48% 34013/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/amrencode.cpp
+[ 48% 34014/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/autocorr.cpp
+[ 48% 34015/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc static link libstagefright_amrnbenc.a
+[ 48% 34016/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c1035pf.cpp
+[ 48% 34017/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_9pf.cpp
+[ 48% 34018/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c2_11pf.cpp
+[ 48% 34019/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c3_14pf.cpp
+[ 48% 34020/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_cor.cpp
+[ 48% 34021/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c4_17pf.cpp
+[ 48% 34022/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/c8_31pf.cpp
+[ 48% 34023/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cbsearch.cpp
+[ 48% 34024/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cl_ltp.cpp
+[ 48% 34025/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/calc_en.cpp
+[ 48% 34026/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/convolve.cpp
+[ 48% 34027/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x.cpp
+[ 48% 34028/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cod_amr.cpp
+[ 48% 34029/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h_x2.cpp
+[ 48% 34030/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/cor_h.cpp
+[ 48% 34031/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/corrwght_tab.cpp
+[ 48% 34032/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag6.cpp
+[ 48% 34033/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_lag3.cpp
+[ 48% 34034/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/enc_output_format_tab.cpp
+[ 48% 34035/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/dtx_enc.cpp
+[ 48% 34036/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_wmf.cpp
+[ 48% 34037/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ets_to_if2.cpp
+[ 48% 34038/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_adapt.cpp
+[ 48% 34039/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_code.cpp
+[ 48% 34040/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/g_pitch.cpp
+[ 48% 34041/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/hp_max.cpp
+[ 48% 34042/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/gain_q.cpp
+[ 48% 34043/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36.cpp
+[ 48% 34044/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/inter_36_tab.cpp
+[ 48% 34045/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_comp.cpp
+[ 48% 34046/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_extract.cpp
+[ 48% 34047/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/l_negate.cpp
+[ 48% 34048/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind_tab.cpp
+[ 48% 34049/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lag_wind.cpp
+[ 48% 34050/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/lpc.cpp
+[ 48% 34051/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ol_ltp.cpp
+[ 48% 34052/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/levinson.cpp
+[ 48% 34053/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/p_ol_wgh.cpp
+[ 48% 34054/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_big.cpp
+[ 48% 34055/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_ol.cpp
+[ 48% 34056/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pitch_fr.cpp
+[ 48% 34057/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/pre_proc.cpp
+[ 48% 34058/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/prm2bits.cpp
+[ 48% 34059/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_c.cpp
+[ 48% 34060/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/q_gain_p.cpp
+[ 48% 34061/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qua_gain.cpp
+[ 48% 34062/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain475.cpp
+[ 48% 34063/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/s10_8pf.cpp
+[ 48% 34064/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/qgain795.cpp
+[ 48% 34065/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/set_sign.cpp
+[ 48% 34066/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sid_sync.cpp
+[ 48% 34067/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spreproc.cpp
+[ 48% 34068/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/spstproc.cpp
+[ 48% 34069/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/sp_enc.cpp
+[ 48% 34070/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc clang++ src/ton_stab.cpp
+[ 48% 34071/70835] //frameworks/av/media/codecs/amrnb/enc:libstagefright_amrnbenc static link libstagefright_amrnbenc.a
+[ 48% 34072/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_acelp_2p_in_64.cpp
+[ 48% 34073/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/agc2_amr_wb.cpp
+[ 48% 34074/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/band_pass_6k_7k.cpp
+[ 48% 34075/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_alg_codebook.cpp
+[ 48% 34076/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/deemphasis_32.cpp
+[ 48% 34077/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_acelp_4p_in_64.cpp
+[ 48% 34078/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_gain2_amr_wb.cpp
+[ 48% 34079/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/get_amr_wb_bits.cpp
+[ 48% 34080/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/highpass_400hz_at_12k8.cpp
+[ 48% 34081/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/highpass_50hz_at_12k8.cpp
+[ 48% 34082/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/homing_amr_wb_dec.cpp
+[ 48% 34083/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/interpolate_isp.cpp
+[ 48% 34084/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isp_isf.cpp
+[ 48% 34085/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isf_extrapolation.cpp
+[ 48% 34086/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isp_az.cpp
+[ 48% 34087/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dtx_decoder_amr_wb.cpp
+[ 48% 34088/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/median5.cpp
+[ 48% 34089/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/low_pass_filt_7k.cpp
+[ 48% 34090/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/lagconceal.cpp
+[ 48% 34091/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/mime_io.cpp
+[ 48% 34092/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/normalize_amr_wb.cpp
+[ 48% 34093/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/noise_gen_amrwb.cpp
+[ 48% 34094/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pit_shrp.cpp
+[ 48% 34095/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/oversamp_12k8_to_16k.cpp
+[ 48% 34096/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/phase_dispersion.cpp
+[ 48% 34097/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pred_lt4.cpp
+[ 48% 34098/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/preemph_amrwb_dec.cpp
+[ 48% 34099/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/q_gain2_tab.cpp
+[ 48% 34100/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pvamrwb_math_op.cpp
+[ 48% 34101/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qisf_ns_tab.cpp
+[ 48% 34102/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qisf_ns.cpp
+[ 48% 34103/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qpisf_2s_tab.cpp
+[ 48% 34104/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/scale_signal.cpp
+[ 48% 34105/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pvamrwbdecoder.cpp
+[ 48% 34106/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/voice_factor.cpp
+[ 48% 34107/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qpisf_2s.cpp
+[ 48% 34108/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/synthesis_amr_wb.cpp
+[ 48% 34109/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/weight_amrwb_lpc.cpp
+[ 48% 34110/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/agc2_amr_wb.cpp
+[ 48% 34111/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/wb_syn_filt.cpp
+[ 48% 34112/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_acelp_2p_in_64.cpp
+[ 48% 34113/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/band_pass_6k_7k.cpp
+[ 48% 34114/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec static link libstagefright_amrwbdec.a
+[ 48% 34115/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_acelp_4p_in_64.cpp
+[ 48% 34116/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_alg_codebook.cpp
+[ 48% 34117/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/deemphasis_32.cpp
+[ 48% 34118/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dec_gain2_amr_wb.cpp
+[ 48% 34119/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/get_amr_wb_bits.cpp
+[ 48% 34120/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/highpass_400hz_at_12k8.cpp
+[ 48% 34121/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/highpass_50hz_at_12k8.cpp
+[ 48% 34122/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/homing_amr_wb_dec.cpp
+[ 48% 34123/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/interpolate_isp.cpp
+[ 48% 34124/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isp_isf.cpp
+[ 48% 34125/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isf_extrapolation.cpp
+[ 48% 34126/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/isp_az.cpp
+[ 48% 34127/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/dtx_decoder_amr_wb.cpp
+[ 48% 34128/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/median5.cpp
+[ 48% 34129/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/lagconceal.cpp
+[ 48% 34130/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/low_pass_filt_7k.cpp
+[ 48% 34131/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/mime_io.cpp
+[ 48% 34132/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/normalize_amr_wb.cpp
+[ 48% 34133/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/noise_gen_amrwb.cpp
+[ 48% 34134/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/phase_dispersion.cpp
+[ 48% 34135/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pit_shrp.cpp
+[ 48% 34136/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/oversamp_12k8_to_16k.cpp
+[ 48% 34137/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pred_lt4.cpp
+[ 48% 34138/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/preemph_amrwb_dec.cpp
+[ 48% 34139/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/q_gain2_tab.cpp
+[ 48% 34140/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pvamrwb_math_op.cpp
+[ 48% 34141/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qisf_ns_tab.cpp
+[ 48% 34142/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qisf_ns.cpp
+[ 48% 34143/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qpisf_2s_tab.cpp
+[ 48% 34144/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/scale_signal.cpp
+[ 48% 34145/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/qpisf_2s.cpp
+[ 48% 34146/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/voice_factor.cpp
+[ 48% 34147/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/synthesis_amr_wb.cpp
+[ 48% 34148/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/pvamrwbdecoder.cpp
+[ 48% 34149/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/weight_amrwb_lpc.cpp
+[ 48% 34150/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/autocorr.c
+[ 48% 34151/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec clang++ src/wb_syn_filt.cpp
+[ 48% 34152/70835] //frameworks/av/media/codecs/amrwb/dec:libstagefright_amrwbdec static link libstagefright_amrwbdec.a
+[ 48% 34153/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/az_isp.c
+[ 48% 34154/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/bits.c
+[ 48% 34155/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/c2t64fx.c
+[ 48% 34156/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/convolve.c
+[ 48% 34157/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/cor_h_x.c
+[ 48% 34158/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/deemph.c
+[ 48% 34159/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/decim54.c
+[ 48% 34160/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/gpclip.c
+[ 48% 34161/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/g_pitch.c
+[ 48% 34162/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/homing.c
+[ 48% 34163/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp400.c
+[ 48% 34164/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/dtx.c
+[ 48% 34165/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp50.c
+[ 48% 34166/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp6k.c
+[ 48% 34167/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp_wsp.c
+[ 48% 34168/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/int_lpc.c
+[ 48% 34169/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/isp_isf.c
+[ 48% 34170/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/c4t64fx.c
+[ 48% 34171/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/lag_wind.c
+[ 48% 34172/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/isp_az.c
+[ 48% 34173/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/log2.c
+[ 48% 34174/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/lp_dec2.c
+[ 48% 34175/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/levinson.c
+[ 48% 34176/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/math_op.c
+[ 48% 34177/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pit_shrp.c
+[ 48% 34178/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/oper_32b.c
+[ 48% 34179/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/p_med_ol.c
+[ 48% 34180/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/preemph.c
+[ 48% 34181/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pitch_f4.c
+[ 48% 34182/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pred_lt4.c
+[ 48% 34183/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/qisf_ns.c
+[ 48% 34184/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/q_gain2.c
+[ 48% 34185/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/random.c
+[ 48% 34186/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/residu.c
+[ 48% 34187/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/q_pulse.c
+[ 48% 34188/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/stream.c
+[ 48% 34189/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/scale.c
+[ 48% 34190/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/updt_tar.c
+[ 48% 34191/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/util.c
+[ 48% 34192/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/syn_filt.c
+[ 48% 34193/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/qpisf_2s.c
+[ 48% 34194/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/voicefac.c
+[ 48% 34195/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/weight_a.c
+[ 48% 34196/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/mem_align.c
+[ 48% 34197/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/convolve_neon.s
+[ 48% 34198/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/cor_h_vec_neon.s
+[ 48% 34199/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Deemph_32_neon.s
+[ 48% 34200/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Dot_p_neon.s
+[ 48% 34201/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Filt_6k_7k_neon.s
+[ 48% 34202/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Norm_Corr_neon.s
+[ 48% 34203/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/pred_lt4_1_neon.s
+[ 48% 34204/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/residu_asm_neon.s
+[ 48% 34205/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/scale_sig_neon.s
+[ 48% 34206/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Syn_filt_32_neon.s
+[ 48% 34207/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/syn_filt_neon.s
+[ 48% 34208/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/autocorr.c
+[ 48% 34209/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/az_isp.c
+[ 48% 34210/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/voAMRWBEnc.c
+[ 48% 34211/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/bits.c
+[ 48% 34212/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/c2t64fx.c
+[ 48% 34213/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/convolve.c
+[ 48% 34214/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/cor_h_x.c
+[ 48% 34215/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/deemph.c
+[ 48% 34216/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/decim54.c
+[ 48% 34217/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/wb_vad.c
+[ 48% 34218/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/g_pitch.c
+[ 48% 34219/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/c4t64fx.c
+[ 48% 34220/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/dtx.c
+[ 48% 34221/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc static link libstagefright_amrwbenc.a
+[ 48% 34222/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/homing.c
+[ 48% 34223/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/gpclip.c
+[ 48% 34224/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp400.c
+[ 48% 34225/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp50.c
+[ 48% 34226/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/int_lpc.c
+[ 48% 34227/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp6k.c
+[ 48% 34228/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/hp_wsp.c
+[ 48% 34229/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/lag_wind.c
+[ 48% 34230/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/isp_isf.c
+[ 48% 34231/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/isp_az.c
+[ 48% 34232/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/levinson.c
+[ 48% 34233/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/log2.c
+[ 48% 34234/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/lp_dec2.c
+[ 48% 34235/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/math_op.c
+[ 48% 34236/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/oper_32b.c
+[ 48% 34237/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pit_shrp.c
+[ 48% 34238/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/p_med_ol.c
+[ 48% 34239/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pitch_f4.c
+[ 48% 34240/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/preemph.c
+[ 48% 34241/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/pred_lt4.c
+[ 48% 34242/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/qisf_ns.c
+[ 48% 34243/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/q_gain2.c
+[ 48% 34244/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/random.c
+[ 48% 34245/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/residu.c
+[ 48% 34246/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/q_pulse.c
+[ 48% 34247/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/scale.c
+[ 48% 34248/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/stream.c
+[ 48% 34249/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/updt_tar.c
+[ 48% 34250/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/syn_filt.c
+[ 48% 34251/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/util.c
+[ 48% 34252/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/qpisf_2s.c
+[ 48% 34253/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/weight_a.c
+[ 48% 34254/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/voicefac.c
+[ 48% 34255/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/convolve_neon.s
+[ 48% 34256/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/mem_align.c
+[ 48% 34257/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/cor_h_vec_neon.s
+[ 48% 34258/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Deemph_32_neon.s
+[ 48% 34259/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Dot_p_neon.s
+[ 48% 34260/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Filt_6k_7k_neon.s
+[ 48% 34261/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Norm_Corr_neon.s
+[ 48% 34262/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/pred_lt4_1_neon.s
+[ 48% 34263/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/residu_asm_neon.s
+[ 48% 34264/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/scale_sig_neon.s
+[ 48% 34265/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/Syn_filt_32_neon.s
+[ 48% 34266/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/asm/ARMV7/syn_filt_neon.s
+[ 48% 34267/70835] //frameworks/av/media/libstagefright/codecs/common:libstagefright_enc_common clang cmnMemory.c
+[ 48% 34268/70835] //frameworks/av/media/libstagefright/codecs/common:libstagefright_enc_common clang cmnMemory.c
+[ 48% 34269/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/voAMRWBEnc.c
+[ 48% 34270/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc clang src/wb_vad.c
+[ 48% 34271/70835] //frameworks/av/media/libstagefright:libstagefright_esds clang++ ESDS.cpp
+[ 48% 34272/70835] //frameworks/av/media/libstagefright:libstagefright_esds static link libstagefright_esds.a
+[ 48% 34273/70835] //frameworks/av/media/libstagefright:libstagefright_esds clang++ ESDS.cpp [apex29]
+[ 48% 34274/70835] //frameworks/av/media/codecs/amrwb/enc:libstagefright_amrwbenc static link libstagefright_amrwbenc.a
+[ 48% 34275/70835] //frameworks/av/media/libstagefright:libstagefright_esds static link libstagefright_esds.a [apex29]
+[ 48% 34276/70835] //frameworks/av/media/libstagefright/flac/dec:libstagefright_flacdec clang++ FLACDecoder.cpp
+[ 48% 34277/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AAtomizer.cpp [apex29]
+[ 48% 34278/70835] //frameworks/av/media/libstagefright/flac/dec:libstagefright_flacdec clang++ FLACDecoder.cpp
+[ 48% 34279/70835] //frameworks/av/media/libstagefright/flac/dec:libstagefright_flacdec clang++ FLACDecoder.cpp [apex29]
+[ 48% 34280/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABitReader.cpp [apex29]
+[ 48% 34281/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABuffer.cpp [apex29]
+[ 48% 34282/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ADebug.cpp [apex29]
+[ 48% 34283/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AHandler.cpp [apex29]
+[ 48% 34284/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooper.cpp [apex29]
+[ 48% 34285/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AStringUtils.cpp [apex29]
+[ 48% 34286/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooperRoster.cpp [apex29]
+[ 48% 34287/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ByteUtils.cpp [apex29]
+[ 48% 34288/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AString.cpp [apex29]
+[ 48% 34289/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils_fill.cpp [apex29]
+[ 48% 34290/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AMessage.cpp [apex29]
+[ 48% 34291/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AudioPresentationInfo.cpp [apex29]
+[ 48% 34292/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ FoundationUtils.cpp [apex29]
+[ 48% 34293/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBuffer.cpp [apex29]
+[ 48% 34294/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaDefs.cpp [apex29]
+[ 48% 34295/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaKeys.cpp [apex29]
+[ 48% 34296/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils.cpp [apex29]
+[ 48% 34297/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferBase.cpp [apex29]
+[ 48% 34298/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ OpusHeader.cpp [apex29]
+[ 48% 34299/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferGroup.cpp [apex29]
+[ 48% 34300/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaData.cpp [apex29]
+[ 48% 34301/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ base64.cpp [apex29]
+[ 48% 34302/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaDataBase.cpp [apex29]
+[ 48% 34303/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ hexdump.cpp [apex29]
+[ 48% 34304/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ avc_utils.cpp [apex29]
+[ 48% 34305/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation static link libstagefright_foundation.a [apex29]
+[ 48% 34306/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AAtomizer.cpp
+[ 48% 34307/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABitReader.cpp
+[ 48% 34308/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ADebug.cpp
+[ 48% 34309/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABuffer.cpp
+[ 48% 34310/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AHandler.cpp
+[ 48% 34311/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooper.cpp
+[ 48% 34312/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AStringUtils.cpp
+[ 48% 34313/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooperRoster.cpp
+[ 48% 34314/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AString.cpp
+[ 48% 34315/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ByteUtils.cpp
+[ 48% 34316/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils_fill.cpp
+[ 48% 34317/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AMessage.cpp
+[ 48% 34318/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ FoundationUtils.cpp
+[ 48% 34319/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AudioPresentationInfo.cpp
+[ 48% 34320/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBuffer.cpp
+[ 48% 34321/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaDefs.cpp
+[ 48% 34322/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaKeys.cpp
+[ 48% 34323/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferBase.cpp
+[ 48% 34324/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils.cpp
+[ 48% 34325/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ OpusHeader.cpp
+[ 48% 34326/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferGroup.cpp
+[ 48% 34327/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaData.cpp
+[ 48% 34328/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ base64.cpp
+[ 48% 34329/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ hexdump.cpp
+[ 48% 34330/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaDataBase.cpp
+[ 48% 34331/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ avc_utils.cpp
+[ 48% 34332/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_colorutils_ndk clang++ ColorUtils_ndk.cpp [apex29]
+[ 48% 34333/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_colorutils_ndk clang++ ColorUtils_fill.cpp [apex29]
+[ 48% 34334/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_colorutils_ndk static link libstagefright_foundation_colorutils_ndk.a [apex29]
+[ 48% 34335/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AAtomizer.cpp [apex29]
+[ 48% 34336/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ABitReader.cpp [apex29]
+[ 48% 34337/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ABuffer.cpp [apex29]
+[ 48% 34338/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ADebug.cpp [apex29]
+[ 48% 34339/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AHandler.cpp [apex29]
+[ 48% 34340/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ALooper.cpp [apex29]
+[ 48% 34341/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AStringUtils.cpp [apex29]
+[ 48% 34342/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AString.cpp [apex29]
+[ 48% 34343/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ALooperRoster.cpp [apex29]
+[ 48% 34344/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ByteUtils.cpp [apex29]
+[ 48% 34345/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AMessage.cpp [apex29]
+[ 48% 34346/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ColorUtils_fill.cpp [apex29]
+[ 48% 34347/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ FoundationUtils.cpp [apex29]
+[ 48% 34348/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ AudioPresentationInfo.cpp [apex29]
+[ 48% 34349/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MediaBuffer.cpp [apex29]
+[ 48% 34350/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MediaDefs.cpp [apex29]
+[ 48% 34351/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MediaKeys.cpp [apex29]
+[ 48% 34352/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MediaBufferBase.cpp [apex29]
+[ 48% 34353/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ ColorUtils.cpp [apex29]
+[ 48% 34354/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ OpusHeader.cpp [apex29]
+[ 48% 34355/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MediaBufferGroup.cpp [apex29]
+[ 48% 34356/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MetaData.cpp [apex29]
+[ 48% 34357/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ base64.cpp [apex29]
+[ 48% 34358/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ MetaDataBase.cpp [apex29]
+[ 48% 34359/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ avc_utils.cpp [apex29]
+[ 48% 34360/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory clang++ hexdump.cpp [apex29]
+[ 48% 34361/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation_without_imemory static link libstagefright_foundation_without_imemory.a [apex29]
+[ 48% 34362/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/bitstream.cpp
+[ 48% 34363/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/block_idct.cpp
+[ 48% 34364/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/cal_dc_scaler.cpp
+[ 48% 34365/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/conceal.cpp
+[ 48% 34366/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/combined_decode.cpp
+[ 48% 34367/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/dcac_prediction.cpp
+[ 48% 34368/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/datapart_decode.cpp
+[ 48% 34369/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/dec_pred_intra_dc.cpp
+[ 48% 34370/70835] //frameworks/av/media/libstagefright/id3:libstagefright_id3 clang++ ID3.cpp
+[ 48% 34371/70835] //frameworks/av/media/libstagefright/id3:libstagefright_id3 static link libstagefright_id3.a
+[ 48% 34372/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/idct.cpp
+[ 48% 34373/70835] //frameworks/av/media/libstagefright/id3:libstagefright_id3 clang++ ID3.cpp [apex29]
+[ 48% 34374/70835] //frameworks/av/media/libstagefright/id3:libstagefright_id3 static link libstagefright_id3.a [apex29]
+[ 48% 34375/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/get_pred_adv_b_add.cpp
+[ 48% 34376/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/mb_motion_comp.cpp
+[ 48% 34377/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/get_pred_outside.cpp
+[ 48% 34378/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/idct_vca.cpp
+[ 48% 34379/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/mb_utils.cpp
+[ 48% 34380/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/scaling_tab.cpp
+[ 48% 34381/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/packet_util.cpp
+[ 48% 34382/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/post_filter.cpp
+[ 48% 34383/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_tab.cpp
+[ 48% 34384/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/pvdec_api.cpp
+[ 48% 34385/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_dequant.cpp
+[ 48% 34386/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/zigzag_tab.cpp
+[ 48% 34387/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_decode.cpp
+[ 48% 34388/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/bitstream.cpp
+[ 48% 34389/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/block_idct.cpp
+[ 48% 34390/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/cal_dc_scaler.cpp
+[ 48% 34391/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vop.cpp
+[ 48% 34392/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec static link libstagefright_m4vh263dec.a
+[ 48% 34393/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/combined_decode.cpp
+[ 48% 34394/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/conceal.cpp
+[ 48% 34395/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/datapart_decode.cpp
+[ 48% 34396/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/dec_pred_intra_dc.cpp
+[ 48% 34397/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/dcac_prediction.cpp
+[ 48% 34398/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/idct.cpp
+[ 48% 34399/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/get_pred_adv_b_add.cpp
+[ 48% 34400/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/mb_motion_comp.cpp
+[ 48% 34401/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/mb_utils.cpp
+[ 48% 34402/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/get_pred_outside.cpp
+[ 48% 34403/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/idct_vca.cpp
+[ 48% 34404/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/packet_util.cpp
+[ 48% 34405/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/scaling_tab.cpp
+[ 48% 34406/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/post_filter.cpp
+[ 48% 34407/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/pvdec_api.cpp
+[ 48% 34408/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_tab.cpp
+[ 48% 34409/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_dequant.cpp
+[ 48% 34410/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vlc_decode.cpp
+[ 48% 34411/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/zigzag_tab.cpp
+[ 48% 34412/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec clang++ src/vop.cpp
+[ 48% 34413/70835] //frameworks/av/media/codecs/m4v_h263/dec:libstagefright_m4vh263dec static link libstagefright_m4vh263dec.a
+[ 48% 34414/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/bitstream_io.cpp
+[ 48% 34415/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/datapart_encode.cpp
+[ 48% 34416/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/combined_encode.cpp
+[ 48% 34417/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/findhalfpel.cpp
+[ 48% 34418/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastcodemb.cpp
+[ 48% 34419/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/dct.cpp
+[ 48% 34420/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastquant.cpp
+[ 48% 34421/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/me_utils.cpp
+[ 48% 34422/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastidct.cpp
+[ 48% 34423/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/rate_control.cpp
+[ 48% 34424/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/mp4enc_api.cpp
+[ 48% 34425/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/sad.cpp
+[ 48% 34426/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/motion_est.cpp
+[ 48% 34427/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/motion_comp.cpp
+[ 48% 34428/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/sad_halfpel.cpp
+[ 48% 34429/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/vop.cpp
+[ 48% 34430/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/bitstream_io.cpp
+[ 48% 34431/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/datapart_encode.cpp
+[ 48% 34432/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/combined_encode.cpp
+[ 48% 34433/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/findhalfpel.cpp
+[ 48% 34434/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/dct.cpp
+[ 48% 34435/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastcodemb.cpp
+[ 48% 34436/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastquant.cpp
+[ 48% 34437/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/me_utils.cpp
+[ 48% 34438/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/vlc_encode.cpp
+[ 48% 34439/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc static link libstagefright_m4vh263enc.a
+[ 48% 34440/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/fastidct.cpp
+[ 48% 34441/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/rate_control.cpp
+[ 48% 34442/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/mp4enc_api.cpp
+[ 48% 34443/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/sad.cpp
+[ 48% 34444/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/motion_est.cpp
+[ 48% 34445/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/sad_halfpel.cpp
+[ 48% 34446/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/motion_comp.cpp
+[ 48% 34447/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_normalize.cpp
+[ 48% 34448/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_alias_reduction.cpp
+[ 48% 34449/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_crc.cpp
+[ 48% 34450/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_decode_header.cpp
+[ 48% 34451/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/vop.cpp
+[ 48% 34452/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_decode_huff_cw.cpp
+[ 48% 34453/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_getbits.cpp
+[ 48% 34454/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_dequantize_sample.cpp
+[ 48% 34455/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_main_data_size.cpp
+[ 48% 34456/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_framedecoder.cpp
+[ 48% 34457/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_side_info.cpp
+[ 48% 34458/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_scale_factors.cpp
+[ 48% 34459/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_get_scale_data.cpp
+[ 48% 34460/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_get_scale_factors.cpp
+[ 48% 34461/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_huffman_decoding.cpp
+[ 48% 34462/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_stereo_proc.cpp
+[ 48% 34463/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc clang++ src/vlc_encode.cpp
+[ 48% 34464/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_huffman_parsing.cpp
+[ 48% 34465/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_tables.cpp
+[ 48% 34466/70835] //frameworks/av/media/codecs/m4v_h263/enc:libstagefright_m4vh263enc static link libstagefright_m4vh263enc.a
+[ 48% 34467/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mdct_6.cpp
+[ 48% 34468/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_dct_6.cpp
+[ 48% 34469/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_poly_phase_synthesis.cpp
+[ 48% 34470/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_imdct_synth.cpp
+[ 48% 34471/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_seek_synch.cpp
+[ 48% 34472/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_polyphase_filter_window_gcc.s
+== STATS 16:30:27Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   71G   75G  49% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3187        1601          50       11199       12482
+Mem:           15988        2908        1517          50       11563       12761
 Swap:              0           0           0
