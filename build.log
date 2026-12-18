@@ -77330,9 +77330,187 @@ out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/andro
 [ 99% 70425/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [apex30]
 [ 99% 70426/70835] //packages/modules/Permission/framework:framework-permission hiddenapi encode dex [apex30]
 [ 99% 70427/70835] //packages/modules/Permission/framework:framework-permission align [apex30]
-== STATS 19:38:53Z
+[ 99% 70428/70835] //frameworks/base:framework-minus-apex hiddenapi encode dex
+[ 99% 70429/70835] //frameworks/base:framework-minus-apex align
+[ 99% 70430/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/javalib.jar
+[ 99% 70431/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/javalib.jar
+[ 99% 70432/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell kotlinc
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+frameworks/base/libs/WindowManager/Shell/src/com/android/wm/shell/bubbles/BubbleOverflow.kt:91:30: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+        val shapeColor = res.getColor(android.R.color.system_accent1_1000)
+                             ^
+frameworks/base/libs/WindowManager/Shell/src/com/android/wm/shell/bubbles/ManageEducationView.kt:80:22: warning: 'setBackgroundDrawable(Drawable!): Unit' is deprecated. Deprecated in Java
+        manageButton.setBackgroundDrawable(ColorDrawable(buttonColor))
+                     ^
+frameworks/base/libs/WindowManager/Shell/src/com/android/wm/shell/bubbles/ManageEducationView.kt:81:21: warning: 'setBackgroundDrawable(Drawable!): Unit' is deprecated. Deprecated in Java
+        gotItButton.setBackgroundDrawable(ColorDrawable(buttonColor))
+                    ^
+frameworks/base/libs/WindowManager/Shell/src/com/android/wm/shell/common/magnetictarget/MagnetizedObject.kt:149:71: warning: 'VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java
+    private val vibrator: Vibrator = context.getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
+                                                                      ^
+[ 99% 70433/70835] //frameworks/base:framework-platform-compat-config Extract compat/compat_config.xml and install it
+[ 99% 70434/70835] target Prebuilt: framework-platform-compat-config (out/target/product/eros-p1/obj/ETC/framework-platform-compat-config_intermediates/framework-platform-compat-config)
+[ 99% 70435/70835] Install: out/target/product/eros-p1/system/etc/compatconfig/framework-platform-compat-config.xml
+[ 99% 70436/70835] //packages/modules/Permission/framework-s:framework-permission-s hiddenapi encode dex [apex30]
+[ 99% 70437/70835] //packages/modules/Permission/framework-s:framework-permission-s align [apex30]
+[ 99% 70438/70835] //packages/modules/Scheduling/framework:framework-scheduling hiddenapi encode dex [apex10000]
+[ 99% 70439/70835] //packages/modules/Scheduling/framework:framework-scheduling align [apex10000]
+[ 99% 70440/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions hiddenapi encode dex [apex30]
+[ 99% 70441/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions align [apex30]
+[ 99% 70442/70835] //packages/modules/StatsD/framework:framework-statsd hiddenapi encode dex [apex30]
+[ 99% 70443/70835] //packages/modules/StatsD/framework:framework-statsd align [apex30]
+[ 99% 70444/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering hiddenapi encode dex [apex30]
+[ 99% 70445/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering align [apex30]
+[ 99% 70446/70835] //packages/modules/Wifi/framework:framework-wifi hiddenapi encode dex [apex30]
+[ 99% 70447/70835] //packages/modules/Wifi/framework:framework-wifi align [apex30]
+[ 99% 70448/70835] //frameworks/opt/net/ims:ims-common hiddenapi encode dex
+[ 99% 70449/70835] //frameworks/opt/net/ims:ims-common align
+[ 99% 70450/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ims-common_intermediates/javalib.jar
+[ 99% 70451/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/ims-common_intermediates/javalib.jar
+[ 99% 70452/70835] cp out/soong/eros-p1/dex_bootjars_input/core-icu4j.jar
+[ 99% 70453/70835] cp out/soong/eros-p1/dex_bootjars_input/ext.jar
+[ 99% 70454/70835] cp out/soong/eros-p1/dex_bootjars_input/framework-graphics.jar
+[ 99% 70455/70835] cp out/soong/eros-p1/dex_bootjars_input/framework.jar
+[ 99% 70456/70835] cp out/soong/eros-p1/dex_bootjars_input/ims-common.jar
+[ 99% 70457/70835] cp out/soong/eros-p1/updatable_bootjars/android.net.ipsec.ike.jar
+[ 99% 70458/70835] cp out/soong/eros-p1/updatable_bootjars/conscrypt.jar
+[ 99% 70459/70835] cp out/soong/eros-p1/updatable_bootjars/framework-appsearch.jar
+[ 99% 70460/70835] cp out/soong/eros-p1/updatable_bootjars/framework-connectivity.jar
+[ 99% 70461/70835] cp out/soong/eros-p1/updatable_bootjars/framework-mediaprovider.jar
+[ 99% 70462/70835] cp out/soong/eros-p1/updatable_bootjars/framework-permission.jar
+[ 99% 70463/70835] cp out/soong/eros-p1/updatable_bootjars/framework-permission-s.jar
+[ 99% 70464/70835] cp out/soong/eros-p1/updatable_bootjars/framework-scheduling.jar
+[ 99% 70465/70835] cp out/soong/eros-p1/updatable_bootjars/framework-sdkextensions.jar
+[ 99% 70466/70835] cp out/soong/eros-p1/updatable_bootjars/framework-statsd.jar
+[ 99% 70467/70835] cp out/soong/eros-p1/updatable_bootjars/framework-tethering.jar
+[ 99% 70468/70835] cp out/soong/eros-p1/updatable_bootjars/framework-wifi.jar
+[ 99% 70469/70835] //packages/modules/Wifi/service:service-wifi r8 [apex30]
+Warning: Missing class android.compat.annotation.UnsupportedAppUsage (referenced from: void com.android.server.wifi.util.XmlUtilHelper.beginDocument(org.xmlpull.v1.XmlPullParser, java.lang.String) and 6 other contexts)
+Missing class com.google.errorprone.annotations.CompileTimeConstant (referenced from: com.android.server.wifi.WifiLog$LogMessage com.android.server.wifi.WifiLog.dump(java.lang.String) and 9 other contexts)
+Missing class javax.annotation.CheckReturnValue (referenced from: com.android.server.wifi.WifiLog$LogMessage com.android.server.wifi.WifiLog$LogMessage.c(char) and 10 other contexts)
+Missing class javax.annotation.Nullable (referenced from: android.net.wifi.SoftApConfiguration com.android.server.wifi.SoftApModeConfiguration.mSoftApConfig and 5 other contexts)
+Missing class javax.annotation.concurrent.GuardedBy (referenced from: android.app.AlarmManager$OnAlarmListener com.android.server.wifi.scanner.WificondScannerImpl.mScanTimeoutListener)
+Missing class javax.annotation.concurrent.NotThreadSafe (referenced from: com.android.server.wifi.NetworkSuggestionNominator and 5 other contexts)
+Missing class javax.annotation.concurrent.ThreadSafe (referenced from: com.android.server.wifi.Clock and 6 other contexts)
+[ 99% 70470/70835] //packages/modules/Wifi/service:service-wifi align [apex30]
+[ 99% 70471/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/javalib.jar
+[ 99% 70472/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/javalib.jar
+[ 99% 70473/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/javalib/service-wifi.jar
+[ 99% 70474/70835] //frameworks/base/services/appwidget:services.appwidget turbine
+[ 99% 70475/70835] //frameworks/base/services/appwidget:services.appwidget for turbine
+[ 99% 70476/70835] //frameworks/base/services/autofill:services.autofill turbine
+[ 99% 70477/70835] //frameworks/base/services/autofill:services.autofill for turbine
+[ 99% 70478/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell javac
+[ 99% 70479/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell for javac
+[ 99% 70480/70835] //frameworks/base/services/appwidget:services.appwidget javac
+[ 99% 70481/70835] //frameworks/base/services/backup:services.backup turbine
+[ 99% 70482/70835] //frameworks/base/services/backup:services.backup for turbine
+[ 99% 70483/70835] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags validation
+[ 99% 70484/70835] //frameworks/base/services/companion:services.companion turbine
+[ 99% 70485/70835] //frameworks/base/services/companion:services.companion for turbine
+[ 99% 70486/70835] //frameworks/base/services/autofill:services.autofill javac
+[ 99% 70487/70835] //frameworks/base/services/contentcapture:services.contentcapture turbine
+[ 99% 70488/70835] //frameworks/base/services/contentcapture:services.contentcapture for turbine
+[ 99% 70489/70835] //frameworks/base/services/companion:services.companion javac
+[ 99% 70490/70835] //frameworks/base/services/backup:services.backup javac
+[ 99% 70491/70835] //frameworks/base/services/backup:services.backup for javac
+[ 99% 70492/70835] //frameworks/base/services/contentsuggestions:services.contentsuggestions turbine
+[ 99% 70493/70835] //frameworks/base/services/contentsuggestions:services.contentsuggestions for turbine
+[ 99% 70494/70835] cp out/soong/.intermediates/frameworks/base/services/core/services.core/android_common/combined/services.core.jar
+[ 99% 70495/70835] //frameworks/base/services/contentcapture:services.contentcapture javac
+[ 99% 70496/70835] //frameworks/base/services/devicepolicy:services.devicepolicy turbine
+[ 99% 70497/70835] //frameworks/base/services/devicepolicy:services.devicepolicy for turbine
+[ 99% 70498/70835] //frameworks/base/services/contentsuggestions:services.contentsuggestions javac
+[ 99% 70499/70835] //frameworks/base/services/midi:services.midi turbine
+[ 99% 70500/70835] //frameworks/base/services/midi:services.midi for turbine
+[ 99% 70501/70835] //frameworks/base/services/midi:services.midi javac
+[ 99% 70502/70835] //frameworks/base/services/musicrecognition:services.musicsearch turbine
+[ 99% 70503/70835] //frameworks/base/services/musicrecognition:services.musicsearch for turbine
+[ 99% 70504/70835] //frameworks/base/services/people:services.people turbine
+[ 99% 70505/70835] //frameworks/base/services/people:services.people for turbine
+[ 99% 70506/70835] //frameworks/base/services/musicrecognition:services.musicsearch javac
+[ 99% 70507/70835] //frameworks/base/services/devicepolicy:services.devicepolicy javac
+[ 99% 70508/70835] //frameworks/base/services/print:services.print turbine
+[ 99% 70509/70835] //frameworks/base/services/print:services.print for turbine
+[ 99% 70510/70835] //frameworks/base/services/profcollect:services.profcollect turbine
+[ 99% 70511/70835] //frameworks/base/services/profcollect:services.profcollect for turbine
+[ 99% 70512/70835] //frameworks/base/services/people:services.people javac
+[ 99% 70513/70835] //frameworks/base/services/restrictions:services.restrictions turbine
+[ 99% 70514/70835] //frameworks/base/services/restrictions:services.restrictions for turbine
+[ 99% 70515/70835] //frameworks/base/services/print:services.print javac
+[ 99% 70516/70835] //frameworks/base/services/profcollect:services.profcollect javac
+[ 99% 70517/70835] //frameworks/base/services/searchui:services.searchui turbine
+[ 99% 70518/70835] //frameworks/base/services/searchui:services.searchui for turbine
+[ 99% 70519/70835] //frameworks/base/services/restrictions:services.restrictions javac
+[ 99% 70520/70835] //frameworks/base/services/smartspace:services.smartspace turbine
+[ 99% 70521/70835] //frameworks/base/services/smartspace:services.smartspace for turbine
+[ 99% 70522/70835] //frameworks/base/services/searchui:services.searchui javac
+[ 99% 70523/70835] //frameworks/base/services/smartspace:services.smartspace javac
+[ 99% 70524/70835] //frameworks/base/startop/iorap:services.startop.iorap turbine
+[ 99% 70525/70835] //frameworks/base/startop/iorap:services.startop.iorap for turbine
+[ 99% 70526/70835] //frameworks/base/services/startop:services.startop for turbine
+[ 99% 70527/70835] //frameworks/base/services/systemcaptions:services.systemcaptions turbine
+[ 99% 70528/70835] //frameworks/base/services/systemcaptions:services.systemcaptions for turbine
+[ 99% 70529/70835] //frameworks/base/startop/iorap:services.startop.iorap javac
+[ 99% 70530/70835] //frameworks/base/services/texttospeech:services.texttospeech turbine
+[ 99% 70531/70835] //frameworks/base/services/texttospeech:services.texttospeech for turbine
+[ 99% 70532/70835] //frameworks/base/services/systemcaptions:services.systemcaptions javac
+[ 99% 70533/70835] //frameworks/base/services/translation:services.translation turbine
+[ 99% 70534/70835] //frameworks/base/services/translation:services.translation for turbine
+[ 99% 70535/70835] //frameworks/base/services/texttospeech:services.texttospeech javac
+[ 99% 70536/70835] //frameworks/base/services/usage:services.usage turbine
+[ 99% 70537/70835] //frameworks/base/services/translation:services.translation javac
+[ 99% 70538/70835] //frameworks/base/services/usage:services.usage for turbine
+[ 99% 70539/70835] //frameworks/base/apex/blobstore/service:service-blobstore turbine
+[ 99% 70540/70835] //frameworks/base/apex/blobstore/service:service-blobstore for turbine
+[ 99% 70541/70835] //frameworks/base/services/usb:services.usb turbine
+[ 99% 70542/70835] //frameworks/base/services/usb:services.usb for turbine
+[ 99% 70543/70835] //frameworks/base/services/usage:services.usage javac
+[ 99% 70544/70835] //frameworks/base/services/uwb:services.uwb turbine
+[ 99% 70545/70835] //frameworks/base/services/uwb:services.uwb for turbine
+[ 99% 70546/70835] //frameworks/base/apex/blobstore/service:service-blobstore javac
+[ 99% 70547/70835] //frameworks/base/services/uwb:services.uwb javac
+[ 99% 70548/70835] //frameworks/base/services/usb:services.usb javac
+[ 99% 70549/70835] //frameworks/base/services/usb:services.usb for javac
+[ 99% 70550/70835] //frameworks/base/services/voiceinteraction:services.voiceinteraction turbine
+[ 99% 70551/70835] //frameworks/base/services/voiceinteraction:services.voiceinteraction for turbine
+[ 99% 70552/70835] //frameworks/base/services:services turbine
+[ 99% 70553/70835] //frameworks/opt/telephony:telephony-common hiddenapi encode dex
+[ 99% 70554/70835] //frameworks/base/services:services for turbine
+[ 99% 70555/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/services_intermediates/classes-header.jar
+[ 99% 70556/70835] //frameworks/opt/telephony:telephony-common align
+[ 99% 70557/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telephony-common_intermediates/javalib.jar
+[ 99% 70558/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/telephony-common_intermediates/javalib.jar
+[ 99% 70559/70835] cp out/soong/eros-p1/dex_bootjars_input/telephony-common.jar
+[ 99% 70560/70835] //frameworks/base/apex/media/framework:updatable-media hiddenapi encode dex [apex29]
+[ 99% 70561/70835] //frameworks/base/services/voiceinteraction:services.voiceinteraction javac
+[ 99% 70562/70835] //frameworks/base/apex/media/framework:updatable-media align [apex29]
+[ 99% 70563/70835] cp out/soong/eros-p1/updatable_bootjars/updatable-media.jar
+[ 99% 70564/70835] //frameworks/base/services:services javac
+[ 99% 70565/70835] //external/xz-java:xz-java turbine
+[ 99% 70566/70835] //external/xz-java:xz-java for turbine
+[ 99% 70567/70835] //frameworks/base/services:services for javac
+[ 99% 70568/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/services_intermediates/classes.jar
+[ 99% 70569/70835] //frameworks/opt/net/voip:voip-common hiddenapi encode dex
+[ 99% 70570/70835] //frameworks/opt/net/voip:voip-common align
+[ 99% 70571/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/javalib.jar
+[ 99% 70572/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/voip-common_intermediates/javalib.jar
+[ 99% 70573/70835] Install: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot.art
+[ 99% 70574/70835] cp out/soong/eros-p1/dex_bootjars_input/voip-common.jar
+[ 99% 70575/70835] //frameworks/base/boot:platform-bootclasspath profile boot framework jars
+[ 99% 70576/70835] Copy: out/target/product/eros-p1/system/etc/boot-image.bprof
+[ 99% 70577/70835] //frameworks/base/boot:platform-bootclasspath profile boot jars
+[ 99% 70578/70835] Copy: out/target/product/eros-p1/system/etc/boot-image.prof
+[ 99% 70579/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller javac
+[ 99% 70580/70835] //external/xz-java:xz-java javac
+[ 99% 70581/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller for javac
+[ 99% 70582/70835] Copy: out/target/common/obj/APPS/PackageInstaller_intermediates/classes.jar
+[ 99% 70583/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PackageInstaller_intermediates/classes.jar
+== STATS 19:41:56Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  105G   41G  72% /
+/dev/root       146G  105G   41G  73% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        6040        2434          52        7513        9568
+Mem:           15988        7957         385          52        7645        7652
 Swap:              0           0           0
