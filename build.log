@@ -65820,9 +65820,1123 @@ warning: macro replacement list should be enclosed in parentheses [bugprone-macr
 [ 84% 59525/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java turbine [apex30]
 [ 84% 59526/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java for turbine [apex30]
 [ 84% 59527/70835] //hardware/interfaces/wifi/hostapd/1.3:android.hardware.wifi.hostapd-V1.3-java javac [apex30]
-== STATS 18:44:07Z
+[ 84% 59528/70835] //hardware/interfaces/wifi/supplicant/1.2:android.hardware.wifi.supplicant-V1.2-java turbine [apex30]
+[ 84% 59529/70835] //hardware/interfaces/wifi/supplicant/1.2:android.hardware.wifi.supplicant-V1.2-java for turbine [apex30]
+[ 84% 59530/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java javac [apex30]
+[ 84% 59531/70835] //hardware/interfaces/wifi/supplicant/1.0:android.hardware.wifi.supplicant-V1.0-java javac [apex30]
+[ 84% 59532/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java align
+[ 84% 59533/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/javalib.jar
+[ 84% 59534/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/javalib.jar
+[ 84% 59535/70835] Install: out/target/product/eros-p1/system/framework/android.hidl.base-V1.0-java.jar
+[ 84% 59536/70835] //hardware/interfaces/wifi/supplicant/1.3:android.hardware.wifi.supplicant-V1.3-java turbine [apex30]
+[ 84% 59537/70835] //hardware/interfaces/wifi/supplicant/1.3:android.hardware.wifi.supplicant-V1.3-java for turbine [apex30]
+[ 84% 59538/70835] //hardware/interfaces/wifi/supplicant/1.2:android.hardware.wifi.supplicant-V1.2-java javac [apex30]
+[ 84% 59539/70835] //hardware/interfaces/wifi/supplicant/1.4:android.hardware.wifi.supplicant-V1.4-java turbine [apex30]
+[ 84% 59540/70835] //hardware/interfaces/wifi/supplicant/1.4:android.hardware.wifi.supplicant-V1.4-java for turbine [apex30]
+[ 84% 59541/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java javac [apex30]
+[ 84% 59542/70835] //hardware/interfaces/tetheroffload/config/1.0:android.hardware.tetheroffload.config-V1.0-java for javac [apex30]
+[ 84% 59543/70835] //hardware/interfaces/tetheroffload/control/1.0:android.hardware.tetheroffload.control-V1.0-java for javac [apex30]
+[ 84% 59544/70835] //hardware/interfaces/tetheroffload/control/1.1:android.hardware.tetheroffload.control-V1.1-java for javac [apex30]
+[ 84% 59545/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java for javac [apex30]
+[ 84% 59546/70835] //hardware/interfaces/wifi/1.1:android.hardware.wifi-V1.1-java for javac [apex30]
+[ 84% 59547/70835] //hardware/interfaces/wifi/1.2:android.hardware.wifi-V1.2-java for javac [apex30]
+[ 84% 59548/70835] //hardware/interfaces/wifi/1.3:android.hardware.wifi-V1.3-java for javac [apex30]
+[ 84% 59549/70835] //hardware/interfaces/wifi/1.4:android.hardware.wifi-V1.4-java for javac [apex30]
+[ 84% 59550/70835] //hardware/interfaces/wifi/1.5:android.hardware.wifi-V1.5-java for javac [apex30]
+[ 84% 59551/70835] //hardware/interfaces/wifi/supplicant/1.0:android.hardware.wifi.supplicant-V1.0-java for javac [apex30]
+[ 84% 59552/70835] //hardware/interfaces/wifi/hostapd/1.0:android.hardware.wifi.hostapd-V1.0-java for javac [apex30]
+[ 84% 59553/70835] //hardware/interfaces/wifi/hostapd/1.1:android.hardware.wifi.hostapd-V1.1-java for javac [apex30]
+[ 84% 59554/70835] //hardware/interfaces/wifi/hostapd/1.2:android.hardware.wifi.hostapd-V1.2-java for javac [apex30]
+[ 84% 59555/70835] //hardware/interfaces/wifi/hostapd/1.3:android.hardware.wifi.hostapd-V1.3-java for javac [apex30]
+[ 84% 59556/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java for javac [apex30]
+[ 84% 59557/70835] //hardware/interfaces/wifi/supplicant/1.2:android.hardware.wifi.supplicant-V1.2-java for javac [apex30]
+[ 84% 59558/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java turbine
+[ 84% 59559/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java for turbine
+[ 84% 59560/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.manager-V1.0-java_intermediates/classes-header.jar
+[ 84% 59561/70835] //hardware/interfaces/wifi/supplicant/1.3:android.hardware.wifi.supplicant-V1.3-java javac [apex30]
+[ 84% 59562/70835] //hardware/interfaces/wifi/supplicant/1.3:android.hardware.wifi.supplicant-V1.3-java for javac [apex30]
+[ 84% 59563/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java turbine [apex30]
+[ 84% 59564/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java for turbine [apex30]
+[ 84% 59565/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java javac
+[ 84% 59566/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java for javac
+[ 84% 59567/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.manager-V1.0-java_intermediates/classes.jar
+[ 84% 59568/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java turbine
+[ 84% 59569/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java for turbine
+[ 84% 59570/70835] //hardware/interfaces/wifi/supplicant/1.4:android.hardware.wifi.supplicant-V1.4-java javac [apex30]
+[ 84% 59571/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java javac [apex30]
+[ 84% 59572/70835] //hardware/interfaces/wifi/supplicant/1.4:android.hardware.wifi.supplicant-V1.4-java for javac [apex30]
+[ 84% 59573/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java for javac [apex30]
+[ 84% 59574/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java turbine [apex30]
+[ 84% 59575/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java for turbine [apex30]
+[ 84% 59576/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java javac
+[ 84% 59577/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java for javac
+[ 84% 59578/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java d8
+[ 84% 59579/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java align
+[ 84% 59580/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.manager-V1.0-java_intermediates/javalib.jar
+[ 84% 59581/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/android.hidl.manager-V1.0-java_intermediates/javalib.jar
+[ 84% 59582/70835] Install: out/target/product/eros-p1/system/framework/android.hidl.manager-V1.0-java.jar
+[ 84% 59583/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java javac [apex30]
+[ 84% 59584/70835] //system/libhidl/transport/manager/1.1:android.hidl.manager-V1.1-java for javac [apex30]
+[ 84% 59585/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java turbine
+[ 84% 59586/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java for turbine
+[ 84% 59587/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java turbine [apex30]
+[ 84% 59588/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java for turbine [apex30]
+[ 84% 59589/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union-V1.0-java turbine
+[ 84% 59590/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union-V1.0-java for turbine
+[ 84% 59591/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java javac
+[ 84% 59592/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java javac [apex30]
+[ 84% 59593/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union-V1.0-java javac
+[ 84% 59594/70835] //hardware/interfaces/radio/1.4:android.hardware.radio-V1.4-java turbine
+[ 84% 59595/70835] //hardware/interfaces/radio/1.4:android.hardware.radio-V1.4-java for turbine
+[ 84% 59596/70835] //hardware/interfaces/soundtrigger/2.3:android.hardware.soundtrigger-V2.3-java turbine
+[ 84% 59597/70835] //hardware/interfaces/soundtrigger/2.3:android.hardware.soundtrigger-V2.3-java javac
+[ 84% 59598/70835] //hardware/interfaces/soundtrigger/2.3:android.hardware.soundtrigger-V2.3-java for turbine
+[ 84% 59599/70835] //hardware/interfaces/soundtrigger/2.3:android.hardware.soundtrigger-V2.3-java for javac
+[ 84% 59600/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java for javac
+[ 84% 59601/70835] //system/libhidl/transport/manager/1.2:android.hidl.manager-V1.2-java for javac [apex30]
+[ 84% 59602/70835] //hardware/interfaces/radio/1.5:android.hardware.radio-V1.5-java turbine
+[ 84% 59603/70835] //hardware/interfaces/radio/1.5:android.hardware.radio-V1.5-java for turbine
+[ 84% 59604/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi all flags [apex10000]
+[ 84% 59605/70835] //hardware/interfaces/radio/1.4:android.hardware.radio-V1.4-java javac
+[ 84% 59606/70835] //hardware/interfaces/radio/1.4:android.hardware.radio-V1.4-java for javac
+[ 84% 59607/70835] //hardware/interfaces/radio/1.6:android.hardware.radio-V1.6-java turbine
+[ 84% 59608/70835] //hardware/interfaces/radio/1.6:android.hardware.radio-V1.6-java for turbine
+[ 84% 59609/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment hiddenapi encode dex [apex10000]
+[ 84% 59610/70835] //hardware/interfaces/radio/1.5:android.hardware.radio-V1.5-java javac
+[ 84% 59611/70835] //hardware/interfaces/radio/1.5:android.hardware.radio-V1.5-java for javac
+[ 84% 59612/70835] //hardware/interfaces/radio/config/1.3:android.hardware.radio.config-V1.3-java-shallow turbine
+[ 84% 59613/70835] //hardware/interfaces/radio/config/1.3:android.hardware.radio.config-V1.3-java-shallow for turbine
+[ 84% 59614/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment align [apex10000]
+[ 84% 59615/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 59616/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/javalib.jar
+[ 84% 59617/70835] Install: out/target/product/eros-p1/system/apex/com.android.i18n/javalib/core-icu4j.jar
+[ 84% 59618/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59619/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59620/70835] target Prebuilt: libEGL.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.20_intermediates/libEGL.so)
+[ 84% 59621/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libEGL.so
+[ 84% 59622/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59623/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59624/70835] target Prebuilt: libEGL.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.21_intermediates/libEGL.so)
+[ 84% 59625/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libEGL.so
+[ 84% 59626/70835] //hardware/interfaces/radio/config/1.3:android.hardware.radio.config-V1.3-java-shallow javac
+[ 84% 59627/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59628/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59629/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59630/70835] target Prebuilt: libEGL.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.22_intermediates/libEGL.so)
+[ 84% 59631/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libEGL.so
+[ 84% 59632/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59633/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59634/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59635/70835] target Prebuilt: libEGL.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.23_intermediates/libEGL.so)
+[ 84% 59636/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libEGL.so
+[ 84% 59637/70835] //hardware/interfaces/radio/1.6:android.hardware.radio-V1.6-java javac
+[ 84% 59638/70835] //hardware/interfaces/radio/1.6:android.hardware.radio-V1.6-java for javac
+[ 84% 59639/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59640/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59641/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59642/70835] target Prebuilt: libEGL.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.24_intermediates/libEGL.so)
+[ 84% 59643/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libEGL.so
+[ 84% 59644/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59645/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59646/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59647/70835] target Prebuilt: libEGL.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.25_intermediates/libEGL.so)
+[ 84% 59648/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libEGL.so
+[ 84% 59649/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59650/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59651/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59652/70835] target Prebuilt: libEGL.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.26_intermediates/libEGL.so)
+[ 84% 59653/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libEGL.so
+[ 84% 59654/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59655/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59656/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59657/70835] target Prebuilt: libEGL.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.27_intermediates/libEGL.so)
+[ 84% 59658/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libEGL.so
+[ 84% 59659/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59660/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59661/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59662/70835] target Prebuilt: libEGL.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.28_intermediates/libEGL.so)
+[ 84% 59663/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libEGL.so
+[ 84% 59664/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59665/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59666/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59667/70835] target Prebuilt: libEGL.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.29_intermediates/libEGL.so)
+[ 84% 59668/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libEGL.so
+[ 84% 59669/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59670/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59671/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59672/70835] target Prebuilt: libEGL.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.30_intermediates/libEGL.so)
+[ 84% 59673/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libEGL.so
+[ 84% 59674/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59675/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59676/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59677/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59678/70835] target Prebuilt: libEGL.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.31_intermediates/libEGL.so)
+[ 84% 59679/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libEGL.so
+[ 84% 59680/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59681/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59682/70835] target Prebuilt: libEGL.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.32_intermediates/libEGL.so)
+[ 84% 59683/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libEGL.so
+[ 84% 59684/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59685/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59686/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59687/70835] target Prebuilt: libEGL.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.REL_intermediates/libEGL.so)
+[ 84% 59688/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libEGL.so
+[ 84% 59689/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 84% 59690/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 84% 59691/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 84% 59692/70835] target Prebuilt: libEGL.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.current_intermediates/libEGL.so)
+[ 84% 59693/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libEGL.so
+[ 84% 59694/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59695/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59696/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59697/70835] target Prebuilt: libGLESv1_CM.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.16_intermediates/libGLESv1_CM.so)
+[ 84% 59698/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59699/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59700/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59701/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59702/70835] target Prebuilt: libGLESv1_CM.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.17_intermediates/libGLESv1_CM.so)
+[ 84% 59703/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59704/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59705/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59706/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59707/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59708/70835] target Prebuilt: libGLESv1_CM.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.18_intermediates/libGLESv1_CM.so)
+[ 84% 59709/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59710/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59711/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59712/70835] target Prebuilt: libGLESv1_CM.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.19_intermediates/libGLESv1_CM.so)
+[ 84% 59713/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59714/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59715/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59716/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59717/70835] target Prebuilt: libGLESv1_CM.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.20_intermediates/libGLESv1_CM.so)
+[ 84% 59718/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59719/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59720/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59721/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59722/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59723/70835] target Prebuilt: libGLESv1_CM.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.21_intermediates/libGLESv1_CM.so)
+[ 84% 59724/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59725/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59726/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59727/70835] target Prebuilt: libGLESv1_CM.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.22_intermediates/libGLESv1_CM.so)
+[ 84% 59728/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59729/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59730/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59731/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59732/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59733/70835] target Prebuilt: libGLESv1_CM.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.24_intermediates/libGLESv1_CM.so)
+[ 84% 59734/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59735/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59736/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59737/70835] target Prebuilt: libGLESv1_CM.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.23_intermediates/libGLESv1_CM.so)
+[ 84% 59738/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59739/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59740/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59741/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59742/70835] target Prebuilt: libGLESv1_CM.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.25_intermediates/libGLESv1_CM.so)
+[ 84% 59743/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59744/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59745/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59746/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59747/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59748/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59749/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59750/70835] target Prebuilt: libGLESv1_CM.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.27_intermediates/libGLESv1_CM.so)
+[ 84% 59751/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59752/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59753/70835] target Prebuilt: libGLESv1_CM.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.26_intermediates/libGLESv1_CM.so)
+[ 84% 59754/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59755/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59756/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59757/70835] target Prebuilt: libGLESv1_CM.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.28_intermediates/libGLESv1_CM.so)
+[ 84% 59758/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59759/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59760/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59761/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59762/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59763/70835] target Prebuilt: libGLESv1_CM.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.30_intermediates/libGLESv1_CM.so)
+[ 84% 59764/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59765/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59766/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59767/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59768/70835] target Prebuilt: libGLESv1_CM.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.29_intermediates/libGLESv1_CM.so)
+[ 84% 59769/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59770/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59771/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59772/70835] target Prebuilt: libGLESv1_CM.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.31_intermediates/libGLESv1_CM.so)
+[ 84% 59773/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59774/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59775/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59776/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59777/70835] target Prebuilt: libGLESv1_CM.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.32_intermediates/libGLESv1_CM.so)
+[ 84% 59778/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59779/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59780/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59781/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59782/70835] target Prebuilt: libGLESv1_CM.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.REL_intermediates/libGLESv1_CM.so)
+[ 84% 59783/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59784/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk generate stubs libGLESv1_CM.map.txt
+[ 84% 59785/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk clang stub.c
+[ 84% 59786/70835] //frameworks/native/opengl/libs:libGLESv1_CM.ndk link libGLESv1_CM.so
+[ 84% 59787/70835] target Prebuilt: libGLESv1_CM.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv1_CM.ndk.current_intermediates/libGLESv1_CM.so)
+[ 84% 59788/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libGLESv1_CM.so
+[ 84% 59789/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59790/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59791/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59792/70835] target Prebuilt: libGLESv2.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.16_intermediates/libGLESv2.so)
+[ 84% 59793/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59794/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59795/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59796/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59797/70835] target Prebuilt: libGLESv2.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.17_intermediates/libGLESv2.so)
+[ 84% 59798/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59799/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59800/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59801/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59802/70835] target Prebuilt: libGLESv2.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.18_intermediates/libGLESv2.so)
+[ 84% 59803/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59804/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59805/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59806/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59807/70835] target Prebuilt: libGLESv2.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.19_intermediates/libGLESv2.so)
+[ 84% 59808/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59809/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59810/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59811/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59812/70835] target Prebuilt: libGLESv2.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.20_intermediates/libGLESv2.so)
+[ 84% 59813/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59814/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59815/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59816/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59817/70835] target Prebuilt: libGLESv2.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.21_intermediates/libGLESv2.so)
+[ 84% 59818/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59819/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59820/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59821/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59822/70835] target Prebuilt: libGLESv2.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.22_intermediates/libGLESv2.so)
+[ 84% 59823/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59824/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59825/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59826/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59827/70835] target Prebuilt: libGLESv2.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.23_intermediates/libGLESv2.so)
+[ 84% 59828/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59829/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59830/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59831/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59832/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59833/70835] target Prebuilt: libGLESv2.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.24_intermediates/libGLESv2.so)
+[ 84% 59834/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59835/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59836/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59837/70835] target Prebuilt: libGLESv2.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.25_intermediates/libGLESv2.so)
+[ 84% 59838/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59839/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59840/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59841/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59842/70835] target Prebuilt: libGLESv2.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.26_intermediates/libGLESv2.so)
+[ 84% 59843/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59844/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59845/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59846/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59847/70835] target Prebuilt: libGLESv2.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.27_intermediates/libGLESv2.so)
+[ 84% 59848/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59849/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59850/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59851/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59852/70835] target Prebuilt: libGLESv2.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.28_intermediates/libGLESv2.so)
+[ 84% 59853/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59854/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59855/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59856/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59857/70835] target Prebuilt: libGLESv2.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.29_intermediates/libGLESv2.so)
+[ 84% 59858/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59859/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59860/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59861/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59862/70835] target Prebuilt: libGLESv2.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.30_intermediates/libGLESv2.so)
+[ 84% 59863/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59864/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59865/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59866/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59867/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59868/70835] target Prebuilt: libGLESv2.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.32_intermediates/libGLESv2.so)
+[ 84% 59869/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59870/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59871/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59872/70835] target Prebuilt: libGLESv2.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.31_intermediates/libGLESv2.so)
+[ 84% 59873/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59874/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59875/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59876/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59877/70835] target Prebuilt: libGLESv2.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.REL_intermediates/libGLESv2.so)
+[ 84% 59878/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59879/70835] //frameworks/native/opengl/libs:libGLESv2.ndk generate stubs libGLESv2.map.txt
+[ 84% 59880/70835] //frameworks/native/opengl/libs:libGLESv2.ndk clang stub.c
+[ 84% 59881/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59882/70835] //frameworks/native/opengl/libs:libGLESv2.ndk link libGLESv2.so
+[ 84% 59883/70835] target Prebuilt: libGLESv2.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv2.ndk.current_intermediates/libGLESv2.so)
+[ 84% 59884/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libGLESv2.so
+[ 84% 59885/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59886/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59887/70835] target Prebuilt: libGLESv3.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.18_intermediates/libGLESv3.so)
+[ 84% 59888/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59889/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59890/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59891/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59892/70835] target Prebuilt: libGLESv3.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.19_intermediates/libGLESv3.so)
+[ 84% 59893/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59894/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59895/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59896/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59897/70835] target Prebuilt: libGLESv3.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.20_intermediates/libGLESv3.so)
+[ 84% 59898/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59899/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59900/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59901/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59902/70835] target Prebuilt: libGLESv3.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.21_intermediates/libGLESv3.so)
+[ 84% 59903/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59904/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59905/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59906/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59907/70835] target Prebuilt: libGLESv3.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.22_intermediates/libGLESv3.so)
+[ 84% 59908/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59909/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59910/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59911/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59912/70835] target Prebuilt: libGLESv3.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.23_intermediates/libGLESv3.so)
+[ 84% 59913/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59914/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59915/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59916/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59917/70835] target Prebuilt: libGLESv3.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.24_intermediates/libGLESv3.so)
+[ 84% 59918/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59919/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59920/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59921/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59922/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59923/70835] target Prebuilt: libGLESv3.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.25_intermediates/libGLESv3.so)
+[ 84% 59924/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59925/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59926/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59927/70835] target Prebuilt: libGLESv3.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.26_intermediates/libGLESv3.so)
+[ 84% 59928/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59929/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59930/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59931/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59932/70835] target Prebuilt: libGLESv3.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.27_intermediates/libGLESv3.so)
+[ 84% 59933/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59934/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59935/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59936/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59937/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59938/70835] target Prebuilt: libGLESv3.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.28_intermediates/libGLESv3.so)
+[ 84% 59939/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59940/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59941/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59942/70835] target Prebuilt: libGLESv3.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.29_intermediates/libGLESv3.so)
+[ 84% 59943/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59944/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59945/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59946/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59947/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59948/70835] target Prebuilt: libGLESv3.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.30_intermediates/libGLESv3.so)
+[ 84% 59949/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59950/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59951/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59952/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59953/70835] target Prebuilt: libGLESv3.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.31_intermediates/libGLESv3.so)
+[ 84% 59954/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59955/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59956/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59957/70835] target Prebuilt: libGLESv3.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.32_intermediates/libGLESv3.so)
+[ 84% 59958/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59959/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59960/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59961/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59962/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59963/70835] target Prebuilt: libOpenMAXAL.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.16_intermediates/libOpenMAXAL.so)
+[ 84% 59964/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59965/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59966/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59967/70835] target Prebuilt: libGLESv3.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.REL_intermediates/libGLESv3.so)
+[ 84% 59968/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59969/70835] //frameworks/native/opengl/libs:libGLESv3.ndk generate stubs libGLESv3.map.txt
+[ 84% 59970/70835] //frameworks/native/opengl/libs:libGLESv3.ndk clang stub.c
+[ 84% 59971/70835] //frameworks/native/opengl/libs:libGLESv3.ndk link libGLESv3.so
+[ 84% 59972/70835] target Prebuilt: libGLESv3.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libGLESv3.ndk.current_intermediates/libGLESv3.so)
+[ 84% 59973/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libGLESv3.so
+[ 84% 59974/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59975/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59976/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59977/70835] target Prebuilt: libOpenMAXAL.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.18_intermediates/libOpenMAXAL.so)
+[ 84% 59978/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59979/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59980/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59981/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59982/70835] target Prebuilt: libOpenMAXAL.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.17_intermediates/libOpenMAXAL.so)
+[ 84% 59983/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59984/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59985/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59986/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59987/70835] target Prebuilt: libOpenMAXAL.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.19_intermediates/libOpenMAXAL.so)
+[ 84% 59988/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59989/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59990/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59991/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59992/70835] target Prebuilt: libOpenMAXAL.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.20_intermediates/libOpenMAXAL.so)
+[ 84% 59993/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 59994/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59995/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 59996/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 59997/70835] target Prebuilt: libOpenMAXAL.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.21_intermediates/libOpenMAXAL.so)
+[ 84% 59998/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 59999/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60000/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60001/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60002/70835] target Prebuilt: libOpenMAXAL.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.22_intermediates/libOpenMAXAL.so)
+[ 84% 60003/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60004/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60005/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60006/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60007/70835] target Prebuilt: libOpenMAXAL.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.24_intermediates/libOpenMAXAL.so)
+[ 84% 60008/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60009/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60010/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60011/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60012/70835] target Prebuilt: libOpenMAXAL.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.23_intermediates/libOpenMAXAL.so)
+[ 84% 60013/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60014/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60015/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60016/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60017/70835] target Prebuilt: libOpenMAXAL.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.25_intermediates/libOpenMAXAL.so)
+[ 84% 60018/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60019/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60020/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60021/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60022/70835] target Prebuilt: libOpenMAXAL.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.26_intermediates/libOpenMAXAL.so)
+[ 84% 60023/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60024/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60025/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60026/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60027/70835] target Prebuilt: libOpenMAXAL.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.27_intermediates/libOpenMAXAL.so)
+[ 84% 60028/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60029/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60030/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60031/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60032/70835] target Prebuilt: libOpenMAXAL.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.28_intermediates/libOpenMAXAL.so)
+[ 84% 60033/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60034/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60035/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60036/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60037/70835] target Prebuilt: libOpenMAXAL.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.29_intermediates/libOpenMAXAL.so)
+[ 84% 60038/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60039/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60040/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60041/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60042/70835] target Prebuilt: libOpenMAXAL.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.30_intermediates/libOpenMAXAL.so)
+[ 84% 60043/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60044/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60045/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60046/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60047/70835] target Prebuilt: libOpenMAXAL.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.31_intermediates/libOpenMAXAL.so)
+[ 84% 60048/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60049/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60050/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60051/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60052/70835] target Prebuilt: libOpenMAXAL.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.32_intermediates/libOpenMAXAL.so)
+[ 84% 60053/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60054/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60055/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60056/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60057/70835] target Prebuilt: libOpenMAXAL.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.REL_intermediates/libOpenMAXAL.so)
+[ 84% 60058/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60059/70835] //frameworks/wilhelm:libOpenMAXAL.ndk generate stubs src/libOpenMAXAL.map.txt
+[ 84% 60060/70835] //frameworks/wilhelm:libOpenMAXAL.ndk clang stub.c
+[ 84% 60061/70835] //frameworks/wilhelm:libOpenMAXAL.ndk link libOpenMAXAL.so
+[ 84% 60062/70835] target Prebuilt: libOpenMAXAL.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL.ndk.current_intermediates/libOpenMAXAL.so)
+[ 84% 60063/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libOpenMAXAL.so
+[ 84% 60064/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60065/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60066/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60067/70835] target Prebuilt: libOpenSLES.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.16_intermediates/libOpenSLES.so)
+[ 84% 60068/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60069/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60070/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60071/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60072/70835] target Prebuilt: libOpenSLES.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.17_intermediates/libOpenSLES.so)
+[ 84% 60073/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60074/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60075/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60076/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60077/70835] target Prebuilt: libOpenSLES.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.18_intermediates/libOpenSLES.so)
+[ 84% 60078/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60079/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60080/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60081/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60082/70835] target Prebuilt: libOpenSLES.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.19_intermediates/libOpenSLES.so)
+[ 84% 60083/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60084/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60085/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60086/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60087/70835] target Prebuilt: libOpenSLES.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.20_intermediates/libOpenSLES.so)
+[ 84% 60088/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60089/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60090/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60091/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60092/70835] target Prebuilt: libOpenSLES.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.21_intermediates/libOpenSLES.so)
+[ 84% 60093/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60094/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60095/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60096/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60097/70835] target Prebuilt: libOpenSLES.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.22_intermediates/libOpenSLES.so)
+[ 84% 60098/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60099/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60100/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60101/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60102/70835] target Prebuilt: libOpenSLES.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.23_intermediates/libOpenSLES.so)
+[ 84% 60103/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60104/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60105/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60106/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60107/70835] target Prebuilt: libOpenSLES.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.24_intermediates/libOpenSLES.so)
+[ 84% 60108/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60109/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60110/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60111/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60112/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60113/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60114/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60115/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60116/70835] target Prebuilt: libOpenSLES.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.27_intermediates/libOpenSLES.so)
+[ 84% 60117/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60118/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60119/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60120/70835] target Prebuilt: libOpenSLES.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.25_intermediates/libOpenSLES.so)
+[ 84% 60121/70835] target Prebuilt: libOpenSLES.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.26_intermediates/libOpenSLES.so)
+[ 84% 60122/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60123/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60124/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60125/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60126/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60127/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60128/70835] target Prebuilt: libOpenSLES.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.30_intermediates/libOpenSLES.so)
+[ 84% 60129/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60130/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60131/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60132/70835] target Prebuilt: libOpenSLES.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.28_intermediates/libOpenSLES.so)
+[ 84% 60133/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60134/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60135/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60136/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60137/70835] target Prebuilt: libOpenSLES.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.29_intermediates/libOpenSLES.so)
+[ 84% 60138/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60139/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60140/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60141/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60142/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60143/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60144/70835] target Prebuilt: libOpenSLES.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.32_intermediates/libOpenSLES.so)
+[ 84% 60145/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60146/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60147/70835] target Prebuilt: libOpenSLES.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.31_intermediates/libOpenSLES.so)
+[ 84% 60148/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60149/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60150/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60151/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60152/70835] target Prebuilt: libOpenSLES.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.REL_intermediates/libOpenSLES.so)
+[ 84% 60153/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60154/70835] //frameworks/wilhelm:libOpenSLES.ndk generate stubs src/libOpenSLES.map.txt
+[ 84% 60155/70835] //frameworks/wilhelm:libOpenSLES.ndk clang stub.c
+[ 84% 60156/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60157/70835] //frameworks/wilhelm:libOpenSLES.ndk link libOpenSLES.so
+[ 84% 60158/70835] target Prebuilt: libOpenSLES.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES.ndk.current_intermediates/libOpenSLES.so)
+[ 84% 60159/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libOpenSLES.so
+[ 84% 60160/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60161/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60162/70835] target Prebuilt: libaaudio.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.26_intermediates/libaaudio.so)
+[ 84% 60163/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libaaudio.so
+[ 84% 60164/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60165/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60166/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60167/70835] target Prebuilt: libaaudio.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.27_intermediates/libaaudio.so)
+[ 84% 60168/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libaaudio.so
+[ 84% 60169/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60170/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60171/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60172/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60173/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60174/70835] target Prebuilt: libaaudio.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.28_intermediates/libaaudio.so)
+[ 84% 60175/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60176/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libaaudio.so
+[ 84% 60177/70835] target Prebuilt: libaaudio.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.29_intermediates/libaaudio.so)
+[ 84% 60178/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libaaudio.so
+[ 84% 60179/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60180/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60181/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60182/70835] target Prebuilt: libaaudio.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.30_intermediates/libaaudio.so)
+[ 84% 60183/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libaaudio.so
+[ 84% 60184/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60185/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60186/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60187/70835] target Prebuilt: libaaudio.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.31_intermediates/libaaudio.so)
+[ 84% 60188/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60189/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libaaudio.so
+[ 84% 60190/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60191/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60192/70835] target Prebuilt: libaaudio.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.32_intermediates/libaaudio.so)
+[ 84% 60193/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libaaudio.so
+[ 84% 60194/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60195/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60196/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60197/70835] target Prebuilt: libaaudio.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.REL_intermediates/libaaudio.so)
+[ 84% 60198/70835] //frameworks/av/media/libaaudio:libaaudio.ndk generate stubs src/libaaudio.map.txt
+[ 84% 60199/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libaaudio.so
+[ 84% 60200/70835] //frameworks/av/media/libaaudio:libaaudio.ndk clang stub.c
+[ 84% 60201/70835] //frameworks/av/media/libaaudio:libaaudio.ndk link libaaudio.so
+[ 84% 60202/70835] target Prebuilt: libaaudio.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio.ndk.current_intermediates/libaaudio.so)
+[ 84% 60203/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libaaudio.so
+[ 84% 60204/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection generate stubs libadb_pairing_connection.map.txt
+[ 84% 60205/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection clang stub.c
+[ 84% 60206/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection link libadb_pairing_connection.so
+[ 84% 60207/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection generate toc libadb_pairing_connection.so
+[ 84% 60208/70835] //packages/modules/adb/pairing_connection:libadb_pairing_server generate stubs libadb_pairing_server.map.txt
+[ 84% 60209/70835] //packages/modules/adb/pairing_connection:libadb_pairing_server clang stub.c
+[ 85% 60210/70835] //packages/modules/adb/pairing_connection:libadb_pairing_server link libadb_pairing_server.so
+[ 85% 60211/70835] //packages/modules/adb/pairing_connection:libadb_pairing_server generate toc libadb_pairing_server.so
+[ 85% 60212/70835] //packages/modules/adb/libs/adbconnection:libadbconnection_client generate stubs libadbconnection_client.map.txt
+[ 85% 60213/70835] //packages/modules/adb/libs/adbconnection:libadbconnection_client clang stub.c
+[ 85% 60214/70835] //packages/modules/adb/libs/adbconnection:libadbconnection_client clang-tidy stub.c
+[ 85% 60215/70835] //packages/modules/adb/libs/adbconnection:libadbconnection_client link libadbconnection_client.so
+[ 85% 60216/70835] //packages/modules/adb/libs/adbconnection:libadbconnection_client generate toc libadbconnection_client.so
+[ 85% 60217/70835] //frameworks/native/libs/adbd_auth:libadbd_auth generate stubs libadbd_auth.map.txt
+[ 85% 60218/70835] //frameworks/native/libs/adbd_auth:libadbd_auth clang stub.c
+[ 85% 60219/70835] //frameworks/native/libs/adbd_auth:libadbd_auth link libadbd_auth.so
+[ 85% 60220/70835] //frameworks/native/libs/adbd_auth:libadbd_auth generate toc libadbd_auth.so
+[ 85% 60221/70835] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate stubs libadbd_fs.map.txt
+[ 85% 60222/70835] //packages/modules/adb/libs/libadbd_fs:libadbd_fs clang stub.c
+[ 85% 60223/70835] //packages/modules/adb/libs/libadbd_fs:libadbd_fs clang-tidy stub.c
+[ 85% 60224/70835] //packages/modules/adb/libs/libadbd_fs:libadbd_fs link libadbd_fs.so
+[ 85% 60225/70835] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so
+[ 85% 60226/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60227/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60228/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60229/70835] target Prebuilt: libamidi.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.29_intermediates/libamidi.so)
+[ 85% 60230/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libamidi.so
+[ 85% 60231/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60232/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60233/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60234/70835] target Prebuilt: libamidi.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.30_intermediates/libamidi.so)
+[ 85% 60235/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libamidi.so
+[ 85% 60236/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60237/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60238/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60239/70835] target Prebuilt: libamidi.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.31_intermediates/libamidi.so)
+[ 85% 60240/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libamidi.so
+[ 85% 60241/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60242/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60243/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60244/70835] target Prebuilt: libamidi.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.32_intermediates/libamidi.so)
+[ 85% 60245/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libamidi.so
+[ 85% 60246/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60247/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60248/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60249/70835] target Prebuilt: libamidi.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.REL_intermediates/libamidi.so)
+[ 85% 60250/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libamidi.so
+[ 85% 60251/70835] //frameworks/base/media/native/midi:libamidi.ndk generate stubs libamidi.map.txt
+[ 85% 60252/70835] //frameworks/base/media/native/midi:libamidi.ndk clang stub.c
+[ 85% 60253/70835] //frameworks/base/media/native/midi:libamidi.ndk link libamidi.so
+[ 85% 60254/70835] target Prebuilt: libamidi.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi.ndk.current_intermediates/libamidi.so)
+[ 85% 60255/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libamidi.so
+[ 85% 60256/70835] //frameworks/base/native/android:libandroid generate stubs libandroid.map.txt
+[ 85% 60257/70835] //frameworks/base/native/android:libandroid generate stubs libandroid.map.txt
+[ 85% 60258/70835] //frameworks/base/native/android:libandroid clang stub.c
+[ 85% 60259/70835] //frameworks/base/native/android:libandroid link libandroid.so
+[ 85% 60260/70835] //frameworks/base/native/android:libandroid generate toc libandroid.so
+[ 85% 60261/70835] //frameworks/base/native/android:libandroid clang stub.c
+[ 85% 60262/70835] //frameworks/base/native/android:libandroid link libandroid.so
+[ 85% 60263/70835] //frameworks/base/native/android:libandroid generate toc libandroid.so
+[ 85% 60264/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60265/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60266/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60267/70835] target Prebuilt: libandroid.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.16_intermediates/libandroid.so)
+[ 85% 60268/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libandroid.so
+[ 85% 60269/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60270/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60271/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60272/70835] target Prebuilt: libandroid.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.17_intermediates/libandroid.so)
+[ 85% 60273/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libandroid.so
+[ 85% 60274/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60275/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60276/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60277/70835] target Prebuilt: libandroid.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.18_intermediates/libandroid.so)
+[ 85% 60278/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libandroid.so
+[ 85% 60279/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60280/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60281/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60282/70835] target Prebuilt: libandroid.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.19_intermediates/libandroid.so)
+[ 85% 60283/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libandroid.so
+[ 85% 60284/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60285/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60286/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60287/70835] target Prebuilt: libandroid.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.20_intermediates/libandroid.so)
+[ 85% 60288/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60289/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libandroid.so
+[ 85% 60290/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60291/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60292/70835] target Prebuilt: libandroid.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.21_intermediates/libandroid.so)
+[ 85% 60293/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libandroid.so
+[ 85% 60294/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60295/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60296/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60297/70835] target Prebuilt: libandroid.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.22_intermediates/libandroid.so)
+[ 85% 60298/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libandroid.so
+[ 85% 60299/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60300/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60301/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60302/70835] target Prebuilt: libandroid.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.23_intermediates/libandroid.so)
+[ 85% 60303/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libandroid.so
+[ 85% 60304/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60305/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60306/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60307/70835] target Prebuilt: libandroid.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.24_intermediates/libandroid.so)
+[ 85% 60308/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libandroid.so
+[ 85% 60309/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60310/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60311/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60312/70835] target Prebuilt: libandroid.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.25_intermediates/libandroid.so)
+[ 85% 60313/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libandroid.so
+[ 85% 60314/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60315/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60316/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60317/70835] target Prebuilt: libandroid.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.26_intermediates/libandroid.so)
+[ 85% 60318/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libandroid.so
+[ 85% 60319/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60320/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60321/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60322/70835] target Prebuilt: libandroid.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.27_intermediates/libandroid.so)
+[ 85% 60323/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libandroid.so
+[ 85% 60324/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60325/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60326/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60327/70835] target Prebuilt: libandroid.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.28_intermediates/libandroid.so)
+[ 85% 60328/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libandroid.so
+[ 85% 60329/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60330/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60331/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60332/70835] target Prebuilt: libandroid.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.29_intermediates/libandroid.so)
+[ 85% 60333/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libandroid.so
+[ 85% 60334/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60335/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60336/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60337/70835] target Prebuilt: libandroid.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.30_intermediates/libandroid.so)
+[ 85% 60338/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libandroid.so
+[ 85% 60339/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60340/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60341/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60342/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60343/70835] target Prebuilt: libandroid.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.31_intermediates/libandroid.so)
+[ 85% 60344/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libandroid.so
+[ 85% 60345/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60346/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60347/70835] target Prebuilt: libandroid.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.32_intermediates/libandroid.so)
+[ 85% 60348/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libandroid.so
+[ 85% 60349/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60350/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60351/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60352/70835] target Prebuilt: libandroid.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.REL_intermediates/libandroid.so)
+[ 85% 60353/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libandroid.so
+[ 85% 60354/70835] //frameworks/base/native/android:libandroid.ndk generate stubs libandroid.map.txt
+[ 85% 60355/70835] //external/icu/libandroidicu:libandroidicu generate stubs libandroidicu.map.txt
+[ 85% 60356/70835] //frameworks/base/native/android:libandroid.ndk clang stub.c
+[ 85% 60357/70835] //external/icu/libandroidicu:libandroidicu clang stub.c
+[ 85% 60358/70835] //frameworks/base/native/android:libandroid.ndk link libandroid.so
+[ 85% 60359/70835] target Prebuilt: libandroid.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid.ndk.current_intermediates/libandroid.so)
+[ 85% 60360/70835] //external/icu/libandroidicu:libandroidicu link libandroidicu.so
+[ 85% 60361/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libandroid.so
+[ 85% 60362/70835] //external/icu/libandroidicu:libandroidicu generate toc libandroidicu.so
+[ 85% 60363/70835] //frameworks/base/native/android:libandroid.ndk generate toc libandroid.so
+[ 85% 60364/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60365/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk clang stub.c
+[ 85% 60366/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy stub.c
+[ 85% 60367/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so
+[ 85% 60368/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk generate toc libbinder_ndk.so
+[ 85% 60369/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60370/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60371/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk clang stub.c
+[ 85% 60372/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk clang-tidy stub.c
+[ 85% 60373/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60374/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so
+[ 85% 60375/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60376/70835] target Prebuilt: libbinder_ndk.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.29_intermediates/libbinder_ndk.so)
+[ 85% 60377/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk generate toc libbinder_ndk.so
+[ 85% 60378/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60379/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60380/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60381/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60382/70835] target Prebuilt: libbinder_ndk.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.30_intermediates/libbinder_ndk.so)
+[ 85% 60383/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60384/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60385/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60386/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60387/70835] target Prebuilt: libbinder_ndk.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.31_intermediates/libbinder_ndk.so)
+[ 85% 60388/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60389/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60390/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60391/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60392/70835] target Prebuilt: libbinder_ndk.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.32_intermediates/libbinder_ndk.so)
+[ 85% 60393/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60394/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60395/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60396/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60397/70835] target Prebuilt: libbinder_ndk.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.REL_intermediates/libbinder_ndk.so)
+[ 85% 60398/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60399/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk generate stubs libbinder_ndk.map.txt
+[ 85% 60400/70835] //bionic/libc:libc generate stubs libc.map.txt
+[ 85% 60401/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk clang stub.c
+[ 85% 60402/70835] //frameworks/native/libs/binder/ndk:libbinder_ndk.ndk link libbinder_ndk.so
+[ 85% 60403/70835] target Prebuilt: libbinder_ndk.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbinder_ndk.ndk.current_intermediates/libbinder_ndk.so)
+[ 85% 60404/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libbinder_ndk.so
+[ 85% 60405/70835] //bionic/libc:libc clang stub.c
+[ 85% 60406/70835] //bionic/libc:libc link libc.so
+[ 85% 60407/70835] target Prebuilt: libc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc_intermediates/libc.so)
+[ 85% 60408/70835] //bionic/libc:libc generate toc libc.so
+[ 85% 60409/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc_intermediates/libc.so.toc
+[ 85% 60410/70835] //bionic/libc:libc generate stubs libc.map.txt
+[ 85% 60411/70835] //bionic/libc:libc generate stubs libc.map.txt
+[ 85% 60412/70835] //bionic/libc:libc clang stub.c
+[ 85% 60413/70835] //bionic/libc:libc link libc.so
+[ 85% 60414/70835] //bionic/libc:libc generate toc libc.so
+[ 85% 60415/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60416/70835] //bionic/libc:libc clang stub.c
+[ 85% 60417/70835] //bionic/libc:libc link libc.so
+[ 85% 60418/70835] target Prebuilt: libc.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.vendor_intermediates/libc.vendor.so)
+[ 85% 60419/70835] //bionic/libc:libc generate toc libc.so
+[ 85% 60420/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.vendor_intermediates/libc.vendor.so.toc
+[ 85% 60421/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60422/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60423/70835] target Prebuilt: libc.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.16_intermediates/libc.so)
+[ 85% 60424/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libc.so
+[ 85% 60425/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60426/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60427/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60428/70835] target Prebuilt: libc.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.17_intermediates/libc.so)
+[ 85% 60429/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libc.so
+[ 85% 60430/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60431/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60432/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60433/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60434/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60435/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60436/70835] target Prebuilt: libc.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.18_intermediates/libc.so)
+[ 85% 60437/70835] target Prebuilt: libc.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.19_intermediates/libc.so)
+[ 85% 60438/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libc.so
+[ 85% 60439/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libc.so
+[ 85% 60440/70835] //bionic/libc:libc.ndk generate toc libc.so
+[ 85% 60441/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60442/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60443/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60444/70835] target Prebuilt: libc.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.20_intermediates/libc.so)
+[ 85% 60445/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libc.so
+[ 85% 60446/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60447/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60448/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60449/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60450/70835] target Prebuilt: libc.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.22_intermediates/libc.so)
+[ 85% 60451/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libc.so
+[ 85% 60452/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60453/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60454/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60455/70835] target Prebuilt: libc.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.21_intermediates/libc.so)
+[ 85% 60456/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libc.so
+[ 85% 60457/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60458/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60459/70835] target Prebuilt: libc.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.23_intermediates/libc.so)
+[ 85% 60460/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libc.so
+[ 85% 60461/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60462/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60463/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60464/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60465/70835] target Prebuilt: libc.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.24_intermediates/libc.so)
+[ 85% 60466/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libc.so
+[ 85% 60467/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60468/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60469/70835] target Prebuilt: libc.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.25_intermediates/libc.so)
+[ 85% 60470/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libc.so
+[ 85% 60471/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60472/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60473/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60474/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60475/70835] target Prebuilt: libc.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.26_intermediates/libc.so)
+[ 85% 60476/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libc.so
+[ 85% 60477/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60478/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60479/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60480/70835] target Prebuilt: libc.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.27_intermediates/libc.so)
+[ 85% 60481/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libc.so
+[ 85% 60482/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60483/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60484/70835] target Prebuilt: libc.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.28_intermediates/libc.so)
+[ 85% 60485/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libc.so
+[ 85% 60486/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60487/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60488/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60489/70835] target Prebuilt: libc.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.29_intermediates/libc.so)
+[ 85% 60490/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libc.so
+[ 85% 60491/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60492/70835] //bionic/libc:libc.ndk generate toc libc.so
+[ 85% 60493/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60494/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60495/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60496/70835] target Prebuilt: libc.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.30_intermediates/libc.so)
+[ 85% 60497/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libc.so
+[ 85% 60498/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60499/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60500/70835] target Prebuilt: libc.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.31_intermediates/libc.so)
+[ 85% 60501/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libc.so
+[ 85% 60502/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60503/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60504/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60505/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60506/70835] target Prebuilt: libc.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.32_intermediates/libc.so)
+[ 85% 60507/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libc.so
+[ 85% 60508/70835] //bionic/libc:libc.ndk generate stubs libc.map.txt
+[ 85% 60509/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60510/70835] //bionic/libc:libc.ndk clang stub.c
+[ 85% 60511/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60512/70835] //bionic/libc:libc.ndk link libc.so
+[ 85% 60513/70835] target Prebuilt: libc.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.current_intermediates/libc.so)
+[ 85% 60514/70835] target Prebuilt: libc.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.ndk.REL_intermediates/libc.so)
+[ 85% 60515/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libc.so
+[ 85% 60516/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libc.so
+[ 85% 60517/70835] //bionic/libc:libc.ndk generate toc libc.so
+[ 85% 60518/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60519/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60520/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60521/70835] target Prebuilt: libcamera2ndk.ndk.24 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.24_intermediates/libcamera2ndk.so)
+[ 85% 60522/70835] Install: out/soong/ndk/platforms/android-24/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60523/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60524/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60525/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60526/70835] target Prebuilt: libcamera2ndk.ndk.25 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.25_intermediates/libcamera2ndk.so)
+[ 85% 60527/70835] Install: out/soong/ndk/platforms/android-25/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60528/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60529/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60530/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60531/70835] target Prebuilt: libcamera2ndk.ndk.26 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.26_intermediates/libcamera2ndk.so)
+[ 85% 60532/70835] Install: out/soong/ndk/platforms/android-26/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60533/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60534/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60535/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60536/70835] target Prebuilt: libcamera2ndk.ndk.27 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.27_intermediates/libcamera2ndk.so)
+[ 85% 60537/70835] Install: out/soong/ndk/platforms/android-27/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60538/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60539/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60540/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60541/70835] target Prebuilt: libcamera2ndk.ndk.28 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.28_intermediates/libcamera2ndk.so)
+[ 85% 60542/70835] Install: out/soong/ndk/platforms/android-28/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60543/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60544/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60545/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60546/70835] target Prebuilt: libcamera2ndk.ndk.29 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.29_intermediates/libcamera2ndk.so)
+[ 85% 60547/70835] Install: out/soong/ndk/platforms/android-29/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60548/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60549/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60550/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60551/70835] target Prebuilt: libcamera2ndk.ndk.30 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.30_intermediates/libcamera2ndk.so)
+[ 85% 60552/70835] Install: out/soong/ndk/platforms/android-30/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60553/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60554/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60555/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60556/70835] target Prebuilt: libcamera2ndk.ndk.31 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.31_intermediates/libcamera2ndk.so)
+[ 85% 60557/70835] Install: out/soong/ndk/platforms/android-31/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60558/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60559/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60560/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60561/70835] target Prebuilt: libcamera2ndk.ndk.32 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.32_intermediates/libcamera2ndk.so)
+[ 85% 60562/70835] Install: out/soong/ndk/platforms/android-32/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60563/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60564/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60565/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60566/70835] target Prebuilt: libcamera2ndk.ndk.REL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.REL_intermediates/libcamera2ndk.so)
+[ 85% 60567/70835] Install: out/soong/ndk/platforms/android-REL/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60568/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk generate stubs libcamera2ndk.map.txt
+[ 85% 60569/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk clang stub.c
+[ 85% 60570/70835] //frameworks/av/camera/ndk:libcamera2ndk.ndk link libcamera2ndk.so
+[ 85% 60571/70835] target Prebuilt: libcamera2ndk.ndk.current (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk.ndk.current_intermediates/libcamera2ndk.so)
+[ 85% 60572/70835] Install: out/soong/ndk/platforms/android-current/arch-arm/usr/lib/libcamera2ndk.so
+[ 85% 60573/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate stubs libcgrouprc.map.txt
+[ 85% 60574/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc clang stub.c
+[ 85% 60575/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc link libcgrouprc.so
+[ 85% 60576/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate toc libcgrouprc.so
+[ 85% 60577/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate stubs libcgrouprc.map.txt
+[ 85% 60578/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc clang stub.c
+[ 85% 60579/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc link libcgrouprc.so
+[ 85% 60580/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate toc libcgrouprc.so
+[ 85% 60581/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate stubs libcgrouprc.map.txt
+[ 85% 60582/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc clang stub.c
+[ 85% 60583/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc link libcgrouprc.so
+[ 85% 60584/70835] //system/core/libprocessgroup/cgrouprc:libcgrouprc generate toc libcgrouprc.so
+[ 85% 60585/70835] //bionic/libdl:libdl generate stubs libdl.map.txt
+[ 85% 60586/70835] //bionic/libdl:libdl clang stub.c
+[ 85% 60587/70835] //bionic/libdl:libdl link libdl.so
+[ 85% 60588/70835] target Prebuilt: libdl (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_intermediates/libdl.so)
+[ 85% 60589/70835] //bionic/libdl:libdl generate toc libdl.so
+[ 85% 60590/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_intermediates/libdl.so.toc
+[ 85% 60591/70835] //bionic/libdl:libdl generate stubs libdl.map.txt
+[ 85% 60592/70835] //bionic/libdl:libdl clang stub.c
+[ 85% 60593/70835] //bionic/libdl:libdl link libdl.so
+[ 85% 60594/70835] //bionic/libdl:libdl generate toc libdl.so
+[ 85% 60595/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60596/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60597/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60598/70835] //bionic/libdl:libdl generate stubs libdl.map.txt
+[ 85% 60599/70835] target Prebuilt: libdl.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.16_intermediates/libdl.so)
+[ 85% 60600/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libdl.so
+[ 85% 60601/70835] //bionic/libdl:libdl clang stub.c
+[ 85% 60602/70835] //bionic/libdl:libdl link libdl.so
+[ 85% 60603/70835] target Prebuilt: libdl.vendor (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.vendor_intermediates/libdl.vendor.so)
+[ 85% 60604/70835] //bionic/libdl:libdl generate toc libdl.so
+[ 85% 60605/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.vendor_intermediates/libdl.vendor.so.toc
+[ 85% 60606/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60607/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60608/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60609/70835] target Prebuilt: libdl.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.17_intermediates/libdl.so)
+[ 85% 60610/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libdl.so
+[ 85% 60611/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60612/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60613/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60614/70835] target Prebuilt: libdl.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.18_intermediates/libdl.so)
+[ 85% 60615/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libdl.so
+[ 85% 60616/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60617/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60618/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60619/70835] target Prebuilt: libdl.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.19_intermediates/libdl.so)
+[ 85% 60620/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libdl.so
+[ 85% 60621/70835] //bionic/libdl:libdl.ndk generate toc libdl.so
+[ 85% 60622/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60623/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60624/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60625/70835] target Prebuilt: libdl.ndk.20 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.20_intermediates/libdl.so)
+[ 85% 60626/70835] Install: out/soong/ndk/platforms/android-20/arch-arm/usr/lib/libdl.so
+[ 85% 60627/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60628/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60629/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60630/70835] target Prebuilt: libdl.ndk.21 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.21_intermediates/libdl.so)
+[ 85% 60631/70835] Install: out/soong/ndk/platforms/android-21/arch-arm/usr/lib/libdl.so
+[ 85% 60632/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60633/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60634/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60635/70835] target Prebuilt: libdl.ndk.22 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.22_intermediates/libdl.so)
+[ 85% 60636/70835] Install: out/soong/ndk/platforms/android-22/arch-arm/usr/lib/libdl.so
+[ 85% 60637/70835] //bionic/libdl:libdl.ndk generate stubs libdl.map.txt
+[ 85% 60638/70835] //bionic/libdl:libdl.ndk clang stub.c
+[ 85% 60639/70835] //bionic/libdl:libdl.ndk link libdl.so
+[ 85% 60640/70835] target Prebuilt: libdl.ndk.23 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl.ndk.23_intermediates/libdl.so)
+[ 85% 60641/70835] Install: out/soong/ndk/platforms/android-23/arch-arm/usr/lib/libdl.so
+== STATS 18:47:10Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   93G   53G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3774        3657          52        8556       11881
+Mem:           15988        7521         330          52        8136        8050
 Swap:              0           0           0
