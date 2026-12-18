@@ -199,6 +199,8 @@ jobs:
             <project path="external/nanohttpd" name="platform/external/nanohttpd" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="system/connectivity/wificond" name="platform/system/connectivity/wificond" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="system/iorap" name="platform/system/iorap" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/Reactive-Extensions/RxCpp" name="platform/external/Reactive-Extensions/RxCpp" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
+            <project path="external/google-fruit" name="platform/external/google-fruit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/lottie" name="platform/external/lottie" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/junit" name="platform/external/junit" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
             <project path="external/hamcrest" name="platform/external/hamcrest" remote="aosp" revision="refs/tags/android-12.1.0_r4" />
