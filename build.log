@@ -64531,9 +64531,128 @@ out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_a
 [ 82% 58349/70835] //system/apex/apexd:libapexd clang++ apexd_lifecycle.cpp
 [ 82% 58350/70835] //system/apex/apexd:libapexd clang++ apexd_loop.cpp
 [ 82% 58351/70835] //system/apex/apexd:libapexd clang-tidy apexd_lifecycle.cpp
-== STATS 18:25:53Z
+[ 82% 58352/70835] //system/apex/apexd:libapexd clang-tidy apexd_loop.cpp
+[ 82% 58353/70835] //system/apex/apexd:libapexd clang++ apexd_prepostinstall.cpp
+[ 82% 58354/70835] //system/apex/apexd:libapexd clang++ apexd_private.cpp
+[ 82% 58355/70835] //system/apex/apexd:libapexd clang-tidy apexd.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+[ 82% 58356/70835] //system/apex/apexd:libapexd clang-tidy apexd_private.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 82% 58357/70835] //libcore/mmodules/intracoreapi:art.module.intra.core.api.stubs.source metalava merged
+[ 82% 58358/70835] //system/apex/apexd:libapexd clang++ apexd_session.cpp
+[ 82% 58359/70835] //system/apex/apexd:libapexd clang-tidy apexd_prepostinstall.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+[ 82% 58360/70835] //system/apex/apexd:libapexd clang++ apexd_verity.cpp
+[ 82% 58361/70835] //libcore/mmodules/intracoreapi:art.module.intra.core.api.stubs turbine
+[ 82% 58362/70835] //libcore/mmodules/intracoreapi:art.module.intra.core.api.stubs for turbine
+[ 82% 58363/70835] //system/apex/apexd:libapexd clang++ cpp/com_android_apex.cpp
+[ 82% 58364/70835] //system/apex/apexd:libapexd clang-tidy cpp/com_android_apex.cpp
+[ 82% 58365/70835] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-bootstrap-system-modules system modules
+[ 82% 58366/70835] //system/apex/apexd:libapexd clang++ cpp/com_android_apex_enums.cpp
+[ 82% 58367/70835] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules-lib turbine
+[ 82% 58368/70835] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules-lib for turbine
+[ 82% 58369/70835] //system/apex/apexd:libapexd clang-tidy cpp/com_android_apex_enums.cpp
+[ 82% 58370/70835] //system/apex/apexd:libapexd clang-tidy apexd_session.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+[ 82% 58371/70835] //libcore/mmodules/intracoreapi:art-module-intra-core-api-stubs-system-modules system modules
+[ 82% 58372/70835] //system/apex/apexd:libapexd clang-tidy apexd_verity.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 82% 58373/70835] //system/apex/apexd:libapexd static link libapexd.a
+[ 82% 58374/70835] //art/runtime:libart clang++ app_info.cc [apex31]
+[ 82% 58375/70835] //art/runtime:libart clang++ aot_class_linker.cc [apex31]
+[ 82% 58376/70835] //art/runtime:libart clang++ art_field.cc [apex31]
+[ 82% 58377/70835] //external/conscrypt:conscrypt.module.intra.core.api.stubs.source metalava merged
+[ 82% 58378/70835] //art/runtime:libart clang++ sdk_checker.cc [apex31]
+[ 82% 58379/70835] //external/conscrypt:conscrypt.module.intra.core.api.stubs turbine
+[ 82% 58380/70835] //external/conscrypt:conscrypt.module.intra.core.api.stubs for turbine
+[ 82% 58381/70835] //art/runtime:libart clang++ barrier.cc [apex31]
+[ 82% 58382/70835] //art/runtime:libart clang++ backtrace_helper.cc [apex31]
+[ 82% 58383/70835] //art/runtime:libart clang++ base/mem_map_arena_pool.cc [apex31]
+[ 82% 58384/70835] //art/runtime:libart clang++ art_method.cc [apex31]
+[ 82% 58385/70835] //art/runtime:libart clang++ base/locks.cc [apex31]
+[ 82% 58386/70835] //art/runtime:libart clang++ base/quasi_atomic.cc [apex31]
+[ 82% 58387/70835] //art/runtime:libart clang++ base/mutex.cc [apex31]
+[ 82% 58388/70835] //art/runtime:libart clang++ base/timing_logger.cc [apex31]
+[ 82% 58389/70835] //art/runtime:libart clang++ cha.cc [apex31]
+[ 82% 58390/70835] //art/runtime:libart clang++ class_root.cc [apex31]
+[ 82% 58391/70835] //art/runtime:libart clang++ class_loader_context.cc [apex31]
+[ 82% 58392/70835] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs.source metalava merged
+[ 82% 58393/70835] //art/runtime:libart clang++ class_table.cc [apex31]
+[ 82% 58394/70835] //art/runtime:libart clang++ common_throws.cc [apex31]
+[ 82% 58395/70835] //libcore:core-all turbine
+[ 82% 58396/70835] //libcore:core-all for turbine
+[ 82% 58397/70835] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs turbine
+[ 82% 58398/70835] //libcore:core-lambda-stubs turbine
+[ 82% 58399/70835] //libcore:core-lambda-stubs for turbine
+[ 82% 58400/70835] //libcore:core-lambda-stubs javac
+[ 82% 58401/70835] //external/icu/android_icu4j:i18n.module.intra.core.api.stubs for turbine
+[ 82% 58402/70835] //art/runtime:libart clang++ class_linker.cc [apex31]
+[ 82% 58403/70835] //libcore:core-all-system-modules system modules
+[ 82% 58404/70835] //art/runtime:libart clang++ compat_framework.cc [apex31]
+[ 82% 58405/70835] //external/apache-xml:apache-xml turbine [apex31]
+[ 82% 58406/70835] //external/apache-xml:apache-xml for turbine [apex31]
+[ 82% 58407/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/classes-header.jar
+[ 82% 58408/70835] //libcore:core-generated-annotation-stubs turbine
+[ 82% 58409/70835] //libcore:core-generated-annotation-stubs for turbine
+[ 82% 58410/70835] //libcore:core-lambda-stubs-for-system-modules turbine
+[ 82% 58411/70835] //libcore:core-lambda-stubs-for-system-modules for turbine
+[ 82% 58412/70835] //art/runtime:libart clang++ debug_print.cc [apex31]
+[ 82% 58413/70835] //libcore:core-libart turbine [apex31]
+[ 82% 58414/70835] //libcore:core-libart for turbine [apex31]
+[ 82% 58415/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes-header.jar
+[ 82% 58416/70835] //external/apache-xml:apache-xml javac [apex31]
+[ 82% 58417/70835] //external/apache-xml:apache-xml for resources [apex31]
+[ 82% 58418/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/apache-xml.com.android.art_intermediates/classes.jar
+[ 82% 58419/70835] //libcore:core-oj turbine [apex31]
+[ 82% 58420/70835] //libcore:core-libart javac [apex31]
+[ 82% 58421/70835] //libcore:core-oj for turbine [apex31]
+[ 82% 58422/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-libart.com.android.art_intermediates/classes.jar
+[ 82% 58423/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/classes-header.jar
+[ 82% 58424/70835] //libcore:core-libart d8 [apex31]
+[ 82% 58425/70835] //libcore:core-libart align [apex31]
+[ 82% 58426/70835] //external/apache-xml:apache-xml d8 [apex31]
+[ 82% 58427/70835] //external/apache-xml:apache-xml align [apex31]
+[ 82% 58428/70835] //external/apache-xml:apache-xml for dex resources [apex31]
+[ 82% 58429/70835] //external/apache-xml:apache-xml align [apex31]
+[ 82% 58430/70835] //libcore:framework-api-annotations-lib turbine
+[ 82% 58431/70835] //libcore:framework-api-annotations-lib for turbine
+[ 82% 58432/70835] //libcore:core-all javac
+[ 82% 58433/70835] //libcore:core-oj-hiddenapi-annotations javac
+[ 82% 58434/70835] //libcore:core-oj javac [apex31]
+[ 82% 58435/70835] //libcore:core-all for resources
+[ 82% 58436/70835] //libcore:core-oj for resources [apex31]
+[ 82% 58437/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/classes.jar
+== STATS 18:28:55Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   92G   55G  63% /
+/dev/root       146G   92G   54G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5755        1359          52        8874        9902
+Mem:           15988        5368        1289          52        9331       10292
 Swap:              0           0           0
