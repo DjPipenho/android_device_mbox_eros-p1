@@ -51832,9 +51832,548 @@ warning: Renderscript is deprecated: Please refer to the migration guide (https:
 [ 65% 46676/70835] //external/perfetto:heapprofd_client clang++ src/base/subprocess_posix.cc
 [ 65% 46677/70835] //external/perfetto:heapprofd_client clang++ src/base/temp_file.cc
 [ 65% 46678/70835] //external/perfetto:heapprofd_client clang++ src/base/thread_checker.cc
-== STATS 17:28:08Z
+[ 65% 46679/70835] //external/perfetto:heapprofd_client clang++ src/base/time.cc
+[ 65% 46680/70835] //external/perfetto:heapprofd_client clang++ src/base/utils.cc
+[ 65% 46681/70835] //external/perfetto:heapprofd_client clang++ src/base/thread_task_runner.cc
+[ 65% 46682/70835] //external/perfetto:heapprofd_client clang++ src/base/version.cc
+[ 65% 46683/70835] //external/perfetto:heapprofd_client clang++ src/base/virtual_destructors.cc
+[ 65% 46684/70835] //external/perfetto:heapprofd_client clang++ src/base/uuid.cc
+[ 65% 46685/70835] //external/perfetto:heapprofd_client clang++ src/base/unix_task_runner.cc
+[ 65% 46686/70835] //external/perfetto:heapprofd_client clang++ src/base/waitable_event.cc
+[ 65% 46687/70835] //external/perfetto:heapprofd_client clang++ src/profiling/memory/malloc_interceptor_bionic_hooks.cc
+[ 65% 46688/70835] //external/perfetto:heapprofd_client_api clang++ src/base/ctrl_c_handler.cc
+[ 65% 46689/70835] //external/perfetto:heapprofd_client clang++ src/profiling/memory/wrap_allocators.cc
+[ 65% 46690/70835] //external/perfetto:heapprofd_client_api clang++ src/base/event_fd.cc
+[ 65% 46691/70835] //external/perfetto:heapprofd_client_api clang++ src/base/file_utils.cc
+[ 65% 46692/70835] //external/perfetto:heapprofd_client clang++ src/base/watchdog_posix.cc
+[ 65% 46693/70835] //external/perfetto:heapprofd_client_api clang++ src/base/getopt_compat.cc
+[ 65% 46694/70835] //external/perfetto:heapprofd_client_api clang++ src/base/logging.cc
+[ 65% 46695/70835] //external/perfetto:heapprofd_client_api clang++ src/base/paged_memory.cc
+[ 65% 46696/70835] //external/perfetto:heapprofd_client_api clang++ src/base/metatrace.cc
+[ 65% 46697/70835] //external/perfetto:heapprofd_client_api clang++ src/base/pipe.cc
+[ 65% 46698/70835] //external/perfetto:heapprofd_client_api clang++ src/base/status.cc
+[ 65% 46699/70835] //external/perfetto:heapprofd_client_api clang++ src/base/periodic_task.cc
+[ 65% 46700/70835] //external/perfetto:heapprofd_client_api clang++ src/base/string_splitter.cc
+[ 65% 46701/70835] //external/perfetto:heapprofd_client_api clang++ src/base/string_view.cc
+[ 65% 46702/70835] //external/perfetto:heapprofd_client_api clang++ src/base/string_utils.cc
+[ 65% 46703/70835] //external/perfetto:heapprofd_client_api clang++ src/base/subprocess.cc
+[ 65% 46704/70835] //external/perfetto:heapprofd_client_api clang++ src/base/subprocess_posix.cc
+[ 65% 46705/70835] //external/perfetto:heapprofd_client_api clang++ src/base/subprocess_windows.cc
+[ 65% 46706/70835] //external/perfetto:heapprofd_client_api clang++ src/base/temp_file.cc
+[ 65% 46707/70835] //external/perfetto:heapprofd_client_api clang++ src/base/thread_checker.cc
+[ 65% 46708/70835] //external/perfetto:heapprofd_client_api clang++ src/base/time.cc
+[ 65% 46709/70835] //external/perfetto:heapprofd_client_api clang++ src/base/utils.cc
+[ 65% 46710/70835] //external/perfetto:heapprofd_client_api clang++ src/base/thread_task_runner.cc
+[ 65% 46711/70835] //external/perfetto:heapprofd_client_api clang++ src/base/version.cc
+[ 65% 46712/70835] //external/perfetto:heapprofd_client_api clang++ src/base/virtual_destructors.cc
+[ 65% 46713/70835] //external/perfetto:heapprofd_client_api clang++ src/base/unix_task_runner.cc
+[ 65% 46714/70835] //external/perfetto:heapprofd_client_api clang++ src/base/uuid.cc
+[ 65% 46715/70835] //external/perfetto:heapprofd_client_api clang++ src/base/waitable_event.cc
+[ 65% 46716/70835] //external/perfetto:heapprofd_client_api clang++ src/base/watchdog_posix.cc
+[ 65% 46717/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/common/proc_utils.cc
+[ 65% 46718/70835] //external/perfetto:heapprofd_client_api clang++ src/base/unix_socket.cc
+[ 65% 46719/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/sampler.cc
+[ 65% 46720/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/shared_ring_buffer.cc
+[ 65% 46721/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/client.cc
+[ 65% 46722/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/client_api.cc
+[ 65% 46723/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/scoped_spinlock.cc
+[ 65% 46724/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/wire_protocol.cc
+[ 65% 46725/70835] //external/perfetto:heapprofd_client_api clang++ src/profiling/memory/client_api_factory_android.cc
+[ 65% 46726/70835] //system/iorap:iorap.cmd.maintenance clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 65% 46727/70835] //system/iorap:iorap.cmd.compiler clang++ src/compiler/main.cc
+[ 65% 46728/70835] //system/iorap:iorap.cmd.maintenance clang++ src/maintenance/db_cleaner.cc
+[ 65% 46729/70835] //system/iorap:iorap.cmd.maintenance clang++ src/maintenance/controller.cc
+[ 65% 46730/70835] //external/perfetto:ipc_plugin clang++ src/base/ctrl_c_handler.cc [linux_glibc]
+[ 65% 46731/70835] //system/iorap:iorap.cmd.maintenance clang++ src/maintenance/main.cc
+[ 65% 46732/70835] //external/perfetto:ipc_plugin clang++ src/base/event_fd.cc [linux_glibc]
+[ 65% 46733/70835] //external/perfetto:ipc_plugin clang++ src/base/file_utils.cc [linux_glibc]
+[ 65% 46734/70835] //external/perfetto:ipc_plugin clang++ src/base/getopt_compat.cc [linux_glibc]
+[ 65% 46735/70835] //system/iorap:iorapd clang++ src/iorapd/main.cc
+[ 65% 46736/70835] //external/perfetto:ipc_plugin clang++ src/base/logging.cc [linux_glibc]
+[ 65% 46737/70835] //external/perfetto:ipc_plugin clang++ src/base/paged_memory.cc [linux_glibc]
+[ 65% 46738/70835] //external/perfetto:ipc_plugin clang++ src/base/metatrace.cc [linux_glibc]
+[ 65% 46739/70835] //external/perfetto:ipc_plugin clang++ src/base/pipe.cc [linux_glibc]
+[ 65% 46740/70835] //external/perfetto:ipc_plugin clang++ src/base/status.cc [linux_glibc]
+[ 65% 46741/70835] //external/perfetto:ipc_plugin clang++ src/base/periodic_task.cc [linux_glibc]
+[ 65% 46742/70835] //external/perfetto:ipc_plugin clang++ src/base/string_splitter.cc [linux_glibc]
+[ 65% 46743/70835] //external/perfetto:ipc_plugin clang++ src/base/string_view.cc [linux_glibc]
+[ 65% 46744/70835] //external/perfetto:ipc_plugin clang++ src/base/string_utils.cc [linux_glibc]
+[ 65% 46745/70835] //external/perfetto:ipc_plugin clang++ src/base/subprocess.cc [linux_glibc]
+[ 65% 46746/70835] //external/perfetto:ipc_plugin clang++ src/base/subprocess_posix.cc [linux_glibc]
+[ 65% 46747/70835] //external/perfetto:ipc_plugin clang++ src/base/subprocess_windows.cc [linux_glibc]
+[ 65% 46748/70835] //external/perfetto:ipc_plugin clang++ src/base/thread_checker.cc [linux_glibc]
+[ 65% 46749/70835] //external/perfetto:ipc_plugin clang++ src/base/temp_file.cc [linux_glibc]
+[ 65% 46750/70835] //external/perfetto:ipc_plugin clang++ src/base/time.cc [linux_glibc]
+[ 65% 46751/70835] //external/perfetto:ipc_plugin clang++ src/base/utils.cc [linux_glibc]
+[ 66% 46752/70835] //external/perfetto:ipc_plugin clang++ src/base/thread_task_runner.cc [linux_glibc]
+[ 66% 46753/70835] //external/perfetto:ipc_plugin clang++ src/base/version.cc [linux_glibc]
+[ 66% 46754/70835] //external/perfetto:ipc_plugin clang++ src/base/virtual_destructors.cc [linux_glibc]
+[ 66% 46755/70835] //external/perfetto:ipc_plugin clang++ src/base/uuid.cc [linux_glibc]
+[ 66% 46756/70835] //external/perfetto:ipc_plugin clang++ src/base/waitable_event.cc [linux_glibc]
+[ 66% 46757/70835] //external/perfetto:ipc_plugin clang++ src/base/unix_task_runner.cc [linux_glibc]
+[ 66% 46758/70835] //external/perfetto:ipc_plugin clang++ src/base/watchdog_posix.cc [linux_glibc]
+[ 66% 46759/70835] //system/iorap:libiorap-compiler clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 66% 46760/70835] //external/perfetto:ipc_plugin clang++ src/ipc/protoc_plugin/ipc_plugin.cc [linux_glibc]
+[ 66% 46761/70835] //external/perfetto:ipc_plugin link ipc_plugin [linux_glibc]
+[ 66% 46762/70835] //system/iorap:libiorap-compiler clang++ src/compiler/main.cc
+[ 66% 46763/70835] //system/iorap:libiorap-maintenance clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 66% 46764/70835] //system/iorap:libiorap-maintenance clang++ src/maintenance/db_cleaner.cc
+[ 66% 46765/70835] //system/iorap:libiorap-maintenance clang++ src/maintenance/main.cc
+[ 66% 46766/70835] //system/iorap:libiorap-maintenance clang++ src/maintenance/controller.cc
+[ 66% 46767/70835] //system/iorap:libiorap-maintenance static link libiorap-maintenance.a
+[ 66% 46768/70835] //system/iorap:libiorap-perfetto clang++ src/perfetto/main.cc
+[ 66% 46769/70835] //system/iorap:libiorap-perfetto clang++ src/perfetto/perfetto_consumer.cc
+[ 66% 46770/70835] //system/iorap:iorap.cmd.compiler clang++ src/compiler/compiler.cc
+[ 66% 46771/70835] //external/perfetto:perfetto_protos_perfetto_ipc_ipc_gen generate
+[ 66% 46772/70835] //external/perfetto:perfetto_protos_perfetto_ipc_ipc_gen_headers generate
+[ 66% 46773/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/ctrl_c_handler.cc [linux_glibc]
+[ 66% 46774/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/event_fd.cc [linux_glibc]
+[ 66% 46775/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/file_utils.cc [linux_glibc]
+[ 66% 46776/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/getopt_compat.cc [linux_glibc]
+[ 66% 46777/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/logging.cc [linux_glibc]
+[ 66% 46778/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/metatrace.cc [linux_glibc]
+[ 66% 46779/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/paged_memory.cc [linux_glibc]
+[ 66% 46780/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/periodic_task.cc [linux_glibc]
+[ 66% 46781/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/pipe.cc [linux_glibc]
+[ 66% 46782/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/status.cc [linux_glibc]
+[ 66% 46783/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/string_splitter.cc [linux_glibc]
+[ 66% 46784/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/string_utils.cc [linux_glibc]
+[ 66% 46785/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/string_view.cc [linux_glibc]
+[ 66% 46786/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/subprocess.cc [linux_glibc]
+[ 66% 46787/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/subprocess_posix.cc [linux_glibc]
+[ 66% 46788/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/subprocess_windows.cc [linux_glibc]
+[ 66% 46789/70835] //system/iorap:libiorap-perfetto clang++ src/perfetto/rx_producer.cc
+[ 66% 46790/70835] //system/iorap:libiorap-perfetto static link libiorap-perfetto.a
+[ 66% 46791/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/temp_file.cc [linux_glibc]
+[ 66% 46792/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/thread_checker.cc [linux_glibc]
+[ 66% 46793/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/time.cc [linux_glibc]
+[ 66% 46794/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/thread_task_runner.cc [linux_glibc]
+[ 66% 46795/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/utils.cc [linux_glibc]
+[ 66% 46796/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/unix_task_runner.cc [linux_glibc]
+[ 66% 46797/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/version.cc [linux_glibc]
+[ 66% 46798/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/virtual_destructors.cc [linux_glibc]
+[ 66% 46799/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/uuid.cc [linux_glibc]
+[ 66% 46800/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/waitable_event.cc [linux_glibc]
+[ 66% 46801/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/base/watchdog_posix.cc [linux_glibc]
+[ 66% 46802/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pb.cc
+[ 66% 46803/70835] //system/iorap:libiorap-compiler clang++ src/compiler/compiler.cc
+[ 66% 46804/70835] //system/iorap:libiorap-compiler static link libiorap-compiler.a
+[ 66% 46805/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_log_constants.pb.cc
+[ 66% 46806/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/builtin_clock.pb.cc
+[ 66% 46807/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin clang++ src/protozero/protoc_plugin/cppgen_plugin.cc [linux_glibc]
+[ 66% 46808/70835] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin link perfetto_src_protozero_protoc_plugin_cppgen_plugin [linux_glibc]
+[ 66% 46809/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pb.cc
+[ 66% 46810/70835] //external/perfetto:perfetto_protos_perfetto_common_cpp_gen generate
+[ 66% 46811/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/commit_data_request.pb.cc
+[ 66% 46812/70835] //external/perfetto:perfetto_protos_perfetto_config_android_cpp_gen generate
+[ 66% 46813/70835] //external/perfetto:perfetto_protos_perfetto_common_cpp_gen_headers generate
+[ 66% 46814/70835] //external/perfetto:perfetto_protos_perfetto_config_android_cpp_gen_headers generate
+[ 66% 46815/70835] //external/perfetto:perfetto_protos_perfetto_config_cpp_gen generate
+[ 66% 46816/70835] //external/perfetto:perfetto_protos_perfetto_config_cpp_gen_headers generate
+[ 66% 46817/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_cpp_gen generate ftrace_config.gen.cc
+[ 66% 46818/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_cpp_gen_headers generate ftrace_config.gen.h
+[ 66% 46819/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_cpp_gen generate
+[ 66% 46820/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_cpp_gen_headers generate
+[ 66% 46821/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_cpp_gen generate inode_file_config.gen.cc
+[ 66% 46822/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_cpp_gen_headers generate inode_file_config.gen.h
+[ 66% 46823/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_cpp_gen generate console_config.gen.cc
+[ 66% 46824/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_cpp_gen_headers generate console_config.gen.h
+[ 66% 46825/70835] //external/perfetto:perfetto_protos_perfetto_config_power_cpp_gen generate android_power_config.gen.cc
+[ 66% 46826/70835] //external/perfetto:perfetto_protos_perfetto_config_power_cpp_gen_headers generate android_power_config.gen.h
+[ 66% 46827/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_cpp_gen generate process_stats_config.gen.cc
+[ 66% 46828/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_cpp_gen_headers generate process_stats_config.gen.h
+[ 66% 46829/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_cpp_gen generate
+[ 66% 46830/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_cpp_gen_headers generate
+[ 66% 46831/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_cpp_gen generate sys_stats_config.gen.cc
+[ 66% 46832/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_cpp_gen_headers generate sys_stats_config.gen.h
+[ 66% 46833/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_cpp_gen generate track_event_config.gen.cc
+[ 66% 46834/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_cpp_gen_headers generate track_event_config.gen.h
+[ 66% 46835/70835] //external/perfetto:perfetto_protos_perfetto_ipc_cpp_gen generate
+[ 66% 46836/70835] //external/perfetto:perfetto_protos_perfetto_ipc_wire_protocol_cpp_gen generate wire_protocol.gen.cc
+[ 66% 46837/70835] //external/perfetto:perfetto_protos_perfetto_ipc_cpp_gen_headers generate
+[ 66% 46838/70835] //external/perfetto:perfetto_protos_perfetto_ipc_wire_protocol_cpp_gen_headers generate wire_protocol.gen.h
+[ 66% 46839/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_cpp_gen generate
+[ 66% 46840/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_cpp_gen_headers generate
+[ 66% 46841/70835] //external/perfetto:perfetto_src_perfetto_cmd_protos_gen generate perfetto_cmd_state.gen.cc
+[ 66% 46842/70835] //external/perfetto:perfetto_src_perfetto_cmd_protos_gen_headers generate perfetto_cmd_state.gen.h
+[ 66% 46843/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pb.cc
+[ 66% 46844/70835] //system/iorap:libiorap-manager clang++ src/manager/event_manager.cc
+[ 66% 46845/70835] //system/iorap:libiorap-manager static link libiorap-manager.a
+[ 66% 46846/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pb.cc
+[ 66% 46847/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/descriptor.pb.cc
+[ 66% 46848/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/observable_events.pb.cc
+[ 66% 46849/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pb.cc
+[ 66% 46850/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/perf_events.pb.cc
+[ 66% 46851/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/trace_stats.pb.cc
+[ 66% 46852/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pb.cc
+[ 66% 46853/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pb.cc
+[ 66% 46854/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pb.cc
+[ 66% 46855/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pb.cc
+[ 66% 46856/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pb.cc
+[ 66% 46857/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pb.cc
+[ 66% 46858/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pb.cc
+[ 66% 46859/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pb.cc
+[ 66% 46860/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pb.cc
+[ 66% 46861/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pb.cc
+[ 66% 46862/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pb.cc
+[ 66% 46863/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pb.cc
+[ 66% 46864/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/data_source_config.pb.cc
+[ 66% 46865/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptor_config.pb.cc
+[ 66% 46866/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/stress_test_config.pb.cc
+[ 66% 46867/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/test_config.pb.cc
+[ 66% 46868/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pb.cc
+[ 66% 46869/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pb.cc
+[ 66% 46870/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pb.cc
+[ 66% 46871/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/trace_config.pb.cc
+[ 66% 46872/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pb.cc
+[ 66% 46873/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pb.cc
+[ 66% 46874/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pb.cc
+[ 66% 46875/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pb.cc
+[ 66% 46876/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/android_log.pb.cc
+[ 66% 46877/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pb.cc
+[ 66% 46878/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pb.cc
+[ 66% 46879/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pb.cc
+[ 66% 46880/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pb.cc
+[ 66% 46881/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pb.cc
+[ 66% 46882/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pb.cc
+[ 66% 46883/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pb.cc
+[ 66% 46884/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pb.cc
+[ 66% 46885/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pb.cc
+[ 66% 46886/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pb.cc
+[ 66% 46887/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pb.cc
+[ 66% 46888/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pb.cc
+[ 66% 46889/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pb.cc
+[ 66% 46890/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pb.cc
+[ 66% 46891/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pb.cc
+[ 66% 46892/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pb.cc
+[ 66% 46893/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pb.cc
+[ 66% 46894/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pb.cc
+[ 66% 46895/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pb.cc
+[ 66% 46896/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pb.cc
+[ 66% 46897/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pb.cc
+[ 66% 46898/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pb.cc
+[ 66% 46899/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pb.cc
+[ 66% 46900/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pb.cc
+[ 66% 46901/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pb.cc
+[ 66% 46902/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pb.cc
+[ 66% 46903/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pb.cc
+[ 66% 46904/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pb.cc
+[ 66% 46905/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pb.cc
+[ 66% 46906/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pb.cc
+[ 66% 46907/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pb.cc
+[ 66% 46908/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pb.cc
+[ 66% 46909/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pb.cc
+[ 66% 46910/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pb.cc
+[ 66% 46911/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pb.cc
+[ 66% 46912/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pb.cc
+[ 66% 46913/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pb.cc
+[ 66% 46914/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pb.cc
+[ 66% 46915/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pb.cc
+[ 66% 46916/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pb.cc
+[ 66% 46917/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pb.cc
+[ 66% 46918/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pb.cc
+[ 66% 46919/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pb.cc
+[ 66% 46920/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pb.cc
+[ 66% 46921/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pb.cc
+[ 66% 46922/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pb.cc
+[ 66% 46923/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pb.cc
+[ 66% 46924/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pb.cc
+[ 66% 46925/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pb.cc
+[ 66% 46926/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pb.cc
+[ 66% 46927/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pb.cc
+[ 66% 46928/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pb.cc
+[ 66% 46929/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pb.cc
+[ 66% 46930/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pb.cc
+[ 66% 46931/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pb.cc
+[ 66% 46932/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pb.cc
+[ 66% 46933/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pb.cc
+[ 66% 46934/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pb.cc
+[ 66% 46935/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pb.cc
+[ 66% 46936/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info.pb.cc
+[ 66% 46937/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pb.cc
+[ 66% 46938/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trigger.pb.cc
+[ 66% 46939/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pb.cc
+[ 66% 46940/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_event.pb.cc
+[ 66% 46941/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_extensions.pb.cc
+[ 66% 46942/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/memory_graph.pb.cc
+[ 66% 46943/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ui_state.pb.cc
+[ 66% 46944/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pb.cc
+[ 66% 46945/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pb.cc
+[ 66% 46946/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pb.cc
+[ 66% 46947/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace.pb.cc
+[ 66% 46948/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pb.cc
+[ 66% 46949/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pb.cc
+[ 66% 46950/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet.pb.cc
+[ 66% 46951/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pb.cc
+[ 66% 46952/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pb.cc
+[ 66% 46953/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pb.cc
+[ 66% 46954/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pb.cc
+[ 66% 46955/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pb.cc
+[ 66% 46956/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pb.cc
+[ 66% 46957/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pb.cc
+[ 66% 46958/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pb.cc
+[ 66% 46959/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pb.cc
+[ 66% 46960/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pb.cc
+[ 66% 46961/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pb.cc
+[ 66% 46962/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pb.cc
+[ 66% 46963/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pb.cc
+[ 66% 46964/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pb.cc
+[ 66% 46965/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pb.cc
+[ 66% 46966/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pb.cc
+[ 66% 46967/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pb.cc
+[ 66% 46968/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pb.cc
+[ 66% 46969/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pb.cc
+[ 66% 46970/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pb.cc
+[ 66% 46971/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pb.cc
+[ 66% 46972/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pb.cc
+[ 66% 46973/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pb.cc
+[ 66% 46974/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pb.cc
+[ 66% 46975/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pb.cc
+[ 66% 46976/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pb.cc
+[ 66% 46977/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pb.cc
+[ 66% 46978/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pb.cc
+[ 66% 46979/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pb.cc
+[ 66% 46980/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pb.cc
+[ 66% 46981/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pb.cc
+[ 66% 46982/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pb.cc
+[ 66% 46983/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pb.cc
+[ 66% 46984/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pb.cc [apex31]
+[ 66% 46985/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/android_log_constants.pb.cc [apex31]
+[ 66% 46986/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pb.cc
+[ 66% 46987/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/builtin_clock.pb.cc [apex31]
+[ 66% 46988/70835] //external/perfetto:perfetto_trace_protos static link perfetto_trace_protos.a
+[ 66% 46989/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pb.cc [apex31]
+[ 66% 46990/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/commit_data_request.pb.cc [apex31]
+[ 66% 46991/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pb.cc [apex31]
+[ 66% 46992/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pb.cc [apex31]
+[ 66% 46993/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/descriptor.pb.cc [apex31]
+[ 66% 46994/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/observable_events.pb.cc [apex31]
+[ 66% 46995/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pb.cc [apex31]
+[ 66% 46996/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/perf_events.pb.cc [apex31]
+[ 66% 46997/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pb.cc [apex31]
+[ 66% 46998/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/trace_stats.pb.cc [apex31]
+[ 66% 46999/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pb.cc [apex31]
+[ 66% 47000/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pb.cc [apex31]
+[ 66% 47001/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pb.cc [apex31]
+[ 66% 47002/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pb.cc [apex31]
+[ 66% 47003/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pb.cc [apex31]
+[ 66% 47004/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pb.cc [apex31]
+[ 66% 47005/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pb.cc [apex31]
+[ 66% 47006/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pb.cc [apex31]
+[ 66% 47007/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pb.cc [apex31]
+[ 66% 47008/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pb.cc [apex31]
+[ 66% 47009/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pb.cc [apex31]
+[ 66% 47010/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/data_source_config.pb.cc [apex31]
+[ 66% 47011/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/interceptor_config.pb.cc [apex31]
+[ 66% 47012/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/test_config.pb.cc [apex31]
+[ 66% 47013/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/stress_test_config.pb.cc [apex31]
+[ 66% 47014/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pb.cc [apex31]
+[ 66% 47015/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pb.cc [apex31]
+[ 66% 47016/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pb.cc [apex31]
+[ 66% 47017/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/trace_config.pb.cc [apex31]
+[ 66% 47018/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pb.cc [apex31]
+[ 66% 47019/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pb.cc [apex31]
+[ 66% 47020/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pb.cc [apex31]
+[ 66% 47021/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pb.cc [apex31]
+[ 66% 47022/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/android_log.pb.cc [apex31]
+[ 66% 47023/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pb.cc [apex31]
+[ 66% 47024/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pb.cc [apex31]
+[ 66% 47025/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pb.cc [apex31]
+[ 66% 47026/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pb.cc [apex31]
+[ 66% 47027/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pb.cc [apex31]
+[ 66% 47028/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pb.cc [apex31]
+[ 66% 47029/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pb.cc [apex31]
+[ 66% 47030/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pb.cc [apex31]
+[ 66% 47031/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pb.cc [apex31]
+[ 66% 47032/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pb.cc [apex31]
+[ 66% 47033/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pb.cc [apex31]
+[ 66% 47034/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pb.cc [apex31]
+[ 66% 47035/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pb.cc [apex31]
+[ 66% 47036/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pb.cc [apex31]
+[ 66% 47037/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pb.cc [apex31]
+[ 66% 47038/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pb.cc [apex31]
+[ 66% 47039/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pb.cc [apex31]
+[ 66% 47040/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pb.cc [apex31]
+[ 66% 47041/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pb.cc [apex31]
+[ 66% 47042/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pb.cc [apex31]
+[ 66% 47043/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pb.cc [apex31]
+[ 66% 47044/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pb.cc [apex31]
+[ 66% 47045/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pb.cc [apex31]
+[ 66% 47046/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pb.cc [apex31]
+[ 66% 47047/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pb.cc [apex31]
+[ 66% 47048/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pb.cc [apex31]
+[ 66% 47049/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pb.cc [apex31]
+[ 66% 47050/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pb.cc [apex31]
+[ 66% 47051/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pb.cc [apex31]
+[ 66% 47052/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pb.cc [apex31]
+[ 66% 47053/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pb.cc [apex31]
+[ 66% 47054/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pb.cc [apex31]
+[ 66% 47055/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pb.cc [apex31]
+[ 66% 47056/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pb.cc [apex31]
+[ 66% 47057/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pb.cc [apex31]
+[ 66% 47058/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pb.cc [apex31]
+[ 66% 47059/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pb.cc [apex31]
+[ 66% 47060/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pb.cc [apex31]
+[ 66% 47061/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pb.cc [apex31]
+[ 66% 47062/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pb.cc [apex31]
+[ 66% 47063/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pb.cc [apex31]
+[ 66% 47064/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pb.cc [apex31]
+[ 66% 47065/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pb.cc [apex31]
+[ 66% 47066/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pb.cc [apex31]
+[ 66% 47067/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pb.cc [apex31]
+[ 66% 47068/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pb.cc [apex31]
+[ 66% 47069/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pb.cc [apex31]
+[ 66% 47070/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pb.cc [apex31]
+[ 66% 47071/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pb.cc [apex31]
+[ 66% 47072/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pb.cc [apex31]
+[ 66% 47073/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pb.cc [apex31]
+[ 66% 47074/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pb.cc [apex31]
+[ 66% 47075/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pb.cc [apex31]
+[ 66% 47076/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pb.cc [apex31]
+[ 66% 47077/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pb.cc [apex31]
+[ 66% 47078/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pb.cc [apex31]
+[ 66% 47079/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pb.cc [apex31]
+[ 66% 47080/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pb.cc [apex31]
+[ 66% 47081/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pb.cc [apex31]
+[ 66% 47082/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pb.cc [apex31]
+[ 66% 47083/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trigger.pb.cc [apex31]
+[ 66% 47084/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info.pb.cc [apex31]
+[ 66% 47085/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pb.cc [apex31]
+[ 66% 47086/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_extensions.pb.cc [apex31]
+[ 66% 47087/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/test_event.pb.cc [apex31]
+[ 66% 47088/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/memory_graph.pb.cc [apex31]
+[ 66% 47089/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ui_state.pb.cc [apex31]
+[ 66% 47090/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pb.cc [apex31]
+[ 66% 47091/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pb.cc [apex31]
+[ 66% 47092/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pb.cc [apex31]
+[ 66% 47093/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace.pb.cc [apex31]
+[ 66% 47094/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pb.cc [apex31]
+[ 66% 47095/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pb.cc [apex31]
+[ 66% 47096/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/trace_packet.pb.cc [apex31]
+[ 66% 47097/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pb.cc [apex31]
+[ 66% 47098/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pb.cc [apex31]
+[ 66% 47099/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pb.cc [apex31]
+[ 66% 47100/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pb.cc [apex31]
+[ 66% 47101/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pb.cc [apex31]
+[ 66% 47102/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pb.cc [apex31]
+[ 66% 47103/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pb.cc [apex31]
+[ 66% 47104/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pb.cc [apex31]
+[ 66% 47105/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pb.cc [apex31]
+[ 66% 47106/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pb.cc [apex31]
+[ 66% 47107/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pb.cc [apex31]
+[ 66% 47108/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pb.cc [apex31]
+[ 66% 47109/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pb.cc [apex31]
+[ 66% 47110/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pb.cc [apex31]
+[ 66% 47111/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pb.cc [apex31]
+[ 66% 47112/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pb.cc [apex31]
+[ 66% 47113/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pb.cc [apex31]
+[ 66% 47114/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pb.cc [apex31]
+[ 66% 47115/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pb.cc [apex31]
+[ 66% 47116/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pb.cc [apex31]
+[ 66% 47117/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pb.cc [apex31]
+[ 66% 47118/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pb.cc [apex31]
+[ 66% 47119/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pb.cc [apex31]
+[ 66% 47120/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pb.cc [apex31]
+[ 66% 47121/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pb.cc [apex31]
+[ 66% 47122/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pb.cc [apex31]
+[ 66% 47123/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pb.cc [apex31]
+[ 66% 47124/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pb.cc [apex31]
+[ 66% 47125/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pb.cc [apex31]
+[ 66% 47126/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pb.cc [apex31]
+[ 66% 47127/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pb.cc [apex31]
+[ 66% 47128/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pb.cc [apex31]
+[ 66% 47129/70835] //development/sdk:platform_tools_version generate platform_tools_version.h
+[ 66% 47130/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pb.cc [apex31]
+[ 66% 47131/70835] //packages/modules/adb:libadbd_core clang++ adb_io.cpp
+[ 66% 47132/70835] //external/perfetto:perfetto_trace_protos clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pb.cc [apex31]
+[ 66% 47133/70835] //packages/modules/adb:libadbd_core clang++ adb.cpp
+[ 66% 47134/70835] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp
+[ 66% 47135/70835] //packages/modules/adb:libadbd_core clang-tidy adb_io.cpp
+[ 66% 47136/70835] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp
+[ 66% 47137/70835] //packages/modules/adb:libadbd_core clang-tidy adb.cpp
+[ 66% 47138/70835] //packages/modules/adb:libadbd_core clang-tidy adb_mdns.cpp
+[ 66% 47139/70835] //packages/modules/adb:libadbd_core clang-tidy adb_listeners.cpp
+[ 66% 47140/70835] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp
+[ 66% 47141/70835] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp
+[ 66% 47142/70835] //packages/modules/adb:libadbd_core clang-tidy adb_unique_fd.cpp
+[ 66% 47143/70835] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp
+[ 66% 47144/70835] //packages/modules/adb:libadbd_core clang-tidy adb_trace.cpp
+[ 66% 47145/70835] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp
+[ 66% 47146/70835] //packages/modules/adb:libadbd_core clang-tidy adb_utils.cpp
+[ 66% 47147/70835] //packages/modules/adb:libadbd_core clang++ services.cpp
+[ 66% 47148/70835] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent.cpp
+[ 66% 47149/70835] //packages/modules/adb:libadbd_core clang++ sockets.cpp
+[ 66% 47150/70835] //packages/modules/adb:libadbd_core clang-tidy services.cpp
+[ 66% 47151/70835] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp
+[ 66% 47152/70835] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp
+[ 66% 47153/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps/env.cpp
+[ 66% 47154/70835] //packages/modules/adb:libadbd_core clang-tidy sockets.cpp
+[ 66% 47155/70835] //system/sepolicy:plat_sepolicy.cil Building cil for plat_sepolicy.cil
+[ 66% 47156/70835] target Prebuilt: plat_sepolicy.cil (out/target/product/eros-p1/obj/ETC/plat_sepolicy.cil_intermediates/plat_sepolicy.cil)
+[ 66% 47157/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_sepolicy.cil
+[ 66% 47158/70835] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp
+[ 66% 47159/70835] //packages/modules/adb:libadbd_core clang-tidy socket_spec.cpp
+[ 66% 47160/70835] //packages/modules/adb:libadbd_core clang++ transport_fd.cpp
+[ 66% 47161/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps/errno.cpp
+[ 66% 47162/70835] //packages/modules/adb:libadbd_core clang++ types.cpp
+[ 66% 47163/70835] //packages/modules/adb:libadbd_core clang++ transport.cpp
+[ 66% 47164/70835] //packages/modules/adb:libadbd_core clang-tidy transport_fd.cpp
+[ 66% 47165/70835] //packages/modules/adb:libadbd_core clang-tidy types.cpp
+[ 66% 47166/70835] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent_epoll.cpp
+[ 66% 47167/70835] //packages/modules/adb:libadbd_core clang++ sysdeps_unix.cpp
+[ 66% 47168/70835] //packages/modules/adb:libadbd_core clang++ sysdeps/posix/network.cpp
+[ 66% 47169/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps_unix.cpp
+[ 66% 47170/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps/posix/network.cpp
+[ 66% 47171/70835] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent_epoll.cpp
+[ 66% 47172/70835] //packages/modules/adb:libadbd_core clang++ daemon/adb_wifi.cpp
+[ 66% 47173/70835] //packages/modules/adb:libadbd_core clang-tidy transport.cpp
+[ 66% 47174/70835] //packages/modules/adb:libadbd_core clang++ daemon/jdwp_service.cpp
+[ 66% 47175/70835] //packages/modules/adb:libadbd_core clang++ daemon/logging.cpp
+[ 66% 47176/70835] //packages/modules/adb:libadbd_core clang++ daemon/auth.cpp
+[ 66% 47177/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/logging.cpp
+[ 66% 47178/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/adb_wifi.cpp
+[ 66% 47179/70835] //packages/modules/adb:libadbd_core clang++ daemon/property_monitor.cpp
+[ 66% 47180/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/jdwp_service.cpp
+[ 66% 47181/70835] //packages/modules/adb:libadbd_core clang++ daemon/transport_local.cpp
+[ 66% 47182/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/property_monitor.cpp
+[ 66% 47183/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/auth.cpp
+[ 66% 47184/70835] //packages/modules/adb:libadbd_core clang++ daemon/usb_ffs.cpp
+[ 66% 47185/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/transport_local.cpp
+[ 66% 47186/70835] //packages/modules/adb:libadbd_core clang++ daemon/watchdog.cpp
+[ 66% 47187/70835] //packages/modules/adb:libadbd_core clang++ daemon/usb.cpp
+[ 66% 47188/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/usb_ffs.cpp
+[ 66% 47189/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/watchdog.cpp
+[ 66% 47190/70835] //packages/modules/adb:libadbd_core clang++ adb.cpp [apex10000]
+[ 66% 47191/70835] //packages/modules/adb:libadbd_core clang++ adb_io.cpp [apex10000]
+[ 66% 47192/70835] //packages/modules/adb:libadbd_core clang++ adb_listeners.cpp [apex10000]
+[ 66% 47193/70835] //packages/modules/adb:libadbd_core clang-tidy daemon/usb.cpp
+[ 66% 47194/70835] //packages/modules/adb:libadbd_core static link libadbd_core.a
+[ 66% 47195/70835] //packages/modules/adb:libadbd_core clang++ adb_mdns.cpp [apex10000]
+[ 66% 47196/70835] //packages/modules/adb:libadbd_core clang-tidy adb_io.cpp [apex10000]
+[ 66% 47197/70835] //packages/modules/adb:libadbd_core clang-tidy adb.cpp [apex10000]
+[ 66% 47198/70835] //packages/modules/adb:libadbd_core clang++ adb_unique_fd.cpp [apex10000]
+[ 66% 47199/70835] //packages/modules/adb:libadbd_core clang-tidy adb_listeners.cpp [apex10000]
+[ 66% 47200/70835] //packages/modules/adb:libadbd_core clang-tidy adb_mdns.cpp [apex10000]
+[ 66% 47201/70835] //packages/modules/adb:libadbd_core clang-tidy adb_unique_fd.cpp [apex10000]
+[ 66% 47202/70835] //packages/modules/adb:libadbd_core clang++ adb_trace.cpp [apex10000]
+[ 66% 47203/70835] //packages/modules/adb:libadbd_core clang++ adb_utils.cpp [apex10000]
+[ 66% 47204/70835] //packages/modules/adb:libadbd_core clang++ fdevent/fdevent.cpp [apex10000]
+[ 66% 47205/70835] //packages/modules/adb:libadbd_core clang++ services.cpp [apex10000]
+[ 66% 47206/70835] //packages/modules/adb:libadbd_core clang-tidy adb_trace.cpp [apex10000]
+[ 66% 47207/70835] //packages/modules/adb:libadbd_core clang-tidy adb_utils.cpp [apex10000]
+[ 66% 47208/70835] //packages/modules/adb:libadbd_core clang-tidy fdevent/fdevent.cpp [apex10000]
+[ 66% 47209/70835] //packages/modules/adb:libadbd_core clang-tidy services.cpp [apex10000]
+[ 66% 47210/70835] //packages/modules/adb:libadbd_core clang++ sysdeps/env.cpp [apex10000]
+[ 66% 47211/70835] //packages/modules/adb:libadbd_core clang++ sockets.cpp [apex10000]
+[ 66% 47212/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps/env.cpp [apex10000]
+[ 66% 47213/70835] //packages/modules/adb:libadbd_core clang++ socket_spec.cpp [apex10000]
+[ 66% 47214/70835] //packages/modules/adb:libadbd_core clang++ sysdeps/errno.cpp [apex10000]
+[ 66% 47215/70835] //packages/modules/adb:libadbd_core clang-tidy sockets.cpp [apex10000]
+[ 66% 47216/70835] //packages/modules/adb:libadbd_core clang-tidy socket_spec.cpp [apex10000]
+[ 66% 47217/70835] //packages/modules/adb:libadbd_core clang-tidy sysdeps/errno.cpp [apex10000]
+== STATS 17:31:10Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   80G   67G  55% /
+/dev/root       146G   80G   66G  55% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3347        1268          50       11372       12277
+Mem:           15988        3383        2254          50       10350       12273
 Swap:              0           0           0
