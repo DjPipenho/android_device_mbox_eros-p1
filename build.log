@@ -55146,9 +55146,899 @@ frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Imp
 [ 70% 49955/70835] //art/compiler:libartd-compiler clang++ utils/x86/assembler_x86.cc [linux_glibc]
 [ 70% 49956/70835] //art/compiler:libartd-compiler clang++ jni/quick/x86_64/calling_convention_x86_64.cc [linux_glibc]
 [ 70% 49957/70835] //art/compiler:libartd-compiler clang++ optimizing/instruction_simplifier_x86_64.cc [linux_glibc]
-== STATS 17:46:22Z
+[ 70% 49958/70835] //art/compiler:libartd-compiler clang++ optimizing/code_generator_vector_x86_64.cc [linux_glibc]
+[ 70% 49959/70835] //art/compiler:libartd-compiler clang++ optimizing/intrinsics_x86_64.cc [linux_glibc]
+[ 70% 49960/70835] //art/compiler:libartd-compiler clang++ utils/x86_64/assembler_x86_64.cc [linux_glibc]
+[ 70% 49961/70835] //art/compiler:libartd-compiler clang++ utils/x86_64/jni_macro_assembler_x86_64.cc [linux_glibc]
+[ 70% 49962/70835] //art/compiler:libartd-compiler clang++ gensrcs/art/compiler/linker/linker_patch.operator_out.cc [linux_glibc]
+[ 70% 49963/70835] //art/compiler:libartd-compiler clang++ utils/x86_64/managed_register_x86_64.cc [linux_glibc]
+[ 70% 49964/70835] //art/compiler:libartd-compiler clang++ gensrcs/art/compiler/optimizing/locations.operator_out.cc [linux_glibc]
+[ 70% 49965/70835] //art/compiler:libartd-compiler clang++ gensrcs/art/compiler/optimizing/optimizing_compiler_stats.operator_out.cc [linux_glibc]
+[ 70% 49966/70835] //art/compiler:libartd-compiler clang++ gensrcs/art/compiler/utils/arm/constants_arm.operator_out.cc [linux_glibc]
+[ 70% 49967/70835] //art/compiler:libartd-compiler clang++ gensrcs/art/compiler/optimizing/nodes.operator_out.cc [linux_glibc]
+[ 70% 49968/70835] //art/dex2oat:libartd-dex2oat clang++ linker/elf_writer.cc [linux_glibc]
+[ 70% 49969/70835] //art/compiler:libartd-compiler clang++ optimizing/code_generator_x86_64.cc [linux_glibc]
+[ 70% 49970/70835] //art/dex2oat:libartd-dex2oat clang++ dex/quick_compiler_callbacks.cc [linux_glibc]
+[ 70% 49971/70835] //art/dex2oat:libartd-dex2oat clang++ linker/multi_oat_relative_patcher.cc [linux_glibc]
+[ 70% 49972/70835] //art/dex2oat:libartd-dex2oat clang++ linker/elf_writer_quick.cc [linux_glibc]
+[ 70% 49973/70835] //art/dex2oat:libartd-dex2oat clang++ linker/relative_patcher.cc [linux_glibc]
+[ 70% 49974/70835] //art/dex2oat:libartd-dex2oat clang++ linker/arm/relative_patcher_arm_base.cc [linux_glibc]
+[ 70% 49975/70835] //art/dex2oat:libartd-dex2oat clang++ driver/compiler_driver.cc [linux_glibc]
+[ 70% 49976/70835] //art/dex2oat:libartd-dex2oat clang++ linker/arm/relative_patcher_thumb2.cc [linux_glibc]
+[ 70% 49977/70835] //art/dex2oat:libartd-dex2oat clang++ linker/x86/relative_patcher_x86.cc [linux_glibc]
+[ 70% 49978/70835] //art/dex2oat:libartd-dex2oat clang++ linker/x86/relative_patcher_x86_base.cc [linux_glibc]
+[ 70% 49979/70835] //art/dex2oat:libartd-dex2oat clang++ linker/x86_64/relative_patcher_x86_64.cc [linux_glibc]
+[ 70% 49980/70835] //art/dex2oat:libartd-dex2oat clang++ linker/arm64/relative_patcher_arm64.cc [linux_glibc]
+[ 70% 49981/70835] //external/auto/value:libauto_value_plugin jar [linux_glibc common]
+[ 70% 49982/70835] //art/dex2oat:libartd-dex2oat clang++ gensrcs/art/dex2oat/linker/image_writer.operator_out.cc [linux_glibc]
+[ 70% 49983/70835] //art/libdexfile:libdexfile clang++ dex/art_dex_file_loader.cc [apex31]
+[ 70% 49984/70835] //art/libdexfile:libdexfile clang++ dex/compact_dex_file.cc [apex31]
+[ 70% 49985/70835] //art/libdexfile:libdexfile clang++ dex/compact_offset_table.cc [apex31]
+[ 70% 49986/70835] //art/libdexfile:libdexfile clang++ dex/descriptors_names.cc [apex31]
+[ 70% 49987/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_exception_helpers.cc [apex31]
+[ 70% 49988/70835] //art/dex2oat:libartd-dex2oat clang++ linker/oat_writer.cc [linux_glibc]
+[ 70% 49989/70835] //art/libdexfile:libdexfile clang++ dex/dex_file.cc [apex31]
+[ 70% 49990/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_layout.cc [apex31]
+[ 70% 49991/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_loader.cc [apex31]
+[ 70% 49992/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_tracking_registrar.cc [apex31]
+[ 70% 49993/70835] //art/libdexfile:libdexfile clang++ dex/modifiers.cc [apex31]
+[ 70% 49994/70835] //art/libdexfile:libdexfile clang++ dex/primitive.cc [apex31]
+[ 70% 49995/70835] //art/libdexfile:libdexfile clang++ dex/dex_instruction.cc [apex31]
+[ 70% 49996/70835] //art/libdexfile:libdexfile clang++ dex/signature.cc [apex31]
+[ 70% 49997/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_verifier.cc [apex31]
+[ 70% 49998/70835] //art/libdexfile:libdexfile clang++ dex/standard_dex_file.cc [apex31]
+[ 70% 49999/70835] //art/libdexfile:libdexfile clang++ dex/utf.cc [apex31]
+[ 70% 50000/70835] //art/libdexfile:libdexfile clang++ dex/type_lookup_table.cc [apex31]
+[ 70% 50001/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_file.operator_out.cc [apex31]
+[ 70% 50002/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_file_layout.operator_out.cc [apex31]
+[ 70% 50003/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_instruction.operator_out.cc [apex31]
+[ 70% 50004/70835] //art/libdexfile:libdexfile clang++ external/dex_file_ext.cc [apex31]
+[ 70% 50005/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_instruction_utils.operator_out.cc [apex31]
+[ 70% 50006/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/invoke_type.operator_out.cc [apex31]
+[ 70% 50007/70835] //art/libdexfile:libdexfile clang++ dex/compact_dex_file.cc [linux_glibc]
+[ 70% 50008/70835] //art/libdexfile:libdexfile clang++ dex/compact_offset_table.cc [linux_glibc]
+[ 70% 50009/70835] //art/libdexfile:libdexfile clang++ dex/art_dex_file_loader.cc [linux_glibc]
+[ 70% 50010/70835] //art/dex2oat:libartd-dex2oat clang++ linker/image_writer.cc [linux_glibc]
+[ 70% 50011/70835] //art/libdexfile:libdexfile clang++ dex/descriptors_names.cc [linux_glibc]
+[ 70% 50012/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_exception_helpers.cc [linux_glibc]
+[ 70% 50013/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_layout.cc [linux_glibc]
+[ 70% 50014/70835] //art/libdexfile:libdexfile clang++ dex/dex_file.cc [linux_glibc]
+[ 70% 50015/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_loader.cc [linux_glibc]
+[ 70% 50016/70835] //art/libdexfile:libdexfile clang++ dex/modifiers.cc [linux_glibc]
+[ 70% 50017/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_tracking_registrar.cc [linux_glibc]
+[ 70% 50018/70835] //art/libdexfile:libdexfile clang++ dex/primitive.cc [linux_glibc]
+[ 70% 50019/70835] //art/libdexfile:libdexfile clang++ dex/dex_instruction.cc [linux_glibc]
+[ 70% 50020/70835] //art/libdexfile:libdexfile clang++ dex/signature.cc [linux_glibc]
+[ 70% 50021/70835] //art/libdexfile:libdexfile clang++ dex/standard_dex_file.cc [linux_glibc]
+[ 70% 50022/70835] //art/libdexfile:libdexfile clang++ dex/utf.cc [linux_glibc]
+[ 70% 50023/70835] //art/libdexfile:libdexfile clang++ dex/type_lookup_table.cc [linux_glibc]
+[ 70% 50024/70835] //art/libdexfile:libdexfile clang++ dex/dex_file_verifier.cc [linux_glibc]
+[ 70% 50025/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_file_layout.operator_out.cc [linux_glibc]
+[ 70% 50026/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_file.operator_out.cc [linux_glibc]
+[ 70% 50027/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_instruction.operator_out.cc [linux_glibc]
+[ 70% 50028/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/dex_instruction_utils.operator_out.cc [linux_glibc]
+[ 70% 50029/70835] //art/libdexfile:libdexfile clang++ gensrcs/art/libdexfile/dex/invoke_type.operator_out.cc [linux_glibc]
+[ 70% 50030/70835] //art/libdexfile:libdexfile clang++ external/dex_file_ext.cc [linux_glibc]
+[ 70% 50031/70835] //art/libdexfile:libdexfile static link libdexfile.a [linux_glibc]
+[ 70% 50032/70835] //art/tools/hiddenapi:hiddenapi link hiddenapi [linux_glibc]
+[ 70% 50033/70835] //art/tools/hiddenapi:hiddenapi install hiddenapi [linux_glibc]
+[ 70% 50034/70835] //art/libdexfile:libdexfiled clang++ dex/compact_offset_table.cc [linux_glibc]
+[ 70% 50035/70835] //art/libdexfile:libdexfiled clang++ dex/art_dex_file_loader.cc [linux_glibc]
+[ 70% 50036/70835] //art/libdexfile:libdexfiled clang++ dex/compact_dex_file.cc [linux_glibc]
+[ 70% 50037/70835] //art/libdexfile:libdexfiled clang++ dex/descriptors_names.cc [linux_glibc]
+[ 70% 50038/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file_layout.cc [linux_glibc]
+[ 70% 50039/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file_exception_helpers.cc [linux_glibc]
+[ 70% 50040/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file_loader.cc [linux_glibc]
+[ 70% 50041/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file.cc [linux_glibc]
+[ 70% 50042/70835] //art/libdexfile:libdexfiled clang++ dex/modifiers.cc [linux_glibc]
+[ 70% 50043/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file_tracking_registrar.cc [linux_glibc]
+[ 70% 50044/70835] //art/libdexfile:libdexfiled clang++ dex/primitive.cc [linux_glibc]
+[ 70% 50045/70835] //art/libdexfile:libdexfiled clang++ dex/dex_instruction.cc [linux_glibc]
+[ 70% 50046/70835] //art/libdexfile:libdexfiled clang++ dex/signature.cc [linux_glibc]
+[ 70% 50047/70835] //art/libdexfile:libdexfiled clang++ dex/standard_dex_file.cc [linux_glibc]
+[ 70% 50048/70835] //art/libdexfile:libdexfiled clang++ dex/utf.cc [linux_glibc]
+[ 70% 50049/70835] //art/libdexfile:libdexfiled clang++ dex/dex_file_verifier.cc [linux_glibc]
+[ 70% 50050/70835] //art/libdexfile:libdexfiled clang++ dex/type_lookup_table.cc [linux_glibc]
+[ 70% 50051/70835] //art/libdexfile:libdexfiled clang++ gensrcs/art/libdexfile/dex/dex_file.operator_out.cc [linux_glibc]
+[ 70% 50052/70835] //art/libdexfile:libdexfiled clang++ gensrcs/art/libdexfile/dex/dex_file_layout.operator_out.cc [linux_glibc]
+[ 70% 50053/70835] //art/libdexfile:libdexfiled clang++ gensrcs/art/libdexfile/dex/dex_instruction.operator_out.cc [linux_glibc]
+[ 70% 50054/70835] //art/libdexfile:libdexfiled clang++ gensrcs/art/libdexfile/dex/dex_instruction_utils.operator_out.cc [linux_glibc]
+[ 70% 50055/70835] //art/libdexfile:libdexfiled clang++ gensrcs/art/libdexfile/dex/invoke_type.operator_out.cc [linux_glibc]
+[ 70% 50056/70835] //art/libdexfile:libdexfiled clang++ external/dex_file_ext.cc [linux_glibc]
+[ 70% 50057/70835] //external/libchrome:libmojo_jni_registration_headers generate libmojo_jni_registrations.h
+[ 70% 50058/70835] //art/perfetto_hprof:libperfetto_hprof clang++ gensrcs/art/perfetto_hprof/perfetto_hprof.operator_out.cc [apex31]
+[ 70% 50059/70835] //external/libphonenumber:libphonenumber-nogeocoder jar
+[ 70% 50060/70835] //external/libphonenumber:libphonenumber-platform jar
+[ 70% 50061/70835] //art/profman:libprofman_static static link libprofman_static.a [linux_glibc]
+[ 70% 50062/70835] //external/protobuf:libprotobuf-java-full protoc [linux_glibc common]
+[ 70% 50063/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/descriptor.proto [linux_glibc]
+[ 70% 50064/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/any.proto [linux_glibc]
+[ 70% 50065/70835] //art/dex2oat:libdex2oatd_static static link libdex2oatd_static.a [linux_glibc]
+[ 70% 50066/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/source_context.proto [linux_glibc]
+[ 70% 50067/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/type.proto [linux_glibc]
+[ 70% 50068/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/compiler/plugin.proto [linux_glibc]
+[ 70% 50069/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/api.proto [linux_glibc]
+[ 70% 50070/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/duration.proto [linux_glibc]
+[ 70% 50071/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/empty.proto [linux_glibc]
+[ 70% 50072/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/field_mask.proto [linux_glibc]
+[ 70% 50073/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/struct.proto [linux_glibc]
+[ 70% 50074/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/timestamp.proto [linux_glibc]
+[ 70% 50075/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/wrappers.proto [linux_glibc]
+[ 70% 50076/70835] //external/protobuf:libprotobuf-python python library archive [linux_glibc]
+[ 70% 50077/70835] //external/protobuf:libprotobuf-python combine python library archive [linux_glibc]
+[ 70% 50078/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/descriptor.proto [linux_glibc]
+[ 70% 50079/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/any.proto [linux_glibc]
+[ 70% 50080/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/source_context.proto [linux_glibc]
+[ 70% 50081/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/type.proto [linux_glibc]
+[ 70% 50082/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/compiler/plugin.proto [linux_glibc]
+[ 70% 50083/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/api.proto [linux_glibc]
+[ 70% 50084/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/duration.proto [linux_glibc]
+[ 70% 50085/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/empty.proto [linux_glibc]
+[ 70% 50086/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/field_mask.proto [linux_glibc]
+[ 70% 50087/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/struct.proto [linux_glibc]
+[ 70% 50088/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/timestamp.proto [linux_glibc]
+[ 70% 50089/70835] //external/protobuf:libprotobuf-python protoc google/protobuf/wrappers.proto [linux_glibc]
+[ 70% 50090/70835] //external/protobuf:libprotobuf-python python library archive [linux_glibc]
+[ 70% 50091/70835] //external/protobuf:libprotobuf-python combine python library archive [linux_glibc]
+[ 70% 50092/70835] //external/libchrome:libmojo_jni_headers generate
+[ 70% 50093/70835] //art/dex2oat:dex2oatd link dex2oatd64 [linux_glibc]
+[ 70% 50094/70835] //art/dex2oat:dex2oatd install dex2oatd64 [linux_glibc]
+[ 70% 50095/70835] //art/dex2oat:dex2oatd install symlink dex2oatd [linux_glibc]
+[ 70% 50096/70835] //bionic/libc:libseccomp_policy_app_zygote_sources generate
+[ 70% 50097/70835] //bionic/libc:libseccomp_policy_app_sources generate
+[ 70% 50098/70835] //build/soong/scripts:manifest_check python library archive [linux_glibc]
+[ 70% 50099/70835] //build/soong/scripts:manifest_fixer python library archive [linux_glibc]
+[ 70% 50100/70835] //build/soong/scripts:manifest_utils python library archive [linux_glibc]
+[ 70% 50101/70835] //build/soong/scripts:construct_context host python archive [linux_glibc]
+[ 70% 50102/70835] //build/soong/scripts:construct_context install construct_context [linux_glibc]
+[ 70% 50103/70835] //build/soong/scripts:manifest_check host python archive [linux_glibc]
+[ 70% 50104/70835] //build/soong/scripts:manifest_check install manifest_check [linux_glibc]
+[ 70% 50105/70835] //build/soong/linkerconfig/proto:linker_config_proto protoc linker_config.proto [linux_glibc]
+[ 70% 50106/70835] //build/soong/scripts:manifest_fixer host python archive [linux_glibc]
+[ 70% 50107/70835] //build/soong/scripts:manifest_fixer install manifest_fixer [linux_glibc]
+[ 70% 50108/70835] //tools/metalava:metalava jar [linux_glibc common]
+[ 70% 50109/70835] //bionic/libc:libseccomp_policy_system_sources generate
+[ 70% 50110/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager fix manifest
+[ 70% 50111/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation fix manifest
+[ 70% 50112/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService fix manifest
+[ 70% 50113/70835] //frameworks/base/packages/ExtShared:ExtShared fix manifest
+[ 70% 50114/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider fix manifest
+[ 70% 50115/70835] //frameworks/base/packages/FusedLocation:FusedLocation fix manifest
+[ 70% 50116/70835] //frameworks/base/packages/InputDevices:InputDevices fix manifest
+[ 70% 50117/70835] //frameworks/base/packages/LocalTransport:LocalTransport fix manifest
+[ 70% 50118/70835] //packages/providers/MediaProvider:MediaProvider fix manifest
+[ 70% 50119/70835] //packages/providers/MediaProvider:MediaProvider fix manifest [apex30]
+[ 70% 50120/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy fix manifest
+[ 70% 50121/70835] //packages/modules/NetworkStack:NetworkStack fix manifest
+[ 70% 50122/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib fix manifest
+[ 70% 50123/70835] //packages/modules/Wifi/OsuLogin:OsuLogin fix manifest [apex30]
+[ 70% 50124/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor fix manifest
+[ 70% 50125/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller fix manifest
+[ 70% 50126/70835] //art/perfetto_hprof:libperfetto_hprof clang++ perfetto_hprof.cc [apex31]
+[ 70% 50127/70835] //packages/modules/Permission/PermissionController:PermissionController fix manifest [apex30]
+[ 70% 50128/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler fix manifest
+[ 70% 50129/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources fix manifest [apex30]
+[ 70% 50130/70835] //frameworks/base/packages/services/Proxy:ProxyHandler fix manifest
+[ 70% 50131/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources fix manifest [apex30]
+[ 70% 50132/70835] //packages/modules/NetworkStack:NetworkStack merge manifest
+[ 70% 50133/70835] //frameworks/base/packages/SettingsLib:SettingsLib fix manifest
+[ 70% 50134/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow fix manifest
+[ 70% 50135/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow fix manifest [apex30]
+[ 70% 50136/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference fix manifest
+[ 70% 50137/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding fix manifest
+[ 70% 50138/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon fix manifest
+[ 70% 50139/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference fix manifest
+[ 70% 50140/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference fix manifest [apex30]
+[ 70% 50141/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference fix manifest
+[ 70% 50142/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference fix manifest
+[ 70% 50143/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference fix manifest [apex30]
+[ 70% 50144/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity fix manifest
+[ 70% 50145/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity fix manifest [apex30]
+[ 70% 50146/70835] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils fix manifest
+[ 70% 50147/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber fix manifest
+[ 70% 50148/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets fix manifest
+[ 70% 50149/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference fix manifest
+[ 70% 50150/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference fix manifest [apex30]
+[ 70% 50151/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils fix manifest
+[ 70% 50152/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils fix manifest [apex30]
+[ 70% 50153/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference fix manifest
+[ 70% 50154/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference fix manifest
+[ 70% 50155/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference fix manifest [apex30]
+[ 70% 50156/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference fix manifest
+[ 70% 50157/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar fix manifest
+[ 70% 50158/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar fix manifest [apex30]
+[ 70% 50159/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference fix manifest
+[ 70% 50160/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference fix manifest [apex30]
+[ 70% 50161/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils fix manifest
+[ 70% 50162/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils fix manifest [apex30]
+[ 70% 50163/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget fix manifest
+[ 70% 50164/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget fix manifest [apex30]
+[ 70% 50165/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner fix manifest
+[ 70% 50166/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme fix manifest
+[ 70% 50167/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme fix manifest [apex30]
+[ 70% 50168/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition fix manifest
+[ 70% 50169/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile fix manifest
+[ 70% 50170/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition fix manifest [apex30]
+[ 70% 50171/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference fix manifest
+[ 70% 50172/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference fix manifest
+[ 70% 50173/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference fix manifest [apex30]
+[ 70% 50174/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference fix manifest
+[ 70% 50175/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils fix manifest
+[ 70% 50176/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils fix manifest [apex30]
+[ 70% 50177/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider fix manifest
+[ 70% 50178/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup fix manifest
+[ 70% 50179/70835] //frameworks/base/packages/Shell:Shell fix manifest
+[ 70% 50180/70835] //frameworks/base/packages/SoundPicker:SoundPicker fix manifest
+[ 70% 50181/70835] //frameworks/base/packages/StatementService:StatementService fix manifest
+[ 70% 50182/70835] //frameworks/base/packages/SystemUI:SystemUI fix manifest
+[ 70% 50183/70835] //frameworks/base/packages/SystemUI:SystemUI-core fix manifest
+[ 70% 50184/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib fix manifest
+[ 70% 50185/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib fix manifest
+[ 70% 50186/70835] //packages/modules/Connectivity/Tethering:Tethering fix manifest [apex30]
+[ 70% 50187/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib fix manifest [apex30]
+[ 70% 50188/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider merge manifest
+[ 70% 50189/70835] //device/google/atv/overlay/TvFrameworkOverlay:TvFrameworkOverlay fix manifest
+[ 70% 50190/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs fix manifest
+[ 70% 50191/70835] //device/google/atv/overlay/TvSettingsProviderOverlay:TvSettingsProviderOverlay fix manifest
+[ 70% 50192/70835] //device/google/atv/overlay/TvWifiOverlay:TvWifiOverlay fix manifest
+[ 70% 50193/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs fix manifest
+[ 70% 50194/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup fix manifest
+[ 70% 50195/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib fix manifest
+[ 70% 50196/70835] //packages/modules/Connectivity/Tethering:Tethering merge manifest [apex30]
+[ 70% 50197/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell fix manifest
+[ 70% 50198/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime fix manifest
+[ 70% 50199/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core fix manifest
+[ 70% 50200/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime fix manifest
+[ 70% 50201/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel fix manifest
+[ 70% 50202/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater fix manifest
+[ 70% 50203/70835] //prebuilts/sdk/current/support:android-support-compat fix manifest
+[ 70% 50204/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout fix manifest
+[ 70% 50205/70835] //prebuilts/sdk/current/support:android-support-core-ui fix manifest
+[ 70% 50206/70835] //prebuilts/sdk/current/support:android-support-core-utils fix manifest
+[ 70% 50207/70835] //prebuilts/sdk/current/support:android-support-cursoradapter fix manifest
+[ 70% 50208/70835] //prebuilts/sdk/current/support:android-support-customview fix manifest
+[ 70% 50209/70835] //prebuilts/sdk/current/support:android-support-documentfile fix manifest
+[ 70% 50210/70835] //prebuilts/sdk/current/support:android-support-drawerlayout fix manifest
+[ 70% 50211/70835] //prebuilts/sdk/current/support:android-support-fragment fix manifest
+[ 70% 50212/70835] //prebuilts/sdk/current/support:android-support-loader fix manifest
+[ 70% 50213/70835] //prebuilts/sdk/current/support:android-support-interpolator fix manifest
+[ 70% 50214/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager fix manifest
+[ 70% 50215/70835] //prebuilts/sdk/current/support:android-support-media-compat fix manifest
+[ 70% 50216/70835] //prebuilts/sdk/current/support:android-support-print fix manifest
+[ 70% 50217/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout fix manifest
+[ 70% 50218/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout fix manifest
+[ 70% 50219/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview fix manifest
+[ 70% 50220/70835] //prebuilts/sdk/current/support:android-support-viewpager fix manifest
+[ 70% 50221/70835] //prebuilts/sdk/current/support:android-versionedparcelable fix manifest
+[ 70% 50222/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout fix manifest
+[ 70% 50223/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout fix manifest [apex30]
+[ 70% 50224/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity fix manifest
+[ 70% 50225/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity fix manifest [apex30]
+[ 70% 50226/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx fix manifest [apex30]
+[ 70% 50227/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental fix manifest
+[ 70% 50228/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental fix manifest [apex30]
+[ 70% 50229/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat fix manifest
+[ 70% 50230/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat fix manifest [apex30]
+[ 70% 50231/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources fix manifest
+[ 70% 50232/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources fix manifest [apex30]
+[ 70% 50233/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler merge manifest
+[ 70% 50234/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime fix manifest
+[ 70% 50235/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime fix manifest [apex30]
+[ 70% 50236/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater fix manifest
+[ 70% 50237/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater fix manifest [apex30]
+[ 70% 50238/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview fix manifest
+[ 70% 50239/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview fix manifest [apex30]
+[ 70% 50240/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout fix manifest
+[ 70% 50241/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout fix manifest [apex30]
+[ 70% 50242/70835] //prebuilts/sdk/current/androidx:androidx.core_core fix manifest
+[ 70% 50243/70835] //prebuilts/sdk/current/androidx:androidx.core_core fix manifest [apex30]
+[ 70% 50244/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx fix manifest [apex30]
+[ 70% 50245/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter fix manifest
+[ 70% 50246/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter fix manifest [apex30]
+[ 70% 50247/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview fix manifest
+[ 70% 50248/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview fix manifest [apex30]
+[ 70% 50249/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile fix manifest
+[ 70% 50250/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile fix manifest [apex30]
+[ 70% 50251/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout fix manifest
+[ 70% 50252/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout fix manifest [apex30]
+[ 70% 50253/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation fix manifest
+[ 70% 50254/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation fix manifest [apex30]
+[ 70% 50255/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface fix manifest
+[ 70% 50256/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment fix manifest
+[ 70% 50257/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment fix manifest [apex30]
+[ 70% 50258/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx fix manifest [apex30]
+[ 70% 50259/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator fix manifest
+[ 70% 50260/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator fix manifest [apex30]
+[ 70% 50261/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback fix manifest
+[ 70% 50262/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback fix manifest [apex30]
+[ 70% 50263/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference fix manifest [apex30]
+[ 70% 50264/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 fix manifest
+[ 70% 50265/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 fix manifest [apex30]
+[ 70% 50266/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui fix manifest
+[ 70% 50267/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui fix manifest [apex30]
+[ 70% 50268/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils fix manifest
+[ 70% 50269/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils fix manifest [apex30]
+[ 70% 50270/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 fix manifest
+[ 70% 50271/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 fix manifest [apex30]
+[ 70% 50272/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions fix manifest
+[ 70% 50273/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions fix manifest [apex30]
+[ 70% 50274/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata fix manifest
+[ 70% 50275/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata fix manifest [apex30]
+[ 70% 50276/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core fix manifest
+[ 70% 50277/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core fix manifest [apex30]
+[ 70% 50278/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx fix manifest [apex30]
+[ 70% 50279/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process fix manifest
+[ 70% 50280/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process fix manifest [apex30]
+[ 70% 50281/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime fix manifest
+[ 70% 50282/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime fix manifest [apex30]
+[ 70% 50283/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx fix manifest [apex30]
+[ 70% 50284/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service fix manifest
+[ 70% 50285/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service fix manifest [apex30]
+[ 70% 50286/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel fix manifest
+[ 70% 50287/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel fix manifest [apex30]
+[ 70% 50288/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx fix manifest [apex30]
+[ 70% 50289/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate fix manifest
+[ 70% 50290/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader fix manifest
+[ 70% 50291/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate fix manifest [apex30]
+[ 70% 50292/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader fix manifest [apex30]
+[ 71% 50293/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager fix manifest
+[ 71% 50294/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager fix manifest [apex30]
+[ 71% 50295/70835] //prebuilts/sdk/current/androidx:androidx.media_media fix manifest
+[ 71% 50296/70835] //prebuilts/sdk/current/androidx:androidx.media_media fix manifest [apex30]
+[ 71% 50297/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter fix manifest
+[ 71% 50298/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common fix manifest [apex30]
+[ 71% 50299/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx fix manifest [apex30]
+[ 71% 50300/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment fix manifest [apex30]
+[ 71% 50301/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx fix manifest [apex30]
+[ 71% 50302/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime fix manifest [apex30]
+[ 71% 50303/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx fix manifest [apex30]
+[ 71% 50304/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui fix manifest [apex30]
+[ 71% 50305/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx fix manifest [apex30]
+[ 71% 50306/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette fix manifest
+[ 71% 50307/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference fix manifest
+[ 71% 50308/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference fix manifest [apex30]
+[ 71% 50309/70835] //prebuilts/sdk/current/androidx:androidx.print_print fix manifest
+[ 71% 50310/70835] //prebuilts/sdk/current/androidx:androidx.print_print fix manifest [apex30]
+[ 71% 50311/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview fix manifest
+[ 71% 50312/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview fix manifest [apex30]
+[ 71% 50313/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback fix manifest
+[ 71% 50314/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime fix manifest
+[ 71% 50315/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate fix manifest
+[ 71% 50316/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate fix manifest [apex30]
+[ 71% 50317/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx fix manifest [apex30]
+[ 71% 50318/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders fix manifest
+[ 71% 50319/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core fix manifest
+[ 71% 50320/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view fix manifest
+[ 71% 50321/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout fix manifest
+[ 71% 50322/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout fix manifest [apex30]
+[ 71% 50323/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite fix manifest
+[ 71% 50324/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework fix manifest
+[ 71% 50325/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout fix manifest
+[ 71% 50326/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout fix manifest [apex30]
+[ 71% 50327/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing fix manifest
+[ 71% 50328/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing fix manifest [apex30]
+[ 71% 50329/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition fix manifest
+[ 71% 50330/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition fix manifest [apex30]
+[ 71% 50331/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable fix manifest
+[ 71% 50332/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable fix manifest [apex30]
+[ 71% 50333/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated fix manifest
+[ 71% 50334/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated fix manifest [apex30]
+[ 71% 50335/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable fix manifest
+[ 71% 50336/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable fix manifest [apex30]
+[ 71% 50337/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 fix manifest
+[ 71% 50338/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 fix manifest [apex30]
+[ 71% 50339/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager fix manifest
+[ 71% 50340/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime fix manifest
+[ 71% 50341/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager fix manifest [apex30]
+[ 71% 50342/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx fix manifest
+[ 71% 50343/70835] //packages/providers/MediaProvider:MediaProvider merge manifest
+[ 71% 50344/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy merge manifest
+[ 71% 50345/70835] //packages/modules/Wifi/OsuLogin:OsuLogin merge manifest [apex30]
+[ 71% 50346/70835] //packages/providers/MediaProvider:MediaProvider merge manifest [apex30]
+[ 71% 50347/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller merge manifest
+[ 71% 50348/70835] //frameworks/base/packages/SoundPicker:SoundPicker merge manifest
+[ 71% 50349/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib fix manifest [apex30]
+[ 71% 50350/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources fix manifest [apex30]
+[ 71% 50351/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources fix manifest [apex30]
+[ 71% 50352/70835] //frameworks/base/packages/Shell:Shell merge manifest
+[ 71% 50353/70835] //frameworks/base/packages/StatementService:StatementService merge manifest
+[ 71% 50354/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material fix manifest
+[ 71% 50355/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib fix manifest [apex30]
+[ 71% 50356/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material fix manifest [apex30]
+[ 71% 50357/70835] //frameworks/libs/systemui/iconloaderlib:iconloader fix manifest [apex30]
+[ 71% 50358/70835] //frameworks/libs/systemui/iconloaderlib:iconloader fix manifest
+[ 71% 50359/70835] //frameworks/base/core/res:framework-res fix manifest
+[ 71% 50360/70835] //bionic/libc:libseccomp_policy clang++ arm64_app_policy.cpp
+[ 71% 50361/70835] //bionic/libc:libseccomp_policy clang++ arm_app_policy.cpp
+[ 71% 50362/70835] //bionic/libc:libseccomp_policy clang++ x86_64_app_policy.cpp
+[ 71% 50363/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base fix manifest
+[ 71% 50364/70835] //bionic/libc:libseccomp_policy clang++ x86_app_policy.cpp
+[ 71% 50365/70835] //bionic/libc:libseccomp_policy clang++ arm64_app_zygote_policy.cpp
+[ 71% 50366/70835] //bionic/libc:libseccomp_policy clang++ arm_app_zygote_policy.cpp
+[ 71% 50367/70835] //bionic/libc:libseccomp_policy clang++ x86_64_app_zygote_policy.cpp
+[ 71% 50368/70835] //bionic/libc:libseccomp_policy clang++ x86_app_zygote_policy.cpp
+[ 71% 50369/70835] //bionic/libc:libseccomp_policy clang++ arm64_system_policy.cpp
+[ 71% 50370/70835] //bionic/libc:libseccomp_policy clang++ arm_system_policy.cpp
+[ 71% 50371/70835] //bionic/libc:libseccomp_policy clang++ x86_64_system_policy.cpp
+[ 71% 50372/70835] //bionic/libc:libseccomp_policy clang++ x86_system_policy.cpp
+[ 71% 50373/70835] //system/tools/mkbootimg:mkbootimg python library archive [linux_glibc]
+[ 71% 50374/70835] //system/extras/ext4_utils:mkuserimg_mke2fs python library archive [linux_glibc]
+[ 71% 50375/70835] //external/lottie:lottie fix manifest
+[ 71% 50376/70835] //bionic/libc:libseccomp_policy clang++ seccomp/seccomp_policy.cpp
+[ 71% 50377/70835] //bionic/libc:libseccomp_policy static link libseccomp_policy.a
+[ 71% 50378/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 1
+[ 71% 50379/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 0
+[ 71% 50380/70835] //packages/modules/Permission/PermissionController:PermissionController merge manifest [apex30]
+[ 71% 50381/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 2
+[ 71% 50382/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 3
+[ 71% 50383/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 4
+[ 71% 50384/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 5
+[ 71% 50385/70835] //frameworks/base/packages/SystemUI:SystemUI merge manifest
+[ 71% 50386/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 6
+[ 71% 50387/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 7
+[ 71% 50388/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 8
+[ 71% 50389/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 9
+[ 71% 50390/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 10
+[ 71% 50391/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 13
+[ 71% 50392/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 11
+[ 71% 50393/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 14
+[ 71% 50394/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 12
+[ 71% 50395/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 16
+[ 71% 50396/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 18
+[ 71% 50397/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 15
+[ 71% 50398/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 17
+[ 71% 50399/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 19
+[ 71% 50400/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 21
+[ 71% 50401/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 20
+[ 71% 50402/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 22
+[ 71% 50403/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 23
+[ 71% 50404/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 24
+[ 71% 50405/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 25
+[ 71% 50406/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 27
+[ 71% 50407/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 26
+[ 71% 50408/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 28
+[ 71% 50409/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 29
+[ 71% 50410/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 30
+[ 71% 50411/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 34
+[ 71% 50412/70835] //build/soong/cc/ndkstubgen:ndkstubgen python library archive [linux_glibc]
+[ 71% 50413/70835] //frameworks/proto_logging/stats/enums/stats/connectivity:networkstackprotos protoc
+[ 71% 50414/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 32
+[ 71% 50415/70835] //build/soong/scripts:ninja_rsp python library archive [linux_glibc]
+[ 71% 50416/70835] //build/soong/scripts:gen-kotlin-build-file.py host python archive [linux_glibc]
+[ 71% 50417/70835] //build/soong/scripts:gen-kotlin-build-file.py install gen-kotlin-build-file.py [linux_glibc]
+[ 71% 50418/70835] //libcore:notices-for-stubs-jar generate notices-for-stubs.jar
+[ 71% 50419/70835] //build/make/tools/releasetools:ota_metadata_proto_java protoc
+[ 71% 50420/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 31
+[ 71% 50421/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable aidl 33
+[ 71% 50422/70835] //frameworks/base:platformprotos protoc 2 [linux_glibc common]
+[ 71% 50423/70835] //build/make/tools:post_process_props python library archive [linux_glibc]
+[ 71% 50424/70835] //build/make/tools:post_process_props host python archive [linux_glibc]
+[ 71% 50425/70835] //build/make/tools:post_process_props install post_process_props [linux_glibc]
+[ 71% 50426/70835] host Prebuilt: post_process_props (out/host/linux-x86/obj/EXECUTABLES/post_process_props_intermediates/post_process_props)
+[ 71% 50427/70835] Install: out/host/linux-x86/bin/post_process_props
+[ 71% 50428/70835] //tools/platform-compat/build:process-compat-config python library archive [linux_glibc]
+[ 71% 50429/70835] //tools/platform-compat/build:process-compat-config host python archive [linux_glibc]
+[ 71% 50430/70835] //tools/platform-compat/build:process-compat-config install process-compat-config [linux_glibc]
+[ 71% 50431/70835] //system/sepolicy:plat_pub_policy.cil Building cil for plat_pub_policy.cil
+[ 71% 50432/70835] //art/profman:profman link profman [linux_glibc]
+[ 71% 50433/70835] //art/profman:profman install profman [linux_glibc]
+[ 71% 50434/70835] //external/python/six:py-six python library archive [linux_glibc]
+[ 71% 50435/70835] //external/python/six:py-six python library archive [linux_glibc]
+[ 71% 50436/70835] //external/python/cpython2/Lib:py2-stdlib python library archive [linux_glibc]
+[ 71% 50437/70835] //system/sepolicy/tests:combine_maps embedded python archive [linux_glibc]
+[ 71% 50438/70835] //system/sepolicy/tests:combine_maps install combine_maps [linux_glibc]
+[ 71% 50439/70835] //system/sepolicy:pub_policy.cil Building cil for pub_policy.cil
+[ 71% 50440/70835] target Prebuilt: pub_policy.cil (out/target/product/eros-p1/obj/ETC/pub_policy.cil_intermediates/pub_policy.cil)
+[ 71% 50441/70835] //system/apex/apexer:conv_apex_manifest embedded python archive [linux_glibc]
+[ 71% 50442/70835] //system/sepolicy/tests:fc_sort embedded python archive [linux_glibc]
+[ 71% 50443/70835] //system/apex/apexer:conv_apex_manifest install conv_apex_manifest [linux_glibc]
+[ 71% 50444/70835] //system/sepolicy/tests:fc_sort install fc_sort [linux_glibc]
+[ 71% 50445/70835] host Prebuilt: fc_sort (out/host/linux-x86/obj/EXECUTABLES/fc_sort_intermediates/fc_sort)
+[ 71% 50446/70835] Install: out/host/linux-x86/bin/fc_sort
+[ 71% 50447/70835] convert out/soong/.intermediates/packages/modules/adb/apex/com.android.adbd/android_common_com.android.adbd_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/adb/apex/com.android.adbd/android_common_com.android.adbd_flattened/apex_manifest.pb
+[ 71% 50448/70835] target Prebuilt: apex_manifest.pb.com.android.adbd (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.adbd_intermediates/apex_manifest.pb)
+[ 71% 50449/70835] Install: out/target/product/eros-p1/system/apex/com.android.adbd/apex_manifest.pb
+[ 71% 50450/70835] convert out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch/android_common_com.android.appsearch_flattened/apex_manifest_full.json=>out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch/android_common_com.android.appsearch_flattened/apex_manifest.pb
+[ 71% 50451/70835] target Prebuilt: apex_manifest.pb.com.android.appsearch (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.appsearch_intermediates/apex_manifest.pb)
+[ 71% 50452/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/apex_manifest.pb
+[ 71% 50453/70835] convert out/soong/.intermediates/art/build/apex/com.android.art/android_common_com.android.art_flattened/apex_manifest_full.json=>out/soong/.intermediates/art/build/apex/com.android.art/android_common_com.android.art_flattened/apex_manifest.pb
+[ 71% 50454/70835] target Prebuilt: apex_manifest.pb.com.android.art (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.art_intermediates/apex_manifest.pb)
+[ 71% 50455/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/apex_manifest.pb
+[ 71% 50456/70835] convert out/soong/.intermediates/external/conscrypt/apex/com.android.conscrypt/android_common_com.android.conscrypt_flattened/apex_manifest_full.json=>out/soong/.intermediates/external/conscrypt/apex/com.android.conscrypt/android_common_com.android.conscrypt_flattened/apex_manifest.pb
+[ 71% 50457/70835] target Prebuilt: apex_manifest.pb.com.android.conscrypt (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.conscrypt_intermediates/apex_manifest.pb)
+[ 71% 50458/70835] Install: out/target/product/eros-p1/system/apex/com.android.conscrypt/apex_manifest.pb
+[ 71% 50459/70835] convert out/soong/.intermediates/packages/modules/RuntimeI18n/apex/com.android.i18n/android_common_com.android.i18n_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/RuntimeI18n/apex/com.android.i18n/android_common_com.android.i18n_flattened/apex_manifest.pb
+[ 71% 50460/70835] target Prebuilt: apex_manifest.pb.com.android.i18n (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.i18n_intermediates/apex_manifest.pb)
+[ 71% 50461/70835] Install: out/target/product/eros-p1/system/apex/com.android.i18n/apex_manifest.pb
+[ 71% 50462/70835] convert out/soong/.intermediates/packages/modules/IPsec/apex/com.android.ipsec/android_common_com.android.ipsec_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/IPsec/apex/com.android.ipsec/android_common_com.android.ipsec_flattened/apex_manifest.pb
+[ 71% 50463/70835] target Prebuilt: apex_manifest.pb.com.android.ipsec (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.ipsec_intermediates/apex_manifest.pb)
+[ 71% 50464/70835] Install: out/target/product/eros-p1/system/apex/com.android.ipsec/apex_manifest.pb
+[ 71% 50465/70835] convert out/soong/.intermediates/frameworks/av/apex/com.android.media/android_common_cfi_com.android.media_flattened/apex_manifest_full.json=>out/soong/.intermediates/frameworks/av/apex/com.android.media/android_common_cfi_com.android.media_flattened/apex_manifest.pb
+[ 71% 50466/70835] convert out/soong/.intermediates/frameworks/av/apex/com.android.media.swcodec/android_common_cfi_com.android.media.swcodec_flattened/apex_manifest_full.json=>out/soong/.intermediates/frameworks/av/apex/com.android.media.swcodec/android_common_cfi_com.android.media.swcodec_flattened/apex_manifest.pb
+[ 71% 50467/70835] target Prebuilt: apex_manifest.pb.com.android.media (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.media_intermediates/apex_manifest.pb)
+[ 71% 50468/70835] target Prebuilt: apex_manifest.pb.com.android.media.swcodec (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.media.swcodec_intermediates/apex_manifest.pb)
+[ 71% 50469/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/apex_manifest.pb
+[ 71% 50470/70835] convert out/soong/.intermediates/packages/providers/MediaProvider/apex/com.android.mediaprovider/android_common_com.android.mediaprovider_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/providers/MediaProvider/apex/com.android.mediaprovider/android_common_com.android.mediaprovider_flattened/apex_manifest.pb
+[ 71% 50471/70835] target Prebuilt: apex_manifest.pb.com.android.mediaprovider (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.mediaprovider_intermediates/apex_manifest.pb)
+[ 71% 50472/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/apex_manifest.pb
+[ 71% 50473/70835] //frameworks/base:platformprotos protoc 0 [linux_glibc common]
+[ 71% 50474/70835] convert out/soong/.intermediates/packages/modules/StatsD/apex/com.android.os.statsd/android_common_com.android.os.statsd_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/StatsD/apex/com.android.os.statsd/android_common_com.android.os.statsd_flattened/apex_manifest.pb
+[ 71% 50475/70835] target Prebuilt: apex_manifest.pb.com.android.os.statsd (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.os.statsd_intermediates/apex_manifest.pb)
+[ 71% 50476/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/apex_manifest.pb
+[ 71% 50477/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/apex_manifest.pb
+[ 71% 50478/70835] convert out/soong/.intermediates/packages/modules/Permission/com.android.permission/android_common_com.android.permission_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/Permission/com.android.permission/android_common_com.android.permission_flattened/apex_manifest.pb
+[ 71% 50479/70835] target Prebuilt: apex_manifest.pb.com.android.permission (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.permission_intermediates/apex_manifest.pb)
+[ 71% 50480/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/apex_manifest.pb
+[ 71% 50481/70835] //frameworks/base:platformprotos protoc 1 [linux_glibc common]
+frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
+frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
+[ 71% 50482/70835] convert out/soong/.intermediates/packages/modules/DnsResolver/apex/com.android.resolv/android_common_cfi_com.android.resolv_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/DnsResolver/apex/com.android.resolv/android_common_cfi_com.android.resolv_flattened/apex_manifest.pb
+[ 71% 50483/70835] convert out/soong/.intermediates/bionic/apex/com.android.runtime/android_common_com.android.runtime_flattened/apex_manifest_full.json=>out/soong/.intermediates/bionic/apex/com.android.runtime/android_common_com.android.runtime_flattened/apex_manifest.pb
+[ 71% 50484/70835] target Prebuilt: apex_manifest.pb.com.android.runtime (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.runtime_intermediates/apex_manifest.pb)
+[ 71% 50485/70835] convert out/soong/.intermediates/packages/modules/Scheduling/apex/com.android.scheduling/android_common_com.android.scheduling_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/Scheduling/apex/com.android.scheduling/android_common_com.android.scheduling_flattened/apex_manifest.pb
+[ 71% 50486/70835] target Prebuilt: apex_manifest.pb.com.android.resolv (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.resolv_intermediates/apex_manifest.pb)
+[ 71% 50487/70835] target Prebuilt: apex_manifest.pb.com.android.scheduling (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.scheduling_intermediates/apex_manifest.pb)
+[ 71% 50488/70835] Install: out/target/product/eros-p1/system/apex/com.android.scheduling/apex_manifest.pb
+[ 71% 50489/70835] Install: out/target/product/eros-p1/system/apex/com.android.resolv/apex_manifest.pb
+[ 71% 50490/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/apex_manifest.pb
+[ 71% 50491/70835] convert out/soong/.intermediates/packages/modules/SdkExtensions/com.android.sdkext/android_common_com.android.sdkext_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/SdkExtensions/com.android.sdkext/android_common_com.android.sdkext_flattened/apex_manifest.pb
+[ 71% 50492/70835] target Prebuilt: apex_manifest.pb.com.android.sdkext (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.sdkext_intermediates/apex_manifest.pb)
+[ 71% 50493/70835] Install: out/target/product/eros-p1/system/apex/com.android.sdkext/apex_manifest.pb
+[ 71% 50494/70835] //system/extras/ext4_utils:mkuserimg_mke2fs embedded python archive [linux_glibc]
+[ 71% 50495/70835] //system/extras/ext4_utils:mkuserimg_mke2fs install mkuserimg_mke2fs [linux_glibc]
+[ 71% 50496/70835] convert out/soong/.intermediates/packages/modules/Connectivity/Tethering/apex/com.android.tethering/android_common_com.android.tethering_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/Connectivity/Tethering/apex/com.android.tethering/android_common_com.android.tethering_flattened/apex_manifest.pb
+[ 71% 50497/70835] target Prebuilt: apex_manifest.pb.com.android.tethering (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.tethering_intermediates/apex_manifest.pb)
+[ 71% 50498/70835] convert out/soong/.intermediates/system/timezone/apex/com.android.tzdata/android_common_com.android.tzdata_flattened/apex_manifest_full.json=>out/soong/.intermediates/system/timezone/apex/com.android.tzdata/android_common_com.android.tzdata_flattened/apex_manifest.pb
+[ 71% 50499/70835] target Prebuilt: apex_manifest.pb.com.android.tzdata (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.tzdata_intermediates/apex_manifest.pb)
+[ 71% 50500/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/apex_manifest.pb
+[ 71% 50501/70835] convert out/soong/.intermediates/packages/modules/Wifi/apex/com.android.wifi/android_common_com.android.wifi_flattened/apex_manifest_full.json=>out/soong/.intermediates/packages/modules/Wifi/apex/com.android.wifi/android_common_com.android.wifi_flattened/apex_manifest.pb
+[ 71% 50502/70835] host Prebuilt: mkuserimg_mke2fs (out/host/linux-x86/obj/EXECUTABLES/mkuserimg_mke2fs_intermediates/mkuserimg_mke2fs)
+[ 71% 50503/70835] Install: out/target/product/eros-p1/system/apex/com.android.tzdata/apex_manifest.pb
+[ 71% 50504/70835] target Prebuilt: apex_manifest.pb.com.android.wifi (out/target/product/eros-p1/obj/ETC/apex_manifest.pb.com.android.wifi_intermediates/apex_manifest.pb)
+[ 71% 50505/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/apex_manifest.pb
+[ 71% 50506/70835] Install: out/host/linux-x86/bin/mkuserimg_mke2fs
+[ 71% 50507/70835] //system/sepolicy:odm_file_contexts building contexts: odm_file_contexts
+[ 71% 50508/70835] target Prebuilt: odm_file_contexts.recovery (out/target/product/eros-p1/obj/ETC/odm_file_contexts.recovery_intermediates/odm_file_contexts.recovery)
+[ 71% 50509/70835] Install: out/target/product/eros-p1/recovery/root/odm_file_contexts
+[ 71% 50510/70835] //system/sepolicy:plat_file_contexts building contexts: plat_file_contexts
+[ 71% 50511/70835] target Prebuilt: plat_file_contexts (out/target/product/eros-p1/obj/ETC/plat_file_contexts_intermediates/plat_file_contexts)
+[ 71% 50512/70835] //system/sepolicy:product_file_contexts building contexts: product_file_contexts
+[ 71% 50513/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_file_contexts
+[ 71% 50514/70835] target Prebuilt: plat_file_contexts.recovery (out/target/product/eros-p1/obj/ETC/plat_file_contexts.recovery_intermediates/plat_file_contexts.recovery)
+[ 71% 50515/70835] target Prebuilt: product_file_contexts.recovery (out/target/product/eros-p1/obj/ETC/product_file_contexts.recovery_intermediates/product_file_contexts.recovery)
+[ 71% 50516/70835] Install: out/target/product/eros-p1/recovery/root/plat_file_contexts
+[ 71% 50517/70835] Install: out/target/product/eros-p1/recovery/root/product_file_contexts
+[ 71% 50518/70835] //build/make/tools/releasetools:releasetools_common python library archive [linux_glibc]
+[ 71% 50519/70835] //build/make/tools/releasetools:releasetools_verity_utils python library archive [linux_glibc]
+[ 71% 50520/70835] //build/make/tools/releasetools:build_image embedded python archive [linux_glibc]
+[ 71% 50521/70835] out/soong/host/linux-x86/bin/combine_maps -t out/soong/.intermediates/system/sepolicy/plat_31.0.cil/android_common/gen/bottom_half -b out/soong/.intermediates/system/sepolicy/plat_30.0.cil/android_common/gen/bottom_half -o out/soong/.intermediates/system/sepolicy/plat_30.0.cil/android_common/gen/plat_30.0.cil
+[ 71% 50522/70835] //build/make/tools/releasetools:build_super_image embedded python archive [linux_glibc]
+[ 71% 50523/70835] target Prebuilt: plat_30.0.cil (out/target/product/eros-p1/obj/ETC/plat_30.0.cil_intermediates/plat_30.0.cil)
+[ 71% 50524/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/30.0.cil
+[ 71% 50525/70835] //build/make/tools/releasetools:build_image install build_image [linux_glibc]
+[ 71% 50526/70835] //build/make/tools/releasetools:build_super_image install build_super_image [linux_glibc]
+[ 71% 50527/70835] host Prebuilt: build_super_image (out/host/linux-x86/obj/EXECUTABLES/build_super_image_intermediates/build_super_image)
+[ 71% 50528/70835] host Prebuilt: build_image (out/host/linux-x86/obj/EXECUTABLES/build_image_intermediates/build_image)
+[ 71% 50529/70835] //packages/modules/common/proto:sdk_proto_python protoc sdk.proto [linux_glibc]
+[ 71% 50530/70835] //external/python/cpython3/Lib:py3-stdlib python library archive [linux_glibc]
+[ 71% 50531/70835] //external/avb:avbtool embedded python archive [linux_glibc]
+[ 71% 50532/70835] //external/avb:avbtool install avbtool [linux_glibc]
+[ 71% 50533/70835] out/soong/host/linux-x86/bin/combine_maps -t out/soong/.intermediates/system/sepolicy/plat_30.0.cil/android_common/gen/plat_30.0.cil -b out/soong/.intermediates/system/sepolicy/plat_29.0.cil/android_common/gen/bottom_half -o out/soong/.intermediates/system/sepolicy/plat_29.0.cil/android_common/gen/plat_29.0.cil
+[ 71% 50534/70835] host Prebuilt: avbtool (out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool)
+[ 71% 50535/70835] target Prebuilt: plat_29.0.cil (out/target/product/eros-p1/obj/ETC/plat_29.0.cil_intermediates/plat_29.0.cil)
+[ 71% 50536/70835] Install: out/host/linux-x86/bin/avbtool
+[ 71% 50537/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/29.0.cil
+[ 71% 50538/70835] //build/soong/scripts:conv_linker_config embedded python archive [linux_glibc]
+[ 71% 50539/70835] //packages/modules/common/tools:conv_classpaths_proto embedded python archive [linux_glibc]
+[ 71% 50540/70835] //packages/modules/common/tools:conv_classpaths_proto install conv_classpaths_proto [linux_glibc]
+[ 71% 50541/70835] //build/soong/scripts:conv_linker_config install conv_linker_config [linux_glibc]
+[ 71% 50542/70835] host Prebuilt: conv_linker_config (out/host/linux-x86/obj/EXECUTABLES/conv_linker_config_intermediates/conv_linker_config)
+[ 71% 50543/70835] Install: out/host/linux-x86/bin/conv_linker_config
+[ 71% 50544/70835] //art/build/boot:art-bootclasspath-fragment Compiling out/soong/.intermediates/art/build/boot/art-bootclasspath-fragment/android_common_apex31/bootclasspath.pb [apex31]
+[ 71% 50545/70835] target Prebuilt: bootclasspath.pb.com.android.art (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.art_intermediates/bootclasspath.pb)
+[ 71% 50546/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/etc/classpaths/bootclasspath.pb
+[ 71% 50547/70835] //art/build/apex:art-linker-config Generate linker config protobuf out/soong/.intermediates/art/build/apex/art-linker-config/android_arm_armv8-a_cortex-a53/linker.config.pb
+[ 71% 50548/70835] target Prebuilt: art-linker-config.com.android.art (out/target/product/eros-p1/obj/ETC/art-linker-config.com.android.art_intermediates/linker.config.pb)
+[ 71% 50549/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/etc/linker.config.pb
+[ 71% 50550/70835] //bionic/apex:bionic-linker-config Generate linker config protobuf out/soong/.intermediates/bionic/apex/bionic-linker-config/android_arm_armv8-a_cortex-a53/linker.config.pb
+[ 71% 50551/70835] target Prebuilt: bionic-linker-config.com.android.runtime (out/target/product/eros-p1/obj/ETC/bionic-linker-config.com.android.runtime_intermediates/linker.config.pb)
+[ 71% 50552/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/etc/linker.config.pb
+[ 71% 50553/70835] //frameworks/base/apex/appsearch:com.android.appsearch-bootclasspath-fragment Compiling out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch-bootclasspath-fragment/android_common_apex10000/bootclasspath.pb [apex10000]
+[ 71% 50554/70835] target Prebuilt: bootclasspath.pb.com.android.appsearch (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.appsearch_intermediates/bootclasspath.pb)
+[ 71% 50555/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/etc/classpaths/bootclasspath.pb
+[ 71% 50556/70835] //frameworks/base/apex/appsearch:com.android.appsearch-systemserverclasspath-fragment Compiling out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch-systemserverclasspath-fragment/android_common_apex10000/systemserverclasspath.pb [apex10000]
+[ 71% 50557/70835] target Prebuilt: systemserverclasspath.pb.com.android.appsearch (out/target/product/eros-p1/obj/ETC/systemserverclasspath.pb.com.android.appsearch_intermediates/systemserverclasspath.pb)
+[ 71% 50558/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/etc/classpaths/systemserverclasspath.pb
+[ 71% 50559/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment Compiling out/soong/.intermediates/external/conscrypt/apex/com.android.conscrypt-bootclasspath-fragment/android_common_apex29/bootclasspath.pb [apex29]
+[ 71% 50560/70835] target Prebuilt: bootclasspath.pb.com.android.conscrypt (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.conscrypt_intermediates/bootclasspath.pb)
+[ 71% 50561/70835] Install: out/target/product/eros-p1/system/apex/com.android.conscrypt/etc/classpaths/bootclasspath.pb
+[ 71% 50562/70835] //packages/modules/IPsec/apex:com.android.ipsec-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/IPsec/apex/com.android.ipsec-bootclasspath-fragment/android_common_com.android.ipsec/bootclasspath.pb [com.android.ipsec]
+[ 71% 50563/70835] target Prebuilt: bootclasspath.pb.com.android.ipsec (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.ipsec_intermediates/bootclasspath.pb)
+[ 71% 50564/70835] Install: out/target/product/eros-p1/system/apex/com.android.ipsec/etc/classpaths/bootclasspath.pb
+[ 71% 50565/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment Compiling out/soong/.intermediates/frameworks/av/apex/com.android.media-bootclasspath-fragment/android_common_apex29/bootclasspath.pb [apex29]
+[ 71% 50566/70835] target Prebuilt: bootclasspath.pb.com.android.media (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.media_intermediates/bootclasspath.pb)
+[ 71% 50567/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/classpaths/bootclasspath.pb
+[ 71% 50568/70835] //prebuilts/sdk:sdk_public_30_system_modules system modules
+[ 71% 50569/70835] //prebuilts/sdk:sdk_public_31_system_modules system modules
+[ 71% 50570/70835] //frameworks/av/apex:com.android.media-systemserverclasspath-fragment Compiling out/soong/.intermediates/frameworks/av/apex/com.android.media-systemserverclasspath-fragment/android_common_apex29/systemserverclasspath.pb [apex29]
+[ 71% 50571/70835] target Prebuilt: systemserverclasspath.pb.com.android.media (out/target/product/eros-p1/obj/ETC/systemserverclasspath.pb.com.android.media_intermediates/systemserverclasspath.pb)
+[ 71% 50572/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/classpaths/systemserverclasspath.pb
+[ 71% 50573/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment Compiling out/soong/.intermediates/packages/providers/MediaProvider/apex/com.android.mediaprovider-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50574/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/StatsD/apex/com.android.os.statsd-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50575/70835] target Prebuilt: bootclasspath.pb.com.android.mediaprovider (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.mediaprovider_intermediates/bootclasspath.pb)
+[ 71% 50576/70835] target Prebuilt: bootclasspath.pb.com.android.os.statsd (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.os.statsd_intermediates/bootclasspath.pb)
+[ 71% 50577/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/etc/classpaths/bootclasspath.pb
+[ 71% 50578/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/etc/classpaths/bootclasspath.pb
+[ 71% 50579/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/Permission/com.android.permission-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50580/70835] target Prebuilt: bootclasspath.pb.com.android.permission (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.permission_intermediates/bootclasspath.pb)
+[ 71% 50581/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/etc/classpaths/bootclasspath.pb
+[ 71% 50582/70835] //packages/modules/Permission:com.android.permission-systemserverclasspath-fragment Compiling out/soong/.intermediates/packages/modules/Permission/com.android.permission-systemserverclasspath-fragment/android_common_apex30/systemserverclasspath.pb [apex30]
+[ 71% 50583/70835] target Prebuilt: systemserverclasspath.pb.com.android.permission (out/target/product/eros-p1/obj/ETC/systemserverclasspath.pb.com.android.permission_intermediates/systemserverclasspath.pb)
+[ 71% 50584/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/etc/classpaths/systemserverclasspath.pb
+[ 71% 50585/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/Scheduling/apex/com.android.scheduling-bootclasspath-fragment/android_common_apex10000/bootclasspath.pb [apex10000]
+[ 71% 50586/70835] target Prebuilt: bootclasspath.pb.com.android.scheduling (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.scheduling_intermediates/bootclasspath.pb)
+[ 71% 50587/70835] Install: out/target/product/eros-p1/system/apex/com.android.scheduling/etc/classpaths/bootclasspath.pb
+[ 71% 50588/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/SdkExtensions/com.android.sdkext-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50589/70835] target Prebuilt: bootclasspath.pb.com.android.sdkext (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.sdkext_intermediates/bootclasspath.pb)
+[ 71% 50590/70835] //system/apex/tools:deapexer embedded python archive [linux_glibc]
+[ 71% 50591/70835] Install: out/target/product/eros-p1/system/apex/com.android.sdkext/etc/classpaths/bootclasspath.pb
+[ 71% 50592/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/Connectivity/Tethering/apex/com.android.tethering-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50593/70835] target Prebuilt: bootclasspath.pb.com.android.tethering (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.tethering_intermediates/bootclasspath.pb)
+[ 71% 50594/70835] //system/apex/tools:deapexer install deapexer [linux_glibc]
+[ 71% 50595/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/etc/classpaths/bootclasspath.pb
+[ 71% 50596/70835] //packages/modules/SdkExtensions/gen_sdk:gen_sdk embedded python archive [linux_glibc]
+[ 71% 50597/70835] host Prebuilt: deapexer (out/host/linux-x86/obj/EXECUTABLES/deapexer_intermediates/deapexer)
+[ 71% 50598/70835] //packages/modules/common/tools:gen_sdkinfo embedded python archive [linux_glibc]
+[ 71% 50599/70835] Install: out/host/linux-x86/bin/deapexer
+[ 71% 50600/70835] //build/soong/scripts/hiddenapi:generate_hiddenapi_lists embedded python archive [linux_glibc]
+[ 71% 50601/70835] //build/soong/scripts/hiddenapi:generate_hiddenapi_lists install generate_hiddenapi_lists [linux_glibc]
+[ 71% 50602/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/Wifi/apex/com.android.wifi-bootclasspath-fragment/android_common_apex30/bootclasspath.pb [apex30]
+[ 71% 50603/70835] target Prebuilt: bootclasspath.pb.com.android.wifi (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.wifi_intermediates/bootclasspath.pb)
+[ 71% 50604/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/etc/classpaths/bootclasspath.pb
+[ 71% 50605/70835] //packages/modules/common/tools:cur_sdkinfo_src generate 0
+[ 71% 50606/70835] cp out/soong/.intermediates/packages/modules/common/tools/current_sdkinfo/android_arm_armv8-a_cortex-a53/sdkinfo.pb
+[ 71% 50607/70835] target Prebuilt: current_sdkinfo.com.android.art (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.art_intermediates/sdkinfo.pb)
+[ 71% 50608/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/etc/sdkinfo.pb
+[ 71% 50609/70835] target Prebuilt: current_sdkinfo.com.android.conscrypt (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.conscrypt_intermediates/sdkinfo.pb)
+[ 71% 50610/70835] Install: out/target/product/eros-p1/system/apex/com.android.conscrypt/etc/sdkinfo.pb
+[ 71% 50611/70835] target Prebuilt: current_sdkinfo.com.android.ipsec (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.ipsec_intermediates/sdkinfo.pb)
+[ 71% 50612/70835] Install: out/target/product/eros-p1/system/apex/com.android.ipsec/etc/sdkinfo.pb
+[ 71% 50613/70835] target Prebuilt: current_sdkinfo.com.android.media (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.media_intermediates/sdkinfo.pb)
+[ 71% 50614/70835] //packages/modules/SdkExtensions/gen_sdk:extensions_db.pb generate extensions_db.pb
+[ 71% 50615/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/sdkinfo.pb
+[ 71% 50616/70835] target Prebuilt: current_sdkinfo.com.android.mediaprovider (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.mediaprovider_intermediates/sdkinfo.pb)
+[ 71% 50617/70835] target Prebuilt: current_sdkinfo.com.android.os.statsd (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.os.statsd_intermediates/sdkinfo.pb)
+[ 71% 50618/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/etc/sdkinfo.pb
+[ 71% 50619/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/etc/sdkinfo.pb
+[ 71% 50620/70835] target Prebuilt: current_sdkinfo.com.android.permission (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.permission_intermediates/sdkinfo.pb)
+[ 71% 50621/70835] target Prebuilt: current_sdkinfo.com.android.scheduling (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.scheduling_intermediates/sdkinfo.pb)
+[ 71% 50622/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/etc/sdkinfo.pb
+[ 71% 50623/70835] Install: out/target/product/eros-p1/system/apex/com.android.scheduling/etc/sdkinfo.pb
+[ 71% 50624/70835] target Prebuilt: current_sdkinfo.com.android.sdkext (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.sdkext_intermediates/sdkinfo.pb)
+[ 71% 50625/70835] target Prebuilt: current_sdkinfo.com.android.tethering (out/target/product/eros-p1/obj/ETC/current_sdkinfo.com.android.tethering_intermediates/sdkinfo.pb)
+[ 71% 50626/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment Compiling out/soong/.intermediates/packages/modules/RuntimeI18n/apex/i18n-bootclasspath-fragment/android_common_apex10000/bootclasspath.pb [apex10000]
+[ 71% 50627/70835] Install: out/target/product/eros-p1/system/apex/com.android.sdkext/etc/sdkinfo.pb
+[ 71% 50628/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/etc/sdkinfo.pb
+[ 71% 50629/70835] cp out/soong/.intermediates/packages/modules/SdkExtensions/gen_sdk/extensions_db/android_arm_armv8-a_cortex-a53/extensions_db.pb
+[ 71% 50630/70835] target Prebuilt: bootclasspath.pb.com.android.i18n (out/target/product/eros-p1/obj/ETC/bootclasspath.pb.com.android.i18n_intermediates/bootclasspath.pb)
+[ 71% 50631/70835] target Prebuilt: extensions_db.com.android.sdkext (out/target/product/eros-p1/obj/ETC/extensions_db.com.android.sdkext_intermediates/extensions_db.pb)
+[ 71% 50632/70835] Install: out/target/product/eros-p1/system/apex/com.android.i18n/etc/classpaths/bootclasspath.pb
+[ 71% 50633/70835] Install: out/target/product/eros-p1/system/apex/com.android.sdkext/etc/extensions_db.pb
+[ 71% 50634/70835] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc]
+[ 71% 50635/70835] //system/tools/mkbootimg:mkbootimg install mkbootimg [linux_glibc]
+[ 71% 50636/70835] host Prebuilt: mkbootimg (out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg)
+[ 71% 50637/70835] Install: out/host/linux-x86/bin/mkbootimg
+[ 71% 50638/70835] out/soong/host/linux-x86/bin/combine_maps -t out/soong/.intermediates/system/sepolicy/plat_29.0.cil/android_common/gen/plat_29.0.cil -b out/soong/.intermediates/system/sepolicy/plat_28.0.cil/android_common/gen/bottom_half -o out/soong/.intermediates/system/sepolicy/plat_28.0.cil/android_common/gen/plat_28.0.cil
+[ 71% 50639/70835] target Prebuilt: plat_28.0.cil (out/target/product/eros-p1/obj/ETC/plat_28.0.cil_intermediates/plat_28.0.cil)
+[ 71% 50640/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/28.0.cil
+[ 71% 50641/70835] out/soong/host/linux-x86/bin/combine_maps -t out/soong/.intermediates/system/sepolicy/plat_28.0.cil/android_common/gen/plat_28.0.cil -b out/soong/.intermediates/system/sepolicy/plat_27.0.cil/android_common/gen/bottom_half -o out/soong/.intermediates/system/sepolicy/plat_27.0.cil/android_common/gen/plat_27.0.cil
+[ 71% 50642/70835] target Prebuilt: plat_27.0.cil (out/target/product/eros-p1/obj/ETC/plat_27.0.cil_intermediates/plat_27.0.cil)
+[ 71% 50643/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/27.0.cil
+[ 71% 50644/70835] //frameworks/av/apex:media-linker-config Generate linker config protobuf out/soong/.intermediates/frameworks/av/apex/media-linker-config/android_arm_armv8-a_cortex-a53/linker.config.pb
+[ 71% 50645/70835] target Prebuilt: media-linker-config.com.android.media (out/target/product/eros-p1/obj/ETC/media-linker-config.com.android.media_intermediates/linker.config.pb)
+[ 71% 50646/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/linker.config.pb
+[ 71% 50647/70835] //packages/modules/Connectivity/service:service-connectivity-protos protoc [apex30]
+[ 71% 50648/70835] out/soong/host/linux-x86/bin/combine_maps -t out/soong/.intermediates/system/sepolicy/plat_27.0.cil/android_common/gen/plat_27.0.cil -b out/soong/.intermediates/system/sepolicy/plat_26.0.cil/android_common/gen/bottom_half -o out/soong/.intermediates/system/sepolicy/plat_26.0.cil/android_common/gen/plat_26.0.cil
+[ 71% 50649/70835] target Prebuilt: plat_26.0.cil (out/target/product/eros-p1/obj/ETC/plat_26.0.cil_intermediates/plat_26.0.cil)
+[ 71% 50650/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/26.0.cil
+[ 71% 50651/70835] //packages/modules/Permission/service:service-permission-javastream-protos generate 0
+[ 71% 50652/70835] //frameworks/base/boot:platform-bootclasspath Compiling out/soong/.intermediates/frameworks/base/boot/platform-bootclasspath/android_common/bootclasspath.pb
+[ 71% 50653/70835] target Prebuilt: platform-bootclasspath (out/target/product/eros-p1/obj/ETC/platform-bootclasspath_intermediates/platform-bootclasspath)
+[ 71% 50654/70835] //frameworks/base/services:services-non-updatable-stubs aidl
+[ 71% 50655/70835] //frameworks/base/services/profcollect:services.profcollect aidl
+[ 71% 50656/70835] //frameworks/base/startop/iorap:services.startop.iorap aidl
+[ 71% 50657/70835] create out/soong/.intermediates/frameworks/base/media/soundtrigger_middleware-aidl-java-source/gen/timestamp
+[ 71% 50658/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/AudioCapabilities.aidl
+[ 71% 50659/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ConfidenceLevel.aidl
+[ 71% 50660/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerCallback.aidl
+[ 71% 50661/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerMiddlewareService.aidl
+[ 71% 50662/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ISoundTriggerModule.aidl
+[ 71% 50663/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ModelParameter.aidl
+[ 71% 50664/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/ModelParameterRange.aidl
+[ 71% 50665/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/Phrase.aidl
+[ 71% 50666/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseRecognitionEvent.aidl
+[ 71% 50667/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseRecognitionExtra.aidl
+[ 71% 50668/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/PhraseSoundModel.aidl
+[ 71% 50669/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionConfig.aidl
+[ 71% 50670/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl:28.22-29: The enum field 'status' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionEvent.aidl:30.19-24: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
+[ 71% 50671/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionMode.aidl
+[ 71% 50672/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/RecognitionStatus.aidl
+[ 71% 50673/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModel.aidl
+WARNING: frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModel.aidl:28.19-24: The enum field 'type' has no explicit value. [-Wenum-explicit-default]
+[ 71% 50674/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundModelType.aidl
+[ 71% 50675/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundTriggerModuleDescriptor.aidl
+[ 71% 50676/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/SoundTriggerModuleProperties.aidl
+[ 71% 50677/70835] //frameworks/base/boot:platform-systemserverclasspath Compiling out/soong/.intermediates/frameworks/base/boot/platform-systemserverclasspath/android_common/systemserverclasspath.pb
+[ 71% 50678/70835] AIDL Java frameworks/base/media/aidl/android/media/soundtrigger_middleware/Status.aidl
+[ 71% 50679/70835] target Prebuilt: platform-systemserverclasspath (out/target/product/eros-p1/obj/ETC/platform-systemserverclasspath_intermediates/platform-systemserverclasspath)
+[ 71% 50680/70835] create out/soong/.intermediates/frameworks/av/media/libaudioclient/spatializer-aidl-cpp-source/gen/timestamp
+[ 71% 50681/70835] Install: out/target/product/eros-p1/system/etc/classpaths/systemserverclasspath.pb
+[ 71% 50682/70835] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/INativeSpatializerCallback.aidl
+[ 71% 50683/70835] Install: out/target/product/eros-p1/fake_packages/platform-bootclasspath-timestamp
+[ 71% 50684/70835] Install: out/target/product/eros-p1/system/etc/classpaths/bootclasspath.pb
+[ 71% 50685/70835] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/ISpatializerHeadTrackingCallback.aidl
+[ 71% 50686/70835] AIDL cpp frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.45-51: value is 'inout'. Avoid inout parameters. This is somewhat confusing for clients because although the parameters are 'in', they look out 'out' parameters. [-Winout-parameter]
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.10-23: The method 'getParameter' an array output parameter 'value'. Instead prefer APIs like 'byte[] getParameter(...). [-Wout-array]
+[ 71% 50687/70835] create out/soong/.intermediates/frameworks/av/media/libaudioclient/spatializer-aidl-java-source/gen/timestamp
+[ 71% 50688/70835] //frameworks/base/services/core:services.core.unboosted aidl
+[ 71% 50689/70835] test android/soong/android
+[ 71% 50690/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/GetInputForAttrResponse.cpp
+[ 71% 50691/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/GetOutputForAttrResponse.cpp
+[ 71% 50692/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/GetSpatializerResponse.cpp
+[ 71% 50693/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/Int.cpp
+[ 71% 50694/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/GetInputForAttrResponse.cpp
+[ 71% 50695/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/GetSpatializerResponse.cpp
+[ 71% 50696/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/GetOutputForAttrResponse.cpp
+[ 71% 50697/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/Int.cpp
+[ 71% 50698/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/RecordClientInfo.cpp
+[ 71% 50699/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/IAudioPolicyServiceClient.cpp
+[ 71% 50700/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/RecordClientInfo.cpp
+[ 71% 50701/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/IAudioPolicyServiceClient.cpp
+[ 71% 50702/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ core/AudioGlobal.cpp
+[ 71% 50703/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang++ android/media/IAudioPolicyService.cpp
+[ 71% 50704/70835] //frameworks/av/media/libaaudio/src:libaaudio clang++ core/AAudioAudio.cpp
+[ 71% 50705/70835] //frameworks/av/media/audioserver:audioserver clang++ main_audioserver.cpp
+[ 71% 50706/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ core/AAudioStreamParameters.cpp
+[ 71% 50707/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ core/AudioStream.cpp
+[ 71% 50708/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ core/AudioStreamBuilder.cpp
+[ 71% 50709/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ legacy/AudioStreamLegacy.cpp
+[ 71% 50710/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ utility/AAudioUtilities.cpp
+[ 71% 50711/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ utility/FixedBlockAdapter.cpp
+[ 71% 50712/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ legacy/AudioStreamRecord.cpp
+[ 71% 50713/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ utility/FixedBlockReader.cpp
+[ 71% 50714/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ utility/FixedBlockWriter.cpp
+[ 71% 50715/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ fifo/FifoControllerBase.cpp
+[ 71% 50716/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ fifo/FifoBuffer.cpp
+[ 71% 50717/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ legacy/AudioStreamTrack.cpp
+[ 71% 50718/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/AAudioFlowGraph.cpp
+[ 71% 50719/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/AudioEndpoint.cpp
+[ 71% 50720/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp clang-tidy android/media/IAudioPolicyService.cpp
+[ 71% 50721/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/IsochronousClockModel.cpp
+[ 71% 50722/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/AudioStreamInternalPlay.cpp
+[ 71% 50723/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/AudioStreamInternalCapture.cpp
+[ 71% 50724/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ client/AudioStreamInternal.cpp
+[ 71% 50725/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/AudioEndpointParcelable.cpp
+[ 71% 50726/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/AAudioBinderAdapter.cpp
+[ 71% 50727/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/AAudioBinderClient.cpp
+[ 71% 50728/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/AAudioStreamConfiguration.cpp
+[ 71% 50729/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/RingBufferParcelable.cpp
+[ 71% 50730/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/AAudioStreamRequest.cpp
+[ 71% 50731/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/AudioProcessorBase.cpp
+[ 71% 50732/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/SharedMemoryParcelable.cpp
+[ 71% 50733/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/ClipToRange.cpp
+[ 71% 50734/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/MonoToMultiConverter.cpp
+[ 71% 50735/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ binding/SharedRegionParcelable.cpp
+[ 71% 50736/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/RampLinear.cpp
+[ 71% 50737/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SinkFloat.cpp
+[ 71% 50738/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SinkI16.cpp
+[ 71% 50739/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SinkI24.cpp
+[ 71% 50740/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SinkI32.cpp
+[ 71% 50741/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SourceFloat.cpp
+[ 71% 50742/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SourceI16.cpp
+[ 71% 50743/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SourceI32.cpp
+[ 71% 50744/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal clang++ flowgraph/SourceI24.cpp
+[ 71% 50745/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioMixer.cpp
+[ 71% 50746/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioClientTracker.cpp
+[ 71% 50747/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioEndpointManager.cpp
+[ 71% 50748/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioService.cpp
+[ 71% 50749/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceEndpoint.cpp
+[ 71% 50750/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceEndpointCapture.cpp
+[ 71% 50751/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceEndpointPlay.cpp
+[ 71% 50752/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceEndpointShared.cpp
+[ 71% 50753/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceEndpointMMAP.cpp
+[ 71% 50754/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioStreamTracker.cpp
+[ 71% 50755/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceStreamMMAP.cpp
+[ 71% 50756/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ SharedMemoryProxy.cpp
+[ 71% 50757/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceStreamShared.cpp
+[ 71% 50758/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ TimestampScheduler.cpp
+[ 71% 50759/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioThread.cpp
+[ 71% 50760/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ SharedRingBuffer.cpp
+[ 71% 50761/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ android/media/IPlayer.cpp
+[ 71% 50762/70835] //frameworks/av/services/oboeservice:libaaudioservice clang++ AAudioServiceStreamBase.cpp
+[ 71% 50763/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ AudioEffect.cpp
+[ 71% 50764/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ AudioTrackShared.cpp
+[ 71% 50765/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ AudioRecord.cpp
+[ 71% 50766/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ AudioTrack.cpp
+[ 71% 50767/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ ToneGenerator.cpp
+[ 71% 50768/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ RecordingActivityTracker.cpp
+[ 71% 50769/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ PlayerBase.cpp
+[ 71% 50770/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ AudioSystem.cpp
+[ 71% 50771/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ TrackPlayerBase.cpp
+[ 71% 50772/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni clang++ android_media_AudioEffect.cpp
+[ 71% 50773/70835] //frameworks/av/media/libaudioclient:libaudioclient clang++ IAudioFlinger.cpp
+[ 71% 50774/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni clang++ android_media_SourceDefaultEffect.cpp
+[ 71% 50775/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni clang++ android_media_StreamDefaultEffect.cpp
+[ 71% 50776/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni clang++ android_media_Visualizer.cpp
+[ 71% 50777/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni clang++ Visualizer.cpp
+[ 71% 50778/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ AudioHwDevice.cpp
+[ 71% 50779/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ AudioWatchdog.cpp
+[ 71% 50780/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ BufLog.cpp
+[ 71% 50781/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ AudioStreamOut.cpp
+[ 71% 50782/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastCapture.cpp
+[ 71% 50783/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastCaptureDumpState.cpp
+[ 71% 50784/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastCaptureState.cpp
+[ 71% 50785/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ DeviceEffectManager.cpp
+[ 71% 50786/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastMixer.cpp
+[ 71% 50787/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastMixerDumpState.cpp
+[ 71% 50788/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastMixerState.cpp
+[ 71% 50789/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ Effects.cpp
+[ 71% 50790/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastThreadDumpState.cpp
+[ 71% 50791/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastThread.cpp
+[ 71% 50792/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ FastThreadState.cpp
+[ 71% 50793/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ AudioFlinger.cpp
+[ 71% 50794/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ NBAIO_Tee.cpp
+[ 71% 50795/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ SpdifStreamOut.cpp
+[ 71% 50796/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ StateQueue.cpp
+[ 71% 50797/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ TypedLogger.cpp
+[ 71% 50798/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DeviceHalLocal.cpp
+[ 71% 50799/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ PatchPanel.cpp
+[ 71% 50800/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 71% 50801/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalLocal.cpp
+[ 71% 50802/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ StreamHalLocal.cpp
+[ 71% 50803/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ ConversionHelperHidl.cpp
+[ 71% 50804/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ Tracks.cpp
+[ 71% 50805/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DevicesFactoryHalHidl.cpp
+[ 71% 50806/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectBufferHalHidl.cpp
+[ 71% 50807/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ DeviceHalHidl.cpp
+[ 71% 50808/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectHalHidl.cpp
+[ 71% 50809/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ EffectsFactoryHalHidl.cpp
+[ 71% 50810/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 71% 50811/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DeviceHalLocal.cpp
+[ 71% 50812/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalLocal.cpp
+[ 71% 50813/70835] //frameworks/av/services/audioflinger:libaudioflinger clang++ Threads.cpp
+[ 71% 50814/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ StreamHalLocal.cpp
+[ 71% 50815/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ ConversionHelperHidl.cpp
+[ 71% 50816/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 clang++ StreamHalHidl.cpp
+[ 71% 50817/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectBufferHalHidl.cpp
+[ 71% 50818/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DevicesFactoryHalHidl.cpp
+[ 71% 50819/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectHalHidl.cpp
+[ 71% 50820/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ DeviceHalHidl.cpp
+[ 71% 50821/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ EffectsFactoryHalHidl.cpp
+[ 71% 50822/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 71% 50823/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DeviceHalLocal.cpp
+[ 71% 50824/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalLocal.cpp
+[ 71% 50825/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ ConversionHelperHidl.cpp
+[ 71% 50826/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ StreamHalLocal.cpp
+[ 71% 50827/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 clang++ StreamHalHidl.cpp
+[ 71% 50828/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DevicesFactoryHalHidl.cpp
+[ 71% 50829/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectBufferHalHidl.cpp
+[ 71% 50830/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ DeviceHalHidl.cpp
+[ 71% 50831/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectHalHidl.cpp
+[ 71% 50832/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ EffectsFactoryHalHidl.cpp
+[ 71% 50833/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DeviceHalLocal.cpp
+[ 71% 50834/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalLocal.cpp
+[ 71% 50835/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalHybrid.cpp
+[ 71% 50836/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ ConversionHelperHidl.cpp
+[ 71% 50837/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ StreamHalLocal.cpp
+[ 71% 50838/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectBufferHalHidl.cpp
+[ 71% 50839/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ StreamHalHidl.cpp
+[ 71% 50840/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalHidl.cpp
+== STATS 17:49:24Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   82G   64G  57% /
+/dev/root       146G   85G   61G  59% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3889        1333          51       10766       11767
+Mem:           15988        3541         870          51       11576       12115
 Swap:              0           0           0
