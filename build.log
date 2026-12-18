@@ -49468,9 +49468,181 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 63% 44936/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp
 [ 63% 44937/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp
 [ 63% 44938/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/VibratorAll.cpp
-== STATS 17:12:57Z
+[ 63% 44939/70835] //hardware/interfaces/vr/1.0:android.hardware.vr@1.0 clang++ android/hardware/vr/1.0/VrAll.cpp
+[ 63% 44940/70835] //system/libhidl/transport/allocator/1.0/default:android.hidl.allocator@1.0-service clang++ AshmemAllocator.cpp
+[ 63% 44941/70835] HIDL c++-headers: system/libhidl/transport/memory/token/1.0/IMemoryToken.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/token/1.0/android.hidl.memory.token@1.0_genc++_headers/gen/android/hidl/memory/token/1.0/IMemoryToken.h'
+[ 63% 44942/70835] //system/libhidl/transport/allocator/1.0/default:android.hidl.allocator@1.0-service clang++ service.cpp
+[ 63% 44943/70835] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp
+[ 63% 44944/70835] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 clang++ android/hidl/allocator/1.0/AllocatorAll.cpp [apex29]
+[ 63% 44945/70835] //system/libhidl/transport/allocator/1.0:android.hidl.allocator@1.0 static link android.hidl.allocator@1.0.a [apex29]
+[ 63% 44946/70835] HIDL inheritance hierarchy: android.hidl.memory@1.0::IMapper => 'out/soong/.intermediates/system/libhidl/transport/memory/1.0/android.hidl.memory@1.0-inheritance-hierarchy/gen/IMapper_inheritance_hierarchy.json'
+[ 63% 44947/70835] HIDL inheritance hierarchy: android.hidl.memory@1.0::IMemory => 'out/soong/.intermediates/system/libhidl/transport/memory/1.0/android.hidl.memory@1.0-inheritance-hierarchy/gen/IMemory_inheritance_hierarchy.json'
+[ 63% 44948/70835] HIDL c++-sources: system/libhidl/transport/memory/1.0/IMapper.hal system/libhidl/transport/memory/1.0/IMemory.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/1.0/android.hidl.memory@1.0_genc++/gen/android/hidl/memory/1.0/MapperAll.cpp'
+[ 63% 44949/70835] HIDL c++-headers: system/libhidl/transport/memory/1.0/IMapper.hal system/libhidl/transport/memory/1.0/IMemory.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/memory/1.0/android.hidl.memory@1.0_genc++_headers/gen/android/hidl/memory/1.0/IMapper.h'
+[ 63% 44950/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ CasImpl.cpp
+[ 63% 44951/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp
+[ 63% 44952/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp [apex29]
+[ 63% 44953/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ DescramblerImpl.cpp
+[ 63% 44954/70835] //system/libhidl/transport/memory/token/1.0:android.hidl.memory.token@1.0 clang++ android/hidl/memory/token/1.0/MemoryTokenAll.cpp
+[ 63% 44955/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ SharedLibrary.cpp
+[ 63% 44956/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ TypeConvert.cpp
+[ 63% 44957/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ service.cpp
+[ 63% 44958/70835] //hardware/interfaces/cas/1.2/default:android.hardware.cas@1.2-service clang++ MediaCasService.cpp
+[ 63% 44959/70835] //frameworks/av/services/mediacodec:android.hardware.media.omx@1.0-service clang++ main_codecservice.cpp
+[ 63% 44960/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp
+[ 63% 44961/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [apex29]
+[ 63% 44962/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp
+[ 63% 44963/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [apex29]
+[ 63% 44964/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp [apex29]
+[ 63% 44965/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp [apex29]
+[ 63% 44966/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 static link android.hidl.memory@1.0.a [apex29]
+[ 63% 44967/70835] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMapper.cpp
+[ 63% 44968/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MapperAll.cpp
+[ 63% 44969/70835] HIDL c++-sources: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/safe_union/1.0/android.hidl.safe_union@1.0_genc++/gen/android/hidl/safe_union/1.0/types.cpp'
+[ 63% 44970/70835] HIDL c++-headers: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/safe_union/1.0/android.hidl.safe_union@1.0_genc++_headers/gen/android/hidl/safe_union/1.0/types.h'
+[ 63% 44971/70835] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ AshmemMemory.cpp
+[ 63% 44972/70835] //system/libhidl/transport/memory/1.0/default:android.hidl.memory@1.0-impl clang++ HidlFetch.cpp
+[ 63% 44973/70835] //hardware/interfaces/audio/common/5.0:android.hardware.audio.common@5.0 clang++ android/hardware/audio/common/5.0/types.cpp
+[ 63% 44974/70835] //system/libhidl/transport/memory/1.0:android.hidl.memory@1.0 clang++ android/hidl/memory/1.0/MemoryAll.cpp
+[ 63% 44975/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ HidlUtils.cpp
+[ 63% 44976/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ HidlUtilsCommon.cpp
+[ 63% 44977/70835] //hardware/interfaces/audio/common/6.0:android.hardware.audio.common@6.0 clang++ android/hardware/audio/common/6.0/types.cpp
+[ 63% 44978/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@5.0-util clang++ UuidUtils.cpp
+[ 63% 44979/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ HidlUtils.cpp
+[ 63% 44980/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ HidlUtilsCommon.cpp
+[ 63% 44981/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@6.0-util clang++ UuidUtils.cpp
+[ 63% 44982/70835] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0 clang++ android/hardware/audio/common/7.0/types.cpp
+[ 63% 44983/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/AcousticEchoCancelerEffectAll.cpp
+[ 63% 44984/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/BassBoostEffectAll.cpp
+[ 63% 44985/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/DownmixEffectAll.cpp
+[ 63% 44986/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/AutomaticGainControlEffectAll.cpp
+[ 63% 44987/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectBufferProviderCallbackAll.cpp
+[ 63% 44988/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectsFactoryAll.cpp
+[ 63% 44989/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EffectAll.cpp
+[ 63% 44990/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/LoudnessEnhancerEffectAll.cpp
+[ 63% 44991/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EnvironmentalReverbEffectAll.cpp
+[ 63% 44992/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/EqualizerEffectAll.cpp
+[ 63% 44993/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/NoiseSuppressionEffectAll.cpp
+[ 63% 44994/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/PresetReverbEffectAll.cpp
+[ 63% 44995/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/types.cpp
+[ 63% 44996/70835] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@5.0-util clang++ EffectUtils.cpp
+[ 63% 44997/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/VirtualizerEffectAll.cpp
+[ 63% 44998/70835] //hardware/interfaces/audio/effect/5.0:android.hardware.audio.effect@5.0 clang++ android/hardware/audio/effect/5.0/VisualizerEffectAll.cpp
+[ 63% 44999/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/AcousticEchoCancelerEffectAll.cpp
+[ 63% 45000/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/AutomaticGainControlEffectAll.cpp
+[ 63% 45001/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/BassBoostEffectAll.cpp
+[ 63% 45002/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/DownmixEffectAll.cpp
+[ 63% 45003/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectBufferProviderCallbackAll.cpp
+[ 63% 45004/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectsFactoryAll.cpp
+[ 63% 45005/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EffectAll.cpp
+[ 63% 45006/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/LoudnessEnhancerEffectAll.cpp
+[ 63% 45007/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EqualizerEffectAll.cpp
+[ 63% 45008/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/EnvironmentalReverbEffectAll.cpp
+[ 63% 45009/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/NoiseSuppressionEffectAll.cpp
+[ 63% 45010/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/types.cpp
+[ 63% 45011/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/PresetReverbEffectAll.cpp
+[ 63% 45012/70835] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@6.0-util clang++ EffectUtils.cpp
+[ 63% 45013/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/VirtualizerEffectAll.cpp
+[ 63% 45014/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AcousticEchoCancelerEffectAll.cpp
+[ 63% 45015/70835] //hardware/interfaces/audio/effect/6.0:android.hardware.audio.effect@6.0 clang++ android/hardware/audio/effect/6.0/VisualizerEffectAll.cpp
+[ 63% 45016/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/AutomaticGainControlEffectAll.cpp
+[ 63% 45017/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/BassBoostEffectAll.cpp
+[ 63% 45018/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/DownmixEffectAll.cpp
+[ 63% 45019/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectBufferProviderCallbackAll.cpp
+[ 63% 45020/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectsFactoryAll.cpp
+[ 63% 45021/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EffectAll.cpp
+[ 63% 45022/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/LoudnessEnhancerEffectAll.cpp
+[ 63% 45023/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EqualizerEffectAll.cpp
+[ 63% 45024/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/NoiseSuppressionEffectAll.cpp
+[ 63% 45025/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/EnvironmentalReverbEffectAll.cpp
+[ 63% 45026/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/types.cpp
+[ 63% 45027/70835] //hardware/interfaces/audio/effect/all-versions/default/util:android.hardware.audio.effect@7.0-util clang++ EffectUtils.cpp
+[ 63% 45028/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/PresetReverbEffectAll.cpp
+[ 63% 45029/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VirtualizerEffectAll.cpp
+[ 63% 45030/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/DevicesFactoryAll.cpp
+[ 63% 45031/70835] //hardware/interfaces/audio/effect/7.0:android.hardware.audio.effect@7.0 clang++ android/hardware/audio/effect/7.0/VisualizerEffectAll.cpp
+[ 63% 45032/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/DeviceAll.cpp
+[ 63% 45033/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/PrimaryDeviceAll.cpp
+[ 63% 45034/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamInAll.cpp
+[ 63% 45035/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamAll.cpp
+[ 63% 45036/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/types.cpp
+[ 63% 45037/70835] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@5.0-util clang++ CoreUtils.cpp
+[ 63% 45038/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamOutCallbackAll.cpp
+[ 63% 45039/70835] //hardware/interfaces/audio/5.0:android.hardware.audio@5.0 clang++ android/hardware/audio/5.0/StreamOutAll.cpp
+[ 63% 45040/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/DevicesFactoryAll.cpp
+[ 63% 45041/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/PrimaryDeviceAll.cpp
+[ 63% 45042/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/DeviceAll.cpp
+[ 63% 45043/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamAll.cpp
+[ 63% 45044/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamInAll.cpp
+[ 63% 45045/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/types.cpp
+[ 63% 45046/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutCallbackAll.cpp
+[ 63% 45047/70835] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@6.0-util clang++ CoreUtils.cpp
+[ 63% 45048/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutEventCallbackAll.cpp
+[ 63% 45049/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DevicesFactoryAll.cpp
+[ 63% 45050/70835] //hardware/interfaces/audio/6.0:android.hardware.audio@6.0 clang++ android/hardware/audio/6.0/StreamOutAll.cpp
+[ 63% 45051/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/PrimaryDeviceAll.cpp
+[ 63% 45052/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/DeviceAll.cpp
+[ 63% 45053/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamAll.cpp
+[ 63% 45054/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamInAll.cpp
+[ 63% 45055/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/types.cpp
+[ 63% 45056/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutCallbackAll.cpp
+[ 63% 45057/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutEventCallbackAll.cpp
+[ 63% 45058/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentInterfaceAll.cpp
+[ 63% 45059/70835] //hardware/interfaces/audio/7.0:android.hardware.audio@7.0 clang++ android/hardware/audio/7.0/StreamOutAll.cpp
+[ 63% 45060/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentListenerAll.cpp
+[ 63% 45061/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentAll.cpp
+[ 63% 45062/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSinkAll.cpp
+[ 63% 45063/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentStoreAll.cpp
+[ 63% 45064/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceAll.cpp
+[ 63% 45065/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/types.cpp
+[ 63% 45066/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ConfigurableAll.cpp
+[ 63% 45067/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceConnectionAll.cpp
+[ 63% 45068/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentInterfaceAll.cpp [apex29]
+[ 63% 45069/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentListenerAll.cpp [apex29]
+[ 63% 45070/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentAll.cpp [apex29]
+[ 63% 45071/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSinkAll.cpp [apex29]
+[ 63% 45072/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ComponentStoreAll.cpp [apex29]
+[ 63% 45073/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/ConfigurableAll.cpp [apex29]
+[ 63% 45074/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/types.cpp [apex29]
+[ 63% 45075/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceAll.cpp [apex29]
+[ 63% 45076/70835] //hardware/interfaces/media/c2/1.0:android.hardware.media.c2@1.0 clang++ android/hardware/media/c2/1.0/InputSurfaceConnectionAll.cpp [apex29]
+[ 63% 45077/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentAll.cpp
+[ 63% 45078/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentStoreAll.cpp
+[ 63% 45079/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentAll.cpp [apex29]
+[ 63% 45080/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/types.cpp
+[ 63% 45081/70835] //hardware/interfaces/media/c2/1.1:android.hardware.media.c2@1.1 clang++ android/hardware/media/c2/1.1/ComponentStoreAll.cpp [apex29]
+[ 63% 45082/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentAll.cpp
+[ 63% 45083/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/types.cpp [apex29]
+[ 63% 45084/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentStoreAll.cpp
+[ 63% 45085/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentAll.cpp [apex29]
+[ 63% 45086/70835] //hardware/interfaces/media/c2/1.2:android.hardware.media.c2@1.2 clang++ android/hardware/media/c2/1.2/ComponentStoreAll.cpp [apex29]
+[ 63% 45087/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/DescramblerAll.cpp
+[ 63% 45088/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/DvrAll.cpp
+[ 63% 45089/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/DvrCallbackAll.cpp
+[ 63% 45090/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/DemuxAll.cpp
+[ 63% 45091/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/FilterAll.cpp
+[ 63% 45092/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/FilterCallbackAll.cpp
+[ 63% 45093/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/FrontendCallbackAll.cpp
+[ 63% 45094/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/FrontendAll.cpp
+[ 63% 45095/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/LnbAll.cpp
+[ 63% 45096/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/LnbCallbackAll.cpp
+[ 63% 45097/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/TimeFilterAll.cpp
+[ 63% 45098/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/types.cpp
+[ 63% 45099/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner@1.0 clang++ android/hardware/tv/tuner/1.0/TunerAll.cpp
+[ 63% 45100/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/FilterAll.cpp
+[ 63% 45101/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/FrontendAll.cpp
+[ 63% 45102/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/FilterCallbackAll.cpp
+[ 63% 45103/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp
+[ 63% 45104/70835] //system/libhidl/transport/safe_union/1.0:android.hidl.safe_union@1.0 clang++ android/hidl/safe_union/1.0/types.cpp [apex29]
+[ 63% 45105/70835] HIDL inheritance hierarchy: android.hidl.token@1.0::ITokenManager => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0-inheritance-hierarchy/gen/ITokenManager_inheritance_hierarchy.json'
+[ 63% 45106/70835] HIDL c++-sources: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++/gen/android/hidl/token/1.0/TokenManagerAll.cpp'
+[ 63% 45107/70835] HIDL c++-headers: system/libhidl/transport/token/1.0/ITokenManager.hal system/libhidl/transport/current.txt => 'out/soong/.intermediates/system/libhidl/transport/token/1.0/android.hidl.token@1.0_genc++_headers/gen/android/hidl/token/1.0/ITokenManager.h'
+[ 63% 45108/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/FrontendCallbackAll.cpp
+[ 63% 45109/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/types.cpp
+[ 63% 45110/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/TunerAll.cpp
+== STATS 17:15:59Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   78G   68G  54% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3479        1722          50       10786       12179
+Mem:           15988        3490        1344          50       11153       12168
 Swap:              0           0           0
