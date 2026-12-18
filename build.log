@@ -76201,9 +76201,250 @@ Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced 
 [ 98% 69541/70835] //frameworks/base/packages/Shell:Shell for javac
 [ 98% 69542/70835] Copy: out/target/common/obj/APPS/Shell_intermediates/classes.jar
 [ 98% 69543/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Shell_intermediates/classes.jar
-== STATS 19:17:36Z
+[ 98% 69544/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup r8
+[ 98% 69545/70835] Copy: out/target/common/obj/APPS/SharedStorageBackup_intermediates/proguard_dictionary
+[ 98% 69546/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SharedStorageBackup_intermediates/proguard_dictionary
+[ 98% 69547/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/SharedStorageBackup_intermediates/proguard_usage.zip
+[ 98% 69548/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup align
+[ 98% 69549/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/SharedStorageBackup/SharedStorageBackup/android_common/SharedStorageBackup-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SharedStorageBackup/SharedStorageBackup/android_common/aligned/SharedStorageBackup.jar out/soong/.intermediates/frameworks/base/packages/SharedStorageBackup/SharedStorageBackup/android_common/package-res.apk
+[ 98% 69550/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler r8
+[ 98% 69551/70835] Copy: out/target/common/obj/APPS/PrintSpooler_intermediates/proguard_dictionary
+[ 98% 69552/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintSpooler_intermediates/proguard_dictionary
+[ 98% 69553/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/PrintSpooler_intermediates/proguard_usage.zip
+[ 98% 69554/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler align
+[ 98% 69555/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/PrintSpooler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/aligned/PrintSpooler.jar out/soong/.intermediates/frameworks/base/packages/PrintSpooler/PrintSpooler/android_common/package-res.apk
+[ 98% 69556/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup signapk
+[ 98% 69557/70835] Copy: out/target/product/eros-p1/obj/APPS/SharedStorageBackup_intermediates/package.apk
+[ 98% 69558/70835] Install: out/target/product/eros-p1/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk
+[ 98% 69559/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler signapk
+[ 98% 69560/70835] Copy: out/target/product/eros-p1/obj/APPS/PrintSpooler_intermediates/package.apk
+[ 98% 69561/70835] Install: out/target/product/eros-p1/system/app/PrintSpooler/PrintSpooler.apk
+[ 98% 69562/70835] //frameworks/base/packages/SoundPicker:SoundPicker javac
+[ 98% 69563/70835] //frameworks/base/packages/SoundPicker:SoundPicker for javac
+[ 98% 69564/70835] Copy: out/target/common/obj/APPS/SoundPicker_intermediates/classes.jar
+[ 98% 69565/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SoundPicker_intermediates/classes.jar
+[ 98% 69566/70835] //frameworks/base/packages/Shell:Shell r8
+[ 98% 69567/70835] Copy: out/target/common/obj/APPS/Shell_intermediates/proguard_dictionary
+[ 98% 69568/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Shell_intermediates/proguard_dictionary
+[ 98% 69569/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/Shell_intermediates/proguard_usage.zip
+[ 98% 69570/70835] //frameworks/base/packages/Shell:Shell align
+[ 98% 69571/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/Shell/Shell/android_common/Shell-unsigned.apk out/soong/.intermediates/frameworks/base/packages/Shell/Shell/android_common/aligned/Shell.jar out/soong/.intermediates/frameworks/base/packages/Shell/Shell/android_common/package-res.apk
+[ 98% 69572/70835] //frameworks/base/packages/Shell:Shell signapk
+[ 98% 69573/70835] Copy: out/target/product/eros-p1/obj/APPS/Shell_intermediates/package.apk
+[ 98% 69574/70835] Install: out/target/product/eros-p1/system/priv-app/Shell/Shell.apk
+[ 98% 69575/70835] //frameworks/base/packages/SystemUI/shared:SystemUI-statsd turbine
+[ 98% 69576/70835] //frameworks/base/packages/SystemUI/shared:SystemUI-statsd for turbine
+[ 98% 69577/70835] //frameworks/base/packages/SystemUI/shared:SystemUI-statsd javac
+[ 98% 69578/70835] //frameworks/base/packages/SystemUI:SystemUI-tags turbine
+[ 98% 69579/70835] //frameworks/base/packages/SystemUI:SystemUI-tags for turbine
+[ 98% 69580/70835] //frameworks/base/packages/SystemUI:SystemUI-tags javac
+[ 98% 69581/70835] //frameworks/base:test-api-stubs-docs-non-updatable metalava merged
+
+frameworks/base/core/java/android/os/PackageTagsList.java:111: info: Method can be invoked as a "in" operator from Kotlin: `contains` (this is usually desirable; just make sure it makes sense for this type of object) [KotlinOperator]
+[ 98% 69582/70835] //frameworks/base/packages/StatementService:StatementService kotlinc
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/sdk/current/androidx/androidx.collection_collection-ktx/android_common/turbine-combined/androidx.collection_collection-ktx.jar: warning: library has Kotlin runtime bundled into it
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/DomainVerificationReceiverV1.kt:42:20: warning: 'ACTION_INTENT_FILTER_NEEDS_VERIFICATION: String' is deprecated. Deprecated in Java
+            Intent.ACTION_INTENT_FILTER_NEEDS_VERIFICATION ->
+                   ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/DomainVerificationReceiverV1.kt:54:47: warning: 'EXTRA_INTENT_FILTER_VERIFICATION_ID: String' is deprecated. Deprecated in Java
+            intent.getIntExtra(PackageManager.EXTRA_INTENT_FILTER_VERIFICATION_ID, -1)
+                                              ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/DomainVerificationReceiverV1.kt:56:51: warning: 'EXTRA_INTENT_FILTER_VERIFICATION_HOSTS: String' is deprecated. Deprecated in Java
+            (intent.getStringExtra(PackageManager.EXTRA_INTENT_FILTER_VERIFICATION_HOSTS) ?: return)
+                                                  ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/DomainVerificationReceiverV1.kt:59:50: warning: 'EXTRA_INTENT_FILTER_VERIFICATION_PACKAGE_NAME: String' is deprecated. Deprecated in Java
+            intent.getStringExtra(PackageManager.EXTRA_INTENT_FILTER_VERIFICATION_PACKAGE_NAME)
+                                                 ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/worker/CollectV1Worker.kt:80:28: warning: 'INTENT_FILTER_VERIFICATION_SUCCESS: Int' is deprecated. Deprecated in Java
+            PackageManager.INTENT_FILTER_VERIFICATION_SUCCESS
+                           ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/worker/CollectV1Worker.kt:82:28: warning: 'INTENT_FILTER_VERIFICATION_FAILURE: Int' is deprecated. Deprecated in Java
+            PackageManager.INTENT_FILTER_VERIFICATION_FAILURE
+                           ^
+frameworks/base/packages/StatementService/src/com/android/statementservice/domain/worker/CollectV1Worker.kt:85:35: warning: 'verifyIntentFilter(Int, Int, (Mutable)List<String!>!): Unit' is deprecated. Deprecated in Java
+        appContext.packageManager.verifyIntentFilter(verificationId, resultCode, failedHosts)
+                                  ^
+[ 98% 69583/70835] //frameworks/base/packages/SoundPicker:SoundPicker r8
+[ 98% 69584/70835] Copy: out/target/common/obj/APPS/SoundPicker_intermediates/proguard_dictionary
+[ 98% 69585/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SoundPicker_intermediates/proguard_dictionary
+[ 98% 69586/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/SoundPicker_intermediates/proguard_usage.zip
+[ 98% 69587/70835] //frameworks/base/packages/SoundPicker:SoundPicker align
+[ 98% 69588/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/SoundPicker/SoundPicker/android_common/SoundPicker-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SoundPicker/SoundPicker/android_common/aligned/SoundPicker.jar out/soong/.intermediates/frameworks/base/packages/SoundPicker/SoundPicker/android_common/package-res.apk
+[ 98% 69589/70835] //frameworks/base/packages/SoundPicker:SoundPicker signapk
+[ 98% 69590/70835] Copy: out/target/product/eros-p1/obj/APPS/SoundPicker_intermediates/package.apk
+[ 98% 69591/70835] Install: out/target/product/eros-p1/system/priv-app/SoundPicker/SoundPicker.apk
+[ 98% 69592/70835] //frameworks/base/packages/StatementService:StatementService javac
+[ 98% 69593/70835] //frameworks/base/packages/StatementService:StatementService for javac
+[ 98% 69594/70835] Copy: out/target/common/obj/APPS/StatementService_intermediates/classes.jar
+[ 98% 69595/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/StatementService_intermediates/classes.jar
+[ 98% 69596/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib kotlinc
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/ActivityLaunchAnimator.kt:490:52: warning: 'sourceContainerBounds: Rect!' is deprecated. Deprecated in Java
+                    0f, (state.top - navigationBar.sourceContainerBounds.top).toFloat())
+                                                   ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:17: warning: parameter 'v' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:20: warning: parameter 'left' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                   ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:26: warning: parameter 'top' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                         ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:31: warning: parameter 'right' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                              ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:38: warning: parameter 'bottom' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                                     ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:46: warning: parameter 'oldLeft' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                                             ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:55: warning: parameter 'oldTop' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                                                      ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:63: warning: parameter 'oldRight' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                                                              ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/DialogLaunchAnimator.kt:328:73: warning: parameter 'oldBottom' is never used, could be renamed to _
+                v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom ->
+                                                                        ^
+frameworks/base/packages/SystemUI/animation/src/com/android/systemui/animation/GhostedViewLaunchAnimatorController.kt:343:35: warning: 'getter for opacity: Int' is deprecated. Deprecated in Java
+            val opacity = wrapped.opacity
+                                  ^
+[ 98% 69597/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib turbine
+[ 98% 69598/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib for turbine
+[ 98% 69599/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib javac
+[ 98% 69600/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib for javac
+[ 98% 69601/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib kotlinc
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/flags/FlagManager.kt:73:11: warning: unchecked cast: ListenableFuture<Any?> to ListenableFuture<Collection<Flag<*>>>
+        } as ListenableFuture<Collection<Flag<*>>>
+          ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/flags/FlagManager.kt:97:33: warning: unnecessary safe call on a non-null receiver of type String?
+        if (data == null || data?.isEmpty()) {
+                                ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/flags/FlagManager.kt:144:46: warning: parameter 'type' is never used
+    private fun assertType(json: JSONObject, type: String): Boolean {
+                                             ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/animation/UnfoldMoveFromCenterAnimator.kt:60:23: warning: 'getter for defaultDisplay: Display!' is deprecated. Deprecated in Java
+        windowManager.defaultDisplay.getSize(screenSize)
+                      ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/animation/UnfoldMoveFromCenterAnimator.kt:60:38: warning: 'getSize(Point!): Unit' is deprecated. Deprecated in Java
+        windowManager.defaultDisplay.getSize(screenSize)
+                                     ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/animation/UnfoldMoveFromCenterAnimator.kt:65:40: warning: 'getter for defaultDisplay: Display!' is deprecated. Deprecated in Java
+        isVerticalFold = windowManager.defaultDisplay.rotation == Surface.ROTATION_0 ||
+                                       ^
+frameworks/base/packages/SystemUI/shared/src/com/android/systemui/shared/animation/UnfoldMoveFromCenterAnimator.kt:66:27: warning: 'getter for defaultDisplay: Display!' is deprecated. Deprecated in Java
+            windowManager.defaultDisplay.rotation == Surface.ROTATION_180
+                          ^
+[ 98% 69602/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib turbine
+[ 98% 69603/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib for turbine
+[ 98% 69604/70835] //packages/modules/Connectivity/Tethering:Tethering r8 [apex30]
+Warning: Library class com.android.internal.util.IndentingPrintWriter extends program class android.util.IndentingPrintWriter
+[ 98% 69605/70835] //packages/modules/Connectivity/Tethering:Tethering align [apex30]
+[ 98% 69606/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Connectivity/Tethering/Tethering/android_common_apex30/Tethering-unsigned.apk out/soong/.intermediates/packages/modules/Connectivity/Tethering/Tethering/android_common_apex30/aligned/Tethering.jar out/soong/.intermediates/packages/modules/Connectivity/Tethering/Tethering/android_common_apex30/package-res.apk out/soong/.intermediates/packages/modules/Connectivity/Tethering/Tethering/android_common_apex30/jnilibs.zip
+[ 98% 69607/70835] //packages/modules/Connectivity/Tethering:Tethering signapk [apex30]
+[ 98% 69608/70835] Copy: out/target/product/eros-p1/obj/ETC/Tethering.com.android.tethering_intermediates/package.apk
+[ 98% 69609/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/priv-app/Tethering/Tethering.apk
+[ 98% 69610/70835] //frameworks/base/packages/SystemUI/plugin:SystemUIPluginLib kotlinc
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/frameworks/base/packages/SystemUI/animation/SystemUIAnimationLib/android_common/turbine-combined/SystemUIAnimationLib.jar: warning: library has Kotlin runtime bundled into it
+[ 98% 69611/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib javac
+[ 98% 69612/70835] //frameworks/base/packages/SystemUI/plugin:SystemUIPluginLib turbine
+[ 98% 69613/70835] //frameworks/base/packages/SystemUI/plugin:SystemUIPluginLib for turbine
+[ 98% 69614/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib for javac
+[ 98% 69615/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs javac
+[ 98% 69616/70835] Copy: out/target/common/obj/APPS/TvFrameworkPackageStubs_intermediates/classes.jar
+[ 98% 69617/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/TvFrameworkPackageStubs_intermediates/classes.jar
+[ 98% 69618/70835] //frameworks/base/packages/SystemUI/plugin:SystemUIPluginLib javac
+[ 98% 69619/70835] //frameworks/base/packages/SystemUI/plugin:SystemUIPluginLib for javac
+[ 98% 69620/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs javac
+[ 98% 69621/70835] Copy: out/target/common/obj/APPS/VpnDialogs_intermediates/classes.jar
+[ 98% 69622/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/VpnDialogs_intermediates/classes.jar
+[ 98% 69623/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup javac
+[ 98% 69624/70835] Copy: out/target/common/obj/APPS/WallpaperBackup_intermediates/classes.jar
+[ 98% 69625/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/WallpaperBackup_intermediates/classes.jar
+[ 98% 69626/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs r8
+[ 98% 69627/70835] Copy: out/target/common/obj/APPS/TvFrameworkPackageStubs_intermediates/proguard_dictionary
+[ 98% 69628/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/TvFrameworkPackageStubs_intermediates/proguard_dictionary
+[ 98% 69629/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/TvFrameworkPackageStubs_intermediates/proguard_usage.zip
+[ 98% 69630/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs align
+[ 98% 69631/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/device/google/atv/FrameworkPackageStubs/TvFrameworkPackageStubs/android_common/TvFrameworkPackageStubs-unsigned.apk out/soong/.intermediates/device/google/atv/FrameworkPackageStubs/TvFrameworkPackageStubs/android_common/aligned/TvFrameworkPackageStubs.jar out/soong/.intermediates/device/google/atv/FrameworkPackageStubs/TvFrameworkPackageStubs/android_common/package-res.apk
+[ 98% 69632/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs signapk
+[ 98% 69633/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs r8
+[ 98% 69634/70835] Copy: out/target/common/obj/APPS/VpnDialogs_intermediates/proguard_dictionary
+[ 98% 69635/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/VpnDialogs_intermediates/proguard_dictionary
+[ 98% 69636/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/VpnDialogs_intermediates/proguard_usage.zip
+[ 98% 69637/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs align
+[ 98% 69638/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/VpnDialogs/VpnDialogs/android_common/VpnDialogs-unsigned.apk out/soong/.intermediates/frameworks/base/packages/VpnDialogs/VpnDialogs/android_common/aligned/VpnDialogs.jar out/soong/.intermediates/frameworks/base/packages/VpnDialogs/VpnDialogs/android_common/package-res.apk
+[ 98% 69639/70835] //frameworks/base/packages/StatementService:StatementService r8
+Warning: Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlinx.coroutines.CoroutineDispatcher androidx.work.CoroutineWorker.coroutineContext and 730 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: com.android.statementservice.domain.DomainVerifier com.android.statementservice.domain.DomainVerifier.singleton and 268 other contexts)
+[ 98% 69640/70835] Copy: out/target/common/obj/APPS/StatementService_intermediates/proguard_dictionary
+[ 98% 69641/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/StatementService_intermediates/proguard_dictionary
+[ 98% 69642/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/StatementService_intermediates/proguard_usage.zip
+[ 98% 69643/70835] //frameworks/base/packages/StatementService:StatementService align
+[ 98% 69644/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/StatementService/StatementService/android_common/StatementService-unsigned.apk out/soong/.intermediates/frameworks/base/packages/StatementService/StatementService/android_common/aligned/StatementService.jar out/soong/.intermediates/frameworks/base/packages/StatementService/StatementService/android_common/package-res.apk
+[ 98% 69645/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs signapk
+[ 98% 69646/70835] Copy: out/target/product/eros-p1/obj/APPS/VpnDialogs_intermediates/package.apk
+[ 98% 69647/70835] Install: out/target/product/eros-p1/system/priv-app/VpnDialogs/VpnDialogs.apk
+[ 98% 69648/70835] //frameworks/base/packages/StatementService:StatementService signapk
+[ 98% 69649/70835] Copy: out/target/product/eros-p1/obj/APPS/StatementService_intermediates/package.apk
+[ 98% 69650/70835] Install: out/target/product/eros-p1/system/priv-app/StatementService/StatementService.apk
+[ 98% 69651/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup r8
+[ 98% 69652/70835] Copy: out/target/common/obj/APPS/WallpaperBackup_intermediates/proguard_dictionary
+[ 98% 69653/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/WallpaperBackup_intermediates/proguard_dictionary
+[ 98% 69654/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/WallpaperBackup_intermediates/proguard_usage.zip
+[ 98% 69655/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup align
+[ 98% 69656/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/WallpaperBackup/WallpaperBackup/android_common/WallpaperBackup-unsigned.apk out/soong/.intermediates/frameworks/base/packages/WallpaperBackup/WallpaperBackup/android_common/aligned/WallpaperBackup.jar out/soong/.intermediates/frameworks/base/packages/WallpaperBackup/WallpaperBackup/android_common/package-res.apk
+[ 98% 69657/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib turbine
+[ 98% 69658/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup signapk
+[ 98% 69659/70835] Copy: out/target/product/eros-p1/obj/APPS/WallpaperBackup_intermediates/package.apk
+[ 98% 69660/70835] Install: out/target/product/eros-p1/system/app/WallpaperBackup/WallpaperBackup.apk
+[ 98% 69661/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib for turbine
+[ 98% 69662/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto turbine
+[ 98% 69663/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto for turbine
+[ 98% 69664/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto javac
+[ 98% 69665/70835] //frameworks/base/packages/SystemUI:SystemUI-proto turbine
+[ 98% 69666/70835] //frameworks/base/packages/SystemUI:SystemUI-proto for turbine
+[ 98% 69667/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto for javac
+[ 98% 69668/70835] //frameworks/base/cmds/abx:abx turbine
+[ 98% 69669/70835] //frameworks/base/cmds/abx:abx for turbine
+[ 98% 69670/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/abx_intermediates/classes-header.jar
+[ 98% 69671/70835] //frameworks/base/packages/SystemUI:SystemUI-proto javac
+[ 98% 69672/70835] //frameworks/base/packages/SystemUI:SystemUI-proto for javac
+[ 98% 69673/70835] //frameworks/base/cmds/abx:abx javac
+[ 98% 69674/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/abx_intermediates/classes.jar
+[ 98% 69675/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib javac
+[ 98% 69676/70835] //frameworks/base/cmds/am:am turbine
+[ 98% 69677/70835] //frameworks/base/cmds/am:am for turbine
+[ 98% 69678/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/am_intermediates/classes-header.jar
+[ 98% 69679/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib for javac
+[ 98% 69680/70835] //frameworks/base/cmds/abx:abx d8
+[ 98% 69681/70835] //frameworks/base/cmds/abx:abx align
+[ 98% 69682/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/abx_intermediates/javalib.jar
+[ 98% 69683/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/abx_intermediates/javalib.jar
+[ 98% 69684/70835] Install: out/target/product/eros-p1/system/framework/abx.jar
+[ 98% 69685/70835] Install: out/target/product/eros-p1/system/bin/abx
+[ 98% 69686/70835] //frameworks/base/cmds/am:am javac
+[ 98% 69687/70835] //frameworks/base/cmds/am:am for javac
+[ 98% 69688/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/am_intermediates/classes.jar
+[ 98% 69689/70835] //frameworks/base:android-non-updatable.stubs.test turbine
+[ 98% 69690/70835] //frameworks/base:android-non-updatable.stubs.test for turbine
+[ 98% 69691/70835] //frameworks/base/cmds/am:am d8
+[ 98% 69692/70835] //frameworks/base/cmds/am:am align
+[ 98% 69693/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/am_intermediates/javalib.jar
+[ 98% 69694/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/am_intermediates/javalib.jar
+[ 98% 69695/70835] Install: out/target/product/eros-p1/system/framework/am.jar
+[ 98% 69696/70835] Install: out/target/product/eros-p1/system/bin/am
+[ 98% 69697/70835] //packages/services/Car/car-lib:android.car turbine
+[ 98% 69698/70835] //packages/services/Car/car-lib:android.car for turbine
+[ 98% 69699/70835] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common-V1-java turbine
+== STATS 19:20:38Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  104G   43G  71% /
+/dev/root       146G  104G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988       10195         857          52        4935        5414
+Mem:           15988        4878        5565          52        5544       10730
 Swap:              0           0           0
