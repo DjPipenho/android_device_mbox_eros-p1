@@ -77235,9 +77235,104 @@ Missing class org.jetbrains.annotations.Nullable (referenced from: android.os.Bu
 [ 99% 70332/70835] //frameworks/base/services/core:services.core.unboosted javac17
 [ 99% 70333/70835] //frameworks/base/services/core:services.core.unboosted javac20
 [ 99% 70334/70835] //frameworks/base/services/core:services.core.unboosted javac22
-== STATS 19:35:51Z
+[ 99% 70335/70835] //frameworks/base/services/core:services.core.unboosted javac21
+[ 99% 70336/70835] //frameworks/base/services/core:services.core.unboosted javac23
+[ 99% 70337/70835] //frameworks/opt/telephony:telephony-common for resources
+[ 99% 70338/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telephony-common_intermediates/classes.jar
+[ 99% 70339/70835] //frameworks/base/services/core:services.core.unboosted javac24
+[ 99% 70340/70835] //frameworks/base/services/core:services.core.unboosted javac25
+[ 99% 70341/70835] //packages/modules/Wifi/service/proto:wifi-lite-protos for javac [apex30]
+[ 99% 70342/70835] //frameworks/opt/net/voip:voip-common javac
+[ 99% 70343/70835] //frameworks/opt/net/voip:voip-common for javac
+[ 99% 70344/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/classes.jar
+[ 99% 70345/70835] //packages/modules/Wifi/service/proto:wifi-nano-protos turbine [apex30]
+[ 99% 70346/70835] //packages/modules/Wifi/service/proto:wifi-nano-protos for turbine [apex30]
+[ 99% 70347/70835] //packages/modules/Wifi/service/proto:wifi-nano-protos javac [apex30]
+[ 99% 70348/70835] //packages/modules/Wifi/service/proto:wifi-nano-protos for javac [apex30]
+[ 99% 70349/70835] //frameworks/opt/net/voip:voip-common d8
+[ 99% 70350/70835] //frameworks/opt/net/voip:voip-common align
+[ 99% 70351/70835] //packages/modules/Wifi/service:wifi-service-pre-jarjar turbine [apex30]
+[ 99% 70352/70835] //packages/modules/Wifi/service:wifi-service-pre-jarjar for turbine [apex30]
+[ 99% 70353/70835] //packages/modules/Wifi/service:service-wifi for turbine [apex30]
+[ 99% 70354/70835] //packages/modules/Wifi/service:service-wifi jarjar [apex30]
+[ 99% 70355/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/classes-header.jar
+[ 99% 70356/70835] //frameworks/opt/telephony:telephony-common d8
+[ 99% 70357/70835] //frameworks/opt/telephony:telephony-common align
+[ 99% 70358/70835] //frameworks/opt/telephony:telephony-common for dex resources
+[ 99% 70359/70835] //frameworks/opt/telephony:telephony-common align
+[ 99% 70360/70835] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog-groups javac
+[ 99% 70361/70835] //frameworks/base/services/core:services.core.unboosted javac26
+[ 99% 70362/70835] //frameworks/base/services/core:services.core.unboosted for javac
+[ 99% 70363/70835] //frameworks/base/libs/WindowManager/Shell:generate-wm_shell_protolog.json generate wm_shell_protolog.json
+[ 99% 70364/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell jar
+[ 99% 70365/70835] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog_src generate wm_shell_protolog.srcjar
+[ 99% 70366/70835] //packages/modules/Wifi/service:wifi-service-pre-jarjar javac [apex30]
+[ 99% 70367/70835] //packages/modules/Wifi/service:wifi-service-pre-jarjar for javac [apex30]
+[ 99% 70368/70835] //frameworks/base/services/core:services.core.priorityboosted generate services.core.priorityboosted.jar
+[ 99% 70369/70835] //frameworks/base/services/core:services.core for turbine
+[ 99% 70370/70835] //frameworks/base/services/backup/backuplib:backuplib turbine
+[ 99% 70371/70835] //frameworks/base/services/backup/backuplib:backuplib for turbine
+[ 99% 70372/70835] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags
+[ 99% 70373/70835] //frameworks/base/services/backup/backuplib:backuplib javac
+[ 99% 70374/70835] //frameworks/base/boot:platform-bootclasspath monolithic hidden API stub flags validation
+[ 99% 70375/70835] //frameworks/base/apex/jobscheduler/service:service-jobscheduler turbine
+[ 99% 70376/70835] //frameworks/base/apex/jobscheduler/service:service-jobscheduler for turbine
+[ 99% 70377/70835] //frameworks/base/boot:platform-bootclasspath intermediate hidden API flags
+[ 99% 70378/70835] //frameworks/base/apex/jobscheduler/service:service-jobscheduler jarjar
+[ 99% 70379/70835] //packages/modules/Wifi/service:service-wifi jarjar [apex30]
+[ 99% 70380/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-wifi.com.android.wifi_intermediates/classes.jar
+[ 99% 70381/70835] //frameworks/base/apex/jobscheduler/service:service-jobscheduler javac
+[ 99% 70382/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell kapt
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/prebuilts/tools/common/m2/kotlinx-coroutines-core/android_common/turbine-combined/kotlinx-coroutines-core.jar: warning: library has Kotlin runtime bundled into it
+[ 99% 70383/70835] //frameworks/base/apex/jobscheduler/service:service-jobscheduler jarjar
+[ 99% 70384/70835] //frameworks/base/services/accessibility:services.accessibility turbine
+[ 99% 70385/70835] //frameworks/base/services/accessibility:services.accessibility for turbine
+[ 99% 70386/70835] //frameworks/base/services/accessibility:services.accessibility javac
+[ 99% 70387/70835] //frameworks/base/services/appprediction:services.appprediction turbine
+[ 99% 70388/70835] //frameworks/base/services/appprediction:services.appprediction for turbine
+[ 99% 70389/70835] //frameworks/base/boot:platform-bootclasspath monolithic hidden API flags
+[ 99% 70390/70835] //frameworks/base/services/appprediction:services.appprediction javac
+[ 99% 70391/70835] Copy: out/target/product/eros-p1/obj/APPS/TvFrameworkPackageStubs_intermediates/package.apk
+[ 99% 70392/70835] Install: out/target/product/eros-p1/system/system_ext/app/TvFrameworkPackageStubs/TvFrameworkPackageStubs.apk
+[ 99% 70393/70835] Copy: out/target/product/eros-p1/obj/APPS/TvSampleLeanbackLauncher_intermediates/package.apk
+[ 99% 70394/70835] Copy: out/target/product/eros-p1/obj/ETC/TvFrameworkOverlay_intermediates/package.apk
+[ 99% 70395/70835] Install: out/target/product/eros-p1/product/overlay/TvFrameworkOverlay.apk
+[ 99% 70396/70835] Copy: out/target/product/eros-p1/obj/ETC/TvSettingsProviderOverlay_intermediates/package.apk
+[ 99% 70397/70835] Install: out/target/product/eros-p1/product/overlay/TvSettingsProviderOverlay.apk
+[ 99% 70398/70835] Install: out/target/product/eros-p1/product/priv-app/TvSampleLeanbackLauncher/TvSampleLeanbackLauncher.apk
+[ 99% 70399/70835] Copy: out/target/product/eros-p1/obj/ETC/TvWifiOverlay_intermediates/package.apk
+[ 99% 70400/70835] Install: out/target/product/eros-p1/product/overlay/TvWifiOverlay.apk
+[ 99% 70401/70835] build out/target/product/eros-p1/obj/NOTICE_PRODUCT.txt
+[ 99% 70402/70835] build out/target/product/eros-p1/obj/NOTICE_PRODUCT.xml.gz
+[ 99% 70403/70835] build out/target/product/eros-p1/product/etc/NOTICE.xml.gz
+[ 99% 70404/70835] Installed file list: out/target/product/eros-p1/installed-files-product.txt
+[ 99% 70405/70835] //packages/modules/IPsec:android.net.ipsec.ike hiddenapi encode dex [com.android.ipsec]
+[ 99% 70406/70835] //packages/modules/IPsec:android.net.ipsec.ike align [com.android.ipsec]
+[ 99% 70407/70835] Target product fs image: out/target/product/eros-p1/product.img
+[ 99% 70408/70835] //external/conscrypt:conscrypt hiddenapi encode dex [apex29]
+[ 99% 70409/70835] //external/conscrypt:conscrypt align [apex29]
+[ 99% 70410/70835] //external/icu/android_icu4j:core-icu4j hiddenapi encode dex [apex10000]
+[ 99% 70411/70835] //external/icu/android_icu4j:core-icu4j align [apex10000]
+[ 99% 70412/70835] //frameworks/base:ext hiddenapi encode dex
+[ 99% 70413/70835] //frameworks/base:ext align
+[ 99% 70414/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ext_intermediates/javalib.jar
+[ 99% 70415/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/ext_intermediates/javalib.jar
+[ 99% 70416/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch hiddenapi encode dex [apex10000]
+[ 99% 70417/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch align [apex10000]
+[ 99% 70418/70835] //packages/modules/Connectivity/framework:framework-connectivity hiddenapi encode dex [apex30]
+[ 99% 70419/70835] //packages/modules/Connectivity/framework:framework-connectivity align [apex30]
+[ 99% 70420/70835] //frameworks/base/libs/hwui:framework-graphics hiddenapi encode dex
+[ 99% 70421/70835] //frameworks/base/libs/hwui:framework-graphics align
+[ 99% 70422/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-graphics_intermediates/javalib.jar
+[ 99% 70423/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-graphics_intermediates/javalib.jar
+[ 99% 70424/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider hiddenapi encode dex [apex30]
+[ 99% 70425/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [apex30]
+[ 99% 70426/70835] //packages/modules/Permission/framework:framework-permission hiddenapi encode dex [apex30]
+[ 99% 70427/70835] //packages/modules/Permission/framework:framework-permission align [apex30]
+== STATS 19:38:53Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  105G   42G  72% /
+/dev/root       146G  105G   41G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3983        4961          52        7043       11626
+Mem:           15988        6040        2434          52        7513        9568
 Swap:              0           0           0
