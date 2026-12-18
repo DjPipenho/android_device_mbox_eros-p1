@@ -64650,9 +64650,67 @@ out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_a
 [ 82% 58435/70835] //libcore:core-all for resources
 [ 82% 58436/70835] //libcore:core-oj for resources [apex31]
 [ 82% 58437/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-oj.com.android.art_intermediates/classes.jar
-== STATS 18:28:55Z
+[ 82% 58438/70835] //libcore:core-oj d8 [apex31]
+[ 82% 58439/70835] //libcore:core-oj align [apex31]
+[ 82% 58440/70835] //libcore:core-oj for dex resources [apex31]
+[ 82% 58441/70835] //libcore:core-oj align [apex31]
+[ 82% 58442/70835] //art/runtime:libart clang++ debugger.cc [apex31]
+[ 82% 58443/70835] //libcore:art.module.public.api.stubs.source.module_lib metalava merged
+[ 82% 58444/70835] //libcore:art.module.public.api.stubs.module_lib turbine
+[ 82% 58445/70835] //libcore:art.module.public.api.stubs.module_lib for turbine
+[ 82% 58446/70835] //libcore:art.module.public.api.stubs.source.system metalava merged
+[ 82% 58447/70835] //libcore:art.module.public.api.stubs.system turbine
+[ 82% 58448/70835] //libcore:art.module.public.api.stubs.system for turbine
+[ 82% 58449/70835] //art/runtime:libart clang++ dex/dex_file_annotations.cc [apex31]
+[ 82% 58450/70835] //libcore:art.module.public.api.stubs.source metalava merged
+[ 82% 58451/70835] //art/build/boot:art-bootclasspath-fragment modular hiddenapi removed dex signatures [apex31]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 82% 58452/70835] //libcore:art.module.public.api.stubs.module_lib javac
+[ 82% 58453/70835] //libcore:art.module.public.api.stubs turbine
+[ 82% 58454/70835] //libcore:art.module.public.api.stubs for turbine
+[ 82% 58455/70835] //libcore:art.module.public.api.stubs.system javac
+[ 82% 58456/70835] //libcore:art.module.public.api.stubs.module_lib for javac
+[ 82% 58457/70835] //libcore:api-annotations-system-modules system modules
+[ 82% 58458/70835] //libcore:art.module.api.annotations.for.system.modules turbine
+[ 82% 58459/70835] //libcore:art.module.api.annotations.for.system.modules for turbine
+[ 82% 58460/70835] //external/conscrypt:conscrypt.module.platform.api.stubs.source metalava merged
+[ 82% 58461/70835] //libcore:art.module.public.api.stubs.system for javac
+[ 82% 58462/70835] //libcore:art-module-public-api-stubs-system-modules system modules
+[ 82% 58463/70835] //libcore:art.module.public.api.stubs javac
+[ 82% 58464/70835] //libcore:art.module.public.api.stubs for javac
+[ 82% 58465/70835] //external/conscrypt:conscrypt.module.platform.api.stubs turbine
+[ 82% 58466/70835] //external/conscrypt:conscrypt.module.platform.api.stubs for turbine
+[ 82% 58467/70835] //libcore:art.module.public.api.stubs.module_lib d8
+[ 82% 58468/70835] //external/conscrypt:conscrypt.module.platform.api.stubs javac
+[ 82% 58469/70835] //external/conscrypt:conscrypt.module.platform.api.stubs d8
+[ 82% 58470/70835] //libcore:art.module.public.api.stubs.system d8
+[ 82% 58471/70835] //libcore:art.module.public.api.stubs d8
+[ 82% 58472/70835] //external/conscrypt:conscrypt.module.public.api.stubs.source metalava merged
+[ 82% 58473/70835] //art/runtime:libart clang++ dex_register_location.cc [apex31]
+[ 82% 58474/70835] //external/conscrypt/apex:com.android.conscrypt-bootclasspath-fragment modular hiddenapi removed dex signatures [apex29]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 82% 58475/70835] //external/conscrypt:conscrypt.module.public.api.stubs turbine
+[ 82% 58476/70835] //external/conscrypt:conscrypt.module.public.api.stubs for turbine
+[ 82% 58477/70835] //external/conscrypt:conscrypt.module.public.api.stubs javac
+[ 82% 58478/70835] //external/conscrypt:conscrypt.module.public.api.stubs d8
+[ 82% 58479/70835] //art/runtime:libart clang++ elf_file.cc [apex31]
+[ 82% 58480/70835] //art/runtime:libart clang++ exec_utils.cc [apex31]
+[ 82% 58481/70835] //art/runtime:libart clang++ fault_handler.cc [apex31]
+[ 82% 58482/70835] //art/runtime:libart clang++ gc/allocator/dlmalloc.cc [apex31]
+[ 82% 58483/70835] //art/runtime:libart clang++ gc/allocation_record.cc [apex31]
+[ 82% 58484/70835] //art/runtime:libart clang++ gc/accounting/bitmap.cc [apex31]
+[ 82% 58485/70835] //art/runtime:libart clang++ gc/allocator/rosalloc.cc [apex31]
+== STATS 18:31:58Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   92G   54G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5368        1289          52        9331       10292
+Mem:           15988        5403        3624          52        6960       10252
 Swap:              0           0           0
