@@ -64922,9 +64922,243 @@ warning: some JAR files in the classpath have the Kotlin Runtime library bundled
 out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
 [ 82% 58638/70835] //external/kotlinx.coroutines:kotlinx_coroutines_android for turbine
 [ 82% 58639/70835] //external/kotlinx.coroutines:kotlinx_coroutines_android for javac
-== STATS 18:35:00Z
+[ 82% 58640/70835] //art/runtime:libart clang++ interpreter/unstarted_runtime.cc [apex31]
+[ 82% 58641/70835] //art/runtime:libart clang++ jit/debugger_interface.cc [apex31]
+[ 82% 58642/70835] //art/runtime:libart clang++ jit/jit_memory_region.cc [apex31]
+[ 82% 58643/70835] //art/runtime:libart clang++ jit/profiling_info.cc [apex31]
+[ 82% 58644/70835] //art/runtime:libart clang++ jit/jit.cc [apex31]
+[ 82% 58645/70835] //art/runtime:libart clang++ jit/jit_code_cache.cc [apex31]
+[ 82% 58646/70835] //art/runtime:libart clang++ jit/profile_saver.cc [apex31]
+[ 82% 58647/70835] //art/runtime:libart clang++ jni/jni_env_ext.cc [apex31]
+[ 82% 58648/70835] //art/runtime:libart clang++ jni/check_jni.cc [apex31]
+[ 82% 58649/70835] //art/runtime:libart clang++ jni/java_vm_ext.cc [apex31]
+[ 82% 58650/70835] //art/runtime:libart clang++ linear_alloc.cc [apex31]
+[ 82% 58651/70835] //art/runtime:libart clang++ jni/jni_id_manager.cc [apex31]
+[ 82% 58652/70835] //art/runtime:libart clang++ metrics/reporter.cc [apex31]
+[ 82% 58653/70835] //art/runtime:libart clang++ method_handles.cc [apex31]
+[ 82% 58654/70835] //art/runtime:libart clang++ mirror/array.cc [apex31]
+[ 82% 58655/70835] //art/runtime:libart clang++ jni/jni_internal.cc [apex31]
+[ 82% 58656/70835] //art/runtime:libart clang++ mirror/class.cc [apex31]
+[ 82% 58657/70835] //art/runtime:libart clang++ mirror/class_ext.cc [apex31]
+[ 82% 58658/70835] //art/runtime:libart clang++ mirror/dex_cache.cc [apex31]
+[ 82% 58659/70835] //art/runtime:libart clang++ mirror/executable.cc [apex31]
+[ 82% 58660/70835] //art/runtime:libart clang++ mirror/field.cc [apex31]
+[ 82% 58661/70835] //art/runtime:libart clang++ mirror/method.cc [apex31]
+[ 82% 58662/70835] //art/runtime:libart clang++ mirror/emulated_stack_frame.cc [apex31]
+[ 82% 58663/70835] //art/runtime:libart clang++ mirror/method_handle_impl.cc [apex31]
+[ 82% 58664/70835] //art/runtime:libart clang++ mirror/method_handles_lookup.cc [apex31]
+[ 82% 58665/70835] //art/runtime:libart clang++ mirror/method_type.cc [apex31]
+[ 82% 58666/70835] //art/runtime:libart clang++ mirror/object.cc [apex31]
+[ 82% 58667/70835] //art/runtime:libart clang++ mirror/stack_trace_element.cc [apex31]
+[ 82% 58668/70835] //art/runtime:libart clang++ mirror/string.cc [apex31]
+[ 82% 58669/70835] //art/runtime:libart clang++ mirror/throwable.cc [apex31]
+[ 82% 58670/70835] //art/runtime:libart clang++ monitor_objects_stack_visitor.cc [apex31]
+[ 82% 58671/70835] //art/runtime:libart clang++ native_bridge_art_interface.cc [apex31]
+[ 82% 58672/70835] //art/runtime:libart clang++ mirror/var_handle.cc [apex31]
+[ 82% 58673/70835] //art/runtime:libart clang++ monitor.cc [apex31]
+[ 82% 58674/70835] //art/runtime:libart clang++ native/dalvik_system_BaseDexClassLoader.cc [apex31]
+[ 82% 58675/70835] //art/runtime:libart clang++ native_stack_dump.cc [apex31]
+[ 82% 58676/70835] //art/runtime:libart clang++ native/dalvik_system_DexFile.cc [apex31]
+[ 82% 58677/70835] //art/runtime:libart clang++ native/dalvik_system_VMDebug.cc [apex31]
+[ 82% 58678/70835] //art/runtime:libart clang++ native/dalvik_system_VMStack.cc [apex31]
+[ 82% 58679/70835] //art/runtime:libart clang++ native/dalvik_system_VMRuntime.cc [apex31]
+[ 82% 58680/70835] //art/runtime:libart clang++ native/java_lang_Object.cc [apex31]
+[ 82% 58681/70835] //art/runtime:libart clang++ native/dalvik_system_ZygoteHooks.cc [apex31]
+[ 82% 58682/70835] //art/runtime:libart clang++ native/java_lang_String.cc [apex31]
+[ 82% 58683/70835] //art/runtime:libart clang++ native/java_lang_Class.cc [apex31]
+[ 82% 58684/70835] //art/runtime:libart clang++ native/java_lang_System.cc [apex31]
+[ 82% 58685/70835] //art/runtime:libart clang++ native/java_lang_Thread.cc [apex31]
+[ 82% 58686/70835] //art/runtime:libart clang++ native/java_lang_Throwable.cc [apex31]
+[ 82% 58687/70835] //art/runtime:libart clang++ native/java_lang_StringFactory.cc [apex31]
+[ 82% 58688/70835] //art/runtime:libart clang++ native/java_lang_invoke_MethodHandleImpl.cc [apex31]
+[ 82% 58689/70835] //art/runtime:libart clang++ native/java_lang_VMClassLoader.cc [apex31]
+[ 82% 58690/70835] //art/runtime:libart clang++ native/java_lang_ref_FinalizerReference.cc [apex31]
+[ 82% 58691/70835] //art/runtime:libart clang++ native/java_lang_ref_Reference.cc [apex31]
+[ 82% 58692/70835] //art/runtime:libart clang++ native/java_lang_reflect_Array.cc [apex31]
+[ 82% 58693/70835] //art/runtime:libart clang++ native/java_lang_reflect_Constructor.cc [apex31]
+[ 82% 58694/70835] //art/runtime:libart clang++ native/java_lang_reflect_Executable.cc [apex31]
+[ 82% 58695/70835] //art/runtime:libart clang++ native/java_lang_reflect_Field.cc [apex31]
+[ 82% 58696/70835] //art/runtime:libart clang++ native/java_lang_reflect_Proxy.cc [apex31]
+[ 82% 58697/70835] //art/runtime:libart clang++ native/java_lang_reflect_Method.cc [apex31]
+[ 82% 58698/70835] //art/runtime:libart clang++ native/java_util_concurrent_atomic_AtomicLong.cc [apex31]
+[ 82% 58699/70835] //art/runtime:libart clang++ native/java_lang_reflect_Parameter.cc [apex31]
+[ 82% 58700/70835] //art/runtime:libart clang++ native/org_apache_harmony_dalvik_ddmc_DdmServer.cc [apex31]
+[ 82% 58701/70835] //art/runtime:libart clang++ native/org_apache_harmony_dalvik_ddmc_DdmVmInternal.cc [apex31]
+[ 82% 58702/70835] //art/runtime:libart clang++ native/libcore_util_CharsetUtils.cc [apex31]
+[ 82% 58703/70835] //art/runtime:libart clang++ oat.cc [apex31]
+[ 82% 58704/70835] //art/runtime:libart clang++ non_debuggable_classes.cc [apex31]
+[ 82% 58705/70835] //art/runtime:libart clang++ native/sun_misc_Unsafe.cc [apex31]
+[ 82% 58706/70835] //art/runtime:libart clang++ nterp_helpers.cc [apex31]
+[ 82% 58707/70835] //art/runtime:libart clang++ oat_file_assistant.cc [apex31]
+[ 82% 58708/70835] //art/runtime:libart clang++ oat_quick_method_header.cc [apex31]
+[ 82% 58709/70835] //art/runtime:libart clang++ offsets.cc [apex31]
+[ 82% 58710/70835] //art/runtime:libart clang++ oat_file.cc [apex31]
+[ 82% 58711/70835] //art/runtime:libart clang++ object_lock.cc [apex31]
+[ 82% 58712/70835] //art/runtime:libart clang++ plugin.cc [apex31]
+[ 82% 58713/70835] //art/runtime:libart clang++ oat_file_manager.cc [apex31]
+[ 82% 58714/70835] //art/runtime:libart clang++ read_barrier.cc [apex31]
+[ 82% 58715/70835] //art/runtime:libart clang++ reference_table.cc [apex31]
+[ 82% 58716/70835] //art/runtime:libart clang++ quick_exception_handler.cc [apex31]
+[ 82% 58717/70835] //art/runtime:libart clang++ reflective_handle_scope.cc [apex31]
+[ 82% 58718/70835] //art/runtime:libart clang++ reflection.cc [apex31]
+[ 82% 58719/70835] //art/runtime:libart clang++ reflective_value_visitor.cc [apex31]
+[ 82% 58720/70835] //art/runtime:libart clang++ runtime_callbacks.cc [apex31]
+[ 82% 58721/70835] //art/runtime:libart clang++ runtime_common.cc [apex31]
+[ 82% 58722/70835] //art/runtime:libart clang++ runtime_intrinsics.cc [apex31]
+[ 82% 58723/70835] //art/runtime:libart clang++ runtime_options.cc [apex31]
+[ 82% 58724/70835] //art/runtime:libart clang++ runtime.cc [apex31]
+[ 82% 58725/70835] //art/runtime:libart clang++ scoped_thread_state_change.cc [apex31]
+[ 82% 58726/70835] //art/runtime:libart clang++ signal_catcher.cc [apex31]
+[ 82% 58727/70835] //art/runtime:libart clang++ stack_map.cc [apex31]
+[ 82% 58728/70835] //art/runtime:libart clang++ stack.cc [apex31]
+[ 82% 58729/70835] //art/runtime:libart clang++ string_builder_append.cc [apex31]
+[ 82% 58730/70835] //art/runtime:libart clang++ thread_pool.cc [apex31]
+[ 82% 58731/70835] //art/runtime:libart clang++ thread_list.cc [apex31]
+[ 82% 58732/70835] //art/runtime:libart clang++ ti/agent.cc [apex31]
+[ 82% 58733/70835] //art/runtime:libart clang++ thread.cc [apex31]
+[ 82% 58734/70835] //art/runtime:libart clang++ trace.cc [apex31]
+[ 82% 58735/70835] //art/runtime:libart clang++ transaction.cc [apex31]
+[ 82% 58736/70835] //art/runtime:libart clang++ parsed_options.cc [apex31]
+[ 82% 58737/70835] //art/runtime:libart clang++ verifier/instruction_flags.cc [apex31]
+[ 82% 58738/70835] //art/runtime:libart clang++ vdex_file.cc [apex31]
+[ 82% 58739/70835] //art/runtime:libart clang++ var_handles.cc [apex31]
+[ 82% 58740/70835] //art/runtime:libart clang++ verifier/class_verifier.cc [apex31]
+[ 82% 58741/70835] //art/runtime:libart clang++ verifier/reg_type.cc [apex31]
+[ 82% 58742/70835] //art/runtime:libart clang++ verifier/reg_type_cache.cc [apex31]
+[ 82% 58743/70835] //art/runtime:libart clang++ verifier/register_line.cc [apex31]
+[ 82% 58744/70835] //art/runtime:libart clang++ verifier/method_verifier.cc [apex31]
+[ 82% 58745/70835] //art/runtime:libart clang++ arch/context.cc [apex31]
+[ 82% 58746/70835] //art/runtime:libart clang++ verify_object.cc [apex31]
+[ 82% 58747/70835] //art/runtime:libart clang++ arch/memcmp16.cc [apex31]
+[ 82% 58748/70835] //art/runtime:libart clang++ arch/instruction_set_features.cc [apex31]
+[ 82% 58749/70835] //art/runtime:libart clang++ arch/arm/registers_arm.cc [apex31]
+[ 82% 58750/70835] //art/runtime:libart clang++ arch/arm/instruction_set_features_arm.cc [apex31]
+[ 82% 58751/70835] //art/runtime:libart clang++ well_known_classes.cc [apex31]
+[ 82% 58752/70835] //art/runtime:libart clang++ arch/arm64/registers_arm64.cc [apex31]
+[ 82% 58753/70835] //art/runtime:libart clang++ arch/arm64/instruction_set_features_arm64.cc [apex31]
+[ 82% 58754/70835] //art/runtime:libart clang++ arch/x86/registers_x86.cc [apex31]
+[ 82% 58755/70835] //art/runtime:libart clang++ arch/x86_64/registers_x86_64.cc [apex31]
+[ 82% 58756/70835] //art/runtime:libart clang++ arch/x86/instruction_set_features_x86.cc [apex31]
+[ 82% 58757/70835] //art/runtime:libart clang++ verifier/verifier_deps.cc [apex31]
+[ 82% 58758/70835] //art/runtime:libart clang++ entrypoints/math_entrypoints.cc [apex31]
+[ 82% 58759/70835] //art/runtime:libart clang++ entrypoints/entrypoint_utils.cc [apex31]
+[ 82% 58760/70835] //art/runtime:libart clang++ entrypoints/jni/jni_entrypoints.cc [apex31]
+[ 82% 58761/70835] //art/runtime:libart clang++ entrypoints/quick/quick_deoptimization_entrypoints.cc [apex31]
+[ 82% 58762/70835] //art/runtime:libart clang++ entrypoints/quick/quick_entrypoints_enum.cc [apex31]
+[ 82% 58763/70835] //art/runtime:libart clang++ entrypoints/quick/quick_cast_entrypoints.cc [apex31]
+[ 82% 58764/70835] //art/runtime:libart clang++ entrypoints/quick/quick_alloc_entrypoints.cc [apex31]
+[ 82% 58765/70835] //art/runtime:libart clang++ entrypoints/quick/quick_dexcache_entrypoints.cc [apex31]
+[ 82% 58766/70835] //art/runtime:libart clang++ entrypoints/quick/quick_fillarray_entrypoints.cc [apex31]
+[ 82% 58767/70835] //art/runtime:libart clang++ entrypoints/quick/quick_math_entrypoints.cc [apex31]
+[ 82% 58768/70835] //art/runtime:libart clang++ entrypoints/quick/quick_string_builder_append_entrypoints.cc [apex31]
+[ 82% 58769/70835] //art/runtime:libart clang++ entrypoints/quick/quick_field_entrypoints.cc [apex31]
+[ 82% 58770/70835] //art/runtime:libart clang++ entrypoints/quick/quick_lock_entrypoints.cc [apex31]
+[ 82% 58771/70835] //art/runtime:libart clang++ entrypoints/quick/quick_thread_entrypoints.cc [apex31]
+[ 82% 58772/70835] //art/runtime:libart clang++ entrypoints/quick/quick_jni_entrypoints.cc [apex31]
+[ 82% 58773/70835] //art/runtime:libart clang++ monitor_android.cc [apex31]
+[ 82% 58774/70835] //art/runtime:libart clang++ runtime_android.cc [apex31]
+[ 82% 58775/70835] //art/runtime:libart clang++ thread_android.cc [apex31]
+[ 82% 58776/70835] //art/runtime:libart clang++ metrics/statsd.cc [apex31]
+[ 82% 58777/70835] //art/runtime:libart clang++ entrypoints/quick/quick_throw_entrypoints.cc [apex31]
+[ 82% 58778/70835] //art/runtime:libart clang mterp_arm.S [apex31]
+[ 82% 58779/70835] //art/runtime:libart clang mterp_armng.S [apex31]
+[ 82% 58780/70835] //art/runtime:libart clang++ arch/arm/context_arm.cc [apex31]
+[ 82% 58781/70835] //art/runtime:libart clang++ arch/arm/entrypoints_init_arm.cc [apex31]
+[ 82% 58782/70835] //art/runtime:libart clang arch/arm/instruction_set_features_assembly_tests.S [apex31]
+[ 82% 58783/70835] //art/runtime:libart clang arch/arm/jni_entrypoints_arm.S [apex31]
+[ 82% 58784/70835] //art/runtime:libart clang arch/arm/memcmp16_arm.S [apex31]
+[ 82% 58785/70835] //art/runtime:libart clang arch/arm/quick_entrypoints_arm.S [apex31]
+[ 82% 58786/70835] //art/runtime:libart clang++ arch/arm/quick_entrypoints_cc_arm.cc [apex31]
+[ 82% 58787/70835] //art/runtime:libart clang++ entrypoints/quick/quick_trampoline_entrypoints.cc [apex31]
+[ 82% 58788/70835] //art/runtime:libart clang++ arch/arm/thread_arm.cc [apex31]
+[ 82% 58789/70835] //art/runtime:libart clang++ gensrcs/art/runtime/base/callee_save_type.operator_out.cc [apex31]
+[ 82% 58790/70835] //art/runtime:libart clang++ arch/arm/fault_handler_arm.cc [apex31]
+[ 82% 58791/70835] //art/runtime:libart clang++ gensrcs/art/runtime/base/locks.operator_out.cc [apex31]
+[ 82% 58792/70835] //art/runtime:libart clang++ gensrcs/art/runtime/class_status.operator_out.cc [apex31]
+[ 82% 58793/70835] //art/runtime:libart clang++ gensrcs/art/runtime/compilation_kind.operator_out.cc [apex31]
+[ 83% 58794/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc_root.operator_out.cc [apex31]
+[ 83% 58795/70835] //art/runtime:libart clang++ interpreter/mterp/nterp.cc [apex31]
+[ 83% 58796/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/allocator_type.operator_out.cc [apex31]
+[ 83% 58797/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/collector_type.operator_out.cc [apex31]
+[ 83% 58798/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/collector/gc_type.operator_out.cc [apex31]
+[ 83% 58799/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/space/space.operator_out.cc [apex31]
+[ 83% 58800/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/allocator/rosalloc.operator_out.cc [apex31]
+[ 83% 58801/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/weak_root_state.operator_out.cc [apex31]
+[ 83% 58802/70835] //art/runtime:libart clang++ gensrcs/art/runtime/gc/space/region_space.operator_out.cc [apex31]
+[ 83% 58803/70835] //art/runtime:libart clang++ gensrcs/art/runtime/image.operator_out.cc [apex31]
+[ 83% 58804/70835] //art/runtime:libart clang++ gensrcs/art/runtime/jdwp_provider.operator_out.cc [apex31]
+[ 83% 58805/70835] //art/runtime:libart clang++ gensrcs/art/runtime/instrumentation.operator_out.cc [apex31]
+[ 83% 58806/70835] //art/runtime:libart clang++ gensrcs/art/runtime/indirect_reference_table.operator_out.cc [apex31]
+[ 83% 58807/70835] //art/runtime:libart clang++ interpreter/mterp/mterp.cc [apex31]
+[ 83% 58808/70835] //art/runtime:libart clang++ gensrcs/art/runtime/jni_id_type.operator_out.cc [apex31]
+[ 83% 58809/70835] //art/runtime:libart clang++ gensrcs/art/runtime/process_state.operator_out.cc [apex31]
+[ 83% 58810/70835] //art/runtime:libart clang++ gensrcs/art/runtime/lock_word.operator_out.cc [apex31]
+[ 83% 58811/70835] //art/runtime:libart clang++ gensrcs/art/runtime/oat_file.operator_out.cc [apex31]
+[ 83% 58812/70835] //art/runtime:libart clang++ gensrcs/art/runtime/suspend_reason.operator_out.cc [apex31]
+[ 83% 58813/70835] //art/runtime:libart clang++ gensrcs/art/runtime/reflective_value_visitor.operator_out.cc [apex31]
+[ 83% 58814/70835] //art/runtime:libart clang++ gensrcs/art/runtime/thread_state.operator_out.cc [apex31]
+[ 83% 58815/70835] //art/runtime:libart clang++ gensrcs/art/runtime/stack.operator_out.cc [apex31]
+[ 83% 58816/70835] //art/runtime:libart clang++ gensrcs/art/runtime/thread.operator_out.cc [apex31]
+[ 83% 58817/70835] //art/runtime:libart clang++ gensrcs/art/runtime/trace.operator_out.cc [apex31]
+[ 83% 58818/70835] //art/runtime:libart clang++ gensrcs/art/runtime/verifier/verifier_enums.operator_out.cc [apex31]
+[ 83% 58819/70835] //art/runtime:libart clang++ cpp/com_android_apex_enums.cpp [apex31]
+[ 83% 58820/70835] //libcore:libcore-platform-compat-config Extract compat/compat_config.xml and install it
+[ 83% 58821/70835] target Prebuilt: libcore-platform-compat-config.com.android.art (out/target/product/eros-p1/obj/ETC/libcore-platform-compat-config.com.android.art_intermediates/libcore-platform-compat-config.xml)
+[ 83% 58822/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/etc/compatconfig/libcore-platform-compat-config.xml
+[ 83% 58823/70835] //art/runtime:libart clang++ cpp/com_android_apex.cpp [apex31]
+[ 83% 58824/70835] //external/protobuf:libcore_private.stubs turbine
+[ 83% 58825/70835] //external/protobuf:libcore_private.stubs for turbine
+[ 83% 58826/70835] //system/core/init:libinit clang++ capabilities.cpp
+[ 83% 58827/70835] //system/core/init:libinit clang++ action_parser.cpp
+[ 83% 58828/70835] //system/core/init:libinit clang++ action_manager.cpp
+[ 83% 58829/70835] //system/core/init:libinit clang++ action.cpp
+[ 83% 58830/70835] //system/core/init:libinit clang++ epoll.cpp
+[ 83% 58831/70835] //system/core/init:libinit clang++ import_parser.cpp
+[ 83% 58832/70835] //system/core/init:libinit clang++ interface_utils.cpp
+[ 83% 58833/70835] //system/core/init:libinit clang++ property_type.cpp
+[ 83% 58834/70835] //system/core/init:libinit clang++ keychords.cpp
+[ 83% 58835/70835] //system/core/init:libinit clang++ parser.cpp
+[ 83% 58836/70835] //system/core/init:libinit clang++ rlimit_parser.cpp
+[ 83% 58837/70835] //system/core/init:libinit clang++ service_list.cpp
+[ 83% 58838/70835] //system/core/init:libinit clang++ service_utils.cpp
+[ 83% 58839/70835] //system/core/init:libinit clang++ service.cpp
+[ 83% 58840/70835] //system/core/init:libinit clang++ tokenizer.cpp
+[ 83% 58841/70835] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc
+[ 83% 58842/70835] //system/core/init:libinit clang++ subcontext.cpp
+[ 83% 58843/70835] //system/core/init:libinit clang++ service_parser.cpp
+[ 83% 58844/70835] //system/core/init:libinit clang++ bootchart.cpp
+[ 83% 58845/70835] //system/core/init:libinit clang++ block_dev_initializer.cpp
+[ 83% 58846/70835] //system/core/init:libinit clang++ util.cpp
+[ 83% 58847/70835] //system/core/init:libinit clang++ first_stage_console.cpp
+[ 83% 58848/70835] //system/core/init:libinit clang++ devices.cpp
+[ 83% 58849/70835] //system/core/init:libinit clang++ firmware_handler.cpp
+[ 83% 58850/70835] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp
+[ 83% 58851/70835] //system/core/init:libinit clang++ first_stage_init.cpp
+[ 83% 58852/70835] //system/core/init:libinit clang++ builtins.cpp
+[ 83% 58853/70835] //system/core/init:libinit clang++ lmkd_service.cpp
+[ 83% 58854/70835] //system/core/init:libinit clang++ modalias_handler.cpp
+[ 83% 58855/70835] //system/core/init:libinit clang++ first_stage_mount.cpp
+[ 83% 58856/70835] //system/core/init:libinit clang++ mount_handler.cpp
+[ 83% 58857/70835] //system/core/init:libinit clang++ persistent_properties.cpp
+[ 83% 58858/70835] //system/core/init:libinit clang++ mount_namespace.cpp
+[ 83% 58859/70835] //system/core/init:libinit clang++ init.cpp
+[ 83% 58860/70835] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc
+[ 83% 58861/70835] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc
+[ 83% 58862/70835] //system/core/init:libinit clang++ reboot_utils.cpp
+[ 83% 58863/70835] //system/core/init:libinit clang++ selabel.cpp
+[ 83% 58864/70835] //system/core/init:libinit clang++ security.cpp
+[ 83% 58865/70835] //system/core/init:libinit clang++ property_service.cpp
+[ 83% 58866/70835] //system/core/init:libinit clang++ sigchld_handler.cpp
+[ 83% 58867/70835] //system/core/init:libinit clang++ reboot.cpp
+[ 83% 58868/70835] //system/core/init:libinit clang++ switch_root.cpp
+[ 83% 58869/70835] //system/core/init:libinit clang++ selinux.cpp
+[ 83% 58870/70835] //system/core/init:libinit clang++ uevent_listener.cpp
+[ 83% 58871/70835] //system/core/init:libinit clang++ snapuserd_transition.cpp
+[ 83% 58872/70835] //system/core/init:libinit clang++ cpp/com_android_apex.cpp
+[ 83% 58873/70835] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp
+== STATS 18:38:02Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   92G   54G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4022        4904          52        7061       11634
+Mem:           15988        3713        4814          52        7460       11942
 Swap:              0           0           0
