@@ -50870,9 +50870,555 @@ system/logging/liblog/rust/liblog_wrapper.h:1:9: warning: #pragma once in main f
 [ 64% 45781/70835] //frameworks/av/media/libnblog:libnblog clang++ Writer.cpp
 [ 64% 45782/70835] //art/openjdkjvm:libopenjdkjvm clang++ OpenjdkJvm.cc [apex31]
 [ 64% 45783/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ alloc_manager.cc [apex31]
-== STATS 17:22:04Z
+[ 64% 45784/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ fixed_up_dex_file.cc [apex31]
+[ 64% 45785/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ deopt_manager.cc [apex31]
+[ 64% 45786/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_allocator.cc [apex31]
+[ 64% 45787/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ object_tagging.cc [apex31]
+[ 64% 45788/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ events.cc [apex31]
+[ 64% 45789/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ OpenjdkJvmTi.cc [apex31]
+[ 64% 45790/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_breakpoint.cc [apex31]
+[ 64% 45791/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_ddms.cc [apex31]
+[ 64% 45792/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_class_definition.cc [apex31]
+[ 64% 45793/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_class_loader.cc [apex31]
+[ 64% 45794/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_class.cc [apex31]
+[ 64% 45795/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_dump.cc [apex31]
+[ 64% 45796/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_extension.cc [apex31]
+[ 64% 45797/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_jni.cc [apex31]
+[ 64% 45798/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_field.cc [apex31]
+[ 64% 45799/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_logging.cc [apex31]
+[ 64% 45800/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_monitor.cc [apex31]
+[ 64% 45801/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_object.cc [apex31]
+[ 64% 45802/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_properties.cc [apex31]
+[ 64% 45803/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_heap.cc [apex31]
+[ 64% 45804/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_method.cc [apex31]
+[ 64% 45805/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_phase.cc [apex31]
+[ 64% 45806/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_search.cc [apex31]
+[ 64% 45807/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_threadgroup.cc [apex31]
+[ 64% 45808/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_stack.cc [apex31]
+[ 64% 45809/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_thread.cc [apex31]
+[ 64% 45810/70835] //frameworks/native/libs/vr/libpdx:libpdx clang++ client.cpp
+[ 64% 45811/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_timers.cc [apex31]
+[ 64% 45812/70835] //frameworks/native/libs/vr/libpdx:libpdx clang++ service_dispatcher.cpp
+[ 64% 45813/70835] //frameworks/native/libs/vr/libpdx:libpdx clang++ service.cpp
+[ 64% 45814/70835] //frameworks/native/libs/vr/libpdx:libpdx clang++ status.cpp
+[ 64% 45815/70835] //frameworks/native/libs/vr/libpdx:libpdx static link libpdx.a
+[ 64% 45816/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ channel_event_set.cpp
+[ 64% 45817/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ channel_manager.cpp
+[ 64% 45818/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ channel_parcelable.cpp
+[ 64% 45819/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ client_channel_factory.cpp
+[ 64% 45820/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ client_channel.cpp
+[ 64% 45821/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ ti_redefine.cc [apex31]
+[ 64% 45822/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ transform.cc [apex31]
+[ 64% 45823/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ ipc_helper.cpp
+[ 64% 45824/70835] //frameworks/native/libs/permission:libpermission clang++ AppOpsManager.cpp
+[ 64% 45825/70835] //frameworks/native/libs/permission:libpermission clang++ IAppOpsCallback.cpp
+[ 64% 45826/70835] //frameworks/native/libs/permission:libpermission clang++ IAppOpsService.cpp
+[ 64% 45827/70835] //frameworks/native/libs/permission:libpermission clang++ android/permission/PermissionChecker.cpp
+[ 64% 45828/70835] //frameworks/native/libs/permission:libpermission static link libpermission.a
+[ 64% 45829/70835] //frameworks/av/media/libmediaplayerservice/datasource:libplayerservice_datasource clang++ PlayerServiceDataSourceFactory.cpp
+[ 64% 45830/70835] //frameworks/av/media/libmediaplayerservice/datasource:libplayerservice_datasource clang++ PlayerServiceFileSource.cpp
+[ 64% 45831/70835] //frameworks/av/media/libmediaplayerservice/datasource:libplayerservice_datasource clang++ PlayerServiceMediaHTTP.cpp
+[ 64% 45832/70835] //frameworks/av/media/libmediaplayerservice/datasource:libplayerservice_datasource static link libplayerservice_datasource.a
+[ 64% 45833/70835] //frameworks/native/services/powermanager:libpowermanager gen aidl
+[ 64% 45834/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds clang++ service_endpoint.cpp
+[ 64% 45835/70835] //frameworks/native/libs/vr/libpdx_uds:libpdx_uds static link libpdx_uds.a
+[ 64% 45836/70835] //hardware/libhardware_legacy:libpower clang++ power.cpp
+[ 64% 45837/70835] //frameworks/native/libs/binder:libprocessinfoservice_aidl clang++ IProcessInfoService.cpp
+[ 64% 45838/70835] //frameworks/native/services/powermanager:libpowermanager clang++ CoolingDevice.cpp
+[ 64% 45839/70835] //frameworks/native/services/powermanager:libpowermanager clang++ BatterySaverPolicyConfig.cpp
+[ 64% 45840/70835] //frameworks/native/services/powermanager:libpowermanager clang++ ParcelDuration.cpp
+[ 64% 45841/70835] //frameworks/native/services/powermanager:libpowermanager clang++ PowerHalLoader.cpp
+[ 64% 45842/70835] //frameworks/native/services/powermanager:libpowermanager clang++ PowerHalController.cpp
+[ 64% 45843/70835] //frameworks/native/services/powermanager:libpowermanager clang++ PowerSaveState.cpp
+[ 64% 45844/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/Temperature.cpp
+[ 64% 45845/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/CoolingDevice.cpp
+[ 64% 45846/70835] //frameworks/native/services/powermanager:libpowermanager clang++ PowerHalWrapper.cpp
+[ 64% 45847/70835] //frameworks/native/services/powermanager:libpowermanager clang++ Temperature.cpp
+[ 64% 45848/70835] //frameworks/native/services/powermanager:libpowermanager clang++ WorkSource.cpp
+[ 64% 45849/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IHintSession.cpp
+[ 64% 45850/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IHintManager.cpp
+[ 64% 45851/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IThermalEventListener.cpp
+[ 64% 45852/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IThermalStatusListener.cpp
+[ 64% 45853/70835] //system/extras/profcollectd/libprofcollectd/bindings/libbase:libprofcollect_libbase_bridge_code generate libprofcollect_libbase_cxx_generated.cc
+[ 64% 45854/70835] //frameworks/native/libs/binder:libprocessinfoservice_aidl clang++ ProcessInfoService.cpp
+[ 64% 45855/70835] //frameworks/native/libs/binder:libprocessinfoservice_aidl static link libprocessinfoservice_aidl.a
+[ 64% 45856/70835] //system/extras/profcollectd/libprofcollectd/bindings/libbase:libprofcollect_libbase clang++ properties.cpp
+[ 64% 45857/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IThermalService.cpp
+[ 64% 45858/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags_bridge_code generate libprofcollect_libflags_cxx_generated.cc
+[ 64% 45859/70835] //system/extras/profcollectd/libprofcollectd/bindings/libbase:libprofcollect_libbase clang++ libprofcollect_libbase_cxx_generated.cc
+[ 64% 45860/70835] //system/extras/profcollectd/libprofcollectd/bindings/libbase:libprofcollect_libbase static link libprofcollect_libbase.a
+[ 64% 45861/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags clang++ get_flags.cpp
+[ 64% 45862/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags clang++ libprofcollect_libflags_cxx_generated.cc
+[ 64% 45863/70835] //system/extras/profcollectd/libprofcollectd/bindings/libflags:libprofcollect_libflags static link libprofcollect_libflags.a
+[ 64% 45864/70835] //frameworks/native/services/powermanager:libpowermanager clang++ android/os/IPowerManager.cpp
+[ 64% 45865/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ battery_utils.cpp
+[ 64% 45866/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ logging.cpp
+[ 64% 45867/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ parse_install_logs.cpp
+[ 64% 45868/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ thermalutil.cpp
+[ 64% 45869/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ roots.cpp
+[ 64% 45870/70835] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a
+[ 64% 45871/70835] target Prebuilt: librecovery_utils (out/target/product/eros-p1/obj/STATIC_LIBRARIES/librecovery_utils_intermediates/librecovery_utils.a)
+[ 64% 45872/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ battery_utils.cpp
+[ 64% 45873/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ logging.cpp
+[ 64% 45874/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ parse_install_logs.cpp
+[ 64% 45875/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ roots.cpp
+[ 64% 45876/70835] //bootable/recovery/recovery_utils:librecovery_utils clang++ thermalutil.cpp
+[ 64% 45877/70835] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a
+[ 64% 45878/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Mesh.cpp
+[ 64% 45879/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Texture.cpp
+[ 64% 45880/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ Description.cpp
+[ 64% 45881/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLExtensions.cpp
+[ 64% 45882/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ RenderEngine.cpp
+[ 64% 45883/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLFramebuffer.cpp
+[ 64% 45884/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLShadowTexture.cpp
+[ 64% 45885/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLShadowVertexGenerator.cpp
+[ 64% 45886/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLVertexBuffer.cpp
+[ 64% 45887/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLImage.cpp
+[ 64% 45888/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLSkiaShadowPort.cpp
+[ 64% 45889/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/GLESRenderEngine.cpp
+[ 64% 45890/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/Program.cpp
+[ 64% 45891/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/ImageManager.cpp
+[ 64% 45892/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/ProgramCache.cpp
+[ 64% 45893/70835] //frameworks/native/services/schedulerservice:libschedulerservicehidl clang++ SchedulingPolicyService.cpp
+[ 64% 45894/70835] //external/selinux/libselinux:libselinux_bindgen bindgen rust/selinux.h
+external/selinux/libselinux/rust/selinux.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45895/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/BlurFilter.cpp
+[ 64% 45896/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ gl/filters/GenericProgram.cpp
+[ 64% 45897/70835] //frameworks/native/libs/sensor:libsensor clang++ BitTube.cpp
+[ 64% 45898/70835] //frameworks/native/libs/sensor:libsensor clang++ ISensorEventConnection.cpp
+[ 64% 45899/70835] //frameworks/native/libs/sensor:libsensor clang++ Sensor.cpp
+[ 64% 45900/70835] //frameworks/native/libs/sensor:libsensor clang++ ISensorServer.cpp
+[ 64% 45901/70835] //frameworks/native/libs/sensorprivacy:libsensorprivacy gen aidl
+[ 64% 45902/70835] //frameworks/native/libs/sensor:libsensor clang++ SensorEventQueue.cpp
+[ 64% 45903/70835] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyListener.cpp
+[ 64% 45904/70835] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ android/hardware/ISensorPrivacyManager.cpp
+[ 64% 45905/70835] //frameworks/native/libs/sensor:libsensor clang++ SensorManager.cpp
+[ 64% 45906/70835] //frameworks/native/libs/sensorprivacy:libsensorprivacy clang++ SensorPrivacyManager.cpp
+[ 64% 45907/70835] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ DirectReportChannel.cpp
+[ 64% 45908/70835] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ EventQueue.cpp
+[ 64% 45909/70835] //frameworks/base/libs/services:libservices gen aidl
+[ 64% 45910/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright clang++ threaded/RenderEngineThreaded.cpp
+[ 64% 45911/70835] //frameworks/av/media/libstagefright/renderfright:librenderfright static link librenderfright.a
+[ 64% 45912/70835] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ utils.cpp
+[ 64% 45913/70835] //frameworks/base/libs/services:libservices clang++ com/android/internal/os/IDropBoxManagerService.cpp
+[ 64% 45914/70835] //frameworks/native/services/sensorservice/hidl:libsensorservicehidl clang++ SensorManager.cpp
+[ 64% 45915/70835] //frameworks/base/libs/services:libservices clang++ src/content/ComponentName.cpp
+[ 64% 45916/70835] //system/extras/simpleperf:libsimpleperf_profcollect_bindgen bindgen include/simpleperf_profcollect.hpp
+[ 64% 45917/70835] //frameworks/base/libs/services:libservices clang++ src/os/DropBoxManager.cpp
+[ 64% 45918/70835] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2BufferUtils.cpp
+[ 64% 45919/70835] //frameworks/compile/slang:libslang clang++ slang_bitcode_gen.cpp [linux_glibc]
+[ 64% 45920/70835] //frameworks/av/media/codec2/sfplugin/utils:libsfplugin_ccodec_utils clang++ Codec2Mapper.cpp
+[ 64% 45921/70835] //frameworks/compile/slang:libslang clang++ slang_diagnostic_buffer.cpp [linux_glibc]
+[ 64% 45922/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Accessor.cpp
+[ 64% 45923/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferPoolClient.cpp
+[ 64% 45924/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ AccessorImpl.cpp
+[ 64% 45925/70835] //frameworks/compile/slang:libslang clang++ slang_backend.cpp [linux_glibc]
+[ 64% 45926/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferStatus.cpp
+[ 64% 45927/70835] //frameworks/compile/slang:libslang clang++ slang.cpp [linux_glibc]
+[ 64% 45928/70835] //frameworks/compile/slang:libslang static link libslang.a [linux_glibc]
+[ 64% 45929/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Connection.cpp
+[ 64% 45930/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ ClientManager.cpp
+[ 64% 45931/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Observer.cpp
+[ 64% 45932/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Accessor.cpp [apex29]
+[ 64% 45933/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferStatus.cpp [apex29]
+[ 64% 45934/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ BufferPoolClient.cpp [apex29]
+[ 64% 45935/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Connection.cpp [apex29]
+[ 64% 45936/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ Observer.cpp [apex29]
+[ 64% 45937/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ ClientManager.cpp [apex29]
+[ 64% 45938/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AAtomizer.cpp
+[ 64% 45939/70835] //frameworks/av/media/bufferpool/2.0:libstagefright_bufferpool@2.0.1 clang++ AccessorImpl.cpp [apex29]
+[ 64% 45940/70835] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ ColorConverter.cpp
+[ 64% 45941/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABitReader.cpp
+[ 64% 45942/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ABuffer.cpp
+[ 64% 45943/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ADebug.cpp
+[ 64% 45944/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AHandler.cpp
+[ 64% 45945/70835] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion clang++ SoftwareRenderer.cpp
+[ 64% 45946/70835] //frameworks/av/media/libstagefright/colorconversion:libstagefright_color_conversion static link libstagefright_color_conversion.a
+[ 64% 45947/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooper.cpp
+[ 64% 45948/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AStringUtils.cpp
+[ 64% 45949/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ALooperRoster.cpp
+[ 64% 45950/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ByteUtils.cpp
+[ 64% 45951/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AString.cpp
+[ 64% 45952/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AMessage.cpp
+[ 64% 45953/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ AudioPresentationInfo.cpp
+[ 64% 45954/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ FoundationUtils.cpp
+[ 64% 45955/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils_fill.cpp
+[ 64% 45956/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ ColorUtils.cpp
+[ 64% 45957/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaDefs.cpp
+[ 64% 45958/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBuffer.cpp
+[ 64% 45959/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaKeys.cpp
+[ 64% 45960/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferBase.cpp
+[ 64% 45961/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ OpusHeader.cpp
+[ 64% 45962/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MediaBufferGroup.cpp
+[ 64% 45963/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ base64.cpp
+[ 64% 45964/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaData.cpp
+[ 64% 45965/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ avc_utils.cpp
+[ 64% 45966/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ MetaDataBase.cpp
+[ 64% 45967/70835] //frameworks/av/media/libstagefright/foundation:libstagefright_foundation clang++ hexdump.cpp
+[ 64% 45968/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXStore.cpp
+[ 64% 45969/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXUtils.cpp
+[ 64% 45970/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OmxGraphicBufferSource.cpp
+[ 64% 45971/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXNodeInstance.cpp
+[ 64% 45972/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/Omx.cpp
+[ 64% 45973/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/OmxStore.cpp
+[ 64% 45974/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WGraphicBufferSource.cpp
+[ 64% 45975/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXStore.cpp
+[ 64% 45976/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxObserver.cpp
+[ 64% 45977/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxBufferSource.cpp
+[ 64% 45978/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxNode.cpp
+[ 64% 45979/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXUtils.cpp
+[ 64% 45980/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OmxGraphicBufferSource.cpp
+[ 64% 45981/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ OMXNodeInstance.cpp
+[ 64% 45982/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/Omx.cpp
+[ 64% 45983/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/OmxStore.cpp
+[ 64% 45984/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WGraphicBufferSource.cpp
+[ 64% 45985/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils clang++ OMXUtils.cpp
+[ 64% 45986/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxObserver.cpp
+[ 64% 45987/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxNode.cpp
+[ 64% 45988/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx clang++ 1.0/WOmxBufferSource.cpp
+[ 64% 45989/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftOMXComponent.cpp
+[ 64% 45990/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SimpleSoftOMXComponent.cpp
+[ 64% 45991/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ EbmlUtil.cpp
+[ 64% 45992/70835] //frameworks/av/media/libstagefright/omx:libstagefright_omx_utils clang++ OMXUtils.cpp
+[ 64% 45993/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftVideoDecoderOMXComponent.cpp
+[ 64% 45994/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrame.cpp
+[ 64% 45995/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmElement.cpp
+[ 64% 45996/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmFrameThread.cpp
+[ 64% 45997/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx clang++ SoftVideoEncoderOMXComponent.cpp
+[ 64% 45998/70835] //frameworks/proto_logging/stats:libstats_proto_host link libstats_proto_host.so [linux_glibc]
+[ 64% 45999/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm clang++ WebmWriter.cpp
+[ 64% 46000/70835] //frameworks/av/media/libstagefright/webm:libstagefright_webm static link libstagefright_webm.a
+[ 64% 46001/70835] //frameworks/proto_logging/stats:libstats_proto_host generate toc libstats_proto_host.so [linux_glibc]
+[ 64% 46002/70835] //bionic/libc:libstdc++.arm.map generate libstdc++.arm.map
+[ 64% 46003/70835] //frameworks/base/libs/storage:libstorage clang++ IMountServiceListener.cpp
+[ 64% 46004/70835] //frameworks/base/libs/storage:libstorage clang++ IMountShutdownObserver.cpp
+[ 64% 46005/70835] //frameworks/base/libs/storage:libstorage clang++ IObbActionListener.cpp
+[ 64% 46006/70835] //frameworks/base/libs/storage:libstorage clang++ IMountService.cpp
+[ 64% 46007/70835] //system/core/storaged:libstoraged gen aidl
+[ 64% 46008/70835] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser clang++ MediaCodecsXmlParser.cpp
+[ 64% 46009/70835] //frameworks/base/libs/storage:libstorage clang++ ObbInfo.cpp
+[ 64% 46010/70835] //frameworks/base/libs/storage:libstorage static link libstorage.a
+[ 64% 46011/70835] //frameworks/av/media/libstagefright/xmlparser:libstagefright_xmlparser clang++ MediaCodecsXmlParser.cpp
+[ 64% 46012/70835] //system/core/storaged:libstoraged clang++ storaged_diskstats.cpp
+[ 64% 46013/70835] //system/core/storaged:libstoraged clang++ storaged_info.cpp
+[ 64% 46014/70835] //system/core/storaged:libstoraged clang++ storaged.cpp
+[ 64% 46015/70835] //system/core/storaged:libstoraged clang++ storaged_service.cpp
+[ 64% 46016/70835] //system/core/storaged:libstoraged clang++ uid_info.cpp
+[ 64% 46017/70835] //system/core/storaged:libstoraged clang++ storaged_utils.cpp
+[ 64% 46018/70835] //system/core/storaged:libstoraged clang++ android/os/IStoraged.cpp
+[ 64% 46019/70835] //system/core/storaged:libstoraged clang++ android/os/storaged/IStoragedPrivate.cpp
+[ 64% 46020/70835] //system/core/storaged:libstoraged clang++ proto/system/core/storaged/storaged.pb.cc
+[ 64% 46021/70835] //frameworks/base/libs/tracingproxy:libtracingproxy gen aidl
+[ 64% 46022/70835] //system/hwservicemanager:libtokenmanager clang++ TokenManager.cpp
+[ 64% 46023/70835] //system/hwservicemanager:libtokenmanager static link libtokenmanager.a
+[ 64% 46024/70835] //frameworks/base/libs/tracingproxy:libtracingproxy clang++ android/tracing/ITracingServiceProxy.cpp
+[ 64% 46025/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ asn1_decoder.cpp
+[ 64% 46026/70835] //system/core/storaged:libstoraged clang++ storaged_uid_monitor.cpp
+[ 64% 46027/70835] //system/core/storaged:libstoraged static link libstoraged.a
+[ 64% 46028/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ adb_install.cpp
+[ 64% 46029/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ installcommand.cpp
+[ 64% 46030/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ tw_atomic.cpp
+[ 64% 46031/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ install.cpp
+[ 64% 46032/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ package.cpp
+[ 64% 46033/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ twinstall.cpp
+[ 64% 46034/70835] //frameworks/native/services/surfaceflinger/TimeStats:libtimestats clang++ TimeStats.cpp
+[ 64% 46035/70835] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp
+[ 64% 46036/70835] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp
+[ 64% 46037/70835] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp
+[ 64% 46038/70835] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp
+[ 64% 46039/70835] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a
+[ 64% 46040/70835] target Prebuilt: libtwrpinstall (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libtwrpinstall_intermediates/libtwrpinstall.a)
+[ 64% 46041/70835] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp
+[ 64% 46042/70835] //frameworks/native/libs/ui:libui clang++ Fence.cpp
+[ 65% 46043/70835] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp
+[ 65% 46044/70835] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp
+[ 65% 46045/70835] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp
+[ 65% 46046/70835] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp
+[ 65% 46047/70835] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp
+[ 65% 46048/70835] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp
+[ 65% 46049/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp
+[ 65% 46050/70835] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp
+[ 65% 46051/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp
+[ 65% 46052/70835] //frameworks/native/libs/ui:libui clang++ Size.cpp
+[ 65% 46053/70835] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp
+[ 65% 46054/70835] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp
+[ 65% 46055/70835] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp
+[ 65% 46056/70835] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp [com.android.media.swcodec]
+[ 65% 46057/70835] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp [com.android.media.swcodec]
+[ 65% 46058/70835] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp [com.android.media.swcodec]
+[ 65% 46059/70835] //frameworks/native/libs/ui:libui clang++ Fence.cpp [com.android.media.swcodec]
+[ 65% 46060/70835] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp [com.android.media.swcodec]
+[ 65% 46061/70835] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp [com.android.media.swcodec]
+[ 65% 46062/70835] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp
+[ 65% 46063/70835] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp [com.android.media.swcodec]
+[ 65% 46064/70835] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp [com.android.media.swcodec]
+[ 65% 46065/70835] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp [com.android.media.swcodec]
+[ 65% 46066/70835] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp [com.android.media.swcodec]
+[ 65% 46067/70835] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp [com.android.media.swcodec]
+[ 65% 46068/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp [com.android.media.swcodec]
+[ 65% 46069/70835] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp [com.android.media.swcodec]
+[ 65% 46070/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp [com.android.media.swcodec]
+[ 65% 46071/70835] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp [com.android.media.swcodec]
+[ 65% 46072/70835] //frameworks/native/libs/ui:libui clang++ Size.cpp [com.android.media.swcodec]
+[ 65% 46073/70835] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp [com.android.media.swcodec]
+[ 65% 46074/70835] //frameworks/native/libs/ui:libui clang++ DeviceProductInfo.cpp
+[ 65% 46075/70835] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp [com.android.media.swcodec]
+[ 65% 46076/70835] //frameworks/native/libs/ui:libui clang++ DisplayMode.cpp
+[ 65% 46077/70835] //frameworks/native/libs/ui:libui clang++ DebugUtils.cpp
+[ 65% 46078/70835] //frameworks/native/libs/ui:libui clang++ Fence.cpp
+[ 65% 46079/70835] //frameworks/native/libs/ui:libui clang++ FrameStats.cpp
+[ 65% 46080/70835] //frameworks/native/libs/ui:libui clang++ DynamicDisplayInfo.cpp
+[ 65% 46081/70835] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp [com.android.media.swcodec]
+[ 65% 46082/70835] //frameworks/native/libs/ui:libui clang++ FenceTime.cpp
+[ 65% 46083/70835] //frameworks/native/libs/ui:libui clang++ Gralloc.cpp
+[ 65% 46084/70835] //frameworks/native/libs/ui:libui clang++ GraphicBuffer.cpp
+[ 65% 46085/70835] //frameworks/native/libs/ui:libui clang++ Gralloc2.cpp
+[ 65% 46086/70835] //frameworks/native/libs/ui:libui clang++ Gralloc3.cpp
+[ 65% 46087/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferMapper.cpp
+[ 65% 46088/70835] //frameworks/native/libs/ui:libui clang++ PixelFormat.cpp
+[ 65% 46089/70835] //frameworks/native/libs/ui:libui clang++ GraphicBufferAllocator.cpp
+[ 65% 46090/70835] //frameworks/native/libs/ui:libui clang++ HdrCapabilities.cpp
+[ 65% 46091/70835] //frameworks/native/libs/ui:libui clang++ Size.cpp
+[ 65% 46092/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni gen aidl
+[ 65% 46093/70835] //frameworks/native/libs/ui:libui clang++ StaticDisplayInfo.cpp
+[ 65% 46094/70835] //frameworks/native/libs/ui:libui clang++ PublicFormat.cpp
+[ 65% 46095/70835] //frameworks/native/libs/vibrator:libvibrator gen aidl
+[ 65% 46096/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni clang++ src/com/android/commands/uinput/InputAbsInfo.cpp
+[ 65% 46097/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni clang++ com_android_commands_uinput_Device.cpp
+[ 65% 46098/70835] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibrationController.cpp
+[ 65% 46099/70835] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibration.cpp
+[ 65% 46100/70835] //frameworks/native/libs/vibrator:libvibrator gen aidl
+[ 65% 46101/70835] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibratorService.cpp
+[ 65% 46102/70835] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibrationUtils.cpp
+[ 65% 46103/70835] //frameworks/native/libs/ui:libui clang++ Gralloc4.cpp
+[ 65% 46104/70835] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibrationController.cpp
+[ 65% 46105/70835] //frameworks/native/libs/vibrator:libvibrator clang++ android/os/IExternalVibratorService.cpp
+[ 65% 46106/70835] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibration.cpp
+[ 65% 46107/70835] //frameworks/native/libs/vibrator:libvibrator clang++ ExternalVibrationUtils.cpp
+[ 65% 46108/70835] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorCallbackScheduler.cpp
+[ 65% 46109/70835] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalController.cpp
+[ 65% 46110/70835] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ Processors.cpp
+[ 65% 46111/70835] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorHalWrapper.cpp
+[ 65% 46112/70835] //system/vold:libvold_binder gen aidl
+[ 65% 46113/70835] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalController.cpp
+[ 65% 46114/70835] //frameworks/av/media/libeffects/hapticgenerator:libhapticgenerator clang++ EffectHapticGenerator.cpp
+[ 65% 46115/70835] //frameworks/native/services/vibratorservice:libvibratorservice clang++ VibratorManagerHalWrapper.cpp
+[ 65% 46116/70835] //system/gsid:gsid clang++ daemon.cpp
+[ 65% 46117/70835] //system/gsid:gsid clang++ partition_installer.cpp
+[ 65% 46118/70835] //system/apex/apexd:libapexd_checkpoint_vold clang++ apexd_checkpoint_vold.cpp
+[ 65% 46119/70835] //system/vold:libvold_binder clang++ android/os/IVoldListener.cpp
+[ 65% 46120/70835] //system/gsid:gsid clang++ gsi_service.cpp
+[ 65% 46121/70835] //system/vold:libvold_binder clang++ android/os/IVold.cpp
+[ 65% 46122/70835] //system/vold:libvold_binder clang++ android/os/IVoldMountCallback.cpp
+[ 65% 46123/70835] //system/vold:libvold_binder clang-tidy android/os/IVoldListener.cpp
+[ 65% 46124/70835] //system/vold:libvold_binder clang-tidy android/os/IVoldMountCallback.cpp
+[ 65% 46125/70835] //system/vold:libvold_binder clang++ android/os/IVoldTaskListener.cpp
+[ 65% 46126/70835] //system/connectivity/wificond:libwificond_ipc gen aidl
+[ 65% 46127/70835] //system/connectivity/wificond:libwificond clang++ ap_interface_binder.cpp
+[ 65% 46128/70835] //system/apex/apexd:libapexd_checkpoint_vold clang-tidy apexd_checkpoint_vold.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/apex/apexd/apexd_checkpoint_vold.h:54:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  VoldCheckpointInterface(sp<os::IVold>&& vold_service);
+  ^
+  explicit 
+[ 65% 46129/70835] //system/apex/apexd:libapexd_checkpoint_vold static link libapexd_checkpoint_vold.a
+[ 65% 46130/70835] //system/vold:libvold_binder clang-tidy android/os/IVold.cpp
+[ 65% 46131/70835] //system/vold:libvold_binder clang-tidy android/os/IVoldTaskListener.cpp
+[ 65% 46132/70835] //system/vold:libvold_binder static link libvold_binder.a
+[ 65% 46133/70835] //system/connectivity/wificond:libwificond clang++ ap_interface_impl.cpp
+[ 65% 46134/70835] //system/connectivity/wificond:libwificond clang++ client_interface_binder.cpp
+[ 65% 46135/70835] //system/connectivity/wificond:libwificond clang++ device_wiphy_capabilities.cpp
+[ 65% 46136/70835] //system/connectivity/wificond:libwificond clang++ logging_utils.cpp
+[ 65% 46137/70835] //system/connectivity/wificond:libwificond clang++ client/native_wifi_client.cpp
+[ 65% 46138/70835] //system/connectivity/wificond:libwificond clang++ scanning/channel_settings.cpp
+[ 65% 46139/70835] //system/connectivity/wificond:libwificond clang++ client_interface_impl.cpp
+[ 65% 46140/70835] //system/connectivity/wificond:libwificond clang++ scanning/hidden_network.cpp
+[ 65% 46141/70835] //system/connectivity/wificond:libwificond clang++ scanning/pno_network.cpp
+[ 65% 46142/70835] //system/connectivity/wificond:libwificond clang++ scanning/radio_chain_info.cpp
+[ 65% 46143/70835] //system/connectivity/wificond:libwificond clang++ scanning/pno_settings.cpp
+[ 65% 46144/70835] //system/connectivity/wificond:libwificond clang++ scanning/scan_result.cpp
+[ 65% 46145/70835] //system/connectivity/wificond:libwificond clang++ scanning/single_scan_settings.cpp
+[ 65% 46146/70835] //system/connectivity/wificond:libwificond_ipc clang++ ipc_constants.cpp
+[ 65% 46147/70835] //system/connectivity/wificond:libwificond clang++ scanning/scan_utils.cpp
+[ 65% 46148/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IApInterface.cpp
+[ 65% 46149/70835] //system/connectivity/wificond:libwificond clang++ scanning/scanner_impl.cpp
+[ 65% 46150/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IApInterfaceEventCallback.cpp
+[ 65% 46151/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IClientInterface.cpp
+[ 65% 46152/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IInterfaceEventCallback.cpp
+[ 65% 46153/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IPnoScanEvent.cpp
+[ 65% 46154/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IScanEvent.cpp
+[ 65% 46155/70835] //system/connectivity/wificond:libwificond clang++ server.cpp
+[ 65% 46156/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/ISendMgmtFrameEvent.cpp
+[ 65% 46157/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWificondEventCallback.cpp
+[ 65% 46158/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWificond.cpp
+[ 65% 46159/70835] //system/connectivity/wificond:libwificond_ipc clang++ client/native_wifi_client.cpp
+[ 65% 46160/70835] //system/connectivity/wificond:libwificond_ipc clang++ android/net/wifi/nl80211/IWifiScannerImpl.cpp
+[ 65% 46161/70835] //system/connectivity/wificond:libwificond_ipc clang++ device_wiphy_capabilities.cpp
+[ 65% 46162/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/channel_settings.cpp
+[ 65% 46163/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/hidden_network.cpp
+[ 65% 46164/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/pno_network.cpp
+[ 65% 46165/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/radio_chain_info.cpp
+[ 65% 46166/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/pno_settings.cpp
+[ 65% 46167/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/scan_result.cpp
+[ 65% 46168/70835] //system/connectivity/wificond:libwificond_ipc clang++ scanning/single_scan_settings.cpp
+[ 65% 46169/70835] //system/connectivity/wificond:libwificond static link libwificond.a
+[ 65% 46170/70835] //frameworks/compile/slang:llvm-rs-cc clang++ llvm-rs-cc.cpp [linux_glibc]
+[ 65% 46171/70835] //frameworks/compile/slang:llvm-rs-cc clang++ rs_cc_options.cpp [linux_glibc]
+[ 65% 46172/70835] //system/hardware/interfaces/wifi/keystore/1.0/default:libwifikeystorehal clang++ keystore.cpp
+[ 65% 46173/70835] //system/hardware/interfaces/wifi/keystore/1.0/default:libwifikeystorehal static link libwifikeystorehal.a
+[ 65% 46174/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_foreach_lowering.cpp [linux_glibc]
+[ 65% 46175/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_ast_replace.cpp [linux_glibc]
+[ 65% 46176/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_exportable.cpp [linux_glibc]
+[ 65% 46177/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_check_ast.cpp [linux_glibc]
+[ 65% 46178/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_context.cpp [linux_glibc]
+[ 65% 46179/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_pragma_handler.cpp [linux_glibc]
+[ 65% 46180/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_element.cpp [linux_glibc]
+[ 65% 46181/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_var.cpp [linux_glibc]
+[ 65% 46182/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_func.cpp [linux_glibc]
+[ 65% 46183/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_type.cpp [linux_glibc]
+[ 65% 46184/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_foreach.cpp [linux_glibc]
+[ 65% 46185/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_export_reduce.cpp [linux_glibc]
+[ 65% 46186/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection_cpp.cpp [linux_glibc]
+[ 65% 46187/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection.cpp [linux_glibc]
+[ 65% 46188/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflect_utils.cpp [linux_glibc]
+[ 65% 46189/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_special_func.cpp [linux_glibc]
+[ 65% 46190/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_special_kernel_param.cpp [linux_glibc]
+[ 65% 46191/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_reflection_state.cpp [linux_glibc]
+[ 65% 46192/70835] //system/extras/partition_tools:lpdump clang++ lpdump_target.cc
+[ 65% 46193/70835] //frameworks/native/cmds/lshal:lshal clang++ main.cpp
+[ 65% 46194/70835] AIDL Java frameworks/base/media/aidl/android/media/permission/Identity.aidl
+[ 65% 46195/70835] //system/extras/partition_tools:lpdumpd clang++ lpdumpd.cc
+[ 65% 46196/70835] AIDL cpp frameworks/av/media/libmediametrics/aidl/android/media/IMediaMetricsService.aidl
+[ 65% 46197/70835] //external/lptools:lptools clang++ lptools.cc
+[ 65% 46198/70835] //frameworks/av/services/mediacodec:mediaswcodec clang++ main_swcodecservice.cpp [com.android.media.swcodec]
+[ 65% 46199/70835] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetrics.cpp
+[ 65% 46200/70835] //frameworks/av/media/libmediametrics:libmediametrics clang++ MediaMetricsItem.cpp
+[ 65% 46201/70835] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang++ android/media/IMediaMetricsService.cpp
+[ 65% 46202/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/IMediaTranscodingService.aidl
+[ 65% 46203/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClient.aidl
+[ 65% 46204/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl:31.1-10: The interface 'ITranscodingClientCallback' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 65% 46205/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:27.1-13: Enum values should be named in upper case: kNoError [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:28.1-22: Enum values should be named in upper case: kDroppedByService [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:29.1-24: Enum values should be named in upper case: kServiceUnavailable [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:32.1-23: Enum values should be named in upper case: kPrivateErrorFirst [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:33.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:34.1-15: Enum values should be named in upper case: kMalformed [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:35.1-17: Enum values should be named in upper case: kUnsupported [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:36.1-22: Enum values should be named in upper case: kInvalidParameter [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:37.1-22: Enum values should be named in upper case: kInvalidOperation [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:38.1-13: Enum values should be named in upper case: kErrorIO [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:39.1-27: Enum values should be named in upper case: kInsufficientResources [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:40.1-21: Enum values should be named in upper case: kWatchdogTimeout [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:41.1-22: Enum values should be named in upper case: kUidGoneCancelled [-Wconst-name]
+[ 65% 46206/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:27.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:28.1-9: Enum values should be named in upper case: kLow [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:32.1-12: Enum values should be named in upper case: kNormal [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:36.1-10: Enum values should be named in upper case: kHigh [-Wconst-name]
+[ 65% 46207/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionStats.aidl
+[ 65% 46208/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:26.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:27.1-22: Enum values should be named in upper case: kVideoTranscoding [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:28.1-22: Enum values should be named in upper case: kImageTranscoding [-Wconst-name]
+[ 65% 46209/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:26.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:27.1-9: Enum values should be named in upper case: kAvc [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:28.1-10: Enum values should be named in upper case: kHevc [-Wconst-name]
+[ 65% 46210/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl:42.30-40: The enum field 'codecType' has no explicit value. [-Wenum-explicit-default]
+[ 65% 46211/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionParcel.aidl
+[ 65% 46212/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:79.20-36: The enum field 'transcodingType' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:92.31-40: The enum field 'priority' has no explicit value. [-Wenum-explicit-default]
+[ 65% 46213/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingResultParcel.aidl
+[ 65% 46214/70835] AIDL Java frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingTestConfig.aidl
+[ 65% 46215/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/IMediaTranscodingService.aidl
+[ 65% 46216/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClient.aidl
+[ 65% 46217/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/ITranscodingClientCallback.aidl:31.1-10: The interface 'ITranscodingClientCallback' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 65% 46218/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:27.1-13: Enum values should be named in upper case: kNoError [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:28.1-22: Enum values should be named in upper case: kDroppedByService [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:29.1-24: Enum values should be named in upper case: kServiceUnavailable [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:32.1-23: Enum values should be named in upper case: kPrivateErrorFirst [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:33.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:34.1-15: Enum values should be named in upper case: kMalformed [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:35.1-17: Enum values should be named in upper case: kUnsupported [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:36.1-22: Enum values should be named in upper case: kInvalidParameter [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:37.1-22: Enum values should be named in upper case: kInvalidOperation [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:38.1-13: Enum values should be named in upper case: kErrorIO [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:39.1-27: Enum values should be named in upper case: kInsufficientResources [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:40.1-21: Enum values should be named in upper case: kWatchdogTimeout [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingErrorCode.aidl:41.1-22: Enum values should be named in upper case: kUidGoneCancelled [-Wconst-name]
+[ 65% 46219/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:27.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:28.1-9: Enum values should be named in upper case: kLow [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:32.1-12: Enum values should be named in upper case: kNormal [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionPriority.aidl:36.1-10: Enum values should be named in upper case: kHigh [-Wconst-name]
+[ 65% 46220/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionStats.aidl
+[ 65% 46221/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:26.1-13: Enum values should be named in upper case: kUnknown [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:27.1-22: Enum values should be named in upper case: kVideoTranscoding [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingType.aidl:28.1-22: Enum values should be named in upper case: kImageTranscoding [-Wconst-name]
+[ 65% 46222/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:26.1-17: Enum values should be named in upper case: kUnspecified [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:27.1-9: Enum values should be named in upper case: kAvc [-Wconst-name]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoCodecType.aidl:28.1-10: Enum values should be named in upper case: kHevc [-Wconst-name]
+[ 65% 46223/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingVideoTrackFormat.aidl:42.30-40: The enum field 'codecType' has no explicit value. [-Wenum-explicit-default]
+[ 65% 46224/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingSessionParcel.aidl
+[ 65% 46225/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:79.20-36: The enum field 'transcodingType' has no explicit value. [-Wenum-explicit-default]
+WARNING: frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingRequestParcel.aidl:92.31-40: The enum field 'priority' has no explicit value. [-Wenum-explicit-default]
+[ 65% 46226/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingResultParcel.aidl
+[ 65% 46227/70835] AIDL ndk frameworks/av/media/libmediatranscoding/aidl/android/media/TranscodingTestConfig.aidl
+[ 65% 46228/70835] //frameworks/av/services/mediametrics:mediametrics clang++ main_mediametrics.cpp
+[ 65% 46229/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/IMediaTranscodingService.cpp [com.android.media]
+[ 65% 46230/70835] //frameworks/av/media/libmediametrics:mediametricsservice-aidl-cpp clang-tidy android/media/IMediaMetricsService.cpp
+[ 65% 46231/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClient.cpp [com.android.media]
+[ 65% 46232/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/IMediaTranscodingService.cpp [com.android.media]
+[ 65% 46233/70835] //frameworks/compile/slang:llvm-rs-cc clang++ slang_rs_object_ref_count.cpp [linux_glibc]
+[ 65% 46234/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClientCallback.cpp [com.android.media]
+[ 65% 46235/70835] //frameworks/compile/slang:llvm-rs-cc link llvm-rs-cc [linux_glibc]
+[ 65% 46236/70835] //frameworks/compile/slang:llvm-rs-cc install llvm-rs-cc [linux_glibc]
+[ 65% 46237/70835] //frameworks/av/media/libstagefright/filters:libstagefright_mediafilter llvm-rs-cc
+warning: Renderscript is deprecated: Please refer to the migration guide (https://developer.android.com/guide/topics/renderscript/migration-guide) for the proposed alternatives.
+[ 65% 46238/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 65% 46239/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 65% 46240/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 65% 46241/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 65% 46242/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionStats.cpp [com.android.media]
+[ 65% 46243/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/ITranscodingClient.cpp [com.android.media]
+[ 65% 46244/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingType.cpp [com.android.media]
+[ 65% 46245/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingType.cpp [com.android.media]
+[ 65% 46246/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingVideoCodecType.cpp [com.android.media]
+[ 65% 46247/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingVideoCodecType.cpp [com.android.media]
+[ 65% 46248/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingVideoTrackFormat.cpp [com.android.media]
+[ 65% 46249/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/ITranscodingClientCallback.cpp [com.android.media]
+[ 65% 46250/70835] //frameworks/av/services/mediametrics:mediametrics clang-tidy main_mediametrics.cpp
+[ 65% 46251/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionParcel.cpp [com.android.media]
+[ 65% 46252/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionStats.cpp [com.android.media]
+[ 65% 46253/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingRequestParcel.cpp [com.android.media]
+[ 65% 46254/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingResultParcel.cpp [com.android.media]
+[ 65% 46255/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingVideoTrackFormat.cpp [com.android.media]
+[ 65% 46256/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingTestConfig.cpp [com.android.media]
+[ 65% 46257/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionParcel.cpp [com.android.media]
+[ 65% 46258/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingRequestParcel.cpp [com.android.media]
+[ 65% 46259/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingResultParcel.cpp [com.android.media]
+[ 65% 46260/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/IMediaTranscodingService.cpp [com.android.media]
+[ 65% 46261/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClientCallback.cpp [com.android.media]
+[ 65% 46262/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/ITranscodingClient.cpp [com.android.media]
+[ 65% 46263/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingTestConfig.cpp [com.android.media]
+[ 65% 46264/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform static link mediatranscoding_aidl_interface-ndk_platform.a [com.android.media]
+[ 65% 46265/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 65% 46266/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingErrorCode.cpp [com.android.media]
+[ 65% 46267/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 65% 46268/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang-tidy android/media/TranscodingSessionPriority.cpp [com.android.media]
+[ 65% 46269/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-ndk_platform clang++ android/media/TranscodingSessionStats.cpp [com.android.media]
+== STATS 17:25:06Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   79G   67G  55% /
+/dev/root       146G   80G   67G  55% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3711        1482          50       10795       11914
+Mem:           15988        3362        1380          50       11245       12263
 Swap:              0           0           0
