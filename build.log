@@ -64249,9 +64249,291 @@ out/soong/.intermediates/frameworks/base/tools/codegen/codegen-version-info/linu
 [ 81% 58078/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout for turbine
 [ 81% 58079/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout turbine [apex30]
 [ 81% 58080/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout for turbine [apex30]
-== STATS 18:22:51Z
+[ 81% 58081/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout javac [apex30]
+[ 81% 58082/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout for javac [apex30]
+[ 81% 58083/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout javac
+[ 81% 58084/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout for javac
+[ 82% 58085/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout turbine [apex30]
+[ 82% 58086/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout for turbine [apex30]
+[ 82% 58087/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation turbine
+[ 82% 58088/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation for turbine
+[ 82% 58089/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout javac [apex30]
+[ 82% 58090/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout for javac [apex30]
+[ 82% 58091/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation javac
+[ 82% 58092/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation for javac
+[ 82% 58093/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation turbine [apex30]
+[ 82% 58094/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation for turbine [apex30]
+[ 82% 58095/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader turbine
+[ 82% 58096/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader for turbine
+[ 82% 58097/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation javac [apex30]
+[ 82% 58098/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation for javac [apex30]
+[ 82% 58099/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader javac
+[ 82% 58100/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader for javac
+[ 82% 58101/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils turbine
+[ 82% 58102/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils for turbine
+[ 82% 58103/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils javac
+[ 82% 58104/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils for javac
+[ 82% 58105/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader turbine [apex30]
+[ 82% 58106/70835] //frameworks/base:platformprotos javac [linux_glibc common]
+[ 82% 58107/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader for turbine [apex30]
+[ 82% 58108/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader javac [apex30]
+[ 82% 58109/70835] //prebuilts/sdk/current/androidx:androidx.media_media turbine
+[ 82% 58110/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader for javac [apex30]
+[ 82% 58111/70835] //prebuilts/sdk/current/androidx:androidx.media_media for turbine
+[ 82% 58112/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils turbine [apex30]
+[ 82% 58113/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils for turbine [apex30]
+[ 82% 58114/70835] //prebuilts/sdk/current/androidx:androidx.media_media javac
+[ 82% 58115/70835] //prebuilts/sdk/current/androidx:androidx.media_media for javac
+[ 82% 58116/70835] //prebuilts/sdk/current/androidx:androidx.media_media turbine [apex30]
+[ 82% 58117/70835] //prebuilts/sdk/current/androidx:androidx.media_media for turbine [apex30]
+[ 82% 58118/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils javac [apex30]
+[ 82% 58119/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils for javac [apex30]
+[ 82% 58120/70835] //prebuilts/sdk/current/androidx:androidx.media_media javac [apex30]
+[ 82% 58121/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common turbine [apex30]
+[ 82% 58122/70835] //prebuilts/sdk/current/androidx:androidx.media_media for javac [apex30]
+[ 82% 58123/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common for turbine [apex30]
+[ 82% 58124/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette turbine
+[ 82% 58125/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common javac [apex30]
+[ 82% 58126/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx turbine [apex30]
+[ 82% 58127/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common for javac [apex30]
+[ 82% 58128/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette for turbine
+[ 82% 58129/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx for turbine [apex30]
+[ 82% 58130/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette javac
+[ 82% 58131/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview turbine
+[ 82% 58132/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette for javac
+[ 82% 58133/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview for turbine
+[ 82% 58134/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx javac [apex30]
+[ 82% 58135/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx for javac [apex30]
+[ 82% 58136/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime turbine [apex30]
+[ 82% 58137/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime for turbine [apex30]
+[ 82% 58138/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime javac [apex30]
+[ 82% 58139/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview javac
+[ 82% 58140/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime for javac [apex30]
+[ 82% 58141/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview turbine [apex30]
+[ 82% 58142/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview for javac
+[ 82% 58143/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview for turbine [apex30]
+[ 82% 58144/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx turbine [apex30]
+[ 82% 58145/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx for turbine [apex30]
+[ 82% 58146/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout turbine
+[ 82% 58147/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout for turbine
+[ 82% 58148/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview javac [apex30]
+[ 82% 58149/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview for javac [apex30]
+[ 82% 58150/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx javac [apex30]
+[ 82% 58151/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx for javac [apex30]
+[ 82% 58152/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout turbine [apex30]
+[ 82% 58153/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout for turbine [apex30]
+[ 82% 58154/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout javac
+[ 82% 58155/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout for javac
+[ 82% 58156/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout turbine
+[ 82% 58157/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout javac [apex30]
+[ 82% 58158/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout for turbine
+[ 82% 58159/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout for javac [apex30]
+[ 82% 58160/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout turbine [apex30]
+[ 82% 58161/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout for turbine [apex30]
+[ 82% 58162/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout javac
+[ 82% 58163/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout for javac
+[ 82% 58164/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition turbine
+[ 82% 58165/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition for turbine
+[ 82% 58166/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout javac [apex30]
+[ 82% 58167/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout for javac [apex30]
+[ 82% 58168/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition turbine [apex30]
+[ 82% 58169/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition for turbine [apex30]
+[ 82% 58170/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition javac
+[ 82% 58171/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition for javac
+[ 82% 58172/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable turbine
+[ 82% 58173/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable for turbine
+[ 82% 58174/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition javac [apex30]
+[ 82% 58175/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition for javac [apex30]
+[ 82% 58176/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable turbine [apex30]
+[ 82% 58177/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable for turbine [apex30]
+[ 82% 58178/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable javac
+[ 82% 58179/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable for javac
+[ 82% 58180/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated turbine
+[ 82% 58181/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated for turbine
+[ 82% 58182/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable javac [apex30]
+[ 82% 58183/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated turbine [apex30]
+[ 82% 58184/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable for javac [apex30]
+[ 82% 58185/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated for turbine [apex30]
+[ 82% 58186/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated javac
+[ 82% 58187/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources turbine
+[ 82% 58188/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources for turbine
+[ 82% 58189/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated for javac
+[ 82% 58190/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources turbine [apex30]
+[ 82% 58191/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources for turbine [apex30]
+[ 82% 58192/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources javac
+[ 82% 58193/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources for javac
+[ 82% 58194/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources javac [apex30]
+[ 82% 58195/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated javac [apex30]
+[ 82% 58196/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated for javac [apex30]
+[ 82% 58197/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources for javac [apex30]
+[ 82% 58198/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager turbine
+[ 82% 58199/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for turbine
+[ 82% 58200/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager javac
+[ 82% 58201/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager turbine [apex30]
+[ 82% 58202/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for javac
+[ 82% 58203/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for turbine [apex30]
+[ 82% 58204/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment turbine
+[ 82% 58205/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for turbine
+[ 82% 58206/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager javac [apex30]
+[ 82% 58207/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment turbine [apex30]
+[ 82% 58208/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for turbine [apex30]
+[ 82% 58209/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment javac
+[ 82% 58210/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat turbine
+[ 82% 58211/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for turbine
+[ 82% 58212/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for javac
+[ 82% 58213/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat turbine [apex30]
+[ 82% 58214/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for turbine [apex30]
+[ 82% 58215/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat javac
+[ 82% 58216/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for javac
+[ 82% 58217/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat javac [apex30]
+[ 82% 58218/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment javac [apex30]
+[ 82% 58219/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx turbine [apex30]
+[ 82% 58220/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx for turbine [apex30]
+[ 82% 58221/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx javac [apex30]
+[ 82% 58222/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback turbine
+[ 82% 58223/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for turbine
+[ 82% 58224/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback turbine [apex30]
+[ 82% 58225/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for turbine [apex30]
+[ 82% 58226/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback javac
+[ 82% 58227/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for javac
+[ 82% 58228/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter turbine
+[ 82% 58229/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter for turbine
+[ 82% 58230/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment turbine [apex30]
+[ 82% 58231/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback javac [apex30]
+[ 82% 58232/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment for turbine [apex30]
+[ 82% 58233/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter javac
+[ 82% 58234/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter for javac
+[ 82% 58235/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment javac [apex30]
+[ 82% 58236/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx turbine [apex30]
+[ 82% 58237/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx for turbine [apex30]
+[ 82% 58238/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference turbine
+[ 82% 58239/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference for turbine
+[ 82% 58240/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx javac [apex30]
+[ 82% 58241/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference turbine [apex30]
+[ 82% 58242/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference for turbine [apex30]
+[ 82% 58243/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference javac
+[ 82% 58244/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core turbine
+[ 82% 58245/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference for javac
+[ 82% 58246/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core for turbine
+[ 82% 58247/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference javac [apex30]
+[ 82% 58248/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference turbine [apex30]
+[ 82% 58249/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference for turbine [apex30]
+[ 82% 58250/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders turbine
+[ 82% 58251/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders for turbine
+[ 82% 58252/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference javac [apex30]
+[ 82% 58253/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders javac
+[ 82% 58254/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view turbine
+[ 82% 58255/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 turbine
+[ 82% 58256/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view for turbine
+[ 82% 58257/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for turbine
+[ 82% 58258/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core javac
+[ 82% 58259/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core for javac
+[ 82% 58260/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders for javac
+[ 82% 58261/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 turbine [apex30]
+[ 82% 58262/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view javac
+[ 82% 58263/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for turbine [apex30]
+[ 82% 58264/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager for javac [apex30]
+[ 82% 58265/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment for javac [apex30]
+[ 82% 58266/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view for javac
+[ 82% 58267/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat for javac [apex30]
+[ 82% 58268/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx for javac [apex30]
+[ 82% 58269/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback for javac [apex30]
+[ 82% 58270/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment for javac [apex30]
+[ 82% 58271/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference for javac [apex30]
+[ 82% 58272/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx for javac [apex30]
+[ 82% 58273/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 javac
+[ 82% 58274/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference for javac [apex30]
+[ 82% 58275/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for javac
+[ 82% 58276/70835] //system/apex/apexd:apex_aidl_interface-java for turbine
+[ 82% 58277/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 javac [apex30]
+[ 82% 58278/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 for javac [apex30]
+[ 82% 58279/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime turbine
+[ 82% 58280/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime for turbine
+[ 82% 58281/70835] //external/jacoco:jacocoagent turbine
+[ 82% 58282/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime javac
+[ 82% 58283/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime for javac
+[ 82% 58284/70835] //external/jacoco:jacocoagent for turbine
+[ 82% 58285/70835] //external/libphonenumber:libphonenumber-nogeocoder turbine
+[ 82% 58286/70835] //external/libphonenumber:libphonenumber-nogeocoder for turbine
+[ 82% 58287/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx turbine
+[ 82% 58288/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx for turbine
+[ 82% 58289/70835] //external/protobuf:libprotobuf-java-nano turbine
+[ 82% 58290/70835] //external/protobuf:libprotobuf-java-nano for turbine
+[ 82% 58291/70835] //external/protobuf:libprotobuf-java-nano turbine [apex30]
+[ 82% 58292/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx javac
+[ 82% 58293/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx for javac
+[ 82% 58294/70835] //external/protobuf:libprotobuf-java-nano for turbine [apex30]
+[ 82% 58295/70835] //frameworks/base/proto:framework-protos turbine
+[ 82% 58296/70835] //frameworks/base/proto:framework-protos for turbine
+[ 82% 58297/70835] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk turbine
+[ 82% 58298/70835] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk for turbine
+[ 82% 58299/70835] //frameworks/base/proto:framework-protos jarjar
+[ 82% 58300/70835] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk turbine [apex29]
+[ 82% 58301/70835] //packages/modules/common/java/com/android/modules/annotation:modules-annotation-minsdk for turbine [apex29]
+[ 82% 58302/70835] //frameworks/base/proto:framework-protos javac
+[ 82% 58303/70835] //frameworks/base/proto:framework-protos for javac
+[ 82% 58304/70835] //build/make/tools/releasetools:ota_metadata_proto_java turbine
+[ 82% 58305/70835] //build/make/tools/releasetools:ota_metadata_proto_java for turbine
+[ 82% 58306/70835] //tools/metalava:metalava javac [linux_glibc common]
+[ 82% 58307/70835] //build/make/tools/releasetools:ota_metadata_proto_java jarjar
+[ 82% 58308/70835] //frameworks/base/proto:framework-protos jarjar
+[ 82% 58309/70835] //frameworks/base:platformprotos for javac [linux_glibc common]
+[ 82% 58310/70835] //build/make/tools/releasetools:ota_metadata_proto_java javac
+[ 82% 58311/70835] //build/make/tools/releasetools:ota_metadata_proto_java for javac
+[ 82% 58312/70835] //tools/metalava:stub-annotations turbine
+[ 82% 58313/70835] //tools/metalava:stub-annotations for turbine
+[ 82% 58314/70835] //tools/metalava:metalava for javac [linux_glibc common]
+[ 82% 58315/70835] //tools/platform-compat/java/android/processor/compat/unsupportedappusage:unsupportedappusage-annotation-processor-lib for javac [linux_glibc common]
+[ 82% 58316/70835] //build/make/tools/releasetools:ota_metadata_proto_java jarjar
+[ 82% 58317/70835] //tools/platform-compat/java/android/processor/compat/unsupportedappusage:unsupportedappusage-annotation-processor for resources [linux_glibc common]
+[ 82% 58318/70835] //tools/metalava:metalava for resources [linux_glibc common]
+[ 82% 58319/70835] //tools/metalava:metalava install metalava.jar [linux_glibc common]
+[ 82% 58320/70835] //tools/metalava:metalava install metalava [linux_glibc]
+[ 82% 58321/70835] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor javac [linux_glibc common]
+[ 82% 58322/70835] //system/tools/xsdc:xsdc javac [linux_glibc common]
+[ 82% 58323/70835] //tools/metalava:private-stub-annotations generate private-stub-annotations.srcjar
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.temp/sbox/5eb81331775de2be5d0c2cfd237edca3d86b9209/tools/out/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 82% 58324/70835] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor for javac [linux_glibc common]
+[ 82% 58325/70835] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor for resources [linux_glibc common]
+[ 82% 58326/70835] //system/tools/xsdc:xsdc for javac [linux_glibc common]
+[ 82% 58327/70835] //system/tools/xsdc:xsdc install xsdc.jar [linux_glibc common]
+[ 82% 58328/70835] //system/tools/xsdc:xsdc install xsdc [linux_glibc]
+[ 82% 58329/70835] //system/apex/apexd:apex-info-list xsdc system/apex/apexd/ApexInfoList.xsd
+[ 82% 58330/70835] //art/odrefresh:art-apex-cache-info xsdc art/odrefresh/CacheInfo.xsd
+[ 82% 58331/70835] //hardware/interfaces/audio/7.0/config:audio_policy_configuration_V7_0 xsdc hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd
+[ 82% 58332/70835] //hardware/interfaces/audio/7.0/config:audio_policy_configuration_V7_0_enums xsdc hardware/interfaces/audio/7.0/config/audio_policy_configuration.xsd
+[ 82% 58333/70835] //hardware/interfaces/audio/common/7.0:android.hardware.audio.common@7.0-enums clang++ cpp/android_audio_policy_configuration_V7_0_enums.cpp
+[ 82% 58334/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ 7.0/HidlUtils.cpp
+[ 82% 58335/70835] //frameworks/base/tools/protologtool:protologtool-lib kotlinc [linux_glibc common]
+[ 82% 58336/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ HidlUtilsCommon.cpp
+[ 82% 58337/70835] //hardware/interfaces/audio/common/all-versions/default:android.hardware.audio.common@7.0-util clang++ UuidUtils.cpp
+[ 82% 58338/70835] //packages/modules/Wifi/service/coex-table-parser:coex-table-parser xsdc packages/modules/Wifi/service/coex-table-parser/coex_table.xsd
+[ 82% 58339/70835] //frameworks/base/services/core/xsd:device-state-config xsdc frameworks/base/services/core/xsd/device-state-config/device-state-config.xsd
+[ 82% 58340/70835] //hardware/interfaces/audio/core/all-versions/default/util:android.hardware.audio@7.0-util clang++ CoreUtils.cpp
+[ 82% 58341/70835] //frameworks/base/services/core/xsd:display-device-config xsdc frameworks/base/services/core/xsd/display-device-config/display-device-config.xsd
+[ 82% 58342/70835] //frameworks/base/services/core/xsd:display-layout-config xsdc frameworks/base/services/core/xsd/display-layout-config/display-layout-config.xsd
+[ 82% 58343/70835] //system/apex/apexd:libapexd clang++ apex_database.cpp
+[ 82% 58344/70835] //libcore:java-current-stubs-source metalava merged
+[ 82% 58345/70835] //libcore:java.current.stubs turbine
+[ 82% 58346/70835] //libcore:java.current.stubs for turbine
+[ 82% 58347/70835] //system/apex/apexd:libapexd clang-tidy apex_database.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+[ 82% 58348/70835] //system/apex/apexd:libapexd clang++ apexd.cpp
+[ 82% 58349/70835] //system/apex/apexd:libapexd clang++ apexd_lifecycle.cpp
+[ 82% 58350/70835] //system/apex/apexd:libapexd clang++ apexd_loop.cpp
+[ 82% 58351/70835] //system/apex/apexd:libapexd clang-tidy apexd_lifecycle.cpp
+== STATS 18:25:53Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   91G   55G  63% /
+/dev/root       146G   92G   55G  63% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5647        1418          52        8922       10008
+Mem:           15988        5755        1359          52        8874        9902
 Swap:              0           0           0
