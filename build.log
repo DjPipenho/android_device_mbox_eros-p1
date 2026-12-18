@@ -34767,9 +34767,620 @@ depmod: WARNING: could not open modules.builtin at /home/runner/work/android_dev
 [ 48% 34470/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_imdct_synth.cpp
 [ 48% 34471/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_seek_synch.cpp
 [ 48% 34472/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_polyphase_filter_window_gcc.s
-== STATS 16:30:27Z
+[ 48% 34473/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_equalizer.cpp
+[ 48% 34474/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_reorder.cpp
+[ 48% 34475/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_mdct_18_gcc.s
+[ 48% 34476/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_dct_9_gcc.s
+[ 48% 34477/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_dct_16_gcc.s
+[ 48% 34478/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_normalize.cpp
+[ 48% 34479/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_stereo_proc.cpp
+[ 48% 34480/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_alias_reduction.cpp
+[ 48% 34481/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_crc.cpp
+[ 48% 34482/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec static link libstagefright_mp3dec.a
+[ 48% 34483/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_decode_header.cpp
+[ 48% 34484/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_getbits.cpp
+[ 48% 34485/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_decode_huff_cw.cpp
+[ 48% 34486/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_dequantize_sample.cpp
+[ 48% 34487/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_main_data_size.cpp
+[ 48% 34488/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_side_info.cpp
+[ 48% 34489/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_framedecoder.cpp
+[ 48% 34490/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_get_scale_data.cpp
+[ 48% 34491/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_get_scale_factors.cpp
+[ 48% 34492/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_get_scale_factors.cpp
+[ 48% 34493/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_huffman_decoding.cpp
+[ 48% 34494/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_tables.cpp
+[ 48% 34495/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_huffman_parsing.cpp
+[ 48% 34496/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mdct_6.cpp
+[ 48% 34497/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_mpeg2_stereo_proc.cpp
+[ 48% 34498/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_dct_6.cpp
+[ 48% 34499/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_imdct_synth.cpp
+[ 48% 34500/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_poly_phase_synthesis.cpp
+[ 48% 34501/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_seek_synch.cpp
+[ 48% 34502/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_polyphase_filter_window_gcc.s
+[ 48% 34503/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_equalizer.cpp
+[ 48% 34504/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_mdct_18_gcc.s
+[ 48% 34505/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_dct_9_gcc.s
+[ 48% 34506/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_reorder.cpp
+[ 48% 34507/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang src/asm/pvmp3_dct_16_gcc.s
+[ 48% 34508/70835] //frameworks/av/media/libstagefright/codecs/aacdec:libstagefright_soft_aacdec clang++ DrcPresModeWrap.cpp
+[ 48% 34509/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec clang++ src/pvmp3_stereo_proc.cpp
+[ 48% 34510/70835] //frameworks/av/media/codecs/mp3dec:libstagefright_mp3dec static link libstagefright_mp3dec.a
+[ 48% 34511/70835] //frameworks/av/media/libstagefright/codecs/amrnb/dec:libstagefright_soft_amrdec clang++ SoftAMR.cpp
+[ 48% 34512/70835] //frameworks/av/media/libstagefright/codecs/aacenc:libstagefright_soft_aacenc clang++ SoftAACEncoder2.cpp
+[ 48% 34513/70835] //frameworks/av/media/libstagefright/codecs/amrnb/enc:libstagefright_soft_amrnbenc clang++ SoftAMRNBEncoder.cpp
+[ 48% 34514/70835] //frameworks/av/media/libstagefright/codecs/aacdec:libstagefright_soft_aacdec clang++ SoftAAC2.cpp
+[ 48% 34515/70835] //frameworks/av/media/libstagefright/codecs/amrwbenc:libstagefright_soft_amrwbenc clang++ SoftAMRWBEncoder.cpp
+[ 48% 34516/70835] //frameworks/av/media/libstagefright/codecs/avcdec:libstagefright_soft_avcdec clang++ SoftAVCDec.cpp
+[ 48% 34517/70835] //frameworks/av/media/libstagefright/codecs/avcenc:libstagefright_soft_avcenc clang++ SoftAVCEnc.cpp
+[ 48% 34518/70835] //frameworks/av/media/libstagefright/codecs/flac/dec:libstagefright_soft_flacdec clang++ SoftFlacDecoder.cpp
+[ 48% 34519/70835] //frameworks/av/media/libstagefright/codecs/flac/enc:libstagefright_soft_flacenc clang++ SoftFlacEncoder.cpp
+[ 48% 34520/70835] //frameworks/av/media/libstagefright/codecs/gsm/dec:libstagefright_soft_gsmdec clang++ SoftGSM.cpp
+[ 48% 34521/70835] //frameworks/av/media/libstagefright/codecs/g711/dec:libstagefright_soft_g711dec clang++ SoftG711.cpp
+[ 48% 34522/70835] //frameworks/av/media/libstagefright/codecs/mp3dec:libstagefright_soft_mp3dec clang++ SoftMP3.cpp
+[ 48% 34523/70835] //frameworks/av/media/libstagefright/codecs/hevcdec:libstagefright_soft_hevcdec clang++ SoftHEVC.cpp
+[ 48% 34524/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/dec:libstagefright_soft_mpeg4dec clang++ SoftMPEG4.cpp
+[ 48% 34525/70835] //frameworks/av/media/libstagefright/codecs/mpeg2dec:libstagefright_soft_mpeg2dec clang++ SoftMPEG2.cpp
+[ 48% 34526/70835] //frameworks/av/media/libstagefright/codecs/opus/dec:libstagefright_soft_opusdec clang++ SoftOpus.cpp
+[ 48% 34527/70835] //frameworks/av/media/libstagefright/codecs/m4v_h263/enc:libstagefright_soft_mpeg4enc clang++ SoftMPEG4Encoder.cpp
+[ 48% 34528/70835] //frameworks/av/media/libstagefright/codecs/raw:libstagefright_soft_rawdec clang++ SoftRaw.cpp
+[ 48% 34529/70835] //frameworks/av/media/libstagefright/codecs/vorbis/dec:libstagefright_soft_vorbisdec clang++ SoftVorbis.cpp
+[ 48% 34530/70835] //frameworks/av/media/libstagefright/codecs/on2/dec:libstagefright_soft_vpxdec clang++ SoftVPX.cpp
+[ 48% 34531/70835] //frameworks/av/media/libstagefright/codecs/on2/enc:libstagefright_soft_vpxenc clang++ SoftVPXEncoder.cpp
+[ 48% 34532/70835] //packages/modules/StatsD/framework:libstats_jni clang++ jni/android_util_StatsLog.cpp [apex30]
+[ 48% 34533/70835] //frameworks/av/media/libstagefright/codecs/on2/enc:libstagefright_soft_vpxenc clang++ SoftVP8Encoder.cpp
+[ 48% 34534/70835] //system/memory/lmkd:libstatslogc clang++ statslog.cpp
+[ 48% 34535/70835] //system/memory/lmkd:libstatslogc static link libstatslogc.a
+[ 48% 34536/70835] //frameworks/av/media/libstagefright/codecs/on2/enc:libstagefright_soft_vpxenc clang++ SoftVP9Encoder.cpp
+[ 48% 34537/70835] //system/core/libstats/push_compat:libstatspush_compat clang statsd_writer.c [apex29]
+[ 48% 34538/70835] //system/core/libstats/push_compat:libstatspush_compat clang stats_event_list.c [apex29]
+[ 48% 34539/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_buffer_writer.c
+[ 48% 34540/70835] //frameworks/av/media/libstagefright/omx:libstagefright_softomx_plugin clang++ SoftOMXPlugin.cpp
+[ 48% 34541/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_event.c
+[ 48% 34542/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_socket.c
+[ 48% 34543/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_buffer_writer.c [apex30]
+[ 48% 34544/70835] //system/core/libstats/pull_lazy:libstatspull_lazy clang++ libstatspull_lazy.cpp
+[ 48% 34545/70835] //system/core/libstats/pull_lazy:libstatspull_lazy static link libstatspull_lazy.a
+[ 48% 34546/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang statsd_writer.c
+[ 48% 34547/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_socket.c [apex30]
+[ 48% 34548/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang statsd_writer.c [apex30]
+[ 48% 34549/70835] //packages/modules/StatsD/lib/libstatssocket:libstatssocket clang stats_event.c [apex30]
+[ 48% 34550/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_guard.cpp
+[ 48% 34551/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_pure_virtual.cpp
+[ 48% 34552/70835] //bionic/libc:libstdc++ clang++ bionic/new.cpp
+[ 48% 34553/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_guard.cpp
+[ 48% 34554/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_pure_virtual.cpp
+[ 48% 34555/70835] //bionic/libc:libstdc++ clang++ bionic/new.cpp
+[ 48% 34556/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_guard.cpp [apex10000]
+[ 48% 34557/70835] //system/core/libstats/socket_lazy:libstatssocket_lazy clang++ libstatssocket_lazy.cpp
+[ 48% 34558/70835] //system/core/libstats/push_compat:libstatspush_compat clang++ StatsEventCompat.cpp [apex29]
+[ 48% 34559/70835] //system/core/libstats/socket_lazy:libstatssocket_lazy static link libstatssocket_lazy.a
+[ 48% 34560/70835] //system/core/libstats/push_compat:libstatspush_compat static link libstatspush_compat.a [apex29]
+[ 48% 34561/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_pure_virtual.cpp [apex10000]
+[ 48% 34562/70835] //bionic/libc:libstdc++ clang++ bionic/new.cpp [apex10000]
+[ 48% 34563/70835] //system/core/libstats/socket_lazy:libstatssocket_lazy clang++ libstatssocket_lazy.cpp
+[ 48% 34564/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_guard.cpp
+[ 48% 34565/70835] //bionic/libc:libstdc++.arm.map write genrule.sbox.textproto
+[ 48% 34566/70835] //bionic/libc:libstdc++ clang++ bionic/__cxa_pure_virtual.cpp
+[ 48% 34567/70835] //system/core/libstats/socket_lazy:libstatssocket_lazy static link libstatssocket_lazy.a
+[ 48% 34568/70835] //system/core/storaged:libstoraged write aidl.sbox.textproto
+[ 48% 34569/70835] //bionic/libc:libstdc++ clang++ bionic/new.cpp
+[ 48% 34570/70835] //system/core/libsuspend:libsuspend clang autosuspend.c
+[ 48% 34571/70835] //system/core/libsync:libsync_headers install sync.h
+[ 48% 34572/70835] //system/core/libsync:libsync clang sync.c
+[ 48% 34573/70835] //bootable/recovery/minui:libminui static link libminui.a
+[ 48% 34574/70835] //system/core/libsync:libsync clang sync.c
+[ 48% 34575/70835] //bionic/libc/system_properties:libsystemproperties clang++ context_node.cpp
+[ 48% 34576/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_serialized.cpp
+[ 48% 34577/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_split.cpp
+[ 48% 34578/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_info.cpp
+[ 48% 34579/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_area.cpp
+[ 48% 34580/70835] //bionic/libc/system_properties:libsystemproperties clang++ context_node.cpp [apex10000]
+[ 48% 34581/70835] //bionic/libc/system_properties:libsystemproperties clang++ system_properties.cpp
+[ 48% 34582/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_split.cpp [apex10000]
+[ 48% 34583/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_serialized.cpp [apex10000]
+[ 48% 34584/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_info.cpp [apex10000]
+[ 48% 34585/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_area.cpp [apex10000]
+[ 48% 34586/70835] //bionic/libc/system_properties:libsystemproperties clang++ context_node.cpp
+[ 48% 34587/70835] //bionic/libc/system_properties:libsystemproperties clang++ system_properties.cpp [apex10000]
+[ 48% 34588/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_serialized.cpp
+[ 48% 34589/70835] //bionic/libc/system_properties:libsystemproperties clang++ contexts_split.cpp
+[ 48% 34590/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_info.cpp
+[ 48% 34591/70835] //system/core/libsuspend:libsuspend clang++ autosuspend_wakeup_count.cpp
+[ 48% 34592/70835] //system/core/libsuspend:libsuspend static link libsuspend.a
+[ 48% 34593/70835] //bionic/libc/system_properties:libsystemproperties clang++ prop_area.cpp
+[ 48% 34594/70835] //bionic/libc/system_properties:libsystemproperties clang++ system_properties.cpp
+[ 48% 34595/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp
+[ 48% 34596/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp
+[ 48% 34597/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp
+[ 48% 34598/70835] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp
+[ 48% 34599/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkListener.cpp
+[ 48% 34600/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp
+[ 48% 34601/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkCommand.cpp
+[ 48% 34602/70835] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp
+[ 48% 34603/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkListener.cpp
+[ 48% 34604/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketClient.cpp
+[ 48% 34605/70835] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp
+[ 48% 34606/70835] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp [apex30]
+[ 48% 34607/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkEvent.cpp
+[ 48% 34608/70835] //system/core/libsysutils:libsysutils clang-tidy src/ServiceManager.cpp
+[ 48% 34609/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp [apex30]
+[ 48% 34610/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp [apex30]
+[ 48% 34611/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketListener.cpp
+[ 48% 34612/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkListener.cpp [apex30]
+[ 48% 34613/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp [apex30]
+[ 48% 34614/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkCommand.cpp [apex30]
+[ 48% 34615/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp [apex30]
+[ 48% 34616/70835] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp [apex30]
+[ 48% 34617/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkListener.cpp [apex30]
+[ 48% 34618/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketClient.cpp [apex30]
+[ 48% 34619/70835] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp [apex30]
+[ 48% 34620/70835] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp [apex29]
+[ 48% 34621/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketListener.cpp [apex30]
+[ 48% 34622/70835] //system/core/libsysutils:libsysutils clang-tidy src/ServiceManager.cpp [apex30]
+[ 48% 34623/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp [apex29]
+[ 48% 34624/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp [apex29]
+[ 48% 34625/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkEvent.cpp [apex30]
+[ 48% 34626/70835] //system/core/libsysutils:libsysutils static link libsysutils.a [apex30]
+[ 48% 34627/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkListener.cpp [apex29]
+[ 48% 34628/70835] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp [apex29]
+[ 48% 34629/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkCommand.cpp [apex29]
+[ 48% 34630/70835] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp [apex29]
+[ 48% 34631/70835] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp [apex29]
+[ 48% 34632/70835] //system/core/libsysutils:libsysutils clang-tidy src/FrameworkListener.cpp [apex29]
+[ 48% 34633/70835] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp [apex29]
+[ 48% 34634/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketClient.cpp [apex29]
+[ 48% 34635/70835] //system/core/libsysutils:libsysutils clang-tidy src/SocketListener.cpp [apex29]
+[ 48% 34636/70835] //system/core/libsysutils:libsysutils clang-tidy src/ServiceManager.cpp [apex29]
+[ 48% 34637/70835] //external/rust/crates/termcolor:libtermcolor rustc src/lib.rs [linux_glibc]
+[ 48% 34638/70835] //system/core/libsysutils:libsysutils clang-tidy src/NetlinkEvent.cpp [apex29]
+[ 48% 34639/70835] //system/core/libsysutils:libsysutils static link libsysutils.a [apex29]
+[ 48% 34640/70835] //external/piex:libtiff_directory clang++ src/tiff_directory/tiff_directory.cc
+[ 48% 34641/70835] //external/piex:libtiff_directory static link libtiff_directory.a
+[ 48% 34642/70835] //external/tinyalsa:libtinyalsa clang mixer.c
+[ 48% 34643/70835] //external/tinyalsa:libtinyalsa clang mixer_hw.c
+[ 48% 34644/70835] //external/tinyalsa:libtinyalsa clang mixer_plugin.c
+[ 48% 34645/70835] //external/tinyalsa:libtinyalsa clang pcm_hw.c
+[ 48% 34646/70835] //external/tinyalsa:libtinyalsa clang pcm.c
+[ 48% 34647/70835] //external/rust/crates/textwrap:libtextwrap rustc src/lib.rs [linux_glibc]
+[ 48% 34648/70835] //external/tinyalsa:libtinyalsa clang pcm_plugin.c
+[ 48% 34649/70835] //external/tinyalsa:libtinyalsa clang snd_utils.c
+[ 48% 34650/70835] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp
+[ 48% 34651/70835] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp
+[ 48% 34652/70835] //external/tinyxml2:libtinyxml2 static link libtinyxml2.a
+[ 48% 34653/70835] //system/core/debuggerd:libtombstoned_client clang++ tombstoned/tombstoned_client.cpp
+[ 48% 34654/70835] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp [linux_glibc]
+[ 48% 34655/70835] //external/tinyxml2:libtinyxml2 link libtinyxml2.so [linux_glibc]
+[ 48% 34656/70835] //external/tinyxml2:libtinyxml2 generate toc libtinyxml2.so [linux_glibc]
+[ 48% 34657/70835] //external/tinyxml2:libtinyxml2 install libtinyxml2.so [linux_glibc]
+[ 48% 34658/70835] host Prebuilt: libtinyxml2 (out/host/linux-x86/obj/SHARED_LIBRARIES/libtinyxml2_intermediates/libtinyxml2.so)
+[ 48% 34659/70835] //frameworks/native/libs/cputimeinstate:libtimeinstate clang++ cputimeinstate.cpp
+[ 48% 34660/70835] Install: out/host/linux-x86/lib64/libtinyxml2.so
+[ 48% 34661/70835] //system/core/debuggerd:libtombstoned_client clang++ util.cpp
+[ 48% 34662/70835] //system/core/debuggerd:libtombstoned_client_static clang++ tombstoned/tombstoned_client.cpp
+[ 48% 34663/70835] //system/core/debuggerd:libtombstoned_client_static clang++ util.cpp
+[ 48% 34664/70835] //system/core/debuggerd:libtombstoned_client_static clang++ tombstoned/tombstoned_client.cpp [apex10000]
+[ 48% 34665/70835] //system/core/debuggerd:libtombstoned_client_static clang++ util.cpp [apex10000]
+[ 48% 34666/70835] //system/core/debuggerd:libtombstoned_client_static clang++ tombstoned/tombstoned_client.cpp
+[ 48% 34667/70835] //frameworks/base/libs/tracingproxy:libtracingproxy write aidl.sbox.textproto
+[ 48% 34668/70835] //system/core/debuggerd:libtombstoned_client_static static link libtombstoned_client_static.a [apex10000]
+[ 48% 34669/70835] //system/core/debuggerd:libtombstoned_client_static clang++ util.cpp
+[ 48% 34670/70835] //frameworks/native/libs/ui:libui-types clang++ Rect.cpp
+[ 48% 34671/70835] //frameworks/native/libs/ui:libui-types clang++ Region.cpp
+[ 48% 34672/70835] //frameworks/native/libs/ui:libui-types clang++ Transform.cpp
+[ 48% 34673/70835] //frameworks/native/libs/ui:libui-types clang++ Rect.cpp [apex29]
+[ 48% 34674/70835] //frameworks/native/libs/ui:libui-types clang++ ColorSpace.cpp
+[ 48% 34675/70835] //frameworks/native/libs/ui:libui-types static link libui-types.a
+[ 48% 34676/70835] //frameworks/native/libs/ui:libui-types clang++ Transform.cpp [apex29]
+[ 48% 34677/70835] //frameworks/native/libs/ui:libui-types clang++ Region.cpp [apex29]
+[ 48% 34678/70835] //frameworks/native/libs/ui:libui-types clang++ ColorSpace.cpp [apex29]
+[ 48% 34679/70835] //frameworks/native/libs/ui:libui-types static link libui-types.a [apex29]
+[ 48% 34680/70835] //frameworks/native/libs/ui:libui-types clang++ Rect.cpp
+[ 48% 34681/70835] //frameworks/native/libs/ui:libui-types clang++ Region.cpp
+[ 48% 34682/70835] //frameworks/native/libs/ui:libui-types clang++ Transform.cpp
+[ 48% 34683/70835] //frameworks/native/libs/ui:libui-types clang++ ColorSpace.cpp
+[ 48% 34684/70835] //frameworks/native/libs/ui:libui-types static link libui-types.a
+[ 48% 34685/70835] //frameworks/native/libs/ui:libui-types clang++ Rect.cpp
+[ 48% 34686/70835] //frameworks/native/libs/ui:libui-types clang++ Transform.cpp
+[ 48% 34687/70835] //frameworks/native/libs/ui:libui-types clang++ Region.cpp
+[ 48% 34688/70835] //frameworks/native/libs/ui:libui-types clang++ ColorSpace.cpp
+[ 48% 34689/70835] //frameworks/native/libs/ui:libui-types static link libui-types.a
+[ 48% 34690/70835] //frameworks/native/libs/ui:libui-types clang++ Rect.cpp [linux_glibc]
+[ 48% 34691/70835] //frameworks/native/libs/ui:libui-types clang++ Transform.cpp [linux_glibc]
+[ 48% 34692/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni write aidl.sbox.textproto
+[ 48% 34693/70835] //frameworks/native/libs/ui:libui-types clang++ Region.cpp [linux_glibc]
+[ 48% 34694/70835] //external/rust/crates/unicode-width:libunicode_width rustc src/lib.rs [linux_glibc]
+[ 48% 34695/70835] //external/rust/crates/unicode-xid:libunicode_xid rustc src/lib.rs [linux_glibc]
+[ 48% 34696/70835] //frameworks/native/libs/ui:libui-types clang++ ColorSpace.cpp [linux_glibc]
+[ 48% 34697/70835] //frameworks/native/libs/ui:libui-types static link libui-types.a [linux_glibc]
+[ 48% 34698/70835] //prebuilts/rust:libunwind.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/library/unwind/src/lib.rs
+[ 48% 34699/70835] //prebuilts/rust:libhashbrown.rust_sysroot rustc linux-x86/1.51.0/src/stdlibs/vendor/hashbrown/src/lib.rs
+[ 48% 34700/70835] //external/rust/crates/codespan-reporting:libcodespan_reporting rustc src/lib.rs [linux_glibc]
+[ 48% 34701/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp
+[ 48% 34702/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp
+[ 48% 34703/70835] //external/rust/crates/proc-macro2:libproc_macro2 rustc src/lib.rs [linux_glibc]
+[ 48% 34704/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp
+[ 48% 34705/70835] //external/rust/crates/quote:libquote rustc src/lib.rs [linux_glibc]
+[ 48% 34706/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp
+[ 48% 34707/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp
+[ 48% 34708/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp
+[ 48% 34709/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp
+[ 49% 34710/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp
+[ 49% 34711/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp
+[ 49% 34712/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp
+[ 49% 34713/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp
+[ 49% 34714/70835] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp
+[ 49% 34715/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Log.cpp
+[ 49% 34716/70835] //prebuilts/rust:libstd rustc linux-x86/1.51.0/src/stdlibs/library/std/src/lib.rs
+[ 49% 34717/70835] //external/rust/crates/android_log-sys:libandroid_log_sys rustc src/lib.rs
+[ 49% 34718/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp
+[ 49% 34719/70835] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs
+[ 49% 34720/70835] //external/rust/crates/cfg-if:libcfg_if rustc src/lib.rs
+[ 49% 34721/70835] //external/rust/crates/fallible-iterator:libfallible_iterator rustc src/lib.rs
+[ 49% 34722/70835] //external/rust/crates/anyhow:libanyhow rustc src/lib.rs
+[ 49% 34723/70835] //external/rust/crates/lazy_static:liblazy_static rustc src/lib.rs
+[ 49% 34724/70835] //external/rust/crates/fallible-streaming-iterator:libfallible_streaming_iterator rustc src/lib.rs
+[ 49% 34725/70835] //external/rust/crates/log:liblog_rust rustc src/lib.rs
+[ 49% 34726/70835] //external/rust/crates/libc:liblibc rustc src/lib.rs
+[ 49% 34727/70835] //external/rust/crates/env_logger:libenv_logger rustc src/lib.rs
+[ 49% 34728/70835] //external/rust/crates/getrandom:libgetrandom rustc src/lib.rs
+[ 49% 34729/70835] //external/rust/crates/android_logger:libandroid_logger rustc src/lib.rs
+[ 49% 34730/70835] //external/rust/crates/ahash:libahash rustc src/lib.rs
+[ 49% 34731/70835] //external/rust/crates/memchr:libmemchr rustc src/lib.rs
+[ 49% 34732/70835] //external/rust/crates/hashbrown:libhashbrown rustc src/lib.rs
+[ 49% 34733/70835] //external/rust/crates/hashlink:libhashlink rustc src/lib.rs
+[ 49% 34734/70835] //external/rust/crates/ppv-lite86:libppv_lite86 rustc src/lib.rs
+[ 49% 34735/70835] //external/rust/crates/rand_core:librand_core rustc src/lib.rs
+[ 49% 34736/70835] //external/rust/crates/rand_chacha:librand_chacha rustc src/lib.rs
+[ 49% 34737/70835] //external/rust/crates/clap:libclap rustc src/lib.rs [linux_glibc]
+[ 49% 34738/70835] //external/rust/crates/smallvec:libsmallvec rustc src/lib.rs
+[ 49% 34739/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp
+[ 49% 34740/70835] //external/rust/crates/rand:librand rustc src/lib.rs
+[ 49% 34741/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp
+[ 49% 34742/70835] //system/unwinding/libunwindstack:libunwindstack clang++ LocalUnwinder.cpp
+[ 49% 34743/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp
+[ 49% 34744/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp
+[ 49% 34745/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp
+[ 49% 34746/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp
+[ 49% 34747/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp
+[ 49% 34748/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp
+[ 49% 34749/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips.cpp
+[ 49% 34750/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips64.cpp
+[ 49% 34751/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp
+[ 49% 34752/70835] //external/rust/crates/nix:libnix rustc src/lib.rs
+[ 49% 34753/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp
+[ 49% 34754/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp
+[ 49% 34755/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp
+[ 49% 34756/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp
+[ 49% 34757/70835] //system/unwinding/libunwindstack:libunwindstack static link libunwindstack.a
+[ 49% 34758/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [apex10000]
+[ 49% 34759/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [apex10000]
+[ 49% 34760/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [apex10000]
+[ 49% 34761/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [apex10000]
+[ 49% 34762/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [apex10000]
+[ 49% 34763/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [apex10000]
+[ 49% 34764/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [apex10000]
+[ 49% 34765/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [apex10000]
+[ 49% 34766/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [apex10000]
+[ 49% 34767/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [apex10000]
+[ 49% 34768/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Log.cpp [apex10000]
+[ 49% 34769/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [apex10000]
+[ 49% 34770/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [apex10000]
+[ 49% 34771/70835] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [apex10000]
+[ 49% 34772/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [apex10000]
+[ 49% 34773/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [apex10000]
+[ 49% 34774/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [apex10000]
+[ 49% 34775/70835] //system/unwinding/libunwindstack:libunwindstack clang++ LocalUnwinder.cpp [apex10000]
+[ 49% 34776/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [apex10000]
+[ 49% 34777/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [apex10000]
+[ 49% 34778/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [apex10000]
+[ 49% 34779/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [apex10000]
+[ 49% 34780/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp [apex10000]
+[ 49% 34781/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips64.cpp [apex10000]
+[ 49% 34782/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips.cpp [apex10000]
+[ 49% 34783/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp [apex10000]
+[ 49% 34784/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp [apex10000]
+[ 49% 34785/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp [apex10000]
+[ 49% 34786/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp [apex10000]
+[ 49% 34787/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp [apex10000]
+[ 49% 34788/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [apex31]
+[ 49% 34789/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [apex31]
+[ 49% 34790/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [apex31]
+[ 49% 34791/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [apex31]
+[ 49% 34792/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [apex31]
+[ 49% 34793/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [apex31]
+[ 49% 34794/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [apex31]
+[ 49% 34795/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [apex31]
+[ 49% 34796/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [apex31]
+[ 49% 34797/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [apex31]
+[ 49% 34798/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [apex31]
+[ 49% 34799/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Log.cpp [apex31]
+[ 49% 34800/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [apex31]
+[ 49% 34801/70835] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [apex31]
+[ 49% 34802/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [apex31]
+[ 49% 34803/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [apex31]
+[ 49% 34804/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [apex31]
+[ 49% 34805/70835] //system/unwinding/libunwindstack:libunwindstack clang++ LocalUnwinder.cpp [apex31]
+[ 49% 34806/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [apex31]
+[ 49% 34807/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [apex31]
+[ 49% 34808/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [apex31]
+[ 49% 34809/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [apex31]
+[ 49% 34810/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp [apex31]
+[ 49% 34811/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips.cpp [apex31]
+[ 49% 34812/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips64.cpp [apex31]
+[ 49% 34813/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp [apex31]
+[ 49% 34814/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp [apex31]
+[ 49% 34815/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp [apex31]
+[ 49% 34816/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp [apex31]
+[ 49% 34817/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp [apex31]
+[ 49% 34818/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp
+[ 49% 34819/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp
+[ 49% 34820/70835] //external/rust/crates/syn:libsyn rustc src/lib.rs [linux_glibc]
+[ 49% 34821/70835] //external/rust/cxx/gen/cmd:libcxxbridge_cmd rustc src/lib.rs [linux_glibc]
+[ 49% 34822/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp
+[ 49% 34823/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp
+[ 49% 34824/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp
+[ 49% 34825/70835] //external/rust/crates/thiserror-impl:libthiserror_impl rustc src/lib.rs [linux_glibc]
+[ 49% 34826/70835] //external/rust/crates/thiserror:libthiserror rustc src/lib.rs
+[ 49% 34827/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp
+[ 49% 34828/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp
+[ 49% 34829/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp
+[ 49% 34830/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp
+[ 49% 34831/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp
+[ 49% 34832/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp
+[ 49% 34833/70835] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp
+[ 49% 34834/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Log.cpp
+[ 49% 34835/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp
+[ 49% 34836/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp
+[ 49% 34837/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp
+[ 49% 34838/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp
+[ 49% 34839/70835] //system/unwinding/libunwindstack:libunwindstack clang++ LocalUnwinder.cpp
+[ 49% 34840/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp
+[ 49% 34841/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp
+[ 49% 34842/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp
+[ 49% 34843/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp
+[ 49% 34844/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp
+[ 49% 34845/70835] //external/rust/crates/serde_derive:libserde_derive rustc src/lib.rs [linux_glibc]
+[ 49% 34846/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips.cpp
+[ 49% 34847/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips64.cpp
+[ 49% 34848/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp
+[ 49% 34849/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp
+[ 49% 34850/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp
+[ 49% 34851/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [linux_glibc]
+[ 49% 34852/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp
+[ 49% 34853/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [linux_glibc]
+[ 49% 34854/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [linux_glibc]
+[ 49% 34855/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [linux_glibc]
+[ 49% 34856/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [linux_glibc]
+[ 49% 34857/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [linux_glibc]
+[ 49% 34858/70835] //external/rust/cxx/macro:libcxxbridge_macro rustc src/lib.rs [linux_glibc]
+[ 49% 34859/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [linux_glibc]
+[ 49% 34860/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [linux_glibc]
+[ 49% 34861/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [linux_glibc]
+[ 49% 34862/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [linux_glibc]
+[ 49% 34863/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [linux_glibc]
+[ 49% 34864/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Log.cpp [linux_glibc]
+[ 49% 34865/70835] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [linux_glibc]
+[ 49% 34866/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [linux_glibc]
+[ 49% 34867/70835] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [linux_glibc]
+[ 49% 34868/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [linux_glibc]
+[ 49% 34869/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [linux_glibc]
+[ 49% 34870/70835] //system/unwinding/libunwindstack:libunwindstack clang++ LocalUnwinder.cpp [linux_glibc]
+[ 49% 34871/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [linux_glibc]
+[ 49% 34872/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [linux_glibc]
+[ 49% 34873/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [linux_glibc]
+[ 49% 34874/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [linux_glibc]
+[ 49% 34875/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp [linux_glibc]
+[ 49% 34876/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips.cpp [linux_glibc]
+[ 49% 34877/70835] //system/unwinding/libunwindstack:libunwindstack clang++ RegsMips64.cpp [linux_glibc]
+[ 49% 34878/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp [linux_glibc]
+[ 49% 34879/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp [linux_glibc]
+[ 49% 34880/70835] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp [linux_glibc]
+[ 49% 34881/70835] //system/unwinding/libunwindstack:libunwindstack clang AsmGetRegsX86_64.S [linux_glibc]
+[ 49% 34882/70835] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp [linux_glibc]
+[ 49% 34883/70835] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp [linux_glibc]
+[ 49% 34884/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ArmExidx.cpp
+[ 49% 34885/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DexFiles.cpp
+[ 49% 34886/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfMemory.cpp
+[ 49% 34887/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfEhFrameWithHdr.cpp
+[ 49% 34888/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfCfa.cpp
+[ 49% 34889/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfOp.cpp
+[ 49% 34890/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Elf.cpp
+[ 49% 34891/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterface.cpp
+[ 49% 34892/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterfaceArm.cpp
+[ 49% 34893/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfSection.cpp
+[ 49% 34894/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Global.cpp
+[ 49% 34895/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Log.cpp
+[ 49% 34896/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MapInfo.cpp
+[ 49% 34897/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ JitDebug.cpp
+[ 49% 34898/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MemoryMte.cpp
+[ 49% 34899/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Maps.cpp
+[ 49% 34900/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ LocalUnwinder.cpp
+[ 49% 34901/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Regs.cpp
+[ 49% 34902/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Memory.cpp
+[ 49% 34903/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm.cpp
+[ 49% 34904/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm64.cpp
+[ 49% 34905/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86.cpp
+[ 49% 34906/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86_64.cpp
+[ 49% 34907/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips.cpp
+[ 49% 34908/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips64.cpp
+[ 49% 34909/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadEntry.cpp
+[ 49% 34910/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadUnwinder.cpp
+[ 49% 34911/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Symbols.cpp
+[ 49% 34912/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Unwinder.cpp
+[ 49% 34913/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex static link libunwindstack_no_dex.a
+[ 49% 34914/70835] target Prebuilt: libunwindstack_no_dex (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libunwindstack_no_dex_intermediates/libunwindstack_no_dex.a)
+[ 49% 34915/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DexFiles.cpp [apex10000]
+[ 49% 34916/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ArmExidx.cpp [apex10000]
+[ 49% 34917/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfMemory.cpp [apex10000]
+[ 49% 34918/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfEhFrameWithHdr.cpp [apex10000]
+[ 49% 34919/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfCfa.cpp [apex10000]
+[ 49% 34920/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfOp.cpp [apex10000]
+[ 49% 34921/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Elf.cpp [apex10000]
+[ 49% 34922/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterface.cpp [apex10000]
+[ 49% 34923/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfSection.cpp [apex10000]
+[ 49% 34924/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterfaceArm.cpp [apex10000]
+[ 49% 34925/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Log.cpp [apex10000]
+[ 49% 34926/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Global.cpp [apex10000]
+[ 49% 34927/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MapInfo.cpp [apex10000]
+[ 49% 34928/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ JitDebug.cpp [apex10000]
+[ 49% 34929/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MemoryMte.cpp [apex10000]
+[ 49% 34930/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Maps.cpp [apex10000]
+[ 49% 34931/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ LocalUnwinder.cpp [apex10000]
+[ 49% 34932/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Regs.cpp [apex10000]
+[ 49% 34933/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Memory.cpp [apex10000]
+[ 49% 34934/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm.cpp [apex10000]
+[ 49% 34935/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm64.cpp [apex10000]
+[ 49% 34936/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86.cpp [apex10000]
+[ 49% 34937/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips.cpp [apex10000]
+[ 49% 34938/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86_64.cpp [apex10000]
+[ 49% 34939/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips64.cpp [apex10000]
+[ 49% 34940/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadEntry.cpp [apex10000]
+[ 49% 34941/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadUnwinder.cpp [apex10000]
+[ 49% 34942/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Symbols.cpp [apex10000]
+[ 49% 34943/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Unwinder.cpp [apex10000]
+[ 49% 34944/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DexFiles.cpp
+[ 49% 34945/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ArmExidx.cpp
+[ 49% 34946/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfMemory.cpp
+[ 49% 34947/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfEhFrameWithHdr.cpp
+[ 49% 34948/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfOp.cpp
+[ 49% 34949/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfCfa.cpp
+[ 49% 34950/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Elf.cpp
+[ 49% 34951/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterface.cpp
+[ 49% 34952/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfSection.cpp
+[ 49% 34953/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterfaceArm.cpp
+[ 49% 34954/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Global.cpp
+[ 49% 34955/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Log.cpp
+[ 49% 34956/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MapInfo.cpp
+[ 49% 34957/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ JitDebug.cpp
+[ 49% 34958/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ MemoryMte.cpp
+[ 49% 34959/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Maps.cpp
+[ 49% 34960/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Regs.cpp
+[ 49% 34961/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Memory.cpp
+[ 49% 34962/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ LocalUnwinder.cpp
+[ 49% 34963/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm.cpp
+[ 49% 34964/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86.cpp
+[ 49% 34965/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsArm64.cpp
+[ 49% 34966/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsX86_64.cpp
+[ 49% 34967/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips.cpp
+[ 49% 34968/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ RegsMips64.cpp
+[ 49% 34969/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadEntry.cpp
+[ 49% 34970/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ThreadUnwinder.cpp
+[ 49% 34971/70835] //system/core/libusbhost:libusbhost clang usbhost.c
+[ 49% 34972/70835] //external/libutf:libutf clang rune.c [apex10000]
+[ 49% 34973/70835] //external/libutf:libutf clang runestrcat.c [apex10000]
+[ 49% 34974/70835] //external/libutf:libutf clang runestrchr.c [apex10000]
+[ 49% 34975/70835] //external/libutf:libutf clang runestrcmp.c [apex10000]
+[ 49% 34976/70835] //external/libutf:libutf clang runestrcpy.c [apex10000]
+[ 49% 34977/70835] //external/libutf:libutf clang runestrdup.c [apex10000]
+[ 49% 34978/70835] //external/libutf:libutf clang runestrlen.c [apex10000]
+[ 49% 34979/70835] //external/libutf:libutf clang runestrecpy.c [apex10000]
+[ 49% 34980/70835] //external/libutf:libutf clang runestrncat.c [apex10000]
+[ 49% 34981/70835] //external/libutf:libutf clang runestrncmp.c [apex10000]
+[ 49% 34982/70835] //external/libutf:libutf clang runestrncpy.c [apex10000]
+[ 49% 34983/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Symbols.cpp
+[ 49% 34984/70835] //external/libutf:libutf clang runestrrchr.c [apex10000]
+[ 49% 34985/70835] //external/libutf:libutf clang runestrstr.c [apex10000]
+[ 49% 34986/70835] //external/libutf:libutf clang runetype.c [apex10000]
+[ 49% 34987/70835] //external/libutf:libutf clang utfecpy.c [apex10000]
+[ 49% 34988/70835] //external/libutf:libutf clang utflen.c [apex10000]
+[ 49% 34989/70835] //external/libutf:libutf clang utfnlen.c [apex10000]
+[ 49% 34990/70835] //external/libutf:libutf clang utfrrune.c [apex10000]
+[ 49% 34991/70835] //external/libutf:libutf clang utfrune.c [apex10000]
+[ 49% 34992/70835] //external/libutf:libutf clang utfutf.c [apex10000]
+[ 49% 34993/70835] //external/libutf:libutf static link libutf.a [apex10000]
+[ 49% 34994/70835] //system/core/libutils:libutils clang++ FileMap.cpp
+[ 49% 34995/70835] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Unwinder.cpp
+[ 49% 34996/70835] //system/core/libutils:libutils clang++ JenkinsHash.cpp
+[ 49% 34997/70835] //system/core/libutils:libutils clang++ LightRefBase.cpp
+[ 49% 34998/70835] //system/core/libutils:libutils clang++ Errors.cpp
+[ 49% 34999/70835] //system/core/libutils:libutils clang++ NativeHandle.cpp
+[ 49% 35000/70835] //system/core/libutils:libutils clang++ SharedBuffer.cpp
+[ 49% 35001/70835] //system/core/libutils:libutils clang++ StopWatch.cpp
+[ 49% 35002/70835] //system/core/libutils:libutils clang++ Printer.cpp
+[ 49% 35003/70835] //system/core/libutils:libutils clang++ RefBase.cpp
+[ 49% 35004/70835] //system/core/libutils:libutils clang++ StrongPointer.cpp
+[ 49% 35005/70835] //system/core/libutils:libutils clang++ SystemClock.cpp
+[ 49% 35006/70835] //system/core/libutils:libutils clang++ String8.cpp
+[ 49% 35007/70835] //system/core/libutils:libutils clang++ Timers.cpp
+[ 49% 35008/70835] //system/core/libutils:libutils clang++ String16.cpp
+[ 49% 35009/70835] //system/core/libutils:libutils clang++ Unicode.cpp
+[ 49% 35010/70835] //system/core/libutils:libutils clang++ Threads.cpp
+[ 49% 35011/70835] //system/core/libutils:libutils clang++ Tokenizer.cpp
+[ 49% 35012/70835] //system/core/libutils:libutils clang++ misc.cpp
+[ 49% 35013/70835] //system/core/libutils:libutils clang++ Trace.cpp
+[ 49% 35014/70835] //system/core/libutils:libutils clang++ VectorImpl.cpp
+[ 49% 35015/70835] //system/core/libutils:libutils clang++ FileMap.cpp [apex29]
+[ 49% 35016/70835] //system/core/libutils:libutils clang++ JenkinsHash.cpp [apex29]
+[ 49% 35017/70835] //system/core/libutils:libutils clang++ Errors.cpp [apex29]
+[ 49% 35018/70835] //system/core/libutils:libutils clang++ LightRefBase.cpp [apex29]
+[ 49% 35019/70835] //system/core/libutils:libutils clang++ NativeHandle.cpp [apex29]
+[ 49% 35020/70835] //system/core/libutils:libutils clang++ Looper.cpp
+[ 49% 35021/70835] //system/core/libutils:libutils static link libutils.a
+[ 49% 35022/70835] //system/core/libutils:libutils clang++ SharedBuffer.cpp [apex29]
+[ 49% 35023/70835] //system/core/libutils:libutils clang++ StopWatch.cpp [apex29]
+[ 49% 35024/70835] //system/core/libutils:libutils clang++ Printer.cpp [apex29]
+[ 49% 35025/70835] //system/core/libutils:libutils clang++ RefBase.cpp [apex29]
+[ 49% 35026/70835] //system/core/libutils:libutils clang++ StrongPointer.cpp [apex29]
+[ 49% 35027/70835] //system/core/libutils:libutils clang++ SystemClock.cpp [apex29]
+[ 49% 35028/70835] //system/core/libutils:libutils clang++ String16.cpp [apex29]
+[ 49% 35029/70835] //system/core/libutils:libutils clang++ String8.cpp [apex29]
+[ 49% 35030/70835] //system/core/libutils:libutils clang++ Timers.cpp [apex29]
+[ 49% 35031/70835] //system/core/libutils:libutils clang++ Unicode.cpp [apex29]
+[ 49% 35032/70835] //system/core/libutils:libutils clang++ Threads.cpp [apex29]
+[ 49% 35033/70835] //system/core/libutils:libutils clang++ Tokenizer.cpp [apex29]
+[ 49% 35034/70835] //system/core/libutils:libutils clang++ VectorImpl.cpp [apex29]
+[ 49% 35035/70835] //system/core/libutils:libutils clang++ misc.cpp [apex29]
+[ 49% 35036/70835] //system/core/libutils:libutils clang++ Trace.cpp [apex29]
+[ 49% 35037/70835] //system/core/libutils:libutils clang++ FileMap.cpp [apex30]
+[ 49% 35038/70835] //system/core/libutils:libutils clang++ JenkinsHash.cpp [apex30]
+[ 49% 35039/70835] //system/core/libutils:libutils clang++ Errors.cpp [apex30]
+[ 49% 35040/70835] //system/core/libutils:libutils clang++ LightRefBase.cpp [apex30]
+[ 49% 35041/70835] //system/core/libutils:libutils clang++ Looper.cpp [apex29]
+[ 49% 35042/70835] //system/core/libutils:libutils static link libutils.a [apex29]
+[ 49% 35043/70835] //system/core/libutils:libutils clang++ NativeHandle.cpp [apex30]
+[ 49% 35044/70835] //system/core/libutils:libutils clang++ SharedBuffer.cpp [apex30]
+[ 49% 35045/70835] //system/core/libutils:libutils clang++ StopWatch.cpp [apex30]
+[ 49% 35046/70835] //system/core/libutils:libutils clang++ Printer.cpp [apex30]
+[ 49% 35047/70835] //system/core/libutils:libutils clang++ RefBase.cpp [apex30]
+[ 49% 35048/70835] //system/core/libutils:libutils clang++ StrongPointer.cpp [apex30]
+[ 49% 35049/70835] //system/core/libutils:libutils clang++ SystemClock.cpp [apex30]
+[ 49% 35050/70835] //system/core/libutils:libutils clang++ String8.cpp [apex30]
+[ 49% 35051/70835] //system/core/libutils:libutils clang++ String16.cpp [apex30]
+[ 49% 35052/70835] //system/core/libutils:libutils clang++ Timers.cpp [apex30]
+[ 49% 35053/70835] //system/core/libutils:libutils clang++ Threads.cpp [apex30]
+[ 49% 35054/70835] //system/core/libutils:libutils clang++ Unicode.cpp [apex30]
+[ 49% 35055/70835] //system/core/libutils:libutils clang++ Tokenizer.cpp [apex30]
+[ 49% 35056/70835] //system/core/libutils:libutils clang++ misc.cpp [apex30]
+[ 49% 35057/70835] //system/core/libutils:libutils clang++ Trace.cpp [apex30]
+[ 49% 35058/70835] //system/core/libutils:libutils clang++ VectorImpl.cpp [apex30]
+[ 49% 35059/70835] //system/core/libutils:libutils clang++ FileMap.cpp [apex29]
+[ 49% 35060/70835] //system/core/libutils:libutils clang++ JenkinsHash.cpp [apex29]
+[ 49% 35061/70835] //system/core/libutils:libutils clang++ LightRefBase.cpp [apex29]
+[ 49% 35062/70835] //system/core/libutils:libutils clang++ Errors.cpp [apex29]
+[ 49% 35063/70835] //system/core/libutils:libutils clang++ NativeHandle.cpp [apex29]
+[ 49% 35064/70835] //system/core/libutils:libutils clang++ Looper.cpp [apex30]
+[ 49% 35065/70835] //system/core/libutils:libutils static link libutils.a [apex30]
+[ 49% 35066/70835] //system/core/libutils:libutils clang++ SharedBuffer.cpp [apex29]
+[ 49% 35067/70835] //system/core/libutils:libutils clang++ StopWatch.cpp [apex29]
+[ 49% 35068/70835] //system/core/libutils:libutils clang++ Printer.cpp [apex29]
+[ 49% 35069/70835] //system/core/libutils:libutils clang++ RefBase.cpp [apex29]
+[ 49% 35070/70835] //system/core/libutils:libutils clang++ StrongPointer.cpp [apex29]
+[ 49% 35071/70835] //system/core/libutils:libutils clang++ SystemClock.cpp [apex29]
+[ 49% 35072/70835] //system/core/libutils:libutils clang++ String8.cpp [apex29]
+[ 49% 35073/70835] //system/core/libutils:libutils clang++ Timers.cpp [apex29]
+[ 49% 35074/70835] //system/core/libutils:libutils clang++ String16.cpp [apex29]
+[ 49% 35075/70835] //system/core/libutils:libutils clang++ Threads.cpp [apex29]
+[ 49% 35076/70835] //system/core/libutils:libutils clang++ Unicode.cpp [apex29]
+[ 49% 35077/70835] //system/core/libutils:libutils clang++ Tokenizer.cpp [apex29]
+[ 49% 35078/70835] //system/core/libutils:libutils clang++ misc.cpp [apex29]
+[ 49% 35079/70835] //system/core/libutils:libutils clang++ VectorImpl.cpp [apex29]
+[ 49% 35080/70835] //system/core/libutils:libutils clang++ Trace.cpp [apex29]
+[ 49% 35081/70835] //system/core/libutils:libutils clang++ FileMap.cpp
+[ 49% 35082/70835] //system/core/libutils:libutils clang++ JenkinsHash.cpp
+[ 49% 35083/70835] //system/core/libutils:libutils clang++ LightRefBase.cpp
+== STATS 16:33:29Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   71G   75G  49% /
+/dev/root       146G   72G   74G  50% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        2908        1517          50       11563       12761
+Mem:           15988        4031         543          50       11413       11632
 Swap:              0           0           0
