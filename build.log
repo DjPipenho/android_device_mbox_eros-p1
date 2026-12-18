@@ -61767,9 +61767,1304 @@ Warning: An API level of 1000 is not supported by this compiler. Please use an A
 [ 79% 56466/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list [apex30]
 [ 79% 56467/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link [apex30]
 [ 79% 56468/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip
-== STATS 18:13:44Z
+[ 79% 56469/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac
+[ 79% 56470/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip [apex30]
+[ 79% 56471/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac
+[ 79% 56472/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip
+[ 79% 56473/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps aapt2 compile zip [apex30]
+[ 79% 56474/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 compile zip [apex30]
+[ 79% 56475/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip
+[ 79% 56476/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 compile zip [apex30]
+[ 79% 56477/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip [apex30]
+[ 79% 56478/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 compile zip
+[ 79% 56479/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56480/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip
+[ 79% 56481/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 compile zip [apex30]
+[ 79% 56482/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list [apex30]
+[ 79% 56483/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps overlay resource file list
+[ 79% 56484/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 link
+[ 79% 56485/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core overlay resource file list
+[ 79% 56486/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps aapt2 link [apex30]
+[ 79% 56487/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core overlay resource file list [apex30]
+[ 79% 56488/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator javac [apex30]
+[ 79% 56489/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator for javac [apex30]
+[ 79% 56490/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip
+[ 79% 56491/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 compile zip [apex30]
+[ 79% 56492/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip
+[ 79% 56493/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 compile zip [apex30]
+[ 79% 56494/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56495/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 compile zip
+[ 79% 56496/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps overlay resource file list
+[ 79% 56497/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core aapt2 link [apex30]
+[ 79% 56498/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps overlay resource file list [apex30]
+[ 79% 56499/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core aapt2 link
+[ 79% 56500/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps overlay resource file list
+[ 79% 56501/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 link
+[ 79% 56502/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps overlay resource file list [apex30]
+[ 79% 56503/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 link
+[ 79% 56504/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata overlay resource file list
+[ 79% 56505/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps aapt2 link [apex30]
+[ 79% 56506/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx overlay resource file list [apex30]
+[ 79% 56507/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps aapt2 link [apex30]
+[ 79% 56508/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata overlay resource file list [apex30]
+[ 79% 56509/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx aapt2 link [apex30]
+[ 79% 56510/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime overlay resource file list
+[ 79% 56511/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata aapt2 link
+[ 79% 56512/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 compile zip [apex30]
+[ 79% 56513/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps overlay resource file list [apex30]
+[ 79% 56514/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps aapt2 link [apex30]
+[ 79% 56515/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata aapt2 link [apex30]
+[ 79% 56516/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime overlay resource file list [apex30]
+[ 79% 56517/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 compile zip
+[ 79% 56518/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime aapt2 link
+[ 79% 56519/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps overlay resource file list
+[ 79% 56520/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 compile zip [apex30]
+[ 79% 56521/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps overlay resource file list
+[ 79% 56522/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime aapt2 link [apex30]
+[ 79% 56523/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps overlay resource file list [apex30]
+[ 79% 56524/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 link
+[ 79% 56525/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process overlay resource file list
+[ 79% 56526/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 link
+[ 79% 56527/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps overlay resource file list [apex30]
+[ 79% 56528/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps aapt2 link [apex30]
+[ 79% 56529/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx overlay resource file list [apex30]
+[ 79% 56530/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process aapt2 link
+[ 79% 56531/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service overlay resource file list
+[ 79% 56532/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps aapt2 link [apex30]
+[ 79% 56533/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process overlay resource file list [apex30]
+[ 79% 56534/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service aapt2 link
+[ 79% 56535/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps overlay resource file list [apex30]
+[ 79% 56536/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process aapt2 link [apex30]
+[ 79% 56537/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56538/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 compile zip
+[ 79% 56539/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps overlay resource file list
+[ 79% 56540/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps aapt2 link [apex30]
+[ 79% 56541/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service overlay resource file list [apex30]
+[ 79% 56542/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx aapt2 link [apex30]
+[ 79% 56543/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 compile zip [apex30]
+[ 79% 56544/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps overlay resource file list [apex30]
+[ 79% 56545/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 link
+[ 79% 56546/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel overlay resource file list
+[ 79% 56547/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps aapt2 link [apex30]
+[ 79% 56548/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel overlay resource file list [apex30]
+[ 79% 56549/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service aapt2 link [apex30]
+[ 79% 56550/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 compile zip
+[ 79% 56551/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 compile zip [apex30]
+[ 79% 56552/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 compile zip
+[ 79% 56553/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 compile zip [apex30]
+[ 79% 56554/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 compile zip
+[ 79% 56555/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps overlay resource file list
+[ 79% 56556/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel aapt2 link [apex30]
+[ 79% 56557/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel aapt2 link
+[ 79% 56558/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 link
+[ 79% 56559/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps overlay resource file list [apex30]
+[ 79% 56560/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps aapt2 link [apex30]
+[ 79% 56561/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx overlay resource file list [apex30]
+[ 79% 56562/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx aapt2 link [apex30]
+[ 79% 56563/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager overlay resource file list
+[ 79% 56564/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager aapt2 link
+[ 79% 56565/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel javac
+[ 79% 56566/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for javac
+[ 79% 56567/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 compile zip [apex30]
+[ 79% 56568/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps overlay resource file list [apex30]
+[ 79% 56569/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel javac [apex30]
+[ 79% 56570/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel for javac [apex30]
+[ 79% 56571/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 compile zip
+[ 79% 56572/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 compile zip [apex30]
+[ 79% 56573/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps aapt2 link [apex30]
+[ 79% 56574/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager overlay resource file list [apex30]
+[ 79% 56575/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager aapt2 link [apex30]
+[ 79% 56576/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps aapt2 compile zip
+[ 79% 56577/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56578/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps aapt2 compile zip [apex30]
+[ 79% 56579/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56580/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager javac
+[ 79% 56581/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for javac
+[ 79% 56582/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps aapt2 compile zip [apex30]
+[ 79% 56583/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56584/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps aapt2 compile zip [apex30]
+[ 79% 56585/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56586/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps aapt2 compile zip
+[ 79% 56587/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-nodeps aapt2 compile zip [apex30]
+[ 79% 56588/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 compile zip
+[ 79% 56589/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 compile zip
+[ 79% 56590/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps overlay resource file list
+[ 79% 56591/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 compile zip [apex30]
+[ 79% 56592/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 compile zip [apex30]
+[ 79% 56593/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps overlay resource file list [apex30]
+[ 79% 56594/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 link [apex30]
+[ 79% 56595/70835] //prebuilts/sdk/current/androidx:androidx.print_print overlay resource file list [apex30]
+[ 79% 56596/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps aapt2 link
+[ 79% 56597/70835] //prebuilts/sdk/current/androidx:androidx.print_print overlay resource file list
+[ 79% 56598/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager javac [apex30]
+[ 79% 56599/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager for javac [apex30]
+[ 79% 56600/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 compile zip
+[ 79% 56601/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 compile zip [apex30]
+[ 79% 56602/70835] //prebuilts/sdk/current/androidx:androidx.print_print aapt2 link [apex30]
+[ 79% 56603/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps aapt2 compile zip
+[ 79% 56604/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps overlay resource file list
+[ 79% 56605/70835] //prebuilts/sdk/current/androidx:androidx.print_print aapt2 link
+[ 79% 56606/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps aapt2 link
+[ 79% 56607/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback overlay resource file list
+[ 79% 56608/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback aapt2 link
+[ 79% 56609/70835] //prebuilts/sdk/current/androidx:androidx.print_print javac [apex30]
+[ 79% 56610/70835] //prebuilts/sdk/current/androidx:androidx.print_print javac
+[ 79% 56611/70835] //prebuilts/sdk/current/androidx:androidx.print_print for javac [apex30]
+[ 79% 56612/70835] //prebuilts/sdk/current/androidx:androidx.print_print for javac
+[ 79% 56613/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps aapt2 compile zip
+[ 79% 56614/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56615/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 compile zip
+[ 79% 56616/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 compile zip [apex30]
+[ 79% 56617/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps overlay resource file list
+[ 79% 56618/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps overlay resource file list [apex30]
+[ 79% 56619/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 link [apex30]
+[ 79% 56620/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate overlay resource file list [apex30]
+[ 79% 56621/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback javac
+[ 79% 56622/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback for javac
+[ 79% 56623/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps aapt2 compile zip
+[ 79% 56624/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps aapt2 link
+[ 79% 56625/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate overlay resource file list
+[ 79% 56626/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate aapt2 link [apex30]
+[ 79% 56627/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps aapt2 compile zip
+[ 79% 56628/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps overlay resource file list [apex30]
+[ 79% 56629/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate aapt2 link
+[ 79% 56630/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps overlay resource file list
+[ 79% 56631/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 link [apex30]
+[ 79% 56632/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate overlay resource file list [apex30]
+[ 79% 56633/70835] target Dex: BatteryStatsViewer
+Warning: An API level of 1000 is not supported by this compiler. Please use an API level of 32 or earlier
+[ 79% 56634/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps aapt2 link
+[ 79% 56635/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate overlay resource file list
+[ 79% 56636/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate aapt2 link [apex30]
+[ 79% 56637/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps overlay resource file list [apex30]
+[ 79% 56638/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate aapt2 link
+[ 79% 56639/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps aapt2 link [apex30]
+[ 79% 56640/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx overlay resource file list [apex30]
+[ 79% 56641/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps aapt2 compile zip
+[ 79% 56642/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 compile zip
+[ 79% 56643/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 compile zip [apex30]
+[ 79% 56644/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps aapt2 compile zip
+[ 79% 56645/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps aapt2 compile zip
+[ 79% 56646/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps overlay resource file list
+[ 79% 56647/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx aapt2 link [apex30]
+[ 79% 56648/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 compile zip
+[ 79% 56649/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 compile zip [apex30]
+[ 79% 56650/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 compile zip
+[ 79% 56651/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps overlay resource file list
+[ 79% 56652/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps aapt2 link
+[ 79% 56653/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite overlay resource file list
+[ 79% 56654/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate javac [apex30]
+[ 79% 56655/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for javac [apex30]
+[ 79% 56656/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 compile zip [apex30]
+[ 79% 56657/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps overlay resource file list [apex30]
+[ 79% 56658/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 link
+[ 79% 56659/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing overlay resource file list
+[ 79% 56660/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite aapt2 link
+[ 79% 56661/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate javac
+[ 79% 56662/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps aapt2 link [apex30]
+[ 79% 56663/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps overlay resource file list
+[ 79% 56664/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate for javac
+[ 79% 56665/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing overlay resource file list [apex30]
+[ 79% 56666/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing aapt2 link
+[ 79% 56667/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps aapt2 link
+[ 80% 56668/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework overlay resource file list
+[ 80% 56669/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing aapt2 link [apex30]
+[ 80% 56670/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework aapt2 link
+[ 80% 56671/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps overlay resource file list
+[ 80% 56672/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps aapt2 link
+[ 80% 56673/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime overlay resource file list
+[ 80% 56674/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime aapt2 link
+[ 80% 56675/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 compile zip
+[ 80% 56676/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 compile zip [apex30]
+[ 80% 56677/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 compile zip
+[ 80% 56678/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 compile zip [apex30]
+[ 80% 56679/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 compile zip
+[ 80% 56680/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 compile zip [apex30]
+[ 80% 56681/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 compile zip
+[ 80% 56682/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps overlay resource file list
+[ 80% 56683/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing javac
+[ 80% 56684/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for javac
+[ 80% 56685/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 compile zip [apex30]
+[ 80% 56686/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps overlay resource file list [apex30]
+[ 80% 56687/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite javac
+[ 80% 56688/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite for javac
+[ 80% 56689/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 compile zip
+[ 80% 56690/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 compile zip [apex30]
+[ 80% 56691/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 compile zip
+[ 80% 56692/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 compile zip [apex30]
+[ 80% 56693/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps aapt2 compile zip
+[ 80% 56694/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing javac [apex30]
+[ 80% 56695/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps aapt2 compile zip
+[ 80% 56696/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing for javac [apex30]
+[ 80% 56697/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 link
+[ 80% 56698/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable overlay resource file list
+[ 80% 56699/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps aapt2 link [apex30]
+[ 80% 56700/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable overlay resource file list [apex30]
+[ 80% 56701/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable aapt2 link
+[ 80% 56702/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps overlay resource file list
+[ 80% 56703/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable aapt2 link [apex30]
+[ 80% 56704/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps overlay resource file list [apex30]
+[ 80% 56705/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 link
+[ 80% 56706/70835] //prebuilts/sdk/current/androidx:androidx.core_core overlay resource file list
+[ 80% 56707/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 link [apex30]
+[ 80% 56708/70835] //prebuilts/sdk/current/androidx:androidx.core_core overlay resource file list [apex30]
+[ 80% 56709/70835] //prebuilts/sdk/current/androidx:androidx.core_core aapt2 link
+[ 80% 56710/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps overlay resource file list
+[ 80% 56711/70835] //prebuilts/sdk/current/androidx:androidx.core_core aapt2 link [apex30]
+[ 80% 56712/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps overlay resource file list [apex30]
+[ 80% 56713/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 link
+[ 80% 56714/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity overlay resource file list
+[ 80% 56715/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 link [apex30]
+[ 80% 56716/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity overlay resource file list [apex30]
+[ 80% 56717/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity aapt2 link
+[ 80% 56718/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps overlay resource file list
+[ 80% 56719/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity aapt2 link [apex30]
+[ 80% 56720/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps overlay resource file list [apex30]
+[ 80% 56721/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 link
+[ 80% 56722/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater overlay resource file list
+[ 80% 56723/70835] //system/apex/apexd:apex_aidl_interface-java javac
+[ 80% 56724/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps overlay resource file list
+[ 80% 56725/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 link [apex30]
+[ 80% 56726/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater overlay resource file list [apex30]
+[ 80% 56727/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater aapt2 link
+[ 80% 56728/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps overlay resource file list [apex30]
+[ 80% 56729/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 link
+[ 80% 56730/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview overlay resource file list
+[ 80% 56731/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater aapt2 link [apex30]
+[ 80% 56732/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56733/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 link [apex30]
+[ 80% 56734/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview overlay resource file list [apex30]
+[ 80% 56735/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 link [apex30]
+[ 80% 56736/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx overlay resource file list [apex30]
+[ 80% 56737/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview aapt2 link
+[ 80% 56738/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps overlay resource file list
+[ 80% 56739/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx aapt2 link [apex30]
+[ 80% 56740/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56741/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview aapt2 link [apex30]
+[ 80% 56742/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps overlay resource file list [apex30]
+[ 80% 56743/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 link
+[ 80% 56744/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview overlay resource file list
+[ 80% 56745/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 link [apex30]
+[ 80% 56746/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview overlay resource file list [apex30]
+[ 80% 56747/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps aapt2 link [apex30]
+[ 80% 56748/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx overlay resource file list [apex30]
+[ 80% 56749/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview aapt2 link
+[ 80% 56750/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps overlay resource file list
+[ 80% 56751/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview aapt2 link [apex30]
+[ 80% 56752/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps overlay resource file list [apex30]
+[ 80% 56753/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx aapt2 link [apex30]
+[ 80% 56754/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps overlay resource file list
+[ 80% 56755/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 link [apex30]
+[ 80% 56756/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout overlay resource file list [apex30]
+[ 80% 56757/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 link
+[ 80% 56758/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout overlay resource file list
+[ 80% 56759/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 link
+[ 80% 56760/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout overlay resource file list
+[ 80% 56761/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout aapt2 link [apex30]
+[ 80% 56762/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps overlay resource file list [apex30]
+[ 80% 56763/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout aapt2 link
+[ 80% 56764/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps overlay resource file list
+[ 80% 56765/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout aapt2 link
+[ 80% 56766/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps overlay resource file list [apex30]
+[ 80% 56767/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 link
+[ 80% 56768/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation overlay resource file list
+[ 80% 56769/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 link [apex30]
+[ 80% 56770/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 link [apex30]
+[ 80% 56771/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout overlay resource file list [apex30]
+[ 80% 56772/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation overlay resource file list [apex30]
+[ 80% 56773/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation aapt2 link
+[ 80% 56774/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib overlay resource file list
+[ 80% 56775/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps overlay resource file list
+[ 80% 56776/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation aapt2 link [apex30]
+[ 80% 56777/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps overlay resource file list [apex30]
+[ 80% 56778/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout aapt2 link [apex30]
+[ 80% 56779/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps overlay resource file list
+[ 80% 56780/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 link
+[ 80% 56781/70835] //prebuilts/sdk/current/androidx:androidx.media_media overlay resource file list
+[ 80% 56782/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 link [apex30]
+[ 80% 56783/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader overlay resource file list [apex30]
+[ 80% 56784/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps aapt2 link
+[ 80% 56785/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader overlay resource file list
+[ 80% 56786/70835] //prebuilts/sdk/current/androidx:androidx.media_media aapt2 link
+[ 80% 56787/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps overlay resource file list [apex30]
+[ 80% 56788/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader aapt2 link
+[ 80% 56789/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps overlay resource file list
+[ 80% 56790/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps aapt2 link [apex30]
+[ 80% 56791/70835] //prebuilts/sdk/current/androidx:androidx.media_media overlay resource file list [apex30]
+[ 80% 56792/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader aapt2 link [apex30]
+[ 80% 56793/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps overlay resource file list [apex30]
+[ 80% 56794/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 link
+[ 80% 56795/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils overlay resource file list
+[ 80% 56796/70835] //prebuilts/sdk/current/androidx:androidx.media_media aapt2 link [apex30]
+[ 80% 56797/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps overlay resource file list [apex30]
+[ 80% 56798/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps aapt2 link [apex30]
+[ 80% 56799/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils overlay resource file list [apex30]
+[ 80% 56800/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps aapt2 link [apex30]
+[ 80% 56801/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common overlay resource file list [apex30]
+[ 80% 56802/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils aapt2 link [apex30]
+[ 80% 56803/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps overlay resource file list
+[ 80% 56804/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils aapt2 link
+[ 80% 56805/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps overlay resource file list
+[ 80% 56806/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 link
+[ 80% 56807/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview overlay resource file list
+[ 80% 56808/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common aapt2 link [apex30]
+[ 80% 56809/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56810/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps aapt2 link
+[ 80% 56811/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette overlay resource file list
+[ 80% 56812/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview aapt2 link
+[ 80% 56813/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow overlay resource file list
+[ 80% 56814/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps overlay resource file list [apex30]
+[ 80% 56815/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette aapt2 link
+[ 80% 56816/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps overlay resource file list
+[ 80% 56817/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps aapt2 link [apex30]
+[ 80% 56818/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx overlay resource file list [apex30]
+[ 80% 56819/70835] //external/apache-commons-bcel:apache-bcel javac [linux_glibc common]
+[ 80% 56820/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps overlay resource file list [apex30]
+[ 80% 56821/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps aapt2 link [apex30]
+[ 80% 56822/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview overlay resource file list [apex30]
+[ 80% 56823/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 link
+[ 80% 56824/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout overlay resource file list
+[ 80% 56825/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx aapt2 link [apex30]
+[ 80% 56826/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps overlay resource file list [apex30]
+[ 80% 56827/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps aapt2 link [apex30]
+[ 80% 56828/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout overlay resource file list [apex30]
+[ 80% 56829/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview aapt2 link [apex30]
+[ 80% 56830/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow overlay resource file list [apex30]
+[ 80% 56831/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps overlay resource file list
+[ 80% 56832/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout aapt2 link
+[ 80% 56833/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps overlay resource file list [apex30]
+[ 80% 56834/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout aapt2 link [apex30]
+[ 80% 56835/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps overlay resource file list
+[ 80% 56836/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps aapt2 link [apex30]
+[ 80% 56837/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime overlay resource file list [apex30]
+[ 80% 56838/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 link
+[ 80% 56839/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout overlay resource file list
+[ 80% 56840/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps aapt2 link [apex30]
+[ 80% 56841/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout overlay resource file list [apex30]
+[ 80% 56842/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 link
+[ 80% 56843/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition overlay resource file list
+[ 80% 56844/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout aapt2 link
+[ 80% 56845/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps overlay resource file list [apex30]
+[ 80% 56846/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime aapt2 link [apex30]
+[ 80% 56847/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56848/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout aapt2 link [apex30]
+[ 80% 56849/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps overlay resource file list
+[ 80% 56850/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition aapt2 link
+[ 80% 56851/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps overlay resource file list [apex30]
+[ 80% 56852/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps aapt2 link [apex30]
+[ 80% 56853/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition overlay resource file list [apex30]
+[ 80% 56854/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 link
+[ 80% 56855/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable overlay resource file list
+[ 80% 56856/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps aapt2 link [apex30]
+[ 80% 56857/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx overlay resource file list [apex30]
+[ 80% 56858/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps aapt2 link [apex30]
+[ 80% 56859/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable overlay resource file list [apex30]
+[ 80% 56860/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition aapt2 link [apex30]
+[ 80% 56861/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable aapt2 link
+[ 80% 56862/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps overlay resource file list
+[ 80% 56863/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable aapt2 link [apex30]
+[ 80% 56864/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps overlay resource file list [apex30]
+[ 80% 56865/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx aapt2 link [apex30]
+[ 80% 56866/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 link
+[ 80% 56867/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated overlay resource file list
+[ 80% 56868/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps aapt2 link [apex30]
+[ 80% 56869/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated overlay resource file list [apex30]
+[ 80% 56870/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated aapt2 link
+[ 80% 56871/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps overlay resource file list
+[ 80% 56872/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated aapt2 link [apex30]
+[ 80% 56873/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps overlay resource file list [apex30]
+[ 80% 56874/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 link
+[ 80% 56875/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources overlay resource file list
+[ 80% 56876/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 link [apex30]
+[ 80% 56877/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources overlay resource file list [apex30]
+[ 80% 56878/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable javac
+[ 80% 56879/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for javac
+[ 80% 56880/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps overlay resource file list
+[ 80% 56881/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources aapt2 link
+[ 80% 56882/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps overlay resource file list [apex30]
+[ 80% 56883/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources aapt2 link [apex30]
+[ 80% 56884/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps overlay resource file list
+[ 80% 56885/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 link
+[ 80% 56886/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager overlay resource file list
+[ 80% 56887/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable javac [apex30]
+[ 80% 56888/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable for javac [apex30]
+[ 80% 56889/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps aapt2 link [apex30]
+[ 80% 56890/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager overlay resource file list [apex30]
+[ 80% 56891/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps aapt2 link
+[ 80% 56892/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime overlay resource file list
+[ 80% 56893/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager aapt2 link
+[ 80% 56894/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps overlay resource file list
+[ 80% 56895/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager aapt2 link [apex30]
+[ 80% 56896/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps overlay resource file list [apex30]
+[ 80% 56897/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime aapt2 link
+[ 80% 56898/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps overlay resource file list
+[ 80% 56899/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps overlay resource file list [apex30]
+[ 80% 56900/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps overlay resource file list
+[ 80% 56901/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 link
+[ 80% 56902/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment overlay resource file list
+[ 80% 56903/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 link [apex30]
+[ 80% 56904/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment overlay resource file list [apex30]
+[ 80% 56905/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps aapt2 link
+[ 80% 56906/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx overlay resource file list
+[ 80% 56907/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment aapt2 link
+[ 80% 56908/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps overlay resource file list
+[ 80% 56909/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment aapt2 link [apex30]
+[ 80% 56910/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps overlay resource file list [apex30]
+[ 80% 56911/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx aapt2 link
+[ 80% 56912/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56913/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps aapt2 link [apex30]
+[ 80% 56914/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx overlay resource file list [apex30]
+[ 80% 56915/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 link
+[ 80% 56916/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat overlay resource file list
+[ 80% 56917/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 link [apex30]
+[ 80% 56918/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat overlay resource file list [apex30]
+[ 80% 56919/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx aapt2 link [apex30]
+[ 80% 56920/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps overlay resource file list
+[ 80% 56921/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps overlay resource file list [apex30]
+[ 80% 56922/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps overlay resource file list [apex30]
+[ 80% 56923/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps aapt2 link [apex30]
+[ 80% 56924/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment overlay resource file list [apex30]
+[ 80% 56925/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat aapt2 link
+[ 80% 56926/70835] //packages/providers/MediaProvider:MediaProvider overlay resource file list
+[ 80% 56927/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy overlay resource file list
+[ 80% 56928/70835] //frameworks/base/packages/SoundPicker:SoundPicker overlay resource file list
+[ 80% 56929/70835] //frameworks/base/packages/StatementService:StatementService overlay resource file list
+[ 80% 56930/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps overlay resource file list
+[ 80% 56931/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps overlay resource file list
+[ 80% 56932/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment aapt2 link [apex30]
+[ 80% 56933/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps overlay resource file list
+[ 80% 56934/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat aapt2 link [apex30]
+[ 80% 56935/70835] //packages/providers/MediaProvider:MediaProvider overlay resource file list [apex30]
+[ 80% 56936/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps overlay resource file list [apex30]
+[ 80% 56937/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps overlay resource file list [apex30]
+[ 80% 56938/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 link
+[ 80% 56939/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback overlay resource file list
+[ 80% 56940/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps aapt2 link
+[ 80% 56941/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter overlay resource file list
+[ 80% 56942/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 link [apex30]
+[ 80% 56943/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback overlay resource file list [apex30]
+[ 80% 56944/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter aapt2 link
+[ 80% 56945/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps overlay resource file list [apex30]
+[ 80% 56946/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback aapt2 link
+[ 80% 56947/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller overlay resource file list
+[ 80% 56948/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps overlay resource file list
+[ 80% 56949/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback aapt2 link [apex30]
+[ 80% 56950/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps overlay resource file list [apex30]
+[ 80% 56951/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps aapt2 link [apex30]
+[ 80% 56952/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx overlay resource file list [apex30]
+[ 80% 56953/70835] //tools/apksig:apksig javac [linux_glibc common]
+[ 80% 56954/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps overlay resource file list
+[ 80% 56955/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx aapt2 link [apex30]
+[ 80% 56956/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 link
+[ 80% 56957/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps overlay resource file list
+[ 80% 56958/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference overlay resource file list
+[ 80% 56959/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps aapt2 link [apex30]
+[ 80% 56960/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference overlay resource file list [apex30]
+[ 80% 56961/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 link
+[ 80% 56962/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 overlay resource file list
+[ 80% 56963/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 aapt2 link
+[ 80% 56964/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps aapt2 link
+[ 80% 56965/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps overlay resource file list [apex30]
+[ 80% 56966/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core overlay resource file list
+[ 80% 56967/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps aapt2 link [apex30]
+[ 80% 56968/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 overlay resource file list [apex30]
+[ 80% 56969/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference aapt2 link
+[ 80% 56970/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference overlay resource file list
+[ 80% 56971/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference overlay resource file list
+[ 80% 56972/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner overlay resource file list
+[ 80% 56973/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme overlay resource file list
+[ 80% 56974/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference overlay resource file list
+[ 80% 56975/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 overlay resource file list
+[ 80% 56976/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference aapt2 link [apex30]
+[ 80% 56977/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference overlay resource file list [apex30]
+[ 80% 56978/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference overlay resource file list [apex30]
+[ 80% 56979/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme overlay resource file list [apex30]
+[ 80% 56980/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps overlay resource file list [apex30]
+[ 80% 56981/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2 aapt2 link [apex30]
+[ 80% 56982/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 overlay resource file list [apex30]
+[ 80% 56983/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core aapt2 link
+[ 80% 56984/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps overlay resource file list
+[ 80% 56985/70835] //external/auto/android-annotation-stubs:auto_android_annotation_stubs javac [linux_glibc common]
+[ 80% 56986/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps overlay resource file list
+[ 80% 56987/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps aapt2 link
+[ 80% 56988/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders overlay resource file list
+[ 80% 56989/70835] //external/auto/factory:auto_factory_annotations javac [linux_glibc common]
+[ 80% 56990/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps aapt2 link [apex30]
+[ 80% 56991/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference overlay resource file list [apex30]
+[ 80% 56992/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps aapt2 link
+[ 80% 56993/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view overlay resource file list
+[ 80% 56994/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders aapt2 link
+[ 80% 56995/70835] //external/auto/service:auto_service_annotations javac [linux_glibc common]
+[ 80% 56996/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view aapt2 link
+[ 80% 56997/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference aapt2 link [apex30]
+[ 80% 56998/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources overlay resource file list [apex30]
+[ 80% 56999/70835] //external/auto/value:auto_value_annotations javac [linux_glibc common]
+[ 80% 57000/70835] //external/auto/value:auto_value_memoized_extension_annotations javac [linux_glibc common]
+[ 80% 57001/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 compile zip
+[ 80% 57002/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 compile zip [apex30]
+[ 80% 57003/70835] //external/dagger2:dagger2-android-annotation-stubs javac [linux_glibc common]
+[ 80% 57004/70835] //frameworks/base:framework-cppstream-protos merge shards
+[ 80% 57005/70835] //frameworks/base:framework-javastream-protos merge shards
+[ 80% 57006/70835] //frameworks/base/core/res:framework-res aapt2 compile zip
+[ 80% 57007/70835] //frameworks/base/core/res:framework-res overlay resource file list
+[ 80% 57008/70835] //external/conscrypt:conscrypt-unbundled javac [linux_glibc common]
+[ 80% 57009/70835] //external/google-java-format:google_java_format_android_annotation_stubs javac [linux_glibc common]
+[ 80% 57010/70835] //frameworks/base/tools/codegen:codegen-version-info kotlinc [linux_glibc common]
+[ 80% 57011/70835] //frameworks/base/tools/codegen:codegen-version-info for javac [linux_glibc common]
+[ 80% 57012/70835] //external/guava:guava-android-annotation-stubs javac [linux_glibc common]
+[ 80% 57013/70835] //frameworks/libs/systemui/iconloaderlib:iconloader overlay resource file list
+[ 80% 57014/70835] //frameworks/libs/systemui/iconloaderlib:iconloader overlay resource file list [apex30]
+[ 80% 57015/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base overlay resource file list
+[ 80% 57016/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/BatteryTypeParser.cpp
+[ 80% 57017/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/CpuFreqParser.cpp
+[ 80% 57018/70835] //frameworks/base/core/res:framework-res aapt2 link
+[ 80% 57019/70835] //external/bouncycastle:bouncycastle-unbundled javac [linux_glibc common]
+[ 80% 57020/70835] Copy: out/target/common/obj/APPS/framework-res_intermediates/package-export.apk
+[ 80% 57021/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager aapt2 link
+[ 80% 57022/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation aapt2 link
+[ 80% 57023/70835] Copy: out/target/common/obj/APPS/CompanionDeviceManager_intermediates/package-export.apk
+[ 80% 57024/70835] Copy: out/target/common/obj/APPS/BackupRestoreConfirmation_intermediates/package-export.apk
+[ 80% 57025/70835] //frameworks/base/packages/ExtShared:ExtShared aapt2 link
+[ 80% 57026/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService aapt2 link
+[ 80% 57027/70835] Copy: out/target/common/obj/APPS/ExtShared_intermediates/package-export.apk
+[ 80% 57028/70835] Copy: out/target/common/obj/APPS/DynamicSystemInstallationService_intermediates/package-export.apk
+[ 80% 57029/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider aapt2 link
+[ 80% 57030/70835] //frameworks/base/packages/FusedLocation:FusedLocation aapt2 link
+[ 80% 57031/70835] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/package-export.apk
+[ 80% 57032/70835] Copy: out/target/common/obj/APPS/FusedLocation_intermediates/package-export.apk
+[ 80% 57033/70835] //frameworks/base/packages/LocalTransport:LocalTransport aapt2 link
+[ 80% 57034/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/CpuInfoParser.cpp
+[ 80% 57035/70835] Copy: out/target/common/obj/APPS/LocalTransport_intermediates/package-export.apk
+[ 80% 57036/70835] //frameworks/base/packages/InputDevices:InputDevices aapt2 link
+[ 80% 57037/70835] //external/hamcrest/hamcrest-core:hamcrest javac [linux_glibc common]
+[ 80% 57038/70835] Copy: out/target/common/obj/APPS/InputDevices_intermediates/package-export.apk
+[ 80% 57039/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor aapt2 link
+[ 80% 57040/70835] Copy: out/target/common/obj/APPS/PacProcessor_intermediates/package-export.apk
+[ 80% 57041/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy aapt2 link
+[ 80% 57042/70835] //packages/providers/MediaProvider:MediaProvider aapt2 link
+[ 80% 57043/70835] //packages/providers/MediaProvider:MediaProvider aapt2 link [apex30]
+[ 80% 57044/70835] Copy: out/target/common/obj/APPS/MediaProviderLegacy_intermediates/package-export.apk
+[ 80% 57045/70835] //frameworks/base/packages/services/Proxy:ProxyHandler aapt2 link
+[ 80% 57046/70835] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/package-export.apk
+[ 80% 57047/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow aapt2 link
+[ 80% 57048/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow aapt2 link [apex30]
+[ 80% 57049/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources aapt2 link [apex30]
+[ 80% 57050/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Wifi/service/ServiceWifiResources/ServiceWifiResources/android_common_apex30/ServiceWifiResources-unsigned.apk out/soong/.intermediates/packages/modules/Wifi/service/ServiceWifiResources/ServiceWifiResources/android_common_apex30/package-res.apk
+[ 80% 57051/70835] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils aapt2 link
+[ 80% 57052/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber aapt2 link
+[ 80% 57053/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils aapt2 link
+[ 80% 57054/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils aapt2 link [apex30]
+[ 80% 57055/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller aapt2 link
+[ 80% 57056/70835] Copy: out/target/common/obj/APPS/PackageInstaller_intermediates/package-export.apk
+[ 80% 57057/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference aapt2 link
+[ 80% 57058/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar aapt2 link
+[ 80% 57059/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference aapt2 link [apex30]
+[ 80% 57060/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar aapt2 link [apex30]
+[ 80% 57061/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils aapt2 link
+[ 80% 57062/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils aapt2 link [apex30]
+[ 80% 57063/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget aapt2 link
+[ 80% 57064/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget aapt2 link [apex30]
+[ 80% 57065/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference aapt2 link
+[ 80% 57066/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference aapt2 link [apex30]
+[ 80% 57067/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile aapt2 link
+[ 80% 57068/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon overlay resource file list
+[ 80% 57069/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon aapt2 link
+[ 80% 57070/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme aapt2 link
+[ 80% 57071/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference overlay resource file list
+[ 80% 57072/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme aapt2 link [apex30]
+[ 80% 57073/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference overlay resource file list [apex30]
+[ 80% 57074/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner aapt2 link
+[ 80% 57075/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets overlay resource file list
+[ 80% 57076/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference aapt2 link
+[ 80% 57077/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference overlay resource file list
+[ 80% 57078/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference aapt2 link
+[ 80% 57079/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference overlay resource file list [apex30]
+[ 80% 57080/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference aapt2 link [apex30]
+[ 80% 57081/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets aapt2 link
+[ 80% 57082/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference overlay resource file list
+[ 80% 57083/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference overlay resource file list [apex30]
+[ 80% 57084/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference aapt2 link
+[ 80% 57085/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference overlay resource file list
+[ 80% 57086/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference aapt2 link [apex30]
+[ 80% 57087/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference overlay resource file list [apex30]
+[ 80% 57088/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference aapt2 link [apex30]
+[ 80% 57089/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference aapt2 link
+[ 80% 57090/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils aapt2 link
+[ 80% 57091/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference overlay resource file list
+[ 80% 57092/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils aapt2 link [apex30]
+[ 80% 57093/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding overlay resource file list
+[ 80% 57094/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding aapt2 link
+[ 80% 57095/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference overlay resource file list
+[ 80% 57096/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference aapt2 link
+[ 80% 57097/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference overlay resource file list
+[ 80% 57098/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference aapt2 link [apex30]
+[ 80% 57099/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider overlay resource file list
+[ 80% 57100/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider aapt2 link
+[ 80% 57101/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference aapt2 link
+[ 80% 57102/70835] Copy: out/target/common/obj/APPS/SettingsProvider_intermediates/package-export.apk
+[ 80% 57103/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference aapt2 link
+[ 80% 57104/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup aapt2 link
+[ 80% 57105/70835] Copy: out/target/common/obj/APPS/SharedStorageBackup_intermediates/package-export.apk
+[ 80% 57106/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib aapt2 link
+[ 80% 57107/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib aapt2 link
+[ 80% 57108/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib aapt2 link [apex30]
+[ 80% 57109/70835] //packages/modules/Connectivity/Tethering:Tethering overlay resource file list [apex30]
+[ 80% 57110/70835] //packages/modules/Connectivity/Tethering:Tethering aapt2 link [apex30]
+[ 80% 57111/70835] //frameworks/base/packages/SoundPicker:SoundPicker aapt2 link
+[ 80% 57112/70835] Copy: out/target/common/obj/APPS/SoundPicker_intermediates/package-export.apk
+[ 80% 57113/70835] //device/google/atv/overlay/TvFrameworkOverlay:TvFrameworkOverlay aapt2 link
+[ 80% 57114/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs aapt2 link
+[ 80% 57115/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference aapt2 link
+[ 80% 57116/70835] Copy: out/target/common/obj/APPS/TvFrameworkPackageStubs_intermediates/package-export.apk
+[ 80% 57117/70835] //frameworks/base/packages/StatementService:StatementService aapt2 link
+[ 80% 57118/70835] //device/google/atv/overlay/TvSettingsProviderOverlay:TvSettingsProviderOverlay aapt2 link
+[ 80% 57119/70835] //device/google/atv/overlay/TvWifiOverlay:TvWifiOverlay aapt2 link
+[ 80% 57120/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib overlay resource file list
+[ 80% 57121/70835] Copy: out/target/common/obj/APPS/StatementService_intermediates/package-export.apk
+[ 80% 57122/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup aapt2 link
+[ 80% 57123/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps aapt2 link
+[ 80% 57124/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime overlay resource file list
+[ 80% 57125/70835] Copy: out/target/common/obj/APPS/WallpaperBackup_intermediates/package-export.apk
+[ 80% 57126/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs aapt2 link
+[ 80% 57127/70835] Copy: out/target/common/obj/APPS/VpnDialogs_intermediates/package-export.apk
+[ 80% 57128/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime aapt2 link
+[ 80% 57129/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps aapt2 link
+[ 80% 57130/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core-nodeps overlay resource file list
+[ 80% 57131/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime overlay resource file list
+[ 80% 57132/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps aapt2 link
+[ 80% 57133/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel overlay resource file list
+[ 80% 57134/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime aapt2 link
+[ 80% 57135/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core-nodeps aapt2 link
+[ 80% 57136/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core overlay resource file list
+[ 80% 57137/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel aapt2 link
+[ 80% 57138/70835] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps aapt2 link
+[ 80% 57139/70835] //prebuilts/sdk/current/support:android-support-cursoradapter overlay resource file list
+[ 80% 57140/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core aapt2 link
+[ 80% 57141/70835] //prebuilts/sdk/current/support:android-support-documentfile-nodeps aapt2 link
+[ 80% 57142/70835] //prebuilts/sdk/current/support:android-support-documentfile overlay resource file list
+[ 80% 57143/70835] //prebuilts/sdk/current/support:android-support-cursoradapter aapt2 link
+[ 80% 57144/70835] //prebuilts/sdk/current/support:android-support-interpolator-nodeps aapt2 link
+[ 80% 57145/70835] //prebuilts/sdk/current/support:android-support-interpolator overlay resource file list
+[ 80% 57146/70835] //prebuilts/sdk/current/support:android-support-documentfile aapt2 link
+[ 80% 57147/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps aapt2 link
+[ 80% 57148/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager overlay resource file list
+[ 80% 57149/70835] //prebuilts/sdk/current/support:android-support-interpolator aapt2 link
+[ 80% 57150/70835] //prebuilts/sdk/current/support:android-support-print-nodeps aapt2 link
+[ 80% 57151/70835] //prebuilts/sdk/current/support:android-support-print overlay resource file list
+[ 80% 57152/70835] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps aapt2 link
+[ 80% 57153/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager aapt2 link
+[ 80% 57154/70835] //prebuilts/sdk/current/support:android-versionedparcelable overlay resource file list
+[ 80% 57155/70835] //prebuilts/sdk/current/support:android-support-print aapt2 link
+[ 80% 57156/70835] //prebuilts/sdk/current/support:android-versionedparcelable aapt2 link
+[ 80% 57157/70835] //prebuilts/sdk/current/support:android-support-compat-nodeps overlay resource file list
+[ 80% 57158/70835] //prebuilts/sdk/current/support:android-support-compat-nodeps aapt2 link
+[ 80% 57159/70835] //prebuilts/sdk/current/support:android-support-compat overlay resource file list
+[ 80% 57160/70835] //prebuilts/sdk/current/support:android-support-compat aapt2 link
+[ 80% 57161/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater-nodeps overlay resource file list
+[ 80% 57162/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater-nodeps aapt2 link
+[ 80% 57163/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater overlay resource file list
+[ 80% 57164/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater aapt2 link
+[ 80% 57165/70835] //prebuilts/sdk/current/support:android-support-customview-nodeps overlay resource file list
+[ 80% 57166/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib aapt2 link
+[ 80% 57167/70835] //prebuilts/sdk/current/support:android-support-customview-nodeps aapt2 link
+[ 80% 57168/70835] //prebuilts/sdk/current/support:android-support-loader-nodeps overlay resource file list
+[ 80% 57169/70835] //prebuilts/sdk/current/support:android-support-customview overlay resource file list
+[ 80% 57170/70835] //prebuilts/sdk/current/support:android-support-loader-nodeps aapt2 link
+[ 80% 57171/70835] //prebuilts/sdk/current/support:android-support-customview aapt2 link
+[ 80% 57172/70835] //prebuilts/sdk/current/support:android-support-loader overlay resource file list
+[ 80% 57173/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout-nodeps overlay resource file list
+[ 80% 57174/70835] //prebuilts/sdk/current/support:android-support-drawerlayout-nodeps overlay resource file list
+[ 80% 57175/70835] //prebuilts/sdk/current/support:android-support-drawerlayout-nodeps aapt2 link
+[ 80% 57176/70835] //prebuilts/sdk/current/support:android-support-drawerlayout overlay resource file list
+[ 80% 57177/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 link [apex30]
+[ 80% 57178/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 link
+[ 80% 57179/70835] //prebuilts/sdk/current/support:android-support-media-compat-nodeps overlay resource file list
+[ 80% 57180/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout-nodeps aapt2 link
+[ 80% 57181/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout overlay resource file list
+[ 80% 57182/70835] //prebuilts/sdk/current/support:android-support-loader aapt2 link
+[ 80% 57183/70835] //prebuilts/sdk/current/support:android-support-drawerlayout aapt2 link
+[ 80% 57184/70835] //prebuilts/sdk/current/support:android-support-core-utils-nodeps overlay resource file list
+[ 80% 57185/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout-nodeps overlay resource file list
+[ 80% 57186/70835] //prebuilts/sdk/current/support:android-support-media-compat-nodeps aapt2 link
+[ 80% 57187/70835] //prebuilts/sdk/current/support:android-support-media-compat overlay resource file list
+[ 80% 57188/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout aapt2 link
+[ 80% 57189/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout-nodeps overlay resource file list
+[ 80% 57190/70835] //prebuilts/sdk/current/support:android-support-core-utils-nodeps aapt2 link
+[ 80% 57191/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout-nodeps aapt2 link
+[ 80% 57192/70835] //prebuilts/sdk/current/support:android-support-core-utils overlay resource file list
+[ 80% 57193/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout overlay resource file list
+[ 80% 57194/70835] //prebuilts/sdk/current/support:android-support-media-compat aapt2 link
+[ 80% 57195/70835] //prebuilts/sdk/current/support:android-support-viewpager-nodeps overlay resource file list
+[ 80% 57196/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout-nodeps aapt2 link
+[ 80% 57197/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout overlay resource file list
+[ 80% 57198/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout aapt2 link
+[ 80% 57199/70835] //prebuilts/sdk/current/support:android-support-core-utils aapt2 link
+[ 80% 57200/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout overlay resource file list
+[ 80% 57201/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout overlay resource file list [apex30]
+[ 80% 57202/70835] //prebuilts/sdk/current/support:android-support-viewpager-nodeps aapt2 link
+[ 80% 57203/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout aapt2 link
+[ 80% 57204/70835] //prebuilts/sdk/current/support:android-support-viewpager overlay resource file list
+[ 80% 57205/70835] //prebuilts/sdk/current/support:android-support-viewpager aapt2 link
+[ 80% 57206/70835] //prebuilts/sdk/current/support:android-support-core-ui-nodeps overlay resource file list
+[ 80% 57207/70835] //prebuilts/sdk/current/support:android-support-core-ui-nodeps aapt2 link
+[ 80% 57208/70835] //prebuilts/sdk/current/support:android-support-core-ui overlay resource file list
+[ 80% 57209/70835] //prebuilts/sdk/current/support:android-support-core-ui aapt2 link
+[ 80% 57210/70835] //prebuilts/sdk/current/support:android-support-fragment-nodeps overlay resource file list
+[ 80% 57211/70835] //prebuilts/sdk/current/support:android-support-fragment-nodeps aapt2 link
+[ 80% 57212/70835] //prebuilts/sdk/current/support:android-support-fragment overlay resource file list
+[ 80% 57213/70835] //prebuilts/sdk/current/support:android-support-fragment aapt2 link
+[ 80% 57214/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview-nodeps overlay resource file list
+[ 80% 57215/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 aapt2 link
+[ 80% 57216/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout aapt2 link
+[ 80% 57217/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout aapt2 link [apex30]
+[ 80% 57218/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference overlay resource file list
+[ 80% 57219/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview-nodeps aapt2 link
+[ 80% 57220/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview overlay resource file list
+[ 80% 57221/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 link
+[ 80% 57222/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview aapt2 link
+[ 80% 57223/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui overlay resource file list
+[ 80% 57224/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler overlay resource file list
+[ 80% 57225/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui aapt2 link
+[ 80% 57226/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler aapt2 link
+[ 80% 57227/70835] Copy: out/target/common/obj/APPS/PrintSpooler_intermediates/package-export.apk
+[ 80% 57228/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps aapt2 link [apex30]
+[ 80% 57229/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 overlay resource file list
+[ 80% 57230/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui overlay resource file list [apex30]
+[ 80% 57231/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui aapt2 link [apex30]
+[ 80% 57232/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 overlay resource file list [apex30]
+[ 80% 57233/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 aapt2 link
+[ 80% 57234/70835] //frameworks/base/packages/Shell:Shell overlay resource file list
+[ 80% 57235/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 aapt2 link [apex30]
+[ 80% 57236/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 aapt2 link [apex30]
+[ 80% 57237/70835] //packages/modules/Wifi/OsuLogin:OsuLogin overlay resource file list [apex30]
+[ 80% 57238/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 link
+[ 80% 57239/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions overlay resource file list
+[ 80% 57240/70835] //frameworks/base/packages/Shell:Shell aapt2 link
+[ 80% 57241/70835] Copy: out/target/common/obj/APPS/Shell_intermediates/package-export.apk
+[ 80% 57242/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions aapt2 link
+[ 80% 57243/70835] //packages/modules/Wifi/OsuLogin:OsuLogin aapt2 link [apex30]
+[ 80% 57244/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps aapt2 link [apex30]
+[ 80% 57245/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions overlay resource file list [apex30]
+[ 80% 57246/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference aapt2 link
+[ 80% 57247/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions aapt2 link [apex30]
+[ 80% 57248/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps overlay resource file list
+[ 80% 57249/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources aapt2 link [apex30]
+[ 80% 57250/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib overlay resource file list [apex30]
+[ 80% 57251/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib aapt2 link [apex30]
+[ 80% 57252/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources overlay resource file list [apex30]
+[ 80% 57253/70835] //system/extras/verity:boot_signer javac [linux_glibc common]
+[ 80% 57254/70835] //system/extras/verity:boot_signer for javac [linux_glibc common]
+[ 80% 57255/70835] Copy: out/host/common/obj/JAVA_LIBRARIES/boot_signer_intermediates/classes.jar
+[ 80% 57256/70835] Copy: out/host/common/obj/JAVA_LIBRARIES/boot_signer_intermediates/javalib.jar
+[ 80% 57257/70835] Install: out/host/linux-x86/framework/boot_signer.jar
+[ 80% 57258/70835] //system/extras/verity:boot_signer install boot_signer.jar [linux_glibc common]
+[ 80% 57259/70835] //system/extras/verity:boot_signer install boot_signer [linux_glibc]
+[ 80% 57260/70835] host Prebuilt: boot_signer (out/host/linux-x86/obj/EXECUTABLES/boot_signer_intermediates/boot_signer)
+[ 80% 57261/70835] Install: out/host/linux-x86/bin/boot_signer
+[ 80% 57262/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps overlay resource file list [apex30]
+[ 80% 57263/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 link
+[ 80% 57264/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material overlay resource file list
+[ 80% 57265/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources aapt2 link [apex30]
+[ 80% 57266/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib overlay resource file list [apex30]
+[ 80% 57267/70835] //external/bouncycastle:bouncycastle-bcpkix-unbundled javac [linux_glibc common]
+[ 80% 57268/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/core/res/framework-res/android_common/framework-res-unsigned.apk out/soong/.intermediates/frameworks/base/core/res/framework-res/android_common/package-res.apk
+[ 80% 57269/70835] //frameworks/base/core/res:framework-res-package-jar generate framework-res-package.jar
+[ 80% 57270/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib aapt2 link [apex30]
+[ 80% 57271/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps aapt2 link [apex30]
+[ 80% 57272/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material overlay resource file list [apex30]
+[ 80% 57273/70835] //frameworks/libs/systemui/iconloaderlib:iconloader aapt2 link
+[ 80% 57274/70835] //frameworks/libs/systemui/iconloaderlib:iconloader aapt2 link [apex30]
+[ 80% 57275/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material aapt2 link
+[ 80% 57276/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition overlay resource file list
+[ 80% 57277/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base aapt2 link
+[ 80% 57278/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell overlay resource file list
+[ 80% 57279/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aapt2 link
+[ 80% 57280/70835] //external/hamcrest/hamcrest-library:hamcrest-library javac [linux_glibc common]
+[ 80% 57281/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/EventLogTagsParser.cpp
+[ 80% 57282/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material aapt2 link [apex30]
+[ 80% 57283/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition overlay resource file list [apex30]
+[ 80% 57284/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/KernelWakesParser.cpp
+[ 80% 57285/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-nodeps overlay resource file list [apex30]
+[ 80% 57286/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition aapt2 link
+[ 80% 57287/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity overlay resource file list
+[ 80% 57288/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/PageTypeInfoParser.cpp
+[ 80% 57289/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/ProcrankParser.cpp
+[ 80% 57290/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/PsParser.cpp
+[ 80% 57291/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition aapt2 link [apex30]
+[ 80% 57292/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity overlay resource file list [apex30]
+[ 80% 57293/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/parsers/SystemPropertiesParser.cpp
+[ 80% 57294/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-nodeps aapt2 link [apex30]
+[ 80% 57295/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui overlay resource file list [apex30]
+[ 80% 57296/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/TextParserBase.cpp
+[ 80% 57297/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity aapt2 link
+[ 80% 57298/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/main.cpp
+[ 80% 57299/70835] //frameworks/base/cmds/incident_helper:incident_helper clang++ src/ih_util.cpp
+[ 80% 57300/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/FdBuffer.cpp
+[ 80% 57301/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/Broadcaster.cpp
+[ 80% 57302/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity aapt2 link [apex30]
+[ 80% 57303/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui aapt2 link [apex30]
+[ 80% 57304/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx-nodeps overlay resource file list [apex30]
+[ 80% 57305/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/Privacy.cpp
+[ 80% 57306/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/PrivacyFilter.cpp
+[ 80% 57307/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/IncidentService.cpp
+[ 80% 57308/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/Throttler.cpp
+[ 80% 57309/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/Section.cpp
+[ 80% 57310/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/Reporter.cpp
+[ 80% 57311/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx-nodeps aapt2 link [apex30]
+[ 80% 57312/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx overlay resource file list [apex30]
+[ 80% 57313/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/incidentd_util.cpp
+[ 80% 57314/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/WorkDirectory.cpp
+[ 80% 57315/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/proto_util.cpp
+[ 80% 57316/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/main.cpp
+[ 80% 57317/70835] //frameworks/base/cmds/incidentd:incidentd clang++ src/report_directory.cpp
+[ 80% 57318/70835] //frameworks/base/cmds/incidentd:incidentd clang++ section_list.cpp
+[ 80% 57319/70835] //frameworks/base/cmds/incidentd:incidentd clang++ proto/frameworks/base/cmds/incidentd/src/report_file.pb.cc
+[ 80% 57320/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx aapt2 link [apex30]
+[ 80% 57321/70835] //packages/modules/Permission/PermissionController:PermissionController overlay resource file list [apex30]
+[ 80% 57322/70835] //external/jarjar:jarjar javac [linux_glibc common]
+[ 80% 57323/70835] //external/jarjar:jarjar for javac [linux_glibc common]
+[ 80% 57324/70835] //external/jarjar:jarjar for resources [linux_glibc common]
+[ 80% 57325/70835] //external/jarjar:jarjar install jarjar.jar [linux_glibc common]
+[ 80% 57326/70835] //external/icu/android_icu4j:core-icu4j jarjar
+[ 80% 57327/70835] //external/icu/android_icu4j:core-icu4j jarjar [apex10000]
+[ 80% 57328/70835] //external/javapoet:javapoet javac [linux_glibc common]
+[ 80% 57329/70835] //external/dagger2:dagger2-compiler jarjar [linux_glibc common]
+[ 80% 57330/70835] //external/jcommander:jcommander javac [linux_glibc common]
+[ 80% 57331/70835] //external/oj-libjdwp:jdwpgen javac [linux_glibc common]
+[ 80% 57332/70835] //external/oj-libjdwp:jdwpgen for javac [linux_glibc common]
+[ 80% 57333/70835] //external/oj-libjdwp:jdwp_generated_headers generate JDWPCommands.h
+[ 80% 57334/70835] //cts/libs/json:json javac [linux_glibc common]
+[ 80% 57335/70835] //external/dagger2:dagger2-bootstrap-compiler jarjar [linux_glibc common]
+[ 80% 57336/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 link [apex30]
+packages/modules/Permission/PermissionController/res/layout-television/preference_permissions_category.xml:35: warn: generated id 'android:id/summary' for external package 'android'.
+packages/modules/Permission/PermissionController/res/layout-television/preference_permissions_category.xml:27: warn: generated id 'android:id/title' for external package 'android'.
+[ 80% 57337/70835] //external/jsr330:jsr330 javac [linux_glibc common]
+[ 80% 57338/70835] //external/jsr305:jsr305 javac [linux_glibc common]
+[ 80% 57339/70835] //external/libchrome:libchrome-include merge shards
+[ 80% 57340/70835] //external/guava:guava-both javac [linux_glibc common]
+[ 80% 57341/70835] //external/guava:guava-both for javac [linux_glibc common]
+[ 80% 57342/70835] //external/javaparser:javaparser javac [linux_glibc common]
+[ 80% 57343/70835] //external/junit:junit javac [linux_glibc common]
+[ 80% 57344/70835] //external/junit:junit for javac [linux_glibc common]
+[ 80% 57345/70835] //external/guice:guice_munge javac [linux_glibc common]
+[ 80% 57346/70835] //external/guice:guice_munge for javac [linux_glibc common]
+[ 80% 57347/70835] //system/security/keystore:keystore_cli_v2 clang++ keystore_cli_v2.cpp
+[ 80% 57348/70835] //system/security/keystore:keystore_cli_v2 clang++ proto/system/security/keystore/keystore_client.pb.cc
+[ 80% 57349/70835] //external/libchrome:libchrome clang++ base/at_exit.cc
+[ 80% 57350/70835] //external/libchrome:libchrome clang++ base/barrier_closure.cc
+[ 80% 57351/70835] //external/libchrome:libchrome clang++ base/base64.cc
+[ 80% 57352/70835] //external/libchrome:libchrome clang++ base/base64url.cc
+[ 80% 57353/70835] //external/libchrome:libchrome clang++ base/base_paths.cc
+[ 80% 57354/70835] //external/libchrome:libchrome clang++ base/base_paths_posix.cc
+[ 80% 57355/70835] //external/libchrome:libchrome clang++ base/base_switches.cc
+[ 80% 57356/70835] //external/libchrome:libchrome clang++ base/big_endian.cc
+[ 80% 57357/70835] //external/libchrome:libchrome clang++ base/build_time.cc
+[ 80% 57358/70835] //external/libchrome:libchrome clang++ base/callback_helpers.cc
+[ 80% 57359/70835] //external/guava:guava-android-host javac [linux_glibc common]
+[ 80% 57360/70835] //external/libchrome:libchrome clang++ base/callback_internal.cc
+[ 80% 57361/70835] //external/guava:guava-android-host for javac [linux_glibc common]
+[ 80% 57362/70835] //external/guava:guava for turbine
+[ 80% 57363/70835] //external/guava:guava for turbine [apex30]
+[ 80% 57364/70835] //external/libchrome:libchrome clang++ base/cpu.cc
+[ 80% 57365/70835] //external/libchrome:libchrome clang++ base/command_line.cc
+[ 80% 57366/70835] //external/libchrome:libchrome clang++ base/debug/alias.cc
+[ 80% 57367/70835] //external/guava:guava-jre javac [linux_glibc common]
+[ 80% 57368/70835] //external/guava:guava-jre for javac [linux_glibc common]
+[ 80% 57369/70835] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc
+[ 80% 57370/70835] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc
+[ 80% 57371/70835] //tools/platform-compat/java/com/android/annotationvisitor:annotationvisitor javac [linux_glibc common]
+[ 80% 57372/70835] //tools/platform-compat/java/com/android/annotationvisitor:annotationvisitor for javac [linux_glibc common]
+[ 80% 57373/70835] //external/auto/value:auto_value_extension javac [linux_glibc common]
+[ 80% 57374/70835] //tools/platform-compat/java/android/processor/compat:compat-processor javac [linux_glibc common]
+[ 80% 57375/70835] //external/auto/common:auto_common javac [linux_glibc common]
+[ 80% 57376/70835] //tools/platform-compat/java/android/processor/compat:compat-processor for javac [linux_glibc common]
+[ 81% 57377/70835] //external/dagger2:dagger2 javac [linux_glibc common]
+[ 81% 57378/70835] //external/auto/service:auto_service_plugin javac [linux_glibc common]
+[ 81% 57379/70835] //external/auto/service:auto_service_plugin for javac [linux_glibc common]
+[ 81% 57380/70835] //tools/platform-compat/java/android/processor/compat/changeid:compat-changeid-annotation-processor-lib javac [linux_glibc common]
+[ 81% 57381/70835] //tools/platform-compat/java/android/processor/compat/changeid:compat-changeid-annotation-processor-lib for javac [linux_glibc common]
+[ 81% 57382/70835] //tools/platform-compat/java/android/processor/compat/changeid:compat-changeid-annotation-processor for resources [linux_glibc common]
+[ 81% 57383/70835] //external/dagger2:dagger2-producers javac [linux_glibc common]
+[ 81% 57384/70835] //external/dagger2:dagger2-producers for javac [linux_glibc common]
+[ 81% 57385/70835] //packages/providers/MediaProvider/errorprone:error_prone_mediaprovider_lib javac [linux_glibc common]
+[parsing started SimpleFileObject[/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/errorprone/src/com/android/providers/media/LocaleRootChecker.java]]
+[parsing completed 68ms]
+[parsing started SimpleFileObject[/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/errorprone/src/com/android/providers/media/MimeTypeChecker.java]]
+[parsing completed 18ms]
+[parsing started SimpleFileObject[/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/errorprone/src/com/google/errorprone/matchers/FieldMatchers.java]]
+[parsing completed 4ms]
+[loading /modules/jdk.editpad/module-info.class]
+[loading /modules/jdk.internal.vm.ci/module-info.class]
+[loading /modules/jdk.unsupported/module-info.class]
+[loading /modules/jdk.crypto.ec/module-info.class]
+[loading /modules/java.management.rmi/module-info.class]
+[loading /modules/jdk.jcmd/module-info.class]
+[loading /modules/jdk.jdi/module-info.class]
+[loading /modules/jdk.jconsole/module-info.class]
+[loading /modules/jdk.attach/module-info.class]
+[loading /modules/java.sql.rowset/module-info.class]
+[loading /modules/java.management/module-info.class]
+[loading /modules/jdk.internal.vm.compiler.management/module-info.class]
+[loading /modules/jdk.naming.dns/module-info.class]
+[loading /modules/jdk.internal.vm.compiler/module-info.class]
+[loading /modules/java.xml/module-info.class]
+[loading /modules/jdk.security.auth/module-info.class]
+[loading /modules/jdk.jshell/module-info.class]
+[loading /modules/jdk.jlink/module-info.class]
+[loading /modules/java.security.jgss/module-info.class]
+[loading /modules/jdk.httpserver/module-info.class]
+[loading /modules/java.instrument/module-info.class]
+[loading /modules/jdk.xml.dom/module-info.class]
+[loading /modules/java.naming/module-info.class]
+[loading /modules/jdk.jsobject/module-info.class]
+[loading /modules/jdk.charsets/module-info.class]
+[loading /modules/jdk.crypto.cryptoki/module-info.class]
+[loading /modules/java.rmi/module-info.class]
+[loading /modules/java.transaction.xa/module-info.class]
+[loading /modules/jdk.javadoc/module-info.class]
+[loading /modules/jdk.scripting.nashorn.shell/module-info.class]
+[loading /modules/jdk.hotspot.agent/module-info.class]
+[loading /modules/java.logging/module-info.class]
+[loading /modules/java.smartcardio/module-info.class]
+[loading /modules/jdk.scripting.nashorn/module-info.class]
+[loading /modules/java.security.sasl/module-info.class]
+[loading /modules/jdk.management/module-info.class]
+[loading /modules/jdk.internal.le/module-info.class]
+[loading /modules/jdk.internal.opt/module-info.class]
+[loading /modules/jdk.unsupported.desktop/module-info.class]
+[loading /modules/jdk.internal.jvmstat/module-info.class]
+[loading /modules/jdk.jfr/module-info.class]
+[loading /modules/jdk.zipfs/module-info.class]
+[loading /modules/jdk.dynalink/module-info.class]
+[loading /modules/jdk.management.agent/module-info.class]
+[loading /modules/jdk.compiler/module-info.class]
+[loading /modules/java.desktop/module-info.class]
+[loading /modules/jdk.naming.rmi/module-info.class]
+[loading /modules/jdk.net/module-info.class]
+[loading /modules/java.xml.crypto/module-info.class]
+[loading /modules/jdk.accessibility/module-info.class]
+[loading /modules/jdk.pack/module-info.class]
+[loading /modules/jdk.jdeps/module-info.class]
+[loading /modules/jdk.jstatd/module-info.class]
+[loading /modules/java.prefs/module-info.class]
+[loading /modules/jdk.rmic/module-info.class]
+[loading /modules/jdk.management.jfr/module-info.class]
+[loading /modules/jdk.sctp/module-info.class]
+[loading /modules/java.compiler/module-info.class]
+[loading /modules/java.datatransfer/module-info.class]
+[loading /modules/java.base/module-info.class]
+[loading /modules/java.se/module-info.class]
+[loading /modules/jdk.jdwp.agent/module-info.class]
+[loading /modules/jdk.internal.ed/module-info.class]
+[loading /modules/jdk.localedata/module-info.class]
+[loading /modules/java.scripting/module-info.class]
+[loading /modules/jdk.aot/module-info.class]
+[loading /modules/jdk.jartool/module-info.class]
+[loading /modules/java.sql/module-info.class]
+[loading /modules/java.net.http/module-info.class]
+[loading /modules/jdk.security.jgss/module-info.class]
+[search path for source files: ]
+[search path for class files: /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/prebuilts/jdk/jdk11/linux-x86/lib/modules,out/soong/.intermediates/external/auto/service/auto_service_annotations/linux_glibc_common/javac/auto_service_annotations.jar,out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$SeverityLevel.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/auto/service/auto_service_annotations/linux_glibc_common/javac/auto_service_annotations.jar(/com/google/auto/service/AutoService.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/VisitorState.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker$MethodInvocationTreeMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/ChildMultiMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Description.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Matcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Matchers.class)]
+[loading /modules/jdk.compiler/com/sun/source/tree/ExpressionTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/MethodInvocationTree.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Suppressible.class)]
+[loading /modules/java.base/java/lang/Object.class]
+[loading /modules/java.base/java/io/Serializable.class]
+[loading /modules/java.base/java/lang/Enum.class]
+[loading /modules/java.base/java/lang/Comparable.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker$SwitchTreeMatcher.class)]
+[loading /modules/jdk.compiler/com/sun/source/tree/SwitchTree.class]
+[loading /modules/java.base/java/util/function/Predicate.class]
+[loading /modules/java.base/java/lang/String.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/util/ASTHelpers.class)]
+[loading /modules/jdk.compiler/com/sun/source/tree/ImportTree.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$ClassSymbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/javax/annotation/Nullable.class)]
+[loading /modules/java.base/java/lang/Deprecated.class]
+[loading /modules/java.base/java/lang/annotation/Retention.class]
+[loading /modules/java.base/java/lang/annotation/RetentionPolicy.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$LinkType.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$ProvidesFix.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$Category.class)]
+[loading /modules/java.base/java/lang/annotation/Target.class]
+[loading /modules/java.base/java/lang/annotation/ElementType.class]
+[loading /modules/java.base/java/lang/annotation/Annotation.class]
+[loading /modules/java.base/java/lang/Class.class]
+[loading /modules/java.base/java/lang/Override.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/javax/annotation/Nonnull.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/javax/annotation/meta/When.class)]
+Round 1:
+	input files: {com.android.providers.media.LocaleRootChecker, com.android.providers.media.MimeTypeChecker, com.google.errorprone.matchers.FieldMatchers}
+	annotations: [com.google.auto.service.AutoService, com.google.errorprone.BugPattern, java.lang.Override, javax.annotation.Nullable]
+	last round: false
+Processor com.google.auto.service.processor.AutoServiceProcessor matches [/com.google.auto.service.AutoService] and returns true.
+Round 2:
+	input files: {}
+	annotations: []
+	last round: true
+[checking com.android.providers.media.LocaleRootChecker]
+[loading /modules/java.base/java/util/Set.class]
+[loading /modules/java.base/java/lang/AutoCloseable.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/Tree.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/method/MethodMatchers.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/method/MethodMatchers$InstanceMethodMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/suppliers/Supplier.class)]
+[loading /modules/java.base/java/lang/CharSequence.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/method/MethodMatchers$MethodClassMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/method/MethodMatchers$MethodNameMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/MultiMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/ChildMultiMatcher$MatchType.class)]
+[loading /modules/java.base/java/lang/Iterable.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/tree/JCTree.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/JCDiagnostic.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/JCDiagnostic$DiagnosticPosition.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Description$Builder.class)]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/android/providers/media/LocaleRootChecker.class]
+[checking com.android.providers.media.MimeTypeChecker]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/method/MethodMatchers$StaticMethodMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/predicates/TypePredicate.class)]
+[loading /modules/java.base/java/util/List.class]
+[loading /modules/java.base/java/util/Collection.class]
+[loading /modules/java.base/java/util/stream/Stream.class]
+[loading /modules/java.base/java/util/stream/BaseStream.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/StatementTree.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/android/providers/media/MimeTypeChecker$MimeWithoutCaseFoldingMatcher.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/android/providers/media/MimeTypeChecker$1.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/android/providers/media/MimeTypeChecker.class]
+[checking com.google.errorprone.matchers.FieldMatchers]
+[loading /modules/jdk.compiler/com/sun/source/tree/MemberReferenceTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/VariableTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/NewClassTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/MethodTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/PackageTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/ClassTree.class]
+[loading /modules/jdk.compiler/com/sun/source/util/TreePath.class]
+[loading /modules/java.compiler/javax/lang/model/element/Element.class]
+[loading /modules/java.compiler/javax/lang/model/AnnotatedConstruct.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/AnnoConstruct.class)]
+[loading /modules/java.compiler/javax/lang/model/element/ElementKind.class]
+[loading /modules/java.compiler/javax/lang/model/element/TypeElement.class]
+[loading /modules/java.compiler/javax/lang/model/element/Parameterizable.class]
+[loading /modules/java.compiler/javax/lang/model/element/QualifiedNameable.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$TypeSymbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/Name.class)]
+[loading /modules/java.compiler/javax/lang/model/element/Name.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/google/errorprone/matchers/FieldMatchers$1.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/google/errorprone/matchers/FieldMatchers$2.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/google/errorprone/matchers/FieldMatchers$3.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/google/errorprone/matchers/FieldMatchers$FieldReferenceMatcher.class]
+[wrote out/soong/.intermediates/packages/providers/MediaProvider/errorprone/error_prone_mediaprovider_lib/linux_glibc_common/javac/classes/com/google/errorprone/matchers/FieldMatchers.class]
+[total 3225ms]
+[ 81% 57386/70835] //packages/providers/MediaProvider/errorprone:error_prone_mediaprovider_lib for javac [linux_glibc common]
+[ 81% 57387/70835] //frameworks/base/errorprone:error_prone_android_framework_lib javac [linux_glibc common]
+[ 81% 57388/70835] //frameworks/base/errorprone:error_prone_android_framework_lib for javac [linux_glibc common]
+[ 81% 57389/70835] //external/escapevelocity:escapevelocity javac [linux_glibc common]
+[ 81% 57390/70835] //tools/apifinder:java_api_used_by_mainline_module javac [linux_glibc common]
+[parsing started SimpleFileObject[/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/tools/apifinder/src/main/com/android/apifinder/JavaApiUsedByMainlineModule.java]]
+[parsing completed 45ms]
+[loading /modules/java.security.sasl/module-info.class]
+[loading /modules/jdk.editpad/module-info.class]
+[loading /modules/jdk.accessibility/module-info.class]
+[loading /modules/jdk.localedata/module-info.class]
+[loading /modules/jdk.javadoc/module-info.class]
+[loading /modules/java.compiler/module-info.class]
+[loading /modules/java.se/module-info.class]
+[loading /modules/jdk.compiler/module-info.class]
+[loading /modules/jdk.hotspot.agent/module-info.class]
+[loading /modules/jdk.internal.ed/module-info.class]
+[loading /modules/jdk.jcmd/module-info.class]
+[loading /modules/jdk.management.agent/module-info.class]
+[loading /modules/jdk.scripting.nashorn.shell/module-info.class]
+[loading /modules/jdk.scripting.nashorn/module-info.class]
+[loading /modules/java.sql/module-info.class]
+[loading /modules/jdk.unsupported/module-info.class]
+[loading /modules/jdk.dynalink/module-info.class]
+[loading /modules/jdk.crypto.cryptoki/module-info.class]
+[loading /modules/jdk.jfr/module-info.class]
+[loading /modules/jdk.jconsole/module-info.class]
+[loading /modules/jdk.management.jfr/module-info.class]
+[loading /modules/java.instrument/module-info.class]
+[loading /modules/java.net.http/module-info.class]
+[loading /modules/jdk.aot/module-info.class]
+[loading /modules/java.xml/module-info.class]
+[loading /modules/java.rmi/module-info.class]
+[loading /modules/jdk.internal.vm.ci/module-info.class]
+[loading /modules/jdk.rmic/module-info.class]
+[loading /modules/jdk.jshell/module-info.class]
+[loading /modules/jdk.crypto.ec/module-info.class]
+[loading /modules/jdk.unsupported.desktop/module-info.class]
+[loading /modules/jdk.security.auth/module-info.class]
+[loading /modules/java.logging/module-info.class]
+[loading /modules/java.prefs/module-info.class]
+[loading /modules/jdk.charsets/module-info.class]
+[loading /modules/jdk.attach/module-info.class]
+[loading /modules/jdk.jdi/module-info.class]
+[loading /modules/jdk.jstatd/module-info.class]
+[loading /modules/jdk.net/module-info.class]
+[loading /modules/jdk.jartool/module-info.class]
+[loading /modules/java.naming/module-info.class]
+[loading /modules/jdk.zipfs/module-info.class]
+[loading /modules/jdk.internal.opt/module-info.class]
+[loading /modules/jdk.management/module-info.class]
+[loading /modules/jdk.httpserver/module-info.class]
+[loading /modules/jdk.xml.dom/module-info.class]
+[loading /modules/jdk.naming.dns/module-info.class]
+[loading /modules/jdk.sctp/module-info.class]
+[loading /modules/jdk.jsobject/module-info.class]
+[loading /modules/jdk.jdeps/module-info.class]
+[loading /modules/java.xml.crypto/module-info.class]
+[loading /modules/jdk.naming.rmi/module-info.class]
+[loading /modules/jdk.jdwp.agent/module-info.class]
+[loading /modules/java.security.jgss/module-info.class]
+[loading /modules/java.transaction.xa/module-info.class]
+[loading /modules/java.smartcardio/module-info.class]
+[loading /modules/java.desktop/module-info.class]
+[loading /modules/java.datatransfer/module-info.class]
+[loading /modules/jdk.internal.vm.compiler.management/module-info.class]
+[loading /modules/java.management/module-info.class]
+[loading /modules/jdk.pack/module-info.class]
+[loading /modules/jdk.internal.jvmstat/module-info.class]
+[loading /modules/jdk.internal.vm.compiler/module-info.class]
+[loading /modules/jdk.security.jgss/module-info.class]
+[loading /modules/java.base/module-info.class]
+[loading /modules/java.sql.rowset/module-info.class]
+[loading /modules/java.management.rmi/module-info.class]
+[loading /modules/jdk.internal.le/module-info.class]
+[loading /modules/jdk.jlink/module-info.class]
+[loading /modules/java.scripting/module-info.class]
+[search path for source files: ]
+[search path for class files: /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/prebuilts/jdk/jdk11/linux-x86/lib/modules,out/soong/.intermediates/external/auto/service/auto_service_annotations/linux_glibc_common/javac/auto_service_annotations.jar,out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$SeverityLevel.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/auto/service/auto_service_annotations/linux_glibc_common/javac/auto_service_annotations.jar(/com/google/auto/service/AutoService.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/VisitorState.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker$MethodInvocationTreeMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/bugpatterns/BugChecker$NewClassTreeMatcher.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Description.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/util/ASTHelpers.class)]
+[loading /modules/jdk.compiler/com/sun/source/tree/MethodInvocationTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/NewClassTree.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$MethodSymbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$VarSymbol.class)]
+[loading /modules/java.base/java/util/ArrayList.class]
+[loading /modules/java.base/java/util/List.class]
+[loading /modules/java.compiler/javax/lang/model/element/ElementKind.class]
+[loading /modules/java.compiler/javax/lang/model/element/Modifier.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Suppressible.class)]
+[loading /modules/java.base/java/lang/Object.class]
+[loading /modules/java.base/java/io/Serializable.class]
+[loading /modules/java.base/java/lang/String.class]
+[loading /modules/java.base/java/lang/Enum.class]
+[loading /modules/java.base/java/lang/Comparable.class]
+[loading /modules/java.base/java/lang/Deprecated.class]
+[loading /modules/java.base/java/lang/annotation/Retention.class]
+[loading /modules/java.base/java/lang/annotation/RetentionPolicy.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$LinkType.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$ProvidesFix.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/BugPattern$Category.class)]
+[loading /modules/java.base/java/lang/annotation/Target.class]
+[loading /modules/java.base/java/lang/annotation/ElementType.class]
+[loading /modules/java.base/java/lang/annotation/Annotation.class]
+[loading /modules/java.base/java/lang/Class.class]
+[loading /modules/java.base/java/lang/Override.class]
+Round 1:
+	input files: {com.android.apifinder.JavaApiUsedByMainlineModule}
+	annotations: [com.google.auto.service.AutoService, com.google.errorprone.BugPattern, java.lang.Override]
+	last round: false
+Processor com.google.auto.service.processor.AutoServiceProcessor matches [/com.google.auto.service.AutoService] and returns true.
+Round 2:
+	input files: {}
+	annotations: []
+	last round: true
+[checking com.android.apifinder.JavaApiUsedByMainlineModule]
+[loading /modules/java.base/java/util/Set.class]
+[loading /modules/java.base/java/lang/AutoCloseable.class]
+[loading /modules/java.compiler/javax/lang/model/element/Element.class]
+[loading /modules/java.compiler/javax/lang/model/AnnotatedConstruct.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/AnnoConstruct.class)]
+[loading /modules/java.base/java/util/Collection.class]
+[loading /modules/java.base/java/lang/Iterable.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$ClassSymbol.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Symbol$TypeSymbol.class)]
+[loading /modules/java.compiler/javax/lang/model/element/ExecutableElement.class]
+[loading /modules/java.compiler/javax/lang/model/element/Parameterizable.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/List.class)]
+[loading /modules/java.base/java/util/AbstractCollection.class]
+[loading /modules/java.base/java/lang/StringBuilder.class]
+[loading /modules/java.base/java/util/AbstractList.class]
+[loading /modules/java.compiler/javax/lang/model/element/VariableElement.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/code/Type.class)]
+[loading /modules/java.compiler/javax/lang/model/type/TypeMirror.class]
+[loading /modules/java.base/java/lang/CharSequence.class]
+[loading /modules/java.base/java/lang/AbstractStringBuilder.class]
+[loading /modules/java.base/java/lang/Appendable.class]
+[loading /modules/java.base/java/lang/Byte.class]
+[loading /modules/java.base/java/lang/Character.class]
+[loading /modules/java.base/java/lang/Short.class]
+[loading /modules/java.base/java/lang/Long.class]
+[loading /modules/java.base/java/lang/Float.class]
+[loading /modules/java.base/java/lang/Integer.class]
+[loading /modules/java.base/java/lang/Double.class]
+[loading /modules/java.base/java/lang/Boolean.class]
+[loading /modules/java.base/java/lang/Void.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/MemberReferenceTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/ExpressionTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/Tree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/VariableTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/MethodTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/PackageTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/ClassTree.class]
+[loading /modules/jdk.compiler/com/sun/source/tree/TreeVisitor.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/Name.class)]
+[loading /modules/java.compiler/javax/lang/model/element/Name.class]
+[loading /modules/java.base/java/util/Locale.class]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/tree/JCTree.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/JCDiagnostic.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/sun/tools/javac/util/JCDiagnostic$DiagnosticPosition.class)]
+[loading /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/external/error_prone/error_prone_core/linux_glibc_common/combined/error_prone_core.jar(/com/google/errorprone/matchers/Description$Builder.class)]
+[loading /modules/java.base/java/util/Iterator.class]
+[loading /modules/java.base/java/lang/StringBuffer.class]
+[wrote out/soong/.intermediates/tools/apifinder/java_api_used_by_mainline_module/linux_glibc_common/javac/classes/com/android/apifinder/JavaApiUsedByMainlineModule.class]
+[total 2663ms]
+[ 81% 57391/70835] //tools/apifinder:java_api_used_by_mainline_module for javac [linux_glibc common]
+[ 81% 57392/70835] //external/google-java-format:google_java_format javac [linux_glibc common]
+[ 81% 57393/70835] //external/auto/value:auto_value_memoized_extension_plugin javac [linux_glibc common]
+[ 81% 57394/70835] //external/auto/value:auto_value_memoized_extension_plugin for javac [linux_glibc common]
+[ 81% 57395/70835] //external/libchrome:libchrome clang++ base/debug/debugger.cc
+[ 81% 57396/70835] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc
+[ 81% 57397/70835] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc
+[ 81% 57398/70835] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc
+[ 81% 57399/70835] //external/libchrome:libchrome clang++ base/debug/profiler.cc
+[ 81% 57400/70835] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc
+[ 81% 57401/70835] //external/auto/value:libauto_value_plugin javac [linux_glibc common]
+[ 81% 57402/70835] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc
+[ 81% 57403/70835] //external/auto/value:auto_annotation_plugin for javac [linux_glibc common]
+[ 81% 57404/70835] //external/auto/value:auto_value_plugin for javac [linux_glibc common]
+[ 81% 57405/70835] //external/libchrome:libchrome clang++ base/environment.cc
+[ 81% 57406/70835] //external/auto/value:auto_annotation_plugin for resources [linux_glibc common]
+[ 81% 57407/70835] //external/auto/value:auto_value_plugin for resources [linux_glibc common]
+[ 81% 57408/70835] //external/libchrome:libchrome clang++ base/files/file.cc
+[ 81% 57409/70835] //external/libchrome:libchrome clang++ base/feature_list.cc
+[ 81% 57410/70835] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc
+[ 81% 57411/70835] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc
+[ 81% 57412/70835] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc
+[ 81% 57413/70835] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc
+== STATS 18:16:46Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   88G   59G  61% /
+/dev/root       146G   90G   56G  62% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4174         283          52       11531       11354
+Mem:           15988        3618        1177          52       11192       11913
 Swap:              0           0           0
