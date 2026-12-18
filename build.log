@@ -64708,9 +64708,223 @@ WARNING: All illegal access operations will be denied in a future release
 [ 82% 58483/70835] //art/runtime:libart clang++ gc/allocation_record.cc [apex31]
 [ 82% 58484/70835] //art/runtime:libart clang++ gc/accounting/bitmap.cc [apex31]
 [ 82% 58485/70835] //art/runtime:libart clang++ gc/allocator/rosalloc.cc [apex31]
-== STATS 18:31:58Z
+[ 82% 58486/70835] //art/runtime:libart clang++ gc/accounting/card_table.cc [apex31]
+[ 82% 58487/70835] //art/runtime:libart clang++ gc/accounting/heap_bitmap.cc [apex31]
+[ 82% 58488/70835] //external/icu/android_icu4j:i18n.module.public.api.stubs.source metalava merged
+[ 82% 58489/70835] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs.source metalava merged
+[ 82% 58490/70835] //external/icu/android_icu4j:i18n.module.public.api.stubs turbine
+[ 82% 58491/70835] //external/icu/android_icu4j:i18n.module.public.api.stubs for turbine
+[ 82% 58492/70835] //libcore:core.current.stubs for turbine
+[ 82% 58493/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi removed dex signatures [apex10000]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 82% 58494/70835] //art/runtime:libart clang++ gc/accounting/remembered_set.cc [apex31]
+[ 82% 58495/70835] //libcore:core-current-stubs-for-system-modules for turbine
+[ 82% 58496/70835] //art/runtime:libart clang++ gc/accounting/mod_union_table.cc [apex31]
+[ 82% 58497/70835] //libcore:core.module_lib.stubs for turbine
+[ 82% 58498/70835] //external/bouncycastle:bouncycastle-unbundled turbine [apex30]
+[ 82% 58499/70835] //external/bouncycastle:bouncycastle-unbundled for turbine [apex30]
+[ 82% 58500/70835] //libcore:core-current-stubs-system-modules system modules
+[ 82% 58501/70835] //libcore:core-module-lib-stubs-system-modules system modules
+[ 82% 58502/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java-constants turbine
+[ 82% 58503/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java-constants for turbine
+[ 82% 58504/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java-constants javac
+[ 82% 58505/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java-constants turbine
+[ 82% 58506/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java-constants for turbine
+[ 82% 58507/70835] //external/icu/android_icu4j:i18n.module.public.api.stubs javac
+[ 82% 58508/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java-constants javac
+[ 82% 58509/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input-V1.0-java-constants turbine
+[ 82% 58510/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input-V1.0-java-constants for turbine
+[ 82% 58511/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input-V1.0-java-constants javac
+[ 82% 58512/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner-V1.0-java-constants turbine
+[ 82% 58513/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner-V1.0-java-constants for turbine
+[ 82% 58514/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner-V1.1-java-constants turbine
+[ 82% 58515/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner-V1.1-java-constants for turbine
+[ 82% 58516/70835] //hardware/interfaces/tv/tuner/1.0:android.hardware.tv.tuner-V1.0-java-constants javac
+[ 82% 58517/70835] //external/bouncycastle:bouncycastle-unbundled javac [apex30]
+[ 82% 58518/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java-constants turbine
+[ 82% 58519/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner-V1.1-java-constants javac
+[ 82% 58520/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java-constants for turbine
+[ 82% 58521/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java-constants javac
+[ 82% 58522/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java-constants turbine
+[ 82% 58523/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java-constants for turbine
+[ 82% 58524/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java-constants turbine
+[ 82% 58525/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java-constants for turbine
+[ 82% 58526/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java-constants javac
+[ 82% 58527/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java-constants javac
+[ 82% 58528/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java-constants turbine
+[ 82% 58529/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java-constants for turbine
+[ 82% 58530/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java-constants turbine [apex30]
+[ 82% 58531/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java-constants for turbine [apex30]
+[ 82% 58532/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java-constants javac [apex30]
+[ 82% 58533/70835] //tools/platform-compat/java/android/compat/annotation:app-compat-annotations turbine
+[ 82% 58534/70835] //tools/platform-compat/java/android/compat/annotation:app-compat-annotations for turbine
+[ 82% 58535/70835] //tools/platform-compat/java/android/compat/annotation:app-compat-annotations javac
+[ 82% 58536/70835] //external/bouncycastle:bouncycastle_ike_digests turbine
+[ 82% 58537/70835] //external/bouncycastle:bouncycastle_ike_digests for turbine
+[ 82% 58538/70835] //external/bouncycastle:bouncycastle_ike_digests turbine [apex30]
+[ 82% 58539/70835] //external/bouncycastle:bouncycastle_ike_digests for turbine [apex30]
+[ 82% 58540/70835] //external/bouncycastle:bouncycastle-repackaged-unbundled turbine
+[ 82% 58541/70835] //external/bouncycastle:bouncycastle-repackaged-unbundled for turbine
+[ 82% 58542/70835] //external/bouncycastle:bouncycastle_ike_digests javac [apex30]
+[ 82% 58543/70835] //frameworks/libs/modules-utils/java:framework-annotations-lib turbine
+[ 82% 58544/70835] //frameworks/libs/modules-utils/java:framework-annotations-lib for turbine
+[ 82% 58545/70835] //external/guava:guava-android-annotation-stubs turbine
+[ 82% 58546/70835] //external/guava:guava-android-annotation-stubs for turbine
+[ 82% 58547/70835] //external/guava:guava-android-annotation-stubs javac
+[ 82% 58548/70835] //external/hamcrest/hamcrest-core:hamcrest turbine
+[ 82% 58549/70835] //external/hamcrest/hamcrest-core:hamcrest for turbine
+[ 82% 58550/70835] //external/jsr305:jsr305 turbine
+[ 82% 58551/70835] //external/jsr305:jsr305 for turbine
+[ 82% 58552/70835] //external/hamcrest/hamcrest-core:hamcrest javac
+[ 82% 58553/70835] //external/jsr305:jsr305 turbine [apex29]
+[ 82% 58554/70835] //external/jsr305:jsr305 for turbine [apex29]
+[ 82% 58555/70835] //external/exoplayer:exoplayer2-extractor-annotation-stubs turbine [apex29]
+[ 82% 58556/70835] //external/exoplayer:exoplayer2-extractor-annotation-stubs for turbine [apex29]
+[ 82% 58557/70835] //external/jsr305:jsr305 javac [apex29]
+[ 82% 58558/70835] //external/icu/android_icu4j:i18n.module.public.api.stubs d8
+[ 82% 58559/70835] //external/exoplayer:exoplayer2-extractor turbine [apex29]
+[ 82% 58560/70835] //external/exoplayer:exoplayer2-extractor for turbine [apex29]
+[ 82% 58561/70835] //external/exoplayer:exoplayer2-extractor-annotation-stubs javac [apex29]
+[ 82% 58562/70835] //external/exoplayer:exoplayer2-extractor-annotation-stubs for javac [apex29]
+[ 82% 58563/70835] //external/exoplayer:exoplayer2-extractor jarjar [apex29]
+[ 82% 58564/70835] //external/bouncycastle:bouncycastle-repackaged-unbundled javac
+[ 82% 58565/70835] //external/jsr330:jsr330 turbine
+[ 82% 58566/70835] //external/jsr330:jsr330 for turbine
+[ 82% 58567/70835] //external/jsr330:jsr330 javac
+[ 82% 58568/70835] //external/dagger2:dagger2 turbine
+[ 82% 58569/70835] //external/dagger2:dagger2 for turbine
+[ 82% 58570/70835] //external/junit:junit turbine
+[ 82% 58571/70835] //external/junit:junit for turbine
+[ 82% 58572/70835] //external/exoplayer:exoplayer2-extractor javac [apex29]
+[ 82% 58573/70835] //external/exoplayer:exoplayer2-extractor for javac [apex29]
+[ 82% 58574/70835] //external/dagger2:dagger2 javac
+[ 82% 58575/70835] //external/exoplayer:exoplayer2-extractor jarjar [apex29]
+[ 82% 58576/70835] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs turbine
+[ 82% 58577/70835] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs for turbine
+[ 82% 58578/70835] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs for turbine
+[ 82% 58579/70835] //external/junit:junit javac
+[ 82% 58580/70835] //external/junit:junit for javac
+[ 82% 58581/70835] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs javac
+[ 82% 58582/70835] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs for javac
+[ 82% 58583/70835] //libcore/mmodules/core_platform_api:legacy-core-platform-api-stubs-system-modules system modules
+[ 82% 58584/70835] //art/runtime:libart clang++ gc/accounting/space_bitmap.cc [apex31]
+[ 82% 58585/70835] //external/icu/android_icu4j:legacy.i18n.module.platform.api.stubs d8
+[ 82% 58586/70835] //external/kotlinx.atomicfu:kotlinx_atomicfu kotlinc
+[ 82% 58587/70835] //external/kotlinx.atomicfu:kotlinx_atomicfu for turbine
+[ 82% 58588/70835] //external/kotlinx.atomicfu:kotlinx_atomicfu for javac
+[ 82% 58589/70835] //art/runtime:libart clang++ gc/collector/garbage_collector.cc [apex31]
+[ 82% 58590/70835] //libcore/mmodules/core_platform_api:legacy.core.platform.api.stubs d8
+[ 82% 58591/70835] //art/runtime:libart clang++ gc/collector/immune_region.cc [apex31]
+[ 82% 58592/70835] //art/runtime:libart clang++ gc/collector/immune_spaces.cc [apex31]
+[ 82% 58593/70835] //art/runtime:libart clang++ gc/collector/partial_mark_sweep.cc [apex31]
+[ 82% 58594/70835] //art/runtime:libart clang++ gc/collector/concurrent_copying.cc [apex31]
+[ 82% 58595/70835] //art/runtime:libart clang++ gc/collector/sticky_mark_sweep.cc [apex31]
+[ 82% 58596/70835] //art/runtime:libart clang++ gc/gc_cause.cc [apex31]
+[ 82% 58597/70835] //art/runtime:libart clang++ gc/collector/mark_sweep.cc [apex31]
+[ 82% 58598/70835] //art/runtime:libart clang++ gc/collector/semi_space.cc [apex31]
+[ 82% 58599/70835] //art/runtime:libart clang++ gc/reference_processor.cc [apex31]
+[ 82% 58600/70835] //art/runtime:libart clang++ gc/reference_queue.cc [apex31]
+[ 82% 58601/70835] //art/runtime:libart clang++ gc/scoped_gc_critical_section.cc [apex31]
+[ 82% 58602/70835] //art/runtime:libart clang++ gc/space/bump_pointer_space.cc [apex31]
+[ 82% 58603/70835] //art/runtime:libart clang++ gc/heap.cc [apex31]
+[ 82% 58604/70835] //art/runtime:libart clang++ gc/space/dlmalloc_space.cc [apex31]
+[ 82% 58605/70835] //art/runtime:libart clang++ gc/space/large_object_space.cc [apex31]
+[ 82% 58606/70835] //art/runtime:libart clang++ gc/space/malloc_space.cc [apex31]
+[ 82% 58607/70835] //art/runtime:libart clang++ gc/space/region_space.cc [apex31]
+[ 82% 58608/70835] //art/runtime:libart clang++ gc/space/image_space.cc [apex31]
+[ 82% 58609/70835] //art/runtime:libart clang++ gc/space/rosalloc_space.cc [apex31]
+[ 82% 58610/70835] //art/runtime:libart clang++ gc/space/space.cc [apex31]
+[ 82% 58611/70835] //art/runtime:libart clang++ gc/space/zygote_space.cc [apex31]
+[ 82% 58612/70835] //art/runtime:libart clang++ gc/task_processor.cc [apex31]
+[ 82% 58613/70835] //art/runtime:libart clang++ gc/verification.cc [apex31]
+[ 82% 58614/70835] //art/runtime:libart clang++ handle.cc [apex31]
+[ 82% 58615/70835] //art/runtime:libart clang++ hidden_api.cc [apex31]
+[ 82% 58616/70835] //art/runtime:libart clang++ index_bss_mapping.cc [apex31]
+[ 82% 58617/70835] //art/runtime:libart clang++ image.cc [apex31]
+[ 82% 58618/70835] //art/runtime:libart clang++ hprof/hprof.cc [apex31]
+[ 82% 58619/70835] //art/runtime:libart clang++ indirect_reference_table.cc [apex31]
+[ 82% 58620/70835] //art/runtime:libart clang++ intern_table.cc [apex31]
+[ 82% 58621/70835] //art/runtime:libart clang++ interpreter/interpreter_cache.cc [apex31]
+[ 82% 58622/70835] //art/runtime:libart clang++ instrumentation.cc [apex31]
+[ 82% 58623/70835] //art/runtime:libart clang++ interpreter/interpreter.cc [apex31]
+[ 82% 58624/70835] //art/runtime:libart clang++ interpreter/interpreter_intrinsics.cc [apex31]
+[ 82% 58625/70835] //art/runtime:libart clang++ interpreter/interpreter_common.cc [apex31]
+[ 82% 58626/70835] //art/runtime:libart clang++ interpreter/interpreter_switch_impl0.cc [apex31]
+[ 82% 58627/70835] //external/kotlinx.coroutines:kotlinx_coroutines kotlinc
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.atomicfu/kotlinx_atomicfu/android_common/turbine-combined/kotlinx_atomicfu.jar: warning: library has Kotlin runtime bundled into it
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/channels/ConflatedChannel.kt:129:79: warning: unchecked cast: Any? to E
+            onUndeliveredElement?.callUndeliveredElementCatchingException(old as E)
+                                                                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/SharedFlow.kt:436:14: warning: name shadowed: cont
+        for (cont in resumes) cont?.resume(Unit)
+             ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Delay.kt:241:24: warning: 'onReceiveOrNull: SelectClause1<E?>' is deprecated. Deprecated in favor of onReceiveOrClosed and onReceiveOrNull extension
+                values.onReceiveOrNull { value ->
+                       ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Delay.kt:289:24: warning: 'onReceiveOrNull: SelectClause1<E?>' is deprecated. Deprecated in favor of onReceiveOrClosed and onReceiveOrNull extension
+                values.onReceiveOrNull {
+                       ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Lint.kt:32:37: warning: parameter 'context' is never used
+public fun <T> SharedFlow<T>.flowOn(context: CoroutineContext): Flow<T> = noImpl()
+                                    ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/flow/operators/Lint.kt:73:36: warning: parameter 'cause' is never used
+public fun FlowCollector<*>.cancel(cause: CancellationException? = null): Unit = noImpl()
+                                   ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/internal/InlineList.kt:16:10: warning: the feature "inline classes" is experimental
+internal inline class InlineList<E>(private val holder: Any? = null) {
+         ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/common/src/internal/StackTraceRecovery.common.kt:23:31: warning: extension is shadowed by a member: public open fun initCause(p0: Throwable!): Throwable!
+internal expect fun Throwable.initCause(cause: Throwable)
+                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/CommonPool.kt:65:51: warning: unnecessary safe call on a non-null receiver of type Method!
+            Try { fjpClass.getMethod("commonPool")?.invoke(null) as? ExecutorService }
+                                                  ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/ThreadContextElement.kt:136:59: warning: type mismatch: inferred type is T? but T was expected
+public fun <T> ThreadLocal<T>.asContextElement(value: T = get()): ThreadContextElement<T> =
+                                                          ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:55:30: warning: type mismatch: inferred type is ClassLoader? but ClassLoader was expected
+            return load(clz, clz.classLoader)
+                             ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:65:23: warning: type mismatch: inferred type is ClassLoader? but ClassLoader was expected
+            load(clz, clz.classLoader)
+                      ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/FastServiceLoader.kt:107:16: warning: type mismatch: inferred type is S? but S was expected
+        return service.cast(clazz.getDeclaredConstructor().newInstance())
+               ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/MainDispatchers.kt:38:23: warning: 'maxBy((T) -> R): T?' is deprecated. Use maxByOrNull instead.
+            factories.maxBy { it.loadPriority }?.tryCreateDispatcher(factories)
+                      ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/MainDispatchers.kt:73:16: warning: returning type parameter has been inferred to Nothing implicitly because Nothing is more specific than specified expected type. Please specify type arguments explicitly in accordance with expected type to hide this warning. Nothing can produce an exception at runtime. See KT-36776 for more details.
+        cause?.let { throw it } ?: throwMissingMainDispatcherException()
+               ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/StackTraceRecovery.kt:213:31: warning: extension is shadowed by a member: public open fun initCause(p0: Throwable!): Throwable!
+internal actual fun Throwable.initCause(cause: Throwable) {
+                              ^
+external/kotlinx.coroutines/kotlinx-coroutines-core/jvm/src/internal/ThreadContext.kt:113:16: warning: type mismatch: inferred type is T? but T was expected
+        return oldState
+               ^
+[ 82% 58628/70835] //external/kotlinx.coroutines:kotlinx_coroutines for turbine
+[ 82% 58629/70835] //external/kotlinx.coroutines:kotlinx_coroutines for javac
+[ 82% 58630/70835] //art/runtime:libart clang++ interpreter/interpreter_switch_impl1.cc [apex31]
+[ 82% 58631/70835] //art/runtime:libart clang++ interpreter/lock_count_data.cc [apex31]
+[ 82% 58632/70835] //art/runtime:libart clang++ interpreter/interpreter_switch_impl2.cc [apex31]
+[ 82% 58633/70835] //art/runtime:libart clang++ interpreter/shadow_frame.cc [apex31]
+[ 82% 58634/70835] //art/runtime:libart clang++ java_frame_root_info.cc [apex31]
+[ 82% 58635/70835] //art/runtime:libart clang++ interpreter/interpreter_switch_impl3.cc [apex31]
+[ 82% 58636/70835] //art/runtime:libart clang++ javaheapprof/javaheapsampler.cc [apex31]
+[ 82% 58637/70835] //external/kotlinx.coroutines:kotlinx_coroutines_android kotlinc
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+[ 82% 58638/70835] //external/kotlinx.coroutines:kotlinx_coroutines_android for turbine
+[ 82% 58639/70835] //external/kotlinx.coroutines:kotlinx_coroutines_android for javac
+== STATS 18:35:00Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   92G   54G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5403        3624          52        6960       10252
+Mem:           15988        4022        4904          52        7061       11634
 Swap:              0           0           0
