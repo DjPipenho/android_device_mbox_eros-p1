@@ -58345,9 +58345,1686 @@ using namespace android::sysprop;
 [ 74% 53096/70835] //frameworks/wilhelm/src:libwilhelm clang++ sles.cpp
 [ 74% 53097/70835] //frameworks/wilhelm/src:libwilhelm clang++ sl_iid.cpp
 [ 74% 53098/70835] //frameworks/wilhelm/src:libwilhelm clang++ sllog.cpp
-== STATS 18:04:36Z
+[ 74% 53099/70835] //frameworks/wilhelm/src:libwilhelm clang++ ThreadPool.cpp
+[ 74% 53100/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioPlayer_to_android.cpp
+[ 74% 53101/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/AudioRecorder_to_android.cpp
+[ 74% 53102/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/MediaPlayer_to_android.cpp
+[ 74% 53103/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/OutputMix_to_android.cpp
+[ 74% 53104/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/CallbackProtector.cpp
+[ 74% 53105/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/VideoCodec_to_android.cpp
+[ 74% 53106/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/BufferQueueSource.cpp
+[ 74% 53107/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/AacBqToPcmCbRenderer.cpp
+[ 74% 53108/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioSfDecoder.cpp
+[ 74% 53109/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_AudioToCbRenderer.cpp
+[ 74% 53110/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericPlayer.cpp
+[ 74% 53111/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_GenericMediaPlayer.cpp
+[ 74% 53112/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/util/AacAdtsExtractor.cpp
+[ 74% 53113/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_LocAVPlayer.cpp
+[ 74% 53114/70835] //frameworks/wilhelm/src:libwilhelm clang++ autogen/IID_to_MPH.cpp
+[ 74% 53115/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_StreamPlayer.cpp
+[ 74% 53116/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/android_Effect.cpp
+[ 74% 53117/70835] //frameworks/wilhelm/src:libwilhelm clang++ android/channels.cpp
+[ 74% 53118/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/C3DGroup.cpp
+[ 74% 53119/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioPlayer.cpp
+[ 74% 53120/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/CAudioRecorder.cpp
+[ 74% 53121/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/CEngine.cpp
+[ 74% 53122/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/COutputMix.cpp
+[ 74% 53123/70835] //frameworks/wilhelm/src:libwilhelm clang++ objects/CMediaPlayer.cpp
+[ 74% 53124/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidBufferQueue.cpp
+[ 74% 53125/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidConfiguration.cpp
+[ 74% 53126/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffect.cpp
+[ 75% 53127/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectCapabilities.cpp
+[ 75% 53128/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAndroidEffectSend.cpp
+[ 75% 53129/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAcousticEchoCancellation.cpp
+[ 75% 53130/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IAutomaticGainControl.cpp
+[ 75% 53131/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBassBoost.cpp
+[ 75% 53132/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IBufferQueue.cpp
+[ 75% 53133/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IDynamicInterfaceManagement.cpp
+[ 75% 53134/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEffectSend.cpp
+[ 75% 53135/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngine.cpp
+[ 75% 53136/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEngineCapabilities.cpp
+[ 75% 53137/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEnvironmentalReverb.cpp
+[ 75% 53138/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IEqualizer.cpp
+[ 75% 53139/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMetadataExtraction.cpp
+[ 75% 53140/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/INoiseSuppression.cpp
+[ 75% 53141/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IMuteSolo.cpp
+[ 75% 53142/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IObject.cpp
+[ 75% 53143/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IOutputMix.cpp
+[ 75% 53144/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlay.cpp
+[ 75% 53145/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPlaybackRate.cpp
+[ 75% 53146/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPrefetchStatus.cpp
+[ 75% 53147/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IPresetReverb.cpp
+[ 75% 53148/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IRecord.cpp
+[ 75% 53149/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/ISeek.cpp
+[ 75% 53150/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IStreamInformation.cpp
+[ 75% 53151/70835] //frameworks/av/services/mediatranscoding:mediatranscoding clang++ main_mediatranscodingservice.cpp [com.android.media]
+[ 75% 53152/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVideoDecoderCapabilities.cpp
+[ 75% 53153/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVirtualizer.cpp
+[ 75% 53154/70835] //frameworks/wilhelm/src:libwilhelm clang++ itf/IVolume.cpp
+[ 75% 53155/70835] //frameworks/base/cmds/screencap:screencap clang++ screencap.cpp
+[ 75% 53156/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ TextRenderer.cpp
+[ 75% 53157/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ EglWindow.cpp
+[ 75% 53158/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ screenrecord.cpp
+[ 75% 53159/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ Program.cpp
+[ 75% 53160/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ FrameOutput.cpp
+[ 75% 53161/70835] //frameworks/av/cmds/screenrecord:screenrecord clang++ Overlay.cpp
+[ 75% 53162/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ BufferLayerConsumer.cpp
+[ 75% 53163/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ BufferLayer.cpp
+[ 75% 53164/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ BufferQueueLayer.cpp
+[ 75% 53165/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ BufferStateLayer.cpp
+[ 75% 53166/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ ClientCache.cpp
+[ 75% 53167/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Client.cpp
+[ 75% 53168/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ EffectLayer.cpp
+[ 75% 53169/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/DisplayIdentification.cpp
+[ 75% 53170/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ ContainerLayer.cpp
+[ 75% 53171/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/Hash.cpp
+[ 75% 53172/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayDevice.cpp
+[ 75% 53173/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/FramebufferSurface.cpp
+[ 75% 53174/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/HWC2.cpp
+[ 75% 53175/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/ComposerHal.cpp
+[ 75% 53176/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/HWComposer.cpp
+[ 75% 53177/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Effects/Daltonizer.cpp
+[ 75% 53178/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ EventLog/EventLog.cpp
+[ 75% 53179/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/PowerAdvisor.cpp
+[ 75% 53180/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayRenderArea.cpp
+[ 75% 53181/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ DisplayHardware/VirtualDisplaySurface.cpp
+[ 75% 53182/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ FrameTracker.cpp
+[ 75% 53183/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ HdrLayerInfoReporter.cpp
+[ 75% 53184/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ FrameTracer/FrameTracer.cpp
+[ 75% 53185/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ WindowInfosListenerInvoker.cpp
+[ 75% 53186/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ FpsReporter.cpp
+[ 75% 53187/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ LayerProtoHelper.cpp
+[ 75% 53188/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ LayerRejecter.cpp
+[ 75% 53189/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ LayerRenderArea.cpp
+[ 75% 53190/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Layer.cpp
+[ 75% 53191/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ LayerVector.cpp
+[ 75% 53192/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ NativeWindowSurface.cpp
+[ 75% 53193/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ RenderArea.cpp
+[ 75% 53194/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ MonitoredProducer.cpp
+[ 75% 53195/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/DispSyncSource.cpp
+[ 75% 53196/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ RefreshRateOverlay.cpp
+[ 75% 53197/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/OneShotTimer.cpp
+[ 75% 53198/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ RegionSamplingThread.cpp
+[ 75% 53199/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/EventThread.cpp
+[ 75% 53200/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/LayerInfo.cpp
+[ 75% 53201/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/LayerHistory.cpp
+[ 75% 53202/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/SchedulerUtils.cpp
+[ 75% 53203/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/Timer.cpp
+[ 75% 53204/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/RefreshRateConfigs.cpp
+[ 75% 53205/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/MessageQueue.cpp
+[ 75% 53206/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/VSyncDispatchTimerQueue.cpp
+[ 75% 53207/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/VsyncModulator.cpp
+[ 75% 53208/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/VSyncReactor.cpp
+[ 75% 53209/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ StartPropertySetThread.cpp
+[ 75% 53210/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/VsyncConfiguration.cpp
+[ 75% 53211/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/VSyncPredictor.cpp
+[ 75% 53212/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ Scheduler/Scheduler.cpp
+[ 75% 53213/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ SurfaceFlingerDefaultFactory.cpp
+[ 75% 53214/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ SurfaceInterceptor.cpp
+[ 75% 53215/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ SurfaceTracing.cpp
+[ 75% 53216/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ TransactionCallbackInvoker.cpp
+[ 75% 53217/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ TunnelModeEnabledReporter.cpp
+[ 75% 53218/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ main_surfaceflinger.cpp
+[ 75% 53219/70835] //system/tools/sysprop:sysprop_java clang++ CodeWriter.cpp [linux_glibc]
+[ 75% 53220/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ SurfaceFlingerFactory.cpp
+[ 75% 53221/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/app/EventLogTags.logtags
+[ 75% 53222/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/app/admin/SecurityLogTags.logtags
+[ 75% 53223/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/content/EventLogTags.logtags
+[ 75% 53224/70835] //system/tools/sysprop:sysprop_java clang++ JavaMain.cpp [linux_glibc]
+[ 75% 53225/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/net/EventLogTags.logtags
+[ 75% 53226/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/os/EventLogTags.logtags
+[ 75% 53227/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/speech/tts/EventLogTags.logtags
+[ 75% 53228/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/view/EventLogTags.logtags
+[ 75% 53229/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/android/webkit/EventLogTags.logtags
+[ 75% 53230/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/com/android/internal/app/EventLogTags.logtags
+[ 75% 53231/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/com/android/internal/logging/EventLogTags.logtags
+[ 75% 53232/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/com/android/server/DropboxLogTags.logtags
+[ 75% 53233/70835] //frameworks/base:system-api-stubs-docs-non-updatable logtags core/java/org/chromium/arc/EventLogTags.logtags
+[ 75% 53234/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 1
+[ 75% 53235/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 0
+[ 75% 53236/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 2
+[ 75% 53237/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 3
+[ 75% 53238/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 4
+[ 75% 53239/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 6
+[ 75% 53240/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 5
+[ 75% 53241/70835] //system/tools/sysprop:sysprop_java clang++ JavaGen.cpp [linux_glibc]
+[ 75% 53242/70835] //system/tools/sysprop:sysprop_java link sysprop_java [linux_glibc]
+[ 75% 53243/70835] //system/tools/sysprop:sysprop_java install sysprop_java [linux_glibc]
+[ 75% 53244/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/AdbProperties.sysprop
+[ 75% 53245/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/ApkVerityProperties.sysprop
+[ 75% 53246/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/CarProperties.sysprop
+[ 75% 53247/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/ContactsProperties.sysprop
+[ 75% 53248/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/CryptoProperties.sysprop
+[ 75% 53249/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/DeviceProperties.sysprop
+[ 75% 53250/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/DisplayProperties.sysprop
+[ 75% 53251/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/HdmiProperties.sysprop
+[ 75% 53252/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/MediaProperties.sysprop
+[ 75% 53253/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/NetworkProperties.sysprop
+[ 75% 53254/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 8
+[ 75% 53255/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 7
+[ 75% 53256/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/OtaProperties.sysprop
+[ 75% 53257/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/PowerProperties.sysprop
+[ 75% 53258/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/SetupWizardProperties.sysprop
+[ 75% 53259/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/SocProperties.sysprop
+[ 75% 53260/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/TelephonyProperties.sysprop
+[ 75% 53261/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/TraceProperties.sysprop
+[ 75% 53262/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/VndkProperties.sysprop
+[ 75% 53263/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/VoldProperties.sysprop
+[ 75% 53264/70835] //system/libsysprop/srcs:PlatformProperties_java_gen sysprop_java android/sysprop/WifiProperties.sysprop
+[ 75% 53265/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/AdbProperties.sysprop
+[ 75% 53266/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/ApkVerityProperties.sysprop
+[ 75% 53267/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/CarProperties.sysprop
+[ 75% 53268/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/ContactsProperties.sysprop
+[ 75% 53269/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/CryptoProperties.sysprop
+[ 75% 53270/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/DeviceProperties.sysprop
+[ 75% 53271/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/DisplayProperties.sysprop
+[ 75% 53272/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/HdmiProperties.sysprop
+[ 75% 53273/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/MediaProperties.sysprop
+[ 75% 53274/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/NetworkProperties.sysprop
+[ 75% 53275/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/OtaProperties.sysprop
+[ 75% 53276/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/PowerProperties.sysprop
+[ 75% 53277/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/SetupWizardProperties.sysprop
+[ 75% 53278/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/SocProperties.sysprop
+[ 75% 53279/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/TelephonyProperties.sysprop
+[ 75% 53280/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/VndkProperties.sysprop
+[ 75% 53281/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/TraceProperties.sysprop
+[ 75% 53282/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/VoldProperties.sysprop
+[ 75% 53283/70835] //system/libsysprop/srcs:PlatformProperties_java_gen_public sysprop_java android/sysprop/WifiProperties.sysprop
+[ 75% 53284/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties_java_gen sysprop_java SurfaceFlingerProperties.sysprop
+[ 75% 53285/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex_java_gen sysprop_java ApexProperties.sysprop
+[ 75% 53286/70835] //system/core/init/sysprop:com.android.sysprop.init_java_gen sysprop_java InitProperties.sysprop
+[ 75% 53287/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization_java_gen sysprop_java LocalizationProperties.sysprop
+[ 75% 53288/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog_java_gen sysprop_java WatchdogProperties.sysprop
+[ 75% 53289/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 10
+[ 75% 53290/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 9
+[ 75% 53291/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 11
+[ 75% 53292/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 13
+[ 75% 53293/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 12
+[ 75% 53294/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 14
+[ 75% 53295/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 16
+[ 75% 53296/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 15
+[ 75% 53297/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 17
+[ 75% 53298/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 18
+[ 75% 53299/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 19
+[ 75% 53300/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 21
+[ 75% 53301/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 20
+[ 75% 53302/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 22
+[ 75% 53303/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 23
+[ 75% 53304/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 25
+[ 75% 53305/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 24
+[ 75% 53306/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 28
+[ 75% 53307/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 26
+[ 75% 53308/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 27
+[ 75% 53309/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 29
+[ 75% 53310/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 30
+[ 75% 53311/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 32
+[ 75% 53312/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 31
+[ 75% 53313/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.0
+[ 75% 53314/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.1
+[ 75% 53315/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.2
+[ 75% 53316/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 34
+[ 75% 53317/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.3
+[ 75% 53318/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.4
+[ 75% 53319/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.5
+[ 75% 53320/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.6
+[ 75% 53321/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.7
+[ 75% 53322/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.8
+[ 75% 53323/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.9
+[ 75% 53324/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.10
+[ 75% 53325/70835] //frameworks/base:system-api-stubs-docs-non-updatable write metalava.sbox..textproto.11
+[ 75% 53326/70835] //system/sepolicy:system_ext_26.0.compat.cil Combining compat cil for system_ext_26.0.compat.cil
+[ 75% 53327/70835] //frameworks/base:system-api-stubs-docs-non-updatable Merging to metalava.sbox.textproto
+[ 75% 53328/70835] //system/sepolicy:system_ext_27.0.compat.cil Combining compat cil for system_ext_27.0.compat.cil
+[ 75% 53329/70835] target Prebuilt: system_ext_26.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_26.0.compat.cil_intermediates/system_ext_26.0.compat.cil)
+[ 75% 53330/70835] target Prebuilt: system_ext_27.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_27.0.compat.cil_intermediates/system_ext_27.0.compat.cil)
+[ 75% 53331/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/26.0.compat.cil
+[ 75% 53332/70835] //system/sepolicy:system_ext_28.0.compat.cil Combining compat cil for system_ext_28.0.compat.cil
+[ 75% 53333/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/27.0.compat.cil
+[ 75% 53334/70835] //system/sepolicy:system_ext_29.0.compat.cil Combining compat cil for system_ext_29.0.compat.cil
+[ 75% 53335/70835] target Prebuilt: system_ext_28.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_28.0.compat.cil_intermediates/system_ext_28.0.compat.cil)
+[ 75% 53336/70835] target Prebuilt: system_ext_29.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_29.0.compat.cil_intermediates/system_ext_29.0.compat.cil)
+[ 75% 53337/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/28.0.compat.cil
+[ 75% 53338/70835] //system/sepolicy:system_ext_30.0.compat.cil Combining compat cil for system_ext_30.0.compat.cil
+[ 75% 53339/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/29.0.compat.cil
+[ 75% 53340/70835] //system/sepolicy:system_ext_31.0.compat.cil Combining compat cil for system_ext_31.0.compat.cil
+[ 75% 53341/70835] target Prebuilt: system_ext_30.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_30.0.compat.cil_intermediates/system_ext_30.0.compat.cil)
+[ 75% 53342/70835] target Prebuilt: system_ext_31.0.compat.cil (out/target/product/eros-p1/obj/ETC/system_ext_31.0.compat.cil_intermediates/system_ext_31.0.compat.cil)
+[ 75% 53343/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/30.0.compat.cil
+[ 75% 53344/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/31.0.compat.cil
+[ 75% 53345/70835] //system/sepolicy:system_ext_hwservice_contexts building contexts: system_ext_hwservice_contexts
+[ 75% 53346/70835] target Prebuilt: system_ext_hwservice_contexts (out/target/product/eros-p1/obj/ETC/system_ext_hwservice_contexts_intermediates/system_ext_hwservice_contexts)
+[ 75% 53347/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_hwservice_contexts
+[ 75% 53348/70835] //system/sepolicy:system_ext_property_contexts building contexts: system_ext_property_contexts
+[ 75% 53349/70835] target Prebuilt: system_ext_property_contexts (out/target/product/eros-p1/obj/ETC/system_ext_property_contexts_intermediates/system_ext_property_contexts)
+[ 75% 53350/70835] //frameworks/base:system-api-stubs-docs-non-updatable aidl 33
+[ 75% 53351/70835] //system/sepolicy:system_ext_file_contexts building contexts: system_ext_file_contexts
+[ 75% 53352/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_property_contexts
+[ 75% 53353/70835] target Prebuilt: system_ext_property_contexts.recovery (out/target/product/eros-p1/obj/ETC/system_ext_property_contexts.recovery_intermediates/system_ext_property_contexts.recovery)
+[ 75% 53354/70835] target Prebuilt: system_ext_file_contexts (out/target/product/eros-p1/obj/ETC/system_ext_file_contexts_intermediates/system_ext_file_contexts)
+[ 75% 53355/70835] target Prebuilt: system_ext_file_contexts.recovery (out/target/product/eros-p1/obj/ETC/system_ext_file_contexts.recovery_intermediates/system_ext_file_contexts.recovery)
+[ 75% 53356/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_file_contexts
+[ 75% 53357/70835] Install: out/target/product/eros-p1/recovery/root/system_ext_property_contexts
+[ 75% 53358/70835] Install: out/target/product/eros-p1/recovery/root/system_ext_file_contexts
+[ 75% 53359/70835] //system/sepolicy:system_ext_sepolicy_and_mapping.sha256_gen write genrule.sbox.textproto
+[ 75% 53360/70835] //system/sepolicy:system_ext_service_contexts building contexts: system_ext_service_contexts
+[ 75% 53361/70835] target Prebuilt: system_ext_service_contexts (out/target/product/eros-p1/obj/ETC/system_ext_service_contexts_intermediates/system_ext_service_contexts)
+[ 75% 53362/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_service_contexts
+[ 75% 53363/70835] //system/sepolicy:system_ext_pub_policy.conf Transform policy to conf: system_ext_pub_policy.conf
+[ 75% 53364/70835] //system/sepolicy:system_ext_sepolicy.conf Transform policy to conf: system_ext_sepolicy.conf
+[ 75% 53365/70835] //system/sepolicy:system_ext_pub_policy.cil Building cil for system_ext_pub_policy.cil
+[ 75% 53366/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-01419da9.0/android_arm_armv8-a_cortex-a53/01419da9.0
+[ 75% 53367/70835] target Prebuilt: target-cacert-01419da9.0 (out/target/product/eros-p1/obj/ETC/target-cacert-01419da9.0_intermediates/target-cacert-01419da9.0)
+[ 75% 53368/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/01419da9.0
+[ 75% 53369/70835] //system/core/rootdir:system_linker_config Generate linker config protobuf out/soong/.intermediates/system/core/rootdir/system_linker_config/android_arm_armv8-a_cortex-a53/linker.config.pb
+[ 75% 53370/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-04f60c28.0/android_arm_armv8-a_cortex-a53/04f60c28.0
+[ 75% 53371/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-0d69c7e1.0/android_arm_armv8-a_cortex-a53/0d69c7e1.0
+[ 75% 53372/70835] target Prebuilt: target-cacert-04f60c28.0 (out/target/product/eros-p1/obj/ETC/target-cacert-04f60c28.0_intermediates/target-cacert-04f60c28.0)
+[ 75% 53373/70835] target Prebuilt: target-cacert-0d69c7e1.0 (out/target/product/eros-p1/obj/ETC/target-cacert-0d69c7e1.0_intermediates/target-cacert-0d69c7e1.0)
+[ 75% 53374/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/04f60c28.0
+[ 75% 53375/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/0d69c7e1.0
+[ 75% 53376/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-10531352.0/android_arm_armv8-a_cortex-a53/10531352.0
+[ 75% 53377/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-111e6273.0/android_arm_armv8-a_cortex-a53/111e6273.0
+[ 75% 53378/70835] target Prebuilt: target-cacert-10531352.0 (out/target/product/eros-p1/obj/ETC/target-cacert-10531352.0_intermediates/target-cacert-10531352.0)
+[ 75% 53379/70835] target Prebuilt: target-cacert-111e6273.0 (out/target/product/eros-p1/obj/ETC/target-cacert-111e6273.0_intermediates/target-cacert-111e6273.0)
+[ 75% 53380/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/10531352.0
+[ 75% 53381/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-12d55845.0/android_arm_armv8-a_cortex-a53/12d55845.0
+[ 75% 53382/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/111e6273.0
+[ 75% 53383/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1ae85e5e.0/android_arm_armv8-a_cortex-a53/1ae85e5e.0
+[ 75% 53384/70835] target Prebuilt: target-cacert-12d55845.0 (out/target/product/eros-p1/obj/ETC/target-cacert-12d55845.0_intermediates/target-cacert-12d55845.0)
+[ 75% 53385/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/12d55845.0
+[ 75% 53386/70835] target Prebuilt: target-cacert-1ae85e5e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1ae85e5e.0_intermediates/target-cacert-1ae85e5e.0)
+[ 75% 53387/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1ae85e5e.0
+[ 75% 53388/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1df5a75f.0/android_arm_armv8-a_cortex-a53/1df5a75f.0
+[ 75% 53389/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1e1eab7c.0/android_arm_armv8-a_cortex-a53/1e1eab7c.0
+[ 75% 53390/70835] target Prebuilt: target-cacert-1df5a75f.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1df5a75f.0_intermediates/target-cacert-1df5a75f.0)
+[ 75% 53391/70835] target Prebuilt: target-cacert-1e1eab7c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1e1eab7c.0_intermediates/target-cacert-1e1eab7c.0)
+[ 75% 53392/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1df5a75f.0
+[ 75% 53393/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1e1eab7c.0
+[ 75% 53394/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1e8e7201.0/android_arm_armv8-a_cortex-a53/1e8e7201.0
+[ 75% 53395/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1eb37bdf.0/android_arm_armv8-a_cortex-a53/1eb37bdf.0
+[ 75% 53396/70835] target Prebuilt: target-cacert-1e8e7201.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1e8e7201.0_intermediates/target-cacert-1e8e7201.0)
+[ 75% 53397/70835] target Prebuilt: target-cacert-1eb37bdf.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1eb37bdf.0_intermediates/target-cacert-1eb37bdf.0)
+[ 75% 53398/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1e8e7201.0
+[ 75% 53399/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1eb37bdf.0
+[ 75% 53400/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-1f58a078.0/android_arm_armv8-a_cortex-a53/1f58a078.0
+[ 75% 53401/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-219d9499.0/android_arm_armv8-a_cortex-a53/219d9499.0
+[ 75% 53402/70835] target Prebuilt: target-cacert-1f58a078.0 (out/target/product/eros-p1/obj/ETC/target-cacert-1f58a078.0_intermediates/target-cacert-1f58a078.0)
+[ 75% 53403/70835] target Prebuilt: target-cacert-219d9499.0 (out/target/product/eros-p1/obj/ETC/target-cacert-219d9499.0_intermediates/target-cacert-219d9499.0)
+[ 75% 53404/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/1f58a078.0
+[ 75% 53405/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/219d9499.0
+[ 75% 53406/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-23f4c490.0/android_arm_armv8-a_cortex-a53/23f4c490.0
+[ 75% 53407/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-27af790d.0/android_arm_armv8-a_cortex-a53/27af790d.0
+[ 75% 53408/70835] target Prebuilt: target-cacert-23f4c490.0 (out/target/product/eros-p1/obj/ETC/target-cacert-23f4c490.0_intermediates/target-cacert-23f4c490.0)
+[ 75% 53409/70835] target Prebuilt: target-cacert-27af790d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-27af790d.0_intermediates/target-cacert-27af790d.0)
+[ 75% 53410/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/23f4c490.0
+[ 75% 53411/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/27af790d.0
+[ 75% 53412/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-2add47b6.0/android_arm_armv8-a_cortex-a53/2add47b6.0
+[ 75% 53413/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-2d9dafe4.0/android_arm_armv8-a_cortex-a53/2d9dafe4.0
+[ 75% 53414/70835] target Prebuilt: target-cacert-2add47b6.0 (out/target/product/eros-p1/obj/ETC/target-cacert-2add47b6.0_intermediates/target-cacert-2add47b6.0)
+[ 75% 53415/70835] target Prebuilt: target-cacert-2d9dafe4.0 (out/target/product/eros-p1/obj/ETC/target-cacert-2d9dafe4.0_intermediates/target-cacert-2d9dafe4.0)
+[ 75% 53416/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/2add47b6.0
+[ 75% 53417/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/2d9dafe4.0
+[ 75% 53418/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-2fa87019.0/android_arm_armv8-a_cortex-a53/2fa87019.0
+[ 75% 53419/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-302904dd.0/android_arm_armv8-a_cortex-a53/302904dd.0
+[ 75% 53420/70835] target Prebuilt: target-cacert-2fa87019.0 (out/target/product/eros-p1/obj/ETC/target-cacert-2fa87019.0_intermediates/target-cacert-2fa87019.0)
+[ 75% 53421/70835] target Prebuilt: target-cacert-302904dd.0 (out/target/product/eros-p1/obj/ETC/target-cacert-302904dd.0_intermediates/target-cacert-302904dd.0)
+[ 75% 53422/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/2fa87019.0
+[ 75% 53423/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-304d27c3.0/android_arm_armv8-a_cortex-a53/304d27c3.0
+[ 75% 53424/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/302904dd.0
+[ 75% 53425/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-31188b5e.0/android_arm_armv8-a_cortex-a53/31188b5e.0
+[ 75% 53426/70835] target Prebuilt: target-cacert-304d27c3.0 (out/target/product/eros-p1/obj/ETC/target-cacert-304d27c3.0_intermediates/target-cacert-304d27c3.0)
+[ 75% 53427/70835] target Prebuilt: target-cacert-31188b5e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-31188b5e.0_intermediates/target-cacert-31188b5e.0)
+[ 75% 53428/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/304d27c3.0
+[ 75% 53429/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/31188b5e.0
+[ 75% 53430/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-33ee480d.0/android_arm_armv8-a_cortex-a53/33ee480d.0
+[ 75% 53431/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-343eb6cb.0/android_arm_armv8-a_cortex-a53/343eb6cb.0
+[ 75% 53432/70835] target Prebuilt: target-cacert-33ee480d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-33ee480d.0_intermediates/target-cacert-33ee480d.0)
+[ 75% 53433/70835] target Prebuilt: target-cacert-343eb6cb.0 (out/target/product/eros-p1/obj/ETC/target-cacert-343eb6cb.0_intermediates/target-cacert-343eb6cb.0)
+[ 75% 53434/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/33ee480d.0
+[ 75% 53435/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/343eb6cb.0
+[ 75% 53436/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-35105088.0/android_arm_armv8-a_cortex-a53/35105088.0
+[ 75% 53437/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-399e7759.0/android_arm_armv8-a_cortex-a53/399e7759.0
+[ 75% 53438/70835] target Prebuilt: target-cacert-35105088.0 (out/target/product/eros-p1/obj/ETC/target-cacert-35105088.0_intermediates/target-cacert-35105088.0)
+[ 75% 53439/70835] target Prebuilt: target-cacert-399e7759.0 (out/target/product/eros-p1/obj/ETC/target-cacert-399e7759.0_intermediates/target-cacert-399e7759.0)
+[ 75% 53440/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/35105088.0
+[ 75% 53441/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/399e7759.0
+[ 75% 53442/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3ad48a91.0/android_arm_armv8-a_cortex-a53/3ad48a91.0
+[ 75% 53443/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3c6676aa.0/android_arm_armv8-a_cortex-a53/3c6676aa.0
+[ 75% 53444/70835] target Prebuilt: target-cacert-3ad48a91.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3ad48a91.0_intermediates/target-cacert-3ad48a91.0)
+[ 75% 53445/70835] target Prebuilt: target-cacert-3c6676aa.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3c6676aa.0_intermediates/target-cacert-3c6676aa.0)
+[ 75% 53446/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3ad48a91.0
+[ 75% 53447/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3c6676aa.0
+[ 75% 53448/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3c860d51.0/android_arm_armv8-a_cortex-a53/3c860d51.0
+[ 75% 53449/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3c899c73.0/android_arm_armv8-a_cortex-a53/3c899c73.0
+[ 75% 53450/70835] target Prebuilt: target-cacert-3c860d51.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3c860d51.0_intermediates/target-cacert-3c860d51.0)
+[ 75% 53451/70835] target Prebuilt: target-cacert-3c899c73.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3c899c73.0_intermediates/target-cacert-3c899c73.0)
+[ 75% 53452/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3c860d51.0
+[ 75% 53453/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3c899c73.0
+[ 75% 53454/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3c9a4d3b.0/android_arm_armv8-a_cortex-a53/3c9a4d3b.0
+[ 75% 53455/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-3e7271e8.0/android_arm_armv8-a_cortex-a53/3e7271e8.0
+[ 75% 53456/70835] target Prebuilt: target-cacert-3c9a4d3b.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3c9a4d3b.0_intermediates/target-cacert-3c9a4d3b.0)
+[ 75% 53457/70835] target Prebuilt: target-cacert-3e7271e8.0 (out/target/product/eros-p1/obj/ETC/target-cacert-3e7271e8.0_intermediates/target-cacert-3e7271e8.0)
+[ 75% 53458/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3c9a4d3b.0
+[ 75% 53459/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/3e7271e8.0
+[ 75% 53460/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-40dc992e.0/android_arm_armv8-a_cortex-a53/40dc992e.0
+[ 75% 53461/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-455f1b52.0/android_arm_armv8-a_cortex-a53/455f1b52.0
+[ 75% 53462/70835] target Prebuilt: target-cacert-40dc992e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-40dc992e.0_intermediates/target-cacert-40dc992e.0)
+[ 75% 53463/70835] target Prebuilt: target-cacert-455f1b52.0 (out/target/product/eros-p1/obj/ETC/target-cacert-455f1b52.0_intermediates/target-cacert-455f1b52.0)
+[ 75% 53464/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/40dc992e.0
+[ 75% 53465/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/455f1b52.0
+[ 75% 53466/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-48a195d8.0/android_arm_armv8-a_cortex-a53/48a195d8.0
+[ 75% 53467/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-4be590e0.0/android_arm_armv8-a_cortex-a53/4be590e0.0
+[ 75% 53468/70835] target Prebuilt: target-cacert-48a195d8.0 (out/target/product/eros-p1/obj/ETC/target-cacert-48a195d8.0_intermediates/target-cacert-48a195d8.0)
+[ 75% 53469/70835] target Prebuilt: target-cacert-4be590e0.0 (out/target/product/eros-p1/obj/ETC/target-cacert-4be590e0.0_intermediates/target-cacert-4be590e0.0)
+[ 75% 53470/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/48a195d8.0
+[ 75% 53471/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/4be590e0.0
+[ 75% 53472/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5046c355.0/android_arm_armv8-a_cortex-a53/5046c355.0
+[ 75% 53473/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-524d9b43.0/android_arm_armv8-a_cortex-a53/524d9b43.0
+[ 75% 53474/70835] target Prebuilt: target-cacert-5046c355.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5046c355.0_intermediates/target-cacert-5046c355.0)
+[ 75% 53475/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5046c355.0
+[ 75% 53476/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-52b525c7.0/android_arm_armv8-a_cortex-a53/52b525c7.0
+[ 75% 53477/70835] target Prebuilt: target-cacert-524d9b43.0 (out/target/product/eros-p1/obj/ETC/target-cacert-524d9b43.0_intermediates/target-cacert-524d9b43.0)
+[ 75% 53478/70835] target Prebuilt: target-cacert-52b525c7.0 (out/target/product/eros-p1/obj/ETC/target-cacert-52b525c7.0_intermediates/target-cacert-52b525c7.0)
+[ 75% 53479/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/524d9b43.0
+[ 75% 53480/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-583d0756.0/android_arm_armv8-a_cortex-a53/583d0756.0
+[ 75% 53481/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/52b525c7.0
+[ 75% 53482/70835] target Prebuilt: target-cacert-583d0756.0 (out/target/product/eros-p1/obj/ETC/target-cacert-583d0756.0_intermediates/target-cacert-583d0756.0)
+[ 75% 53483/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5a250ea7.0/android_arm_armv8-a_cortex-a53/5a250ea7.0
+[ 75% 53484/70835] target Prebuilt: target-cacert-5a250ea7.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5a250ea7.0_intermediates/target-cacert-5a250ea7.0)
+[ 75% 53485/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/583d0756.0
+[ 75% 53486/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5a3f0ff8.0/android_arm_armv8-a_cortex-a53/5a3f0ff8.0
+[ 75% 53487/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5a250ea7.0
+[ 75% 53488/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5acf816d.0/android_arm_armv8-a_cortex-a53/5acf816d.0
+[ 75% 53489/70835] target Prebuilt: target-cacert-5a3f0ff8.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5a3f0ff8.0_intermediates/target-cacert-5a3f0ff8.0)
+[ 75% 53490/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5a3f0ff8.0
+[ 75% 53491/70835] target Prebuilt: target-cacert-5acf816d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5acf816d.0_intermediates/target-cacert-5acf816d.0)
+[ 75% 53492/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5cf9d536.0/android_arm_armv8-a_cortex-a53/5cf9d536.0
+[ 75% 53493/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5acf816d.0
+[ 75% 53494/70835] target Prebuilt: target-cacert-5cf9d536.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5cf9d536.0_intermediates/target-cacert-5cf9d536.0)
+[ 75% 53495/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-5f47b495.0/android_arm_armv8-a_cortex-a53/5f47b495.0
+[ 75% 53496/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5cf9d536.0
+[ 75% 53497/70835] target Prebuilt: target-cacert-5f47b495.0 (out/target/product/eros-p1/obj/ETC/target-cacert-5f47b495.0_intermediates/target-cacert-5f47b495.0)
+[ 75% 53498/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-60afe812.0/android_arm_armv8-a_cortex-a53/60afe812.0
+[ 75% 53499/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/5f47b495.0
+[ 75% 53500/70835] target Prebuilt: target-cacert-60afe812.0 (out/target/product/eros-p1/obj/ETC/target-cacert-60afe812.0_intermediates/target-cacert-60afe812.0)
+[ 75% 53501/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-6187b673.0/android_arm_armv8-a_cortex-a53/6187b673.0
+[ 75% 53502/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/60afe812.0
+[ 75% 53503/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-63a2c897.0/android_arm_armv8-a_cortex-a53/63a2c897.0
+[ 75% 53504/70835] target Prebuilt: target-cacert-6187b673.0 (out/target/product/eros-p1/obj/ETC/target-cacert-6187b673.0_intermediates/target-cacert-6187b673.0)
+[ 75% 53505/70835] target Prebuilt: target-cacert-63a2c897.0 (out/target/product/eros-p1/obj/ETC/target-cacert-63a2c897.0_intermediates/target-cacert-63a2c897.0)
+[ 75% 53506/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/6187b673.0
+[ 75% 53507/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/63a2c897.0
+[ 75% 53508/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-69105f4f.0/android_arm_armv8-a_cortex-a53/69105f4f.0
+[ 75% 53509/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-6b03dec0.0/android_arm_armv8-a_cortex-a53/6b03dec0.0
+[ 75% 53510/70835] target Prebuilt: target-cacert-69105f4f.0 (out/target/product/eros-p1/obj/ETC/target-cacert-69105f4f.0_intermediates/target-cacert-69105f4f.0)
+[ 75% 53511/70835] target Prebuilt: target-cacert-6b03dec0.0 (out/target/product/eros-p1/obj/ETC/target-cacert-6b03dec0.0_intermediates/target-cacert-6b03dec0.0)
+[ 75% 53512/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/69105f4f.0
+[ 75% 53513/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/6b03dec0.0
+[ 75% 53514/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-75680d2e.0/android_arm_armv8-a_cortex-a53/75680d2e.0
+[ 75% 53515/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-76579174.0/android_arm_armv8-a_cortex-a53/76579174.0
+[ 75% 53516/70835] target Prebuilt: target-cacert-75680d2e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-75680d2e.0_intermediates/target-cacert-75680d2e.0)
+[ 75% 53517/70835] target Prebuilt: target-cacert-76579174.0 (out/target/product/eros-p1/obj/ETC/target-cacert-76579174.0_intermediates/target-cacert-76579174.0)
+[ 75% 53518/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/75680d2e.0
+[ 75% 53519/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/76579174.0
+[ 75% 53520/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-7892ad52.0/android_arm_armv8-a_cortex-a53/7892ad52.0
+[ 75% 53521/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-7a7c655d.0/android_arm_armv8-a_cortex-a53/7a7c655d.0
+[ 75% 53522/70835] target Prebuilt: target-cacert-7892ad52.0 (out/target/product/eros-p1/obj/ETC/target-cacert-7892ad52.0_intermediates/target-cacert-7892ad52.0)
+[ 75% 53523/70835] target Prebuilt: target-cacert-7a7c655d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-7a7c655d.0_intermediates/target-cacert-7a7c655d.0)
+[ 75% 53524/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/7892ad52.0
+[ 75% 53525/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/7a7c655d.0
+[ 75% 53526/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-7a819ef2.0/android_arm_armv8-a_cortex-a53/7a819ef2.0
+[ 75% 53527/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-7c302982.0/android_arm_armv8-a_cortex-a53/7c302982.0
+[ 75% 53528/70835] target Prebuilt: target-cacert-7a819ef2.0 (out/target/product/eros-p1/obj/ETC/target-cacert-7a819ef2.0_intermediates/target-cacert-7a819ef2.0)
+[ 75% 53529/70835] target Prebuilt: target-cacert-7c302982.0 (out/target/product/eros-p1/obj/ETC/target-cacert-7c302982.0_intermediates/target-cacert-7c302982.0)
+[ 75% 53530/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/7a819ef2.0
+[ 75% 53531/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/7c302982.0
+[ 75% 53532/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-81b9768f.0/android_arm_armv8-a_cortex-a53/81b9768f.0
+[ 75% 53533/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-82223c44.0/android_arm_armv8-a_cortex-a53/82223c44.0
+[ 75% 53534/70835] target Prebuilt: target-cacert-81b9768f.0 (out/target/product/eros-p1/obj/ETC/target-cacert-81b9768f.0_intermediates/target-cacert-81b9768f.0)
+[ 75% 53535/70835] target Prebuilt: target-cacert-82223c44.0 (out/target/product/eros-p1/obj/ETC/target-cacert-82223c44.0_intermediates/target-cacert-82223c44.0)
+[ 75% 53536/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/81b9768f.0
+[ 75% 53537/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/82223c44.0
+[ 75% 53538/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-83e9984f.0/android_arm_armv8-a_cortex-a53/83e9984f.0
+[ 75% 53539/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-85cde254.0/android_arm_armv8-a_cortex-a53/85cde254.0
+[ 75% 53540/70835] target Prebuilt: target-cacert-83e9984f.0 (out/target/product/eros-p1/obj/ETC/target-cacert-83e9984f.0_intermediates/target-cacert-83e9984f.0)
+[ 75% 53541/70835] target Prebuilt: target-cacert-85cde254.0 (out/target/product/eros-p1/obj/ETC/target-cacert-85cde254.0_intermediates/target-cacert-85cde254.0)
+[ 75% 53542/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/83e9984f.0
+[ 75% 53543/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/85cde254.0
+[ 75% 53544/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-86212b19.0/android_arm_armv8-a_cortex-a53/86212b19.0
+[ 75% 53545/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-869fbf79.0/android_arm_armv8-a_cortex-a53/869fbf79.0
+[ 75% 53546/70835] target Prebuilt: target-cacert-86212b19.0 (out/target/product/eros-p1/obj/ETC/target-cacert-86212b19.0_intermediates/target-cacert-86212b19.0)
+[ 75% 53547/70835] target Prebuilt: target-cacert-869fbf79.0 (out/target/product/eros-p1/obj/ETC/target-cacert-869fbf79.0_intermediates/target-cacert-869fbf79.0)
+[ 75% 53548/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/86212b19.0
+[ 75% 53549/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/869fbf79.0
+[ 75% 53550/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-882de061.0/android_arm_armv8-a_cortex-a53/882de061.0
+[ 75% 53551/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-88950faa.0/android_arm_armv8-a_cortex-a53/88950faa.0
+[ 75% 53552/70835] target Prebuilt: target-cacert-882de061.0 (out/target/product/eros-p1/obj/ETC/target-cacert-882de061.0_intermediates/target-cacert-882de061.0)
+[ 75% 53553/70835] target Prebuilt: target-cacert-88950faa.0 (out/target/product/eros-p1/obj/ETC/target-cacert-88950faa.0_intermediates/target-cacert-88950faa.0)
+[ 75% 53554/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/882de061.0
+[ 75% 53555/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/88950faa.0
+[ 75% 53556/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-89c02a45.0/android_arm_armv8-a_cortex-a53/89c02a45.0
+[ 75% 53557/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-8d6437c3.0/android_arm_armv8-a_cortex-a53/8d6437c3.0
+[ 75% 53558/70835] target Prebuilt: target-cacert-89c02a45.0 (out/target/product/eros-p1/obj/ETC/target-cacert-89c02a45.0_intermediates/target-cacert-89c02a45.0)
+[ 75% 53559/70835] target Prebuilt: target-cacert-8d6437c3.0 (out/target/product/eros-p1/obj/ETC/target-cacert-8d6437c3.0_intermediates/target-cacert-8d6437c3.0)
+[ 75% 53560/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/89c02a45.0
+[ 75% 53561/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/8d6437c3.0
+[ 75% 53562/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9282e51c.0/android_arm_armv8-a_cortex-a53/9282e51c.0
+[ 75% 53563/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9339512a.0/android_arm_armv8-a_cortex-a53/9339512a.0
+[ 75% 53564/70835] target Prebuilt: target-cacert-9282e51c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9282e51c.0_intermediates/target-cacert-9282e51c.0)
+[ 75% 53565/70835] target Prebuilt: target-cacert-9339512a.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9339512a.0_intermediates/target-cacert-9339512a.0)
+[ 75% 53566/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9282e51c.0
+[ 75% 53567/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9479c8c3.0/android_arm_armv8-a_cortex-a53/9479c8c3.0
+[ 75% 53568/70835] target Prebuilt: target-cacert-9479c8c3.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9479c8c3.0_intermediates/target-cacert-9479c8c3.0)
+[ 75% 53569/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9479c8c3.0
+[ 75% 53570/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9339512a.0
+[ 75% 53571/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9576d26b.0/android_arm_armv8-a_cortex-a53/9576d26b.0
+[ 75% 53572/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9591a472.0/android_arm_armv8-a_cortex-a53/9591a472.0
+[ 75% 53573/70835] target Prebuilt: target-cacert-9576d26b.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9576d26b.0_intermediates/target-cacert-9576d26b.0)
+[ 75% 53574/70835] target Prebuilt: target-cacert-9591a472.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9591a472.0_intermediates/target-cacert-9591a472.0)
+[ 75% 53575/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9576d26b.0
+[ 75% 53576/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9591a472.0
+[ 75% 53577/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-95aff9e3.0/android_arm_armv8-a_cortex-a53/95aff9e3.0
+[ 75% 53578/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9685a493.0/android_arm_armv8-a_cortex-a53/9685a493.0
+[ 75% 53579/70835] target Prebuilt: target-cacert-95aff9e3.0 (out/target/product/eros-p1/obj/ETC/target-cacert-95aff9e3.0_intermediates/target-cacert-95aff9e3.0)
+[ 75% 53580/70835] target Prebuilt: target-cacert-9685a493.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9685a493.0_intermediates/target-cacert-9685a493.0)
+[ 75% 53581/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/95aff9e3.0
+[ 75% 53582/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9685a493.0
+[ 75% 53583/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-985c1f52.0/android_arm_armv8-a_cortex-a53/985c1f52.0
+[ 75% 53584/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9aef356c.0/android_arm_armv8-a_cortex-a53/9aef356c.0
+[ 75% 53585/70835] target Prebuilt: target-cacert-985c1f52.0 (out/target/product/eros-p1/obj/ETC/target-cacert-985c1f52.0_intermediates/target-cacert-985c1f52.0)
+[ 75% 53586/70835] target Prebuilt: target-cacert-9aef356c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9aef356c.0_intermediates/target-cacert-9aef356c.0)
+[ 75% 53587/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/985c1f52.0
+[ 75% 53588/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9aef356c.0
+[ 75% 53589/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9d6523ce.0/android_arm_armv8-a_cortex-a53/9d6523ce.0
+[ 75% 53590/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-9f533518.0/android_arm_armv8-a_cortex-a53/9f533518.0
+[ 75% 53591/70835] target Prebuilt: target-cacert-9d6523ce.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9d6523ce.0_intermediates/target-cacert-9d6523ce.0)
+[ 75% 53592/70835] target Prebuilt: target-cacert-9f533518.0 (out/target/product/eros-p1/obj/ETC/target-cacert-9f533518.0_intermediates/target-cacert-9f533518.0)
+[ 75% 53593/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9d6523ce.0
+[ 75% 53594/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/9f533518.0
+[ 75% 53595/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-a2c66da8.0/android_arm_armv8-a_cortex-a53/a2c66da8.0
+[ 75% 53596/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-a3896b44.0/android_arm_armv8-a_cortex-a53/a3896b44.0
+[ 75% 53597/70835] target Prebuilt: target-cacert-a2c66da8.0 (out/target/product/eros-p1/obj/ETC/target-cacert-a2c66da8.0_intermediates/target-cacert-a2c66da8.0)
+[ 75% 53598/70835] target Prebuilt: target-cacert-a3896b44.0 (out/target/product/eros-p1/obj/ETC/target-cacert-a3896b44.0_intermediates/target-cacert-a3896b44.0)
+[ 75% 53599/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/a2c66da8.0
+[ 75% 53600/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/a3896b44.0
+[ 75% 53601/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-a7605362.0/android_arm_armv8-a_cortex-a53/a7605362.0
+[ 75% 53602/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-a81e292b.0/android_arm_armv8-a_cortex-a53/a81e292b.0
+[ 75% 53603/70835] target Prebuilt: target-cacert-a7605362.0 (out/target/product/eros-p1/obj/ETC/target-cacert-a7605362.0_intermediates/target-cacert-a7605362.0)
+[ 75% 53604/70835] target Prebuilt: target-cacert-a81e292b.0 (out/target/product/eros-p1/obj/ETC/target-cacert-a81e292b.0_intermediates/target-cacert-a81e292b.0)
+[ 75% 53605/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/a7605362.0
+[ 75% 53606/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/a81e292b.0
+[ 75% 53607/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-a9d40e02.0/android_arm_armv8-a_cortex-a53/a9d40e02.0
+[ 75% 53608/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-ab5346f4.0/android_arm_armv8-a_cortex-a53/ab5346f4.0
+[ 75% 53609/70835] target Prebuilt: target-cacert-a9d40e02.0 (out/target/product/eros-p1/obj/ETC/target-cacert-a9d40e02.0_intermediates/target-cacert-a9d40e02.0)
+[ 75% 53610/70835] target Prebuilt: target-cacert-ab5346f4.0 (out/target/product/eros-p1/obj/ETC/target-cacert-ab5346f4.0_intermediates/target-cacert-ab5346f4.0)
+[ 75% 53611/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/a9d40e02.0
+[ 75% 53612/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/ab5346f4.0
+[ 75% 53613/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-ab59055e.0/android_arm_armv8-a_cortex-a53/ab59055e.0
+[ 75% 53614/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-aeb67534.0/android_arm_armv8-a_cortex-a53/aeb67534.0
+[ 75% 53615/70835] target Prebuilt: target-cacert-ab59055e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-ab59055e.0_intermediates/target-cacert-ab59055e.0)
+[ 75% 53616/70835] target Prebuilt: target-cacert-aeb67534.0 (out/target/product/eros-p1/obj/ETC/target-cacert-aeb67534.0_intermediates/target-cacert-aeb67534.0)
+[ 75% 53617/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/ab59055e.0
+[ 75% 53618/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b0ed035a.0/android_arm_armv8-a_cortex-a53/b0ed035a.0
+[ 75% 53619/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/aeb67534.0
+[ 75% 53620/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b0f3e76e.0/android_arm_armv8-a_cortex-a53/b0f3e76e.0
+[ 75% 53621/70835] target Prebuilt: target-cacert-b0ed035a.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b0ed035a.0_intermediates/target-cacert-b0ed035a.0)
+[ 75% 53622/70835] target Prebuilt: target-cacert-b0f3e76e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b0f3e76e.0_intermediates/target-cacert-b0f3e76e.0)
+[ 75% 53623/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b0ed035a.0
+[ 75% 53624/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b3fb433b.0/android_arm_armv8-a_cortex-a53/b3fb433b.0
+[ 75% 53625/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b0f3e76e.0
+[ 75% 53626/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b74d2bd5.0/android_arm_armv8-a_cortex-a53/b74d2bd5.0
+[ 75% 53627/70835] target Prebuilt: target-cacert-b3fb433b.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b3fb433b.0_intermediates/target-cacert-b3fb433b.0)
+[ 75% 53628/70835] target Prebuilt: target-cacert-b74d2bd5.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b74d2bd5.0_intermediates/target-cacert-b74d2bd5.0)
+[ 75% 53629/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b3fb433b.0
+[ 75% 53630/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b74d2bd5.0
+[ 75% 53631/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b7db1890.0/android_arm_armv8-a_cortex-a53/b7db1890.0
+[ 75% 53632/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b872f2b4.0/android_arm_armv8-a_cortex-a53/b872f2b4.0
+[ 75% 53633/70835] target Prebuilt: target-cacert-b7db1890.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b7db1890.0_intermediates/target-cacert-b7db1890.0)
+[ 75% 53634/70835] target Prebuilt: target-cacert-b872f2b4.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b872f2b4.0_intermediates/target-cacert-b872f2b4.0)
+[ 75% 53635/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b7db1890.0
+[ 75% 53636/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b872f2b4.0
+[ 75% 53637/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-b936d1c6.0/android_arm_armv8-a_cortex-a53/b936d1c6.0
+[ 75% 53638/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-bc3f2570.0/android_arm_armv8-a_cortex-a53/bc3f2570.0
+[ 75% 53639/70835] target Prebuilt: target-cacert-b936d1c6.0 (out/target/product/eros-p1/obj/ETC/target-cacert-b936d1c6.0_intermediates/target-cacert-b936d1c6.0)
+[ 75% 53640/70835] target Prebuilt: target-cacert-bc3f2570.0 (out/target/product/eros-p1/obj/ETC/target-cacert-bc3f2570.0_intermediates/target-cacert-bc3f2570.0)
+[ 75% 53641/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/b936d1c6.0
+[ 75% 53642/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-bd43e1dd.0/android_arm_armv8-a_cortex-a53/bd43e1dd.0
+[ 75% 53643/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/bc3f2570.0
+[ 75% 53644/70835] target Prebuilt: target-cacert-bd43e1dd.0 (out/target/product/eros-p1/obj/ETC/target-cacert-bd43e1dd.0_intermediates/target-cacert-bd43e1dd.0)
+[ 75% 53645/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-bdacca6f.0/android_arm_armv8-a_cortex-a53/bdacca6f.0
+[ 75% 53646/70835] target Prebuilt: target-cacert-bdacca6f.0 (out/target/product/eros-p1/obj/ETC/target-cacert-bdacca6f.0_intermediates/target-cacert-bdacca6f.0)
+[ 75% 53647/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/bd43e1dd.0
+[ 75% 53648/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-bf64f35b.0/android_arm_armv8-a_cortex-a53/bf64f35b.0
+[ 75% 53649/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/bdacca6f.0
+[ 75% 53650/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-c2c1704e.0/android_arm_armv8-a_cortex-a53/c2c1704e.0
+[ 75% 53651/70835] target Prebuilt: target-cacert-bf64f35b.0 (out/target/product/eros-p1/obj/ETC/target-cacert-bf64f35b.0_intermediates/target-cacert-bf64f35b.0)
+[ 75% 53652/70835] target Prebuilt: target-cacert-c2c1704e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-c2c1704e.0_intermediates/target-cacert-c2c1704e.0)
+[ 75% 53653/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/bf64f35b.0
+[ 75% 53654/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-c491639e.0/android_arm_armv8-a_cortex-a53/c491639e.0
+[ 75% 53655/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/c2c1704e.0
+[ 75% 53656/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-c51c224c.0/android_arm_armv8-a_cortex-a53/c51c224c.0
+[ 75% 53657/70835] target Prebuilt: target-cacert-c491639e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-c491639e.0_intermediates/target-cacert-c491639e.0)
+[ 75% 53658/70835] target Prebuilt: target-cacert-c51c224c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-c51c224c.0_intermediates/target-cacert-c51c224c.0)
+[ 75% 53659/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/c491639e.0
+[ 75% 53660/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/c51c224c.0
+[ 75% 53661/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-c559d742.0/android_arm_armv8-a_cortex-a53/c559d742.0
+[ 75% 53662/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-c90bc37d.0/android_arm_armv8-a_cortex-a53/c90bc37d.0
+[ 75% 53663/70835] target Prebuilt: target-cacert-c559d742.0 (out/target/product/eros-p1/obj/ETC/target-cacert-c559d742.0_intermediates/target-cacert-c559d742.0)
+[ 75% 53664/70835] target Prebuilt: target-cacert-c90bc37d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-c90bc37d.0_intermediates/target-cacert-c90bc37d.0)
+[ 75% 53665/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/c559d742.0
+[ 75% 53666/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/c90bc37d.0
+[ 75% 53667/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-cb156124.0/android_arm_armv8-a_cortex-a53/cb156124.0
+[ 75% 53668/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-cb1c3204.0/android_arm_armv8-a_cortex-a53/cb1c3204.0
+[ 75% 53669/70835] target Prebuilt: target-cacert-cb156124.0 (out/target/product/eros-p1/obj/ETC/target-cacert-cb156124.0_intermediates/target-cacert-cb156124.0)
+[ 75% 53670/70835] target Prebuilt: target-cacert-cb1c3204.0 (out/target/product/eros-p1/obj/ETC/target-cacert-cb1c3204.0_intermediates/target-cacert-cb1c3204.0)
+[ 75% 53671/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/cb156124.0
+[ 75% 53672/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/cb1c3204.0
+[ 75% 53673/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-ccc52f49.0/android_arm_armv8-a_cortex-a53/ccc52f49.0
+[ 75% 53674/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-cf701eeb.0/android_arm_armv8-a_cortex-a53/cf701eeb.0
+[ 75% 53675/70835] target Prebuilt: target-cacert-ccc52f49.0 (out/target/product/eros-p1/obj/ETC/target-cacert-ccc52f49.0_intermediates/target-cacert-ccc52f49.0)
+[ 75% 53676/70835] target Prebuilt: target-cacert-cf701eeb.0 (out/target/product/eros-p1/obj/ETC/target-cacert-cf701eeb.0_intermediates/target-cacert-cf701eeb.0)
+[ 75% 53677/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/ccc52f49.0
+[ 75% 53678/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d06393bb.0/android_arm_armv8-a_cortex-a53/d06393bb.0
+[ 75% 53679/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/cf701eeb.0
+[ 75% 53680/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d0cddf45.0/android_arm_armv8-a_cortex-a53/d0cddf45.0
+[ 75% 53681/70835] target Prebuilt: target-cacert-d06393bb.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d06393bb.0_intermediates/target-cacert-d06393bb.0)
+[ 75% 53682/70835] target Prebuilt: target-cacert-d0cddf45.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d0cddf45.0_intermediates/target-cacert-d0cddf45.0)
+[ 75% 53683/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d06393bb.0
+[ 75% 53684/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d0cddf45.0
+[ 75% 53685/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d16a5865.0/android_arm_armv8-a_cortex-a53/d16a5865.0
+[ 75% 53686/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d18e9066.0/android_arm_armv8-a_cortex-a53/d18e9066.0
+[ 75% 53687/70835] target Prebuilt: target-cacert-d16a5865.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d16a5865.0_intermediates/target-cacert-d16a5865.0)
+[ 75% 53688/70835] target Prebuilt: target-cacert-d18e9066.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d18e9066.0_intermediates/target-cacert-d18e9066.0)
+[ 75% 53689/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d16a5865.0
+[ 75% 53690/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d39b0a2c.0/android_arm_armv8-a_cortex-a53/d39b0a2c.0
+[ 75% 53691/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d18e9066.0
+[ 75% 53692/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d41b5e2a.0/android_arm_armv8-a_cortex-a53/d41b5e2a.0
+[ 75% 53693/70835] target Prebuilt: target-cacert-d39b0a2c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d39b0a2c.0_intermediates/target-cacert-d39b0a2c.0)
+[ 75% 53694/70835] target Prebuilt: target-cacert-d41b5e2a.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d41b5e2a.0_intermediates/target-cacert-d41b5e2a.0)
+[ 75% 53695/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d39b0a2c.0
+[ 75% 53696/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d4c339cb.0/android_arm_armv8-a_cortex-a53/d4c339cb.0
+[ 75% 53697/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d41b5e2a.0
+[ 75% 53698/70835] target Prebuilt: target-cacert-d4c339cb.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d4c339cb.0_intermediates/target-cacert-d4c339cb.0)
+[ 75% 53699/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d59297b8.0/android_arm_armv8-a_cortex-a53/d59297b8.0
+[ 75% 53700/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d4c339cb.0
+[ 75% 53701/70835] target Prebuilt: target-cacert-d59297b8.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d59297b8.0_intermediates/target-cacert-d59297b8.0)
+[ 75% 53702/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-d7746a63.0/android_arm_armv8-a_cortex-a53/d7746a63.0
+[ 75% 53703/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d59297b8.0
+[ 75% 53704/70835] target Prebuilt: target-cacert-d7746a63.0 (out/target/product/eros-p1/obj/ETC/target-cacert-d7746a63.0_intermediates/target-cacert-d7746a63.0)
+[ 75% 53705/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-da7377f6.0/android_arm_armv8-a_cortex-a53/da7377f6.0
+[ 75% 53706/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/d7746a63.0
+[ 75% 53707/70835] target Prebuilt: target-cacert-da7377f6.0 (out/target/product/eros-p1/obj/ETC/target-cacert-da7377f6.0_intermediates/target-cacert-da7377f6.0)
+[ 75% 53708/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-dbc54cab.0/android_arm_armv8-a_cortex-a53/dbc54cab.0
+[ 75% 53709/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/da7377f6.0
+[ 75% 53710/70835] target Prebuilt: target-cacert-dbc54cab.0 (out/target/product/eros-p1/obj/ETC/target-cacert-dbc54cab.0_intermediates/target-cacert-dbc54cab.0)
+[ 75% 53711/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-dbff3a01.0/android_arm_armv8-a_cortex-a53/dbff3a01.0
+[ 75% 53712/70835] target Prebuilt: target-cacert-dbff3a01.0 (out/target/product/eros-p1/obj/ETC/target-cacert-dbff3a01.0_intermediates/target-cacert-dbff3a01.0)
+[ 75% 53713/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/dbc54cab.0
+[ 75% 53714/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-dc99f41e.0/android_arm_armv8-a_cortex-a53/dc99f41e.0
+[ 75% 53715/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/dbff3a01.0
+[ 75% 53716/70835] target Prebuilt: target-cacert-dc99f41e.0 (out/target/product/eros-p1/obj/ETC/target-cacert-dc99f41e.0_intermediates/target-cacert-dc99f41e.0)
+[ 75% 53717/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-dfc0fe80.0/android_arm_armv8-a_cortex-a53/dfc0fe80.0
+[ 75% 53718/70835] target Prebuilt: target-cacert-dfc0fe80.0 (out/target/product/eros-p1/obj/ETC/target-cacert-dfc0fe80.0_intermediates/target-cacert-dfc0fe80.0)
+[ 75% 53719/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/dc99f41e.0
+[ 75% 53720/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-e442e424.0/android_arm_armv8-a_cortex-a53/e442e424.0
+[ 75% 53721/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/dfc0fe80.0
+[ 75% 53722/70835] target Prebuilt: target-cacert-e442e424.0 (out/target/product/eros-p1/obj/ETC/target-cacert-e442e424.0_intermediates/target-cacert-e442e424.0)
+[ 75% 53723/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-e48193cf.0/android_arm_armv8-a_cortex-a53/e48193cf.0
+[ 75% 53724/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/e442e424.0
+[ 75% 53725/70835] target Prebuilt: target-cacert-e48193cf.0 (out/target/product/eros-p1/obj/ETC/target-cacert-e48193cf.0_intermediates/target-cacert-e48193cf.0)
+[ 75% 53726/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-e8651083.0/android_arm_armv8-a_cortex-a53/e8651083.0
+[ 75% 53727/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/e48193cf.0
+[ 75% 53728/70835] target Prebuilt: target-cacert-e8651083.0 (out/target/product/eros-p1/obj/ETC/target-cacert-e8651083.0_intermediates/target-cacert-e8651083.0)
+[ 75% 53729/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-ed39abd0.0/android_arm_armv8-a_cortex-a53/ed39abd0.0
+[ 75% 53730/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/e8651083.0
+[ 75% 53731/70835] target Prebuilt: target-cacert-ed39abd0.0 (out/target/product/eros-p1/obj/ETC/target-cacert-ed39abd0.0_intermediates/target-cacert-ed39abd0.0)
+[ 75% 53732/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-edcbddb5.0/android_arm_armv8-a_cortex-a53/edcbddb5.0
+[ 75% 53733/70835] target Prebuilt: target-cacert-edcbddb5.0 (out/target/product/eros-p1/obj/ETC/target-cacert-edcbddb5.0_intermediates/target-cacert-edcbddb5.0)
+[ 75% 53734/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/ed39abd0.0
+[ 75% 53735/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-f013ecaf.0/android_arm_armv8-a_cortex-a53/f013ecaf.0
+[ 75% 53736/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/edcbddb5.0
+[ 75% 53737/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-f0cd152c.0/android_arm_armv8-a_cortex-a53/f0cd152c.0
+[ 75% 53738/70835] target Prebuilt: target-cacert-f013ecaf.0 (out/target/product/eros-p1/obj/ETC/target-cacert-f013ecaf.0_intermediates/target-cacert-f013ecaf.0)
+[ 75% 53739/70835] target Prebuilt: target-cacert-f0cd152c.0 (out/target/product/eros-p1/obj/ETC/target-cacert-f0cd152c.0_intermediates/target-cacert-f0cd152c.0)
+[ 75% 53740/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/f013ecaf.0
+[ 75% 53741/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/f0cd152c.0
+[ 75% 53742/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-f459871d.0/android_arm_armv8-a_cortex-a53/f459871d.0
+[ 75% 53743/70835] target Prebuilt: target-cacert-f459871d.0 (out/target/product/eros-p1/obj/ETC/target-cacert-f459871d.0_intermediates/target-cacert-f459871d.0)
+[ 75% 53744/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-fb5fa911.0/android_arm_armv8-a_cortex-a53/fb5fa911.0
+[ 75% 53745/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/f459871d.0
+[ 75% 53746/70835] target Prebuilt: target-cacert-fb5fa911.0 (out/target/product/eros-p1/obj/ETC/target-cacert-fb5fa911.0_intermediates/target-cacert-fb5fa911.0)
+[ 75% 53747/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-fd08c599.0/android_arm_armv8-a_cortex-a53/fd08c599.0
+[ 75% 53748/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/fb5fa911.0
+[ 75% 53749/70835] target Prebuilt: target-cacert-fd08c599.0 (out/target/product/eros-p1/obj/ETC/target-cacert-fd08c599.0_intermediates/target-cacert-fd08c599.0)
+[ 75% 53750/70835] cp out/soong/.intermediates/system/ca-certificates/target-cacert-fde84897.0/android_arm_armv8-a_cortex-a53/fde84897.0
+[ 75% 53751/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/fd08c599.0
+[ 75% 53752/70835] target Prebuilt: target-cacert-fde84897.0 (out/target/product/eros-p1/obj/ETC/target-cacert-fde84897.0_intermediates/target-cacert-fde84897.0)
+[ 75% 53753/70835] cp out/soong/.intermediates/system/ca-certificates/wfa_certs/target-cacert-wifi-21125ccd.0/android_arm_armv8-a_cortex-a53/21125ccd.0
+[ 75% 53754/70835] Install: out/target/product/eros-p1/system/etc/security/cacerts/fde84897.0
+[ 75% 53755/70835] target Prebuilt: target-cacert-wifi-21125ccd.0.com.android.wifi (out/target/product/eros-p1/obj/ETC/target-cacert-wifi-21125ccd.0.com.android.wifi_intermediates/21125ccd.0)
+[ 75% 53756/70835] cp out/soong/.intermediates/system/ca-certificates/wfa_certs/target-cacert-wifi-674b5f5b.0/android_arm_armv8-a_cortex-a53/674b5f5b.0
+[ 75% 53757/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/etc/security/cacerts_wfa/21125ccd.0
+[ 75% 53758/70835] target Prebuilt: target-cacert-wifi-674b5f5b.0.com.android.wifi (out/target/product/eros-p1/obj/ETC/target-cacert-wifi-674b5f5b.0.com.android.wifi_intermediates/674b5f5b.0)
+[ 75% 53759/70835] cp out/soong/.intermediates/system/ca-certificates/wfa_certs/target-cacert-wifi-ea93cb5b.0/android_arm_armv8-a_cortex-a53/ea93cb5b.0
+[ 75% 53760/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/etc/security/cacerts_wfa/674b5f5b.0
+[ 75% 53761/70835] //build/make/tools/fs_config:target_fs_config_gen create empty file
+[ 75% 53762/70835] target Prebuilt: target-cacert-wifi-ea93cb5b.0.com.android.wifi (out/target/product/eros-p1/obj/ETC/target-cacert-wifi-ea93cb5b.0.com.android.wifi_intermediates/ea93cb5b.0)
+[ 75% 53763/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/etc/security/cacerts_wfa/ea93cb5b.0
+[ 75% 53764/70835] //build/make/tools/fs_config:group_gen_odm generate group
+[ 75% 53765/70835] //build/make/tools/fs_config:group_gen_product generate group
+[ 75% 53766/70835] //build/make/tools/fs_config:group_gen_system generate group
+[ 75% 53767/70835] //build/make/tools/fs_config:group_gen_system_ext generate group
+[ 75% 53768/70835] cp out/soong/.intermediates/build/make/tools/fs_config/group_odm/android_arm_armv8-a_cortex-a53/group
+[ 75% 53769/70835] target Prebuilt: group_odm (out/target/product/eros-p1/obj/ETC/group_odm_intermediates/group_odm)
+[ 75% 53770/70835] Install: out/target/product/eros-p1/vendor/odm/etc/group
+[ 75% 53771/70835] cp out/soong/.intermediates/build/make/tools/fs_config/group_product/android_arm_armv8-a_cortex-a53/group
+[ 75% 53772/70835] target Prebuilt: group_product (out/target/product/eros-p1/obj/ETC/group_product_intermediates/group_product)
+[ 75% 53773/70835] Install: out/target/product/eros-p1/product/etc/group
+[ 75% 53774/70835] cp out/soong/.intermediates/build/make/tools/fs_config/group_system/android_arm_armv8-a_cortex-a53/group
+[ 75% 53775/70835] target Prebuilt: group_system (out/target/product/eros-p1/obj/ETC/group_system_intermediates/group_system)
+[ 75% 53776/70835] Install: out/target/product/eros-p1/system/etc/group
+[ 75% 53777/70835] cp out/soong/.intermediates/build/make/tools/fs_config/group_system_ext/android_arm_armv8-a_cortex-a53/group
+[ 75% 53778/70835] target Prebuilt: group_system_ext (out/target/product/eros-p1/obj/ETC/group_system_ext_intermediates/group_system_ext)
+[ 75% 53779/70835] Install: out/target/product/eros-p1/system/system_ext/etc/group
+[ 75% 53780/70835] //build/make/tools/fs_config:group_gen_vendor generate group
+[ 75% 53781/70835] cp out/soong/.intermediates/build/make/tools/fs_config/group_vendor/android_arm_armv8-a_cortex-a53/group
+[ 75% 53782/70835] target Prebuilt: group_vendor (out/target/product/eros-p1/obj/ETC/group_vendor_intermediates/group_vendor)
+[ 75% 53783/70835] Install: out/target/product/eros-p1/vendor/etc/group
+[ 75% 53784/70835] //build/make/tools/fs_config:passwd_gen_odm generate passwd
+[ 75% 53785/70835] //build/make/tools/fs_config:passwd_gen_product generate passwd
+[ 75% 53786/70835] //build/make/tools/fs_config:passwd_gen_system generate passwd
+[ 75% 53787/70835] //build/make/tools/fs_config:passwd_gen_system_ext generate passwd
+[ 75% 53788/70835] cp out/soong/.intermediates/build/make/tools/fs_config/passwd_odm/android_arm_armv8-a_cortex-a53/passwd
+[ 75% 53789/70835] target Prebuilt: passwd_odm (out/target/product/eros-p1/obj/ETC/passwd_odm_intermediates/passwd_odm)
+[ 75% 53790/70835] Install: out/target/product/eros-p1/vendor/odm/etc/passwd
+[ 75% 53791/70835] cp out/soong/.intermediates/build/make/tools/fs_config/passwd_product/android_arm_armv8-a_cortex-a53/passwd
+[ 75% 53792/70835] target Prebuilt: passwd_product (out/target/product/eros-p1/obj/ETC/passwd_product_intermediates/passwd_product)
+[ 75% 53793/70835] Install: out/target/product/eros-p1/product/etc/passwd
+[ 75% 53794/70835] cp out/soong/.intermediates/build/make/tools/fs_config/passwd_system/android_arm_armv8-a_cortex-a53/passwd
+[ 75% 53795/70835] target Prebuilt: passwd_system (out/target/product/eros-p1/obj/ETC/passwd_system_intermediates/passwd_system)
+[ 75% 53796/70835] Install: out/target/product/eros-p1/system/etc/passwd
+[ 75% 53797/70835] cp out/soong/.intermediates/build/make/tools/fs_config/passwd_system_ext/android_arm_armv8-a_cortex-a53/passwd
+[ 75% 53798/70835] //build/make/tools/fs_config:passwd_gen_vendor generate passwd
+[ 75% 53799/70835] target Prebuilt: passwd_system_ext (out/target/product/eros-p1/obj/ETC/passwd_system_ext_intermediates/passwd_system_ext)
+[ 75% 53800/70835] cp out/soong/.intermediates/build/make/tools/fs_config/passwd_vendor/android_arm_armv8-a_cortex-a53/passwd
+[ 75% 53801/70835] Install: out/target/product/eros-p1/system/system_ext/etc/passwd
+[ 75% 53802/70835] target Prebuilt: passwd_vendor (out/target/product/eros-p1/obj/ETC/passwd_vendor_intermediates/passwd_vendor)
+[ 75% 53803/70835] cp out/soong/.intermediates/system/core/libprocessgroup/profiles/task_profiles.json/android_arm_armv8-a_cortex-a53/task_profiles.json
+[ 75% 53804/70835] Install: out/target/product/eros-p1/vendor/etc/passwd
+[ 75% 53805/70835] target Prebuilt: task_profiles.json (out/target/product/eros-p1/obj/ETC/task_profiles.json_intermediates/task_profiles.json)
+[ 75% 53806/70835] cp out/soong/.intermediates/system/core/libprocessgroup/profiles/task_profiles_28.json/android_arm_armv8-a_cortex-a53/task_profiles_28.json
+[ 75% 53807/70835] cp out/soong/.intermediates/system/core/libprocessgroup/profiles/task_profiles_29.json/android_arm_armv8-a_cortex-a53/task_profiles_29.json
+[ 75% 53808/70835] target Prebuilt: task_profiles_28.json (out/target/product/eros-p1/obj/ETC/task_profiles_28.json_intermediates/task_profiles_28.json)
+[ 75% 53809/70835] target Prebuilt: task_profiles_29.json (out/target/product/eros-p1/obj/ETC/task_profiles_29.json_intermediates/task_profiles_29.json)
+[ 75% 53810/70835] Install: out/target/product/eros-p1/system/etc/task_profiles/task_profiles_28.json
+[ 75% 53811/70835] Install: out/target/product/eros-p1/system/etc/task_profiles/task_profiles_29.json
+[ 75% 53812/70835] cp out/soong/.intermediates/system/core/libprocessgroup/profiles/task_profiles_30.json/android_arm_armv8-a_cortex-a53/task_profiles_30.json
+[ 75% 53813/70835] target Prebuilt: task_profiles_30.json (out/target/product/eros-p1/obj/ETC/task_profiles_30.json_intermediates/task_profiles_30.json)
+[ 75% 53814/70835] Install: out/target/product/eros-p1/system/etc/task_profiles/task_profiles_30.json
+[ 75% 53815/70835] Install: out/target/product/eros-p1/system/etc/task_profiles.json
+[ 75% 53816/70835] //frameworks/opt/telephony:telephony-common logtags src/java/com/android/internal/telephony/EventLogTags.logtags
+[ 75% 53817/70835] //frameworks/opt/telephony:telephony-common write dexpreopt.config
+[ 75% 53818/70835] //frameworks/opt/telephony:telephony-common aidl
+[ 75% 53819/70835] Copy: out/target/product/eros-p1/dexpreopt_config/telephony-common_dexpreopt.config
+[ 75% 53820/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/app/EventLogTags.logtags
+[ 75% 53821/70835] //frameworks/opt/telephony/proto:telephony-protos protoc
+frameworks/opt/telephony/proto/src/telephony.proto:270:5: warning: Enum name ROAMING_TYPE_UNKNOWN has the same name as UNKNOWN if you ignore case and strip out the enum name prefix (if any). This is error-prone and can lead to undefined behavior. Please avoid doing this. If you are using allow_alias, please assign the same numeric value to both enums.
+[libprotobuf WARNING external/protobuf/src/google/protobuf/descriptor.cc:3661] frameworks/opt/telephony/proto/src/telephony.proto clearcut.connectivity.TelephonyServiceState.ROAMING_TYPE_UNKNOWN: Enum name ROAMING_TYPE_UNKNOWN has the same name as UNKNOWN if you ignore case and strip out the enum name prefix (if any). This is error-prone and can lead to undefined behavior. Please avoid doing this. If you are using allow_alias, please assign the same numeric value to both enums.
+[ 75% 53822/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/app/admin/SecurityLogTags.logtags
+[ 75% 53823/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/content/EventLogTags.logtags
+[ 75% 53824/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/net/EventLogTags.logtags
+[ 75% 53825/70835] //frameworks/native/services/surfaceflinger:surfaceflinger clang++ SurfaceFlinger.cpp
+[ 75% 53826/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/os/EventLogTags.logtags
+[ 75% 53827/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/speech/tts/EventLogTags.logtags
+[ 75% 53828/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/view/EventLogTags.logtags
+[ 75% 53829/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/android/webkit/EventLogTags.logtags
+[ 75% 53830/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/com/android/internal/app/EventLogTags.logtags
+[ 75% 53831/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/com/android/internal/logging/EventLogTags.logtags
+[ 75% 53832/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/com/android/server/DropboxLogTags.logtags
+[ 75% 53833/70835] //frameworks/base:test-api-stubs-docs-non-updatable logtags core/java/org/chromium/arc/EventLogTags.logtags
+[ 75% 53834/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 2
+[ 76% 53835/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 1
+[ 76% 53836/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 3
+[ 76% 53837/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 0
+[ 76% 53838/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 4
+[ 76% 53839/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 5
+[ 76% 53840/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 6
+[ 76% 53841/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 7
+[ 76% 53842/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 8
+[ 76% 53843/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 10
+[ 76% 53844/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 9
+[ 76% 53845/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 11
+[ 76% 53846/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 13
+[ 76% 53847/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 12
+[ 76% 53848/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 14
+[ 76% 53849/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 15
+[ 76% 53850/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 16
+[ 76% 53851/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 18
+[ 76% 53852/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 19
+[ 76% 53853/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 17
+[ 76% 53854/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 21
+[ 76% 53855/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 20
+[ 76% 53856/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 22
+[ 76% 53857/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 23
+[ 76% 53858/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 25
+[ 76% 53859/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 24
+[ 76% 53860/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 28
+[ 76% 53861/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 27
+[ 76% 53862/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 26
+[ 76% 53863/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 29
+[ 76% 53864/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 30
+[ 76% 53865/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 32
+[ 76% 53866/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 31
+[ 76% 53867/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.0
+[ 76% 53868/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.1
+[ 76% 53869/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.2
+[ 76% 53870/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 34
+[ 76% 53871/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.3
+[ 76% 53872/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.4
+[ 76% 53873/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.5
+[ 76% 53874/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.6
+[ 76% 53875/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.7
+[ 76% 53876/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.8
+[ 76% 53877/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.9
+[ 76% 53878/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.10
+[ 76% 53879/70835] //frameworks/base:test-api-stubs-docs-non-updatable write metalava.sbox..textproto.11
+[ 76% 53880/70835] //frameworks/base:test-api-stubs-docs-non-updatable Merging to metalava.sbox.textproto
+[ 76% 53881/70835] //external/testng:testng-generated-srcs write genrule.sbox.textproto
+[ 76% 53882/70835] prebuilts/clang/host/linux-x86/clang-r416183b1/bin/clang --target=bpf -c -nostdlibinc -no-canonical-prefixes -O2 -isystem bionic/libc/include -isystem bionic/libc/kernel/uapi -isystem bionic/libc/kernel/uapi/asm-arm64 -isystem bionic/libc/kernel/android/uapi -I       system/core/libcutils/include -I       system/bpf/progs/include -I packages/modules/Connectivity/Tethering/bpf_progs -Wall -Werror -MD -MF out/soong/.intermediates/packages/modules/Connectivity/Tethering/bpf_progs/test.o/android_common/obj/packages/modules/Connectivity/Tethering/bpf_progs/test.o.d -o out/soong/.intermediates/packages/modules/Connectivity/Tethering/bpf_progs/test.o/android_common/obj/packages/modules/Connectivity/Tethering/bpf_progs/test.o packages/modules/Connectivity/Tethering/bpf_progs/test.c
+[ 76% 53883/70835] target Prebuilt: test.o.com.android.tethering (out/target/product/eros-p1/obj/ETC/test.o.com.android.tethering_intermediates/test.o)
+[ 76% 53884/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/etc/bpf/test.o
+[ 76% 53885/70835] //external/testng:testng-generated-srcs generate Version.java
+[ 76% 53886/70835] //frameworks/base:test-api-stubs-docs-non-updatable aidl 33
+[ 76% 53887/70835] //system/core/debuggerd:tombstoned clang++ util.cpp
+[ 76% 53888/70835] //system/core/toolbox:toolbox_input_labels write genrule.sbox.textproto
+[ 76% 53889/70835] //system/core/toolbox:toolbox_input_labels generate input.h-labels.h
+[ 76% 53890/70835] //system/core/toolbox:toolbox clang toolbox.c
+[ 76% 53891/70835] //system/core/toolbox:toolbox clang getevent.c
+[ 76% 53892/70835] //system/core/debuggerd:tombstoned clang++ tombstoned/intercept_manager.cpp
+[ 76% 53893/70835] //system/core/debuggerd:tombstoned clang++ tombstoned/tombstoned.cpp
+[ 76% 53894/70835] //system/core/toolbox:toolbox clang++ getprop.cpp
+[ 76% 53895/70835] //system/core/toolbox:toolbox clang++ setprop.cpp
+[ 76% 53896/70835] //system/core/toolbox:toolbox clang toolbox.c
+[ 76% 53897/70835] //system/core/toolbox:toolbox clang getevent.c
+[ 76% 53898/70835] //system/core/toolbox:toolbox clang++ start.cpp
+[ 76% 53899/70835] //system/core/toolbox:toolbox clang++ modprobe.cpp
+[ 76% 53900/70835] //system/core/toolbox:toolbox clang++ setprop.cpp
+[ 76% 53901/70835] //system/core/toolbox:toolbox clang++ getprop.cpp
+[ 76% 53902/70835] //system/core/toolbox:toolbox_vendor clang toolbox.c
+[ 76% 53903/70835] //system/core/toolbox:toolbox_vendor clang getevent.c
+[ 76% 53904/70835] //system/core/toolbox:toolbox clang++ start.cpp
+[ 76% 53905/70835] //system/core/toolbox:toolbox clang++ modprobe.cpp
+[ 76% 53906/70835] //system/core/toolbox:toolbox_vendor clang++ getprop.cpp
+[ 76% 53907/70835] //system/core/toolbox:toolbox_vendor clang++ setprop.cpp
+[ 76% 53908/70835] //system/core/toolbox:toolbox_vendor clang++ start.cpp
+[ 76% 53909/70835] //external/toybox:toybox clang lib/args.c
+[ 76% 53910/70835] //external/toybox:toybox clang lib/commas.c
+[ 76% 53911/70835] //external/toybox:toybox clang lib/dirtree.c
+[ 76% 53912/70835] //external/toybox:toybox clang lib/env.c
+[ 76% 53913/70835] //external/toybox:toybox clang lib/help.c
+[ 76% 53914/70835] //external/toybox:toybox clang lib/linestack.c
+[ 76% 53915/70835] //system/core/toolbox:toolbox_vendor clang++ modprobe.cpp
+[ 76% 53916/70835] //external/toybox:toybox clang lib/llist.c
+[ 76% 53917/70835] //external/toybox:toybox clang lib/net.c
+[ 76% 53918/70835] //external/toybox:toybox clang lib/lib.c
+[ 76% 53919/70835] //external/toybox:toybox clang lib/portability.c
+[ 76% 53920/70835] //external/toybox:toybox clang lib/tty.c
+[ 76% 53921/70835] //external/toybox:toybox clang main.c
+[ 76% 53922/70835] //external/toybox:toybox clang toys/lsb/gzip.c
+[ 76% 53923/70835] //external/toybox:toybox clang toys/lsb/hostname.c
+[ 76% 53924/70835] //external/toybox:toybox clang toys/lsb/md5sum.c
+[ 76% 53925/70835] //external/toybox:toybox clang lib/xwrap.c
+[ 76% 53926/70835] //external/toybox:toybox clang toys/lsb/mktemp.c
+[ 76% 53927/70835] //external/toybox:toybox clang toys/net/microcom.c
+[ 76% 53928/70835] //external/toybox:toybox clang toys/lsb/seq.c
+[ 76% 53929/70835] //external/toybox:toybox clang toys/other/dos2unix.c
+[ 76% 53930/70835] //external/toybox:toybox clang toys/other/readlink.c
+[ 76% 53931/70835] //external/toybox:toybox clang toys/other/setsid.c
+[ 76% 53932/70835] //external/toybox:toybox clang toys/other/timeout.c
+[ 76% 53933/70835] //external/toybox:toybox clang toys/other/truncate.c
+[ 76% 53934/70835] //external/toybox:toybox clang toys/other/stat.c
+[ 76% 53935/70835] //external/toybox:toybox clang toys/other/which.c
+[ 76% 53936/70835] //external/toybox:toybox clang toys/other/yes.c
+[ 76% 53937/70835] //external/toybox:toybox clang toys/other/xxd.c
+[ 76% 53938/70835] //external/toybox:toybox clang toys/pending/dd.c
+[ 76% 53939/70835] //external/toybox:toybox clang toys/pending/expr.c
+[ 76% 53940/70835] //external/toybox:toybox clang toys/pending/getopt.c
+[ 76% 53941/70835] //external/toybox:toybox clang toys/pending/tr.c
+[ 76% 53942/70835] //external/toybox:toybox clang toys/pending/diff.c
+[ 76% 53943/70835] //external/toybox:toybox clang toys/posix/basename.c
+[ 76% 53944/70835] //external/toybox:toybox clang toys/posix/cat.c
+[ 76% 53945/70835] //external/toybox:toybox clang toys/posix/chmod.c
+[ 76% 53946/70835] //external/toybox:toybox clang toys/posix/cmp.c
+[ 76% 53947/70835] //external/toybox:toybox clang toys/posix/comm.c
+[ 76% 53948/70835] //external/toybox:toybox clang toys/posix/cpio.c
+[ 76% 53949/70835] //external/toybox:toybox clang toys/posix/cut.c
+[ 76% 53950/70835] //external/toybox:toybox clang toys/posix/cp.c
+[ 76% 53951/70835] //external/toybox:toybox clang toys/posix/dirname.c
+[ 76% 53952/70835] //external/toybox:toybox clang toys/posix/date.c
+[ 76% 53953/70835] //external/toybox:toybox clang toys/posix/du.c
+[ 76% 53954/70835] //external/toybox:toybox clang toys/posix/echo.c
+[ 76% 53955/70835] //external/toybox:toybox clang toys/posix/env.c
+[ 76% 53956/70835] //external/toybox:toybox clang toys/posix/getconf.c
+[ 76% 53957/70835] //external/toybox:toybox clang toys/posix/head.c
+[ 76% 53958/70835] //external/toybox:toybox clang toys/posix/grep.c
+[ 76% 53959/70835] //external/toybox:toybox clang toys/posix/find.c
+[ 76% 53960/70835] //external/toybox:toybox clang toys/posix/id.c
+[ 76% 53961/70835] //external/toybox:toybox clang toys/posix/ln.c
+[ 76% 53962/70835] //external/toybox:toybox clang toys/posix/mkdir.c
+[ 76% 53963/70835] //external/toybox:toybox clang toys/posix/nl.c
+[ 76% 53964/70835] //external/toybox:toybox clang toys/posix/ls.c
+[ 76% 53965/70835] //system/sepolicy:system_ext_sepolicy.cil Building cil for system_ext_sepolicy.cil
+[ 76% 53966/70835] target Prebuilt: system_ext_sepolicy.cil (out/target/product/eros-p1/obj/ETC/system_ext_sepolicy.cil_intermediates/system_ext_sepolicy.cil)
+[ 76% 53967/70835] //external/toybox:toybox clang toys/posix/od.c
+[ 76% 53968/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_sepolicy.cil
+[ 76% 53969/70835] //external/toybox:toybox clang toys/posix/paste.c
+[ 76% 53970/70835] //external/toybox:toybox clang toys/posix/pwd.c
+[ 76% 53971/70835] //external/toybox:toybox clang toys/posix/printf.c
+[ 76% 53972/70835] //external/toybox:toybox clang toys/posix/patch.c
+[ 76% 53973/70835] //external/toybox:toybox clang toys/posix/rm.c
+[ 76% 53974/70835] //external/toybox:toybox clang toys/posix/rmdir.c
+[ 76% 53975/70835] //external/toybox:toybox clang toys/posix/sleep.c
+[ 76% 53976/70835] //external/toybox:toybox clang toys/posix/sort.c
+[ 76% 53977/70835] //external/toybox:toybox clang toys/posix/tail.c
+[ 76% 53978/70835] //external/toybox:toybox clang toys/posix/sed.c
+[ 76% 53979/70835] //external/toybox:toybox clang toys/posix/tee.c
+[ 76% 53980/70835] //external/toybox:toybox clang toys/posix/test.c
+[ 76% 53981/70835] //external/toybox:toybox clang toys/posix/touch.c
+[ 76% 53982/70835] //external/toybox:toybox clang toys/posix/true.c
+[ 76% 53983/70835] //external/toybox:toybox clang toys/posix/uname.c
+[ 76% 53984/70835] //external/toybox:toybox clang toys/posix/tar.c
+[ 76% 53985/70835] //external/toybox:toybox clang toys/posix/uniq.c
+[ 76% 53986/70835] //external/toybox:toybox clang toys/posix/wc.c
+[ 76% 53987/70835] //external/toybox:toybox clang toys/posix/xargs.c
+[ 76% 53988/70835] //external/toybox:toybox clang toys/other/taskset.c
+[ 76% 53989/70835] //external/toybox:toybox clang toys/android/getenforce.c
+[ 76% 53990/70835] //external/toybox:toybox clang toys/android/load_policy.c
+[ 76% 53991/70835] //external/toybox:toybox clang toys/android/log.c
+[ 76% 53992/70835] //external/toybox:toybox clang toys/android/restorecon.c
+[ 76% 53993/70835] //external/toybox:toybox clang toys/android/runcon.c
+[ 76% 53994/70835] //external/toybox:toybox clang toys/android/sendevent.c
+[ 76% 53995/70835] //external/toybox:toybox clang toys/android/setenforce.c
+[ 76% 53996/70835] //external/toybox:toybox clang toys/posix/ps.c
+[ 76% 53997/70835] //external/toybox:toybox clang toys/lsb/dmesg.c
+[ 76% 53998/70835] //external/toybox:toybox clang toys/lsb/killall.c
+[ 76% 53999/70835] //external/toybox:toybox clang toys/lsb/mknod.c
+[ 76% 54000/70835] //external/toybox:toybox clang toys/lsb/pidof.c
+[ 76% 54001/70835] //external/toybox:toybox clang toys/lsb/sync.c
+[ 76% 54002/70835] //external/toybox:toybox clang toys/lsb/mount.c
+[ 76% 54003/70835] //external/toybox:toybox clang toys/lsb/umount.c
+[ 76% 54004/70835] //external/toybox:toybox clang toys/net/netcat.c
+[ 76% 54005/70835] //external/toybox:toybox clang toys/net/ifconfig.c
+[ 76% 54006/70835] //external/toybox:toybox clang toys/net/netstat.c
+[ 76% 54007/70835] //external/toybox:toybox clang toys/net/ping.c
+[ 76% 54008/70835] //external/toybox:toybox clang toys/net/rfkill.c
+[ 76% 54009/70835] //external/toybox:toybox clang toys/net/tunctl.c
+[ 76% 54010/70835] //external/toybox:toybox clang toys/other/blkdiscard.c
+[ 76% 54011/70835] //external/toybox:toybox clang toys/other/base64.c
+[ 76% 54012/70835] //external/toybox:toybox clang toys/other/acpi.c
+[ 76% 54013/70835] //external/toybox:toybox clang toys/other/chcon.c
+[ 76% 54014/70835] //external/toybox:toybox clang toys/other/blockdev.c
+[ 76% 54015/70835] //external/toybox:toybox clang toys/other/blkid.c
+[ 76% 54016/70835] //external/toybox:toybox clang toys/other/chroot.c
+[ 76% 54017/70835] //external/toybox:toybox clang toys/other/chrt.c
+[ 76% 54018/70835] //external/toybox:toybox clang toys/other/clear.c
+[ 76% 54019/70835] //external/toybox:toybox clang toys/other/fallocate.c
+[ 76% 54020/70835] //external/toybox:toybox clang toys/other/devmem.c
+[ 76% 54021/70835] //external/toybox:toybox clang toys/other/flock.c
+[ 76% 54022/70835] //external/toybox:toybox clang toys/other/freeramdisk.c
+[ 76% 54023/70835] //external/toybox:toybox clang toys/other/fmt.c
+[ 76% 54024/70835] //external/toybox:toybox clang toys/other/free.c
+[ 76% 54025/70835] //external/toybox:toybox clang toys/other/fsfreeze.c
+[ 76% 54026/70835] //external/toybox:toybox clang toys/other/fsync.c
+[ 76% 54027/70835] //external/toybox:toybox clang toys/other/help.c
+[ 76% 54028/70835] //external/toybox:toybox clang toys/other/hwclock.c
+[ 76% 54029/70835] //external/toybox:toybox clang toys/other/inotifyd.c
+[ 76% 54030/70835] //external/toybox:toybox clang toys/other/i2ctools.c
+[ 76% 54031/70835] //external/toybox:toybox clang toys/other/insmod.c
+[ 76% 54032/70835] //external/toybox:toybox clang toys/other/ionice.c
+[ 76% 54033/70835] //external/toybox:toybox clang toys/other/losetup.c
+[ 76% 54034/70835] //external/toybox:toybox clang toys/other/lsmod.c
+[ 76% 54035/70835] //external/toybox:toybox clang toys/other/lspci.c
+[ 76% 54036/70835] //external/toybox:toybox clang toys/other/lsattr.c
+[ 76% 54037/70835] //external/toybox:toybox clang toys/other/lsusb.c
+[ 76% 54038/70835] //external/toybox:toybox clang toys/other/makedevs.c
+[ 76% 54039/70835] //external/toybox:toybox clang toys/other/mkswap.c
+[ 76% 54040/70835] //external/toybox:toybox clang toys/other/modinfo.c
+[ 76% 54041/70835] //external/toybox:toybox clang toys/other/mountpoint.c
+[ 76% 54042/70835] //external/toybox:toybox clang toys/other/nbd_client.c
+[ 76% 54043/70835] //external/toybox:toybox clang toys/other/nsenter.c
+[ 76% 54044/70835] //external/toybox:toybox clang toys/other/partprobe.c
+[ 76% 54045/70835] //external/toybox:toybox clang toys/other/pivot_root.c
+[ 76% 54046/70835] //external/toybox:toybox clang toys/other/printenv.c
+[ 76% 54047/70835] //external/toybox:toybox clang toys/other/pwdx.c
+[ 76% 54048/70835] //external/toybox:toybox clang toys/other/pmap.c
+[ 76% 54049/70835] //external/toybox:toybox clang toys/other/rev.c
+[ 76% 54050/70835] //external/toybox:toybox clang toys/other/rmmod.c
+[ 76% 54051/70835] //external/toybox:toybox clang toys/other/rtcwake.c
+[ 76% 54052/70835] //external/toybox:toybox clang toys/other/swapoff.c
+[ 76% 54053/70835] //external/toybox:toybox clang toys/other/setfattr.c
+[ 76% 54054/70835] //external/toybox:toybox clang toys/other/swapon.c
+[ 76% 54055/70835] //external/toybox:toybox clang toys/other/tac.c
+[ 76% 54056/70835] //external/toybox:toybox clang toys/other/sysctl.c
+[ 76% 54057/70835] //external/toybox:toybox clang toys/other/uptime.c
+[ 76% 54058/70835] //external/toybox:toybox clang toys/other/usleep.c
+[ 76% 54059/70835] //external/toybox:toybox clang toys/other/uuidgen.c
+[ 76% 54060/70835] //external/toybox:toybox clang toys/other/vconfig.c
+[ 76% 54061/70835] //external/toybox:toybox clang toys/other/vmstat.c
+[ 76% 54062/70835] //external/toybox:toybox clang toys/pending/getfattr.c
+[ 76% 54063/70835] //external/toybox:toybox clang toys/other/watch.c
+[ 76% 54064/70835] //external/toybox:toybox clang toys/pending/more.c
+[ 76% 54065/70835] //external/toybox:toybox clang toys/pending/lsof.c
+[ 76% 54066/70835] //external/toybox:toybox clang toys/pending/modprobe.c
+[ 76% 54067/70835] //external/toybox:toybox clang toys/pending/stty.c
+[ 76% 54068/70835] //external/toybox:toybox clang toys/pending/readelf.c
+[ 76% 54069/70835] //external/toybox:toybox clang toys/posix/cal.c
+[ 76% 54070/70835] //external/toybox:toybox clang toys/pending/traceroute.c
+[ 76% 54071/70835] //external/toybox:toybox clang toys/posix/chgrp.c
+[ 76% 54072/70835] //external/toybox:toybox clang toys/posix/cksum.c
+[ 76% 54073/70835] //external/toybox:toybox clang toys/posix/df.c
+[ 76% 54074/70835] //external/toybox:toybox clang toys/posix/expand.c
+[ 76% 54075/70835] //external/toybox:toybox clang toys/pending/vi.c
+[ 76% 54076/70835] //external/toybox:toybox clang toys/posix/false.c
+[ 76% 54077/70835] //external/toybox:toybox clang toys/posix/iconv.c
+[ 76% 54078/70835] //external/toybox:toybox clang toys/posix/kill.c
+[ 76% 54079/70835] //external/toybox:toybox clang toys/posix/mkfifo.c
+[ 76% 54080/70835] //external/toybox:toybox clang toys/posix/nice.c
+[ 76% 54081/70835] //external/toybox:toybox clang toys/posix/file.c
+[ 76% 54082/70835] //external/toybox:toybox clang toys/posix/nohup.c
+[ 76% 54083/70835] //external/toybox:toybox clang toys/posix/renice.c
+[ 76% 54084/70835] //external/toybox:toybox clang toys/posix/strings.c
+[ 76% 54085/70835] //external/toybox:toybox clang toys/posix/split.c
+[ 76% 54086/70835] //external/toybox:toybox clang toys/posix/time.c
+[ 76% 54087/70835] //external/toybox:toybox clang toys/posix/tty.c
+[ 76% 54088/70835] //external/toybox:toybox clang toys/posix/ulimit.c
+[ 76% 54089/70835] //external/toybox:toybox clang toys/posix/unlink.c
+[ 76% 54090/70835] //external/toybox:toybox clang toys/posix/uudecode.c
+[ 76% 54091/70835] //external/toybox:toybox clang toys/posix/uuencode.c
+[ 76% 54092/70835] //external/toybox:toybox clang lib/commas.c
+[ 76% 54093/70835] //external/toybox:toybox clang lib/args.c
+[ 76% 54094/70835] //external/toybox:toybox clang lib/dirtree.c
+[ 76% 54095/70835] //external/toybox:toybox clang lib/help.c
+[ 76% 54096/70835] //external/toybox:toybox clang lib/env.c
+[ 76% 54097/70835] //external/toybox:toybox clang lib/llist.c
+[ 76% 54098/70835] //external/toybox:toybox clang lib/linestack.c
+[ 76% 54099/70835] //external/toybox:toybox clang lib/net.c
+[ 76% 54100/70835] //external/toybox:toybox clang lib/portability.c
+[ 76% 54101/70835] //external/toybox:toybox clang lib/tty.c
+[ 76% 54102/70835] //external/toybox:toybox clang lib/lib.c
+[ 76% 54103/70835] //external/toybox:toybox clang main.c
+[ 76% 54104/70835] //external/toybox:toybox clang toys/lsb/gzip.c
+[ 76% 54105/70835] //external/toybox:toybox clang toys/lsb/hostname.c
+[ 76% 54106/70835] //external/toybox:toybox clang toys/lsb/md5sum.c
+[ 76% 54107/70835] //external/toybox:toybox clang lib/xwrap.c
+[ 76% 54108/70835] //external/toybox:toybox clang toys/lsb/mktemp.c
+[ 76% 54109/70835] //external/toybox:toybox clang toys/net/microcom.c
+[ 76% 54110/70835] //external/toybox:toybox clang toys/lsb/seq.c
+[ 76% 54111/70835] //external/toybox:toybox clang toys/other/dos2unix.c
+[ 76% 54112/70835] //external/toybox:toybox clang toys/other/readlink.c
+[ 76% 54113/70835] //external/toybox:toybox clang toys/other/setsid.c
+[ 76% 54114/70835] //external/toybox:toybox clang toys/other/timeout.c
+[ 76% 54115/70835] //external/toybox:toybox clang toys/other/truncate.c
+[ 76% 54116/70835] //external/toybox:toybox clang toys/other/stat.c
+[ 76% 54117/70835] //external/toybox:toybox clang toys/other/which.c
+[ 76% 54118/70835] //external/toybox:toybox clang toys/other/yes.c
+[ 76% 54119/70835] //external/toybox:toybox clang toys/other/xxd.c
+[ 76% 54120/70835] //external/toybox:toybox clang toys/pending/dd.c
+[ 76% 54121/70835] //external/toybox:toybox clang toys/pending/expr.c
+[ 76% 54122/70835] //external/toybox:toybox clang toys/pending/getopt.c
+[ 76% 54123/70835] //external/toybox:toybox clang toys/posix/basename.c
+[ 76% 54124/70835] //external/toybox:toybox clang toys/pending/tr.c
+[ 76% 54125/70835] //external/toybox:toybox clang toys/pending/diff.c
+[ 76% 54126/70835] //external/toybox:toybox clang toys/posix/cat.c
+[ 76% 54127/70835] //external/toybox:toybox clang toys/posix/chmod.c
+[ 76% 54128/70835] //external/toybox:toybox clang toys/posix/comm.c
+[ 76% 54129/70835] //external/toybox:toybox clang toys/posix/cmp.c
+[ 76% 54130/70835] //external/toybox:toybox clang toys/posix/cp.c
+[ 76% 54131/70835] //external/toybox:toybox clang toys/posix/cut.c
+[ 76% 54132/70835] //external/toybox:toybox clang toys/posix/cpio.c
+[ 76% 54133/70835] //external/toybox:toybox clang toys/posix/dirname.c
+[ 76% 54134/70835] //external/toybox:toybox clang toys/posix/date.c
+[ 76% 54135/70835] //external/toybox:toybox clang toys/posix/du.c
+[ 76% 54136/70835] //external/toybox:toybox clang toys/posix/echo.c
+[ 76% 54137/70835] //external/toybox:toybox clang toys/posix/env.c
+[ 76% 54138/70835] //external/toybox:toybox clang toys/posix/getconf.c
+[ 76% 54139/70835] //external/toybox:toybox clang toys/posix/head.c
+[ 76% 54140/70835] //external/toybox:toybox clang toys/posix/find.c
+[ 76% 54141/70835] //external/toybox:toybox clang toys/posix/grep.c
+[ 76% 54142/70835] //external/toybox:toybox clang toys/posix/id.c
+[ 76% 54143/70835] //external/toybox:toybox clang toys/posix/ln.c
+[ 76% 54144/70835] //external/toybox:toybox clang toys/posix/mkdir.c
+[ 76% 54145/70835] //external/toybox:toybox clang toys/posix/nl.c
+[ 76% 54146/70835] //external/toybox:toybox clang toys/posix/ls.c
+[ 76% 54147/70835] //external/toybox:toybox clang toys/posix/od.c
+[ 76% 54148/70835] //external/toybox:toybox clang toys/posix/paste.c
+[ 76% 54149/70835] //external/toybox:toybox clang toys/posix/printf.c
+[ 76% 54150/70835] //external/toybox:toybox clang toys/posix/patch.c
+[ 76% 54151/70835] //external/toybox:toybox clang toys/posix/pwd.c
+[ 76% 54152/70835] //external/toybox:toybox clang toys/posix/rmdir.c
+[ 76% 54153/70835] //external/toybox:toybox clang toys/posix/rm.c
+[ 76% 54154/70835] //external/toybox:toybox clang toys/posix/sleep.c
+[ 76% 54155/70835] //external/toybox:toybox clang toys/posix/sort.c
+[ 76% 54156/70835] //external/toybox:toybox clang toys/posix/sed.c
+[ 76% 54157/70835] //external/toybox:toybox clang toys/posix/tail.c
+[ 76% 54158/70835] //external/toybox:toybox clang toys/posix/tee.c
+[ 76% 54159/70835] //external/toybox:toybox clang toys/posix/test.c
+[ 76% 54160/70835] //external/toybox:toybox clang toys/posix/true.c
+[ 76% 54161/70835] //external/toybox:toybox clang toys/posix/touch.c
+[ 76% 54162/70835] //external/toybox:toybox clang toys/posix/uname.c
+[ 76% 54163/70835] //external/toybox:toybox clang toys/posix/uniq.c
+[ 76% 54164/70835] //external/toybox:toybox clang toys/posix/wc.c
+[ 76% 54165/70835] //external/toybox:toybox clang toys/posix/tar.c
+[ 76% 54166/70835] //external/toybox:toybox clang toys/posix/xargs.c
+[ 76% 54167/70835] //external/toybox:toybox clang toys/other/taskset.c
+[ 76% 54168/70835] //external/toybox:toybox clang toys/android/getenforce.c
+[ 76% 54169/70835] //external/toybox:toybox clang toys/android/load_policy.c
+[ 76% 54170/70835] //external/toybox:toybox clang toys/android/log.c
+[ 76% 54171/70835] //external/toybox:toybox clang toys/android/restorecon.c
+[ 76% 54172/70835] //external/toybox:toybox clang toys/android/runcon.c
+[ 76% 54173/70835] //external/toybox:toybox clang toys/android/setenforce.c
+[ 76% 54174/70835] //external/toybox:toybox clang toys/android/sendevent.c
+[ 76% 54175/70835] //external/toybox:toybox clang toys/lsb/dmesg.c
+[ 76% 54176/70835] //external/toybox:toybox clang toys/lsb/killall.c
+[ 76% 54177/70835] //external/toybox:toybox clang toys/posix/ps.c
+[ 76% 54178/70835] //external/toybox:toybox clang toys/lsb/mknod.c
+[ 76% 54179/70835] //external/toybox:toybox clang toys/lsb/pidof.c
+[ 76% 54180/70835] //external/toybox:toybox clang toys/lsb/sync.c
+[ 76% 54181/70835] //external/toybox:toybox clang toys/lsb/mount.c
+[ 76% 54182/70835] //external/toybox:toybox clang toys/lsb/umount.c
+[ 76% 54183/70835] //external/toybox:toybox clang toys/net/netcat.c
+[ 76% 54184/70835] //external/toybox:toybox clang toys/net/ifconfig.c
+[ 76% 54185/70835] //external/toybox:toybox clang toys/net/rfkill.c
+[ 76% 54186/70835] //external/toybox:toybox clang toys/net/ping.c
+[ 76% 54187/70835] //external/toybox:toybox clang toys/net/netstat.c
+[ 76% 54188/70835] //external/toybox:toybox clang toys/net/tunctl.c
+[ 76% 54189/70835] //external/toybox:toybox clang toys/other/acpi.c
+[ 76% 54190/70835] //external/toybox:toybox clang toys/other/base64.c
+[ 76% 54191/70835] //external/toybox:toybox clang toys/other/blkdiscard.c
+[ 76% 54192/70835] //external/toybox:toybox clang toys/other/blockdev.c
+[ 76% 54193/70835] //external/toybox:toybox clang toys/other/blkid.c
+[ 76% 54194/70835] //external/toybox:toybox clang toys/other/chcon.c
+[ 76% 54195/70835] //external/toybox:toybox clang toys/other/chroot.c
+[ 76% 54196/70835] //external/toybox:toybox clang toys/other/chrt.c
+[ 76% 54197/70835] //external/toybox:toybox clang toys/other/clear.c
+[ 76% 54198/70835] //external/toybox:toybox clang toys/other/devmem.c
+[ 76% 54199/70835] //external/toybox:toybox clang toys/other/fallocate.c
+[ 76% 54200/70835] //external/toybox:toybox clang toys/other/flock.c
+[ 76% 54201/70835] //external/toybox:toybox clang toys/other/fmt.c
+[ 76% 54202/70835] //external/toybox:toybox clang toys/other/freeramdisk.c
+[ 76% 54203/70835] //external/toybox:toybox clang toys/other/free.c
+[ 76% 54204/70835] //external/toybox:toybox clang toys/other/fsync.c
+[ 76% 54205/70835] //external/toybox:toybox clang toys/other/fsfreeze.c
+[ 76% 54206/70835] //external/toybox:toybox clang toys/other/help.c
+[ 76% 54207/70835] //external/toybox:toybox clang toys/other/hwclock.c
+[ 76% 54208/70835] //external/toybox:toybox clang toys/other/inotifyd.c
+[ 76% 54209/70835] //external/toybox:toybox clang toys/other/i2ctools.c
+[ 76% 54210/70835] //external/toybox:toybox clang toys/other/insmod.c
+[ 76% 54211/70835] //external/toybox:toybox clang toys/other/ionice.c
+[ 76% 54212/70835] //external/toybox:toybox clang toys/other/losetup.c
+[ 76% 54213/70835] //external/toybox:toybox clang toys/other/lsattr.c
+[ 76% 54214/70835] //external/toybox:toybox clang toys/other/lsmod.c
+[ 76% 54215/70835] //external/toybox:toybox clang toys/other/lspci.c
+[ 76% 54216/70835] //external/toybox:toybox clang toys/other/lsusb.c
+[ 76% 54217/70835] //external/toybox:toybox clang toys/other/makedevs.c
+[ 76% 54218/70835] //external/toybox:toybox clang toys/other/mkswap.c
+[ 76% 54219/70835] //external/toybox:toybox clang toys/other/mountpoint.c
+[ 76% 54220/70835] //external/toybox:toybox clang toys/other/modinfo.c
+[ 76% 54221/70835] //external/toybox:toybox clang toys/other/nbd_client.c
+[ 76% 54222/70835] //external/toybox:toybox clang toys/other/partprobe.c
+[ 76% 54223/70835] //external/toybox:toybox clang toys/other/nsenter.c
+[ 76% 54224/70835] //external/toybox:toybox clang toys/other/pivot_root.c
+[ 76% 54225/70835] //external/toybox:toybox clang toys/other/pmap.c
+[ 76% 54226/70835] //external/toybox:toybox clang toys/other/printenv.c
+[ 76% 54227/70835] //external/toybox:toybox clang toys/other/pwdx.c
+[ 76% 54228/70835] //external/toybox:toybox clang toys/other/rev.c
+[ 76% 54229/70835] //external/toybox:toybox clang toys/other/rmmod.c
+[ 76% 54230/70835] //external/toybox:toybox clang toys/other/rtcwake.c
+[ 76% 54231/70835] //external/toybox:toybox clang toys/other/setfattr.c
+[ 76% 54232/70835] //external/toybox:toybox clang toys/other/swapoff.c
+[ 76% 54233/70835] //external/toybox:toybox clang toys/other/swapon.c
+[ 76% 54234/70835] //external/toybox:toybox clang toys/other/tac.c
+[ 76% 54235/70835] //external/toybox:toybox clang toys/other/sysctl.c
+[ 76% 54236/70835] //external/toybox:toybox clang toys/other/uptime.c
+[ 76% 54237/70835] //external/toybox:toybox clang toys/other/usleep.c
+[ 76% 54238/70835] //external/toybox:toybox clang toys/other/uuidgen.c
+[ 76% 54239/70835] //external/toybox:toybox clang toys/other/vconfig.c
+[ 76% 54240/70835] //external/toybox:toybox clang toys/other/vmstat.c
+[ 76% 54241/70835] //external/toybox:toybox clang toys/other/watch.c
+[ 76% 54242/70835] //external/toybox:toybox clang toys/pending/getfattr.c
+[ 76% 54243/70835] //external/toybox:toybox clang toys/pending/lsof.c
+[ 76% 54244/70835] //external/toybox:toybox clang toys/pending/more.c
+[ 76% 54245/70835] //external/toybox:toybox clang toys/pending/modprobe.c
+[ 76% 54246/70835] //external/toybox:toybox clang toys/pending/stty.c
+[ 76% 54247/70835] //external/toybox:toybox clang toys/pending/readelf.c
+[ 76% 54248/70835] //external/toybox:toybox clang toys/pending/traceroute.c
+[ 76% 54249/70835] //external/toybox:toybox clang toys/posix/chgrp.c
+[ 76% 54250/70835] //external/toybox:toybox clang toys/posix/cal.c
+[ 76% 54251/70835] //external/toybox:toybox clang toys/posix/cksum.c
+[ 76% 54252/70835] //external/toybox:toybox clang toys/posix/df.c
+[ 76% 54253/70835] //external/toybox:toybox clang toys/posix/expand.c
+[ 76% 54254/70835] //external/toybox:toybox clang toys/posix/false.c
+[ 76% 54255/70835] //external/toybox:toybox clang toys/pending/vi.c
+[ 76% 54256/70835] //external/toybox:toybox clang toys/posix/iconv.c
+[ 76% 54257/70835] //external/toybox:toybox clang toys/posix/kill.c
+[ 76% 54258/70835] //external/toybox:toybox clang toys/posix/mkfifo.c
+[ 76% 54259/70835] //external/toybox:toybox clang toys/posix/file.c
+[ 76% 54260/70835] //external/toybox:toybox clang toys/posix/nice.c
+[ 76% 54261/70835] //external/toybox:toybox clang toys/posix/nohup.c
+[ 76% 54262/70835] //external/toybox:toybox clang toys/posix/renice.c
+[ 76% 54263/70835] //external/toybox:toybox clang toys/posix/split.c
+[ 76% 54264/70835] //external/toybox:toybox clang toys/posix/strings.c
+[ 76% 54265/70835] //external/toybox:toybox clang toys/posix/time.c
+[ 76% 54266/70835] //external/toybox:toybox clang toys/posix/tty.c
+[ 76% 54267/70835] //external/toybox:toybox clang toys/posix/unlink.c
+[ 76% 54268/70835] //external/toybox:toybox clang toys/posix/ulimit.c
+[ 76% 54269/70835] //external/toybox:toybox clang toys/posix/uudecode.c
+[ 76% 54270/70835] //external/toybox:toybox clang toys/posix/uuencode.c
+[ 76% 54271/70835] //external/toybox:toybox clang lib/commas.c [linux_glibc]
+[ 76% 54272/70835] //external/toybox:toybox clang lib/args.c [linux_glibc]
+[ 76% 54273/70835] //external/toybox:toybox clang lib/dirtree.c [linux_glibc]
+[ 76% 54274/70835] //external/toybox:toybox clang lib/help.c [linux_glibc]
+[ 76% 54275/70835] //external/toybox:toybox clang lib/env.c [linux_glibc]
+[ 76% 54276/70835] //external/toybox:toybox clang lib/llist.c [linux_glibc]
+[ 76% 54277/70835] //external/toybox:toybox clang lib/linestack.c [linux_glibc]
+[ 76% 54278/70835] //external/toybox:toybox clang lib/net.c [linux_glibc]
+[ 76% 54279/70835] //external/toybox:toybox clang lib/portability.c [linux_glibc]
+[ 76% 54280/70835] //external/toybox:toybox clang lib/tty.c [linux_glibc]
+[ 76% 54281/70835] //external/toybox:toybox clang lib/lib.c [linux_glibc]
+[ 76% 54282/70835] //external/toybox:toybox clang toys/lsb/gzip.c [linux_glibc]
+[ 76% 54283/70835] //external/toybox:toybox clang main.c [linux_glibc]
+[ 76% 54284/70835] //external/toybox:toybox clang lib/xwrap.c [linux_glibc]
+[ 76% 54285/70835] //external/toybox:toybox clang toys/lsb/hostname.c [linux_glibc]
+[ 76% 54286/70835] //external/toybox:toybox clang toys/lsb/md5sum.c [linux_glibc]
+[ 76% 54287/70835] //external/toybox:toybox clang toys/lsb/mktemp.c [linux_glibc]
+[ 76% 54288/70835] //external/toybox:toybox clang toys/lsb/seq.c [linux_glibc]
+[ 76% 54289/70835] //external/toybox:toybox clang toys/net/microcom.c [linux_glibc]
+[ 76% 54290/70835] //external/toybox:toybox clang toys/other/readlink.c [linux_glibc]
+[ 76% 54291/70835] //external/toybox:toybox clang toys/other/dos2unix.c [linux_glibc]
+[ 76% 54292/70835] //external/toybox:toybox clang toys/other/setsid.c [linux_glibc]
+[ 76% 54293/70835] //external/toybox:toybox clang toys/other/timeout.c [linux_glibc]
+[ 76% 54294/70835] //external/toybox:toybox clang toys/other/stat.c [linux_glibc]
+[ 76% 54295/70835] //external/toybox:toybox clang toys/other/truncate.c [linux_glibc]
+[ 76% 54296/70835] //external/toybox:toybox clang toys/other/which.c [linux_glibc]
+[ 76% 54297/70835] //external/toybox:toybox clang toys/other/xxd.c [linux_glibc]
+[ 76% 54298/70835] //external/toybox:toybox clang toys/other/yes.c [linux_glibc]
+[ 76% 54299/70835] //external/toybox:toybox clang toys/pending/dd.c [linux_glibc]
+[ 76% 54300/70835] //external/toybox:toybox clang toys/pending/expr.c [linux_glibc]
+[ 76% 54301/70835] //external/toybox:toybox clang toys/pending/getopt.c [linux_glibc]
+[ 76% 54302/70835] //external/toybox:toybox clang toys/posix/basename.c [linux_glibc]
+[ 76% 54303/70835] //external/toybox:toybox clang toys/pending/diff.c [linux_glibc]
+[ 76% 54304/70835] //external/toybox:toybox clang toys/pending/tr.c [linux_glibc]
+[ 76% 54305/70835] //external/toybox:toybox clang toys/posix/cat.c [linux_glibc]
+[ 76% 54306/70835] //external/toybox:toybox clang toys/posix/chmod.c [linux_glibc]
+[ 76% 54307/70835] //external/toybox:toybox clang toys/posix/cmp.c [linux_glibc]
+[ 76% 54308/70835] //external/toybox:toybox clang toys/posix/comm.c [linux_glibc]
+[ 76% 54309/70835] //external/toybox:toybox clang toys/posix/cp.c [linux_glibc]
+[ 76% 54310/70835] //external/toybox:toybox clang toys/posix/cpio.c [linux_glibc]
+[ 76% 54311/70835] //external/toybox:toybox clang toys/posix/cut.c [linux_glibc]
+[ 76% 54312/70835] //external/toybox:toybox clang toys/posix/dirname.c [linux_glibc]
+[ 76% 54313/70835] //external/toybox:toybox clang toys/posix/date.c [linux_glibc]
+[ 76% 54314/70835] //external/toybox:toybox clang toys/posix/echo.c [linux_glibc]
+[ 76% 54315/70835] //external/toybox:toybox clang toys/posix/du.c [linux_glibc]
+[ 76% 54316/70835] //external/toybox:toybox clang toys/posix/env.c [linux_glibc]
+[ 76% 54317/70835] //external/toybox:toybox clang toys/posix/getconf.c [linux_glibc]
+[ 76% 54318/70835] //external/toybox:toybox clang toys/posix/head.c [linux_glibc]
+[ 76% 54319/70835] //external/toybox:toybox clang toys/posix/grep.c [linux_glibc]
+[ 76% 54320/70835] //external/toybox:toybox clang toys/posix/find.c [linux_glibc]
+[ 76% 54321/70835] //external/toybox:toybox clang toys/posix/ln.c [linux_glibc]
+[ 76% 54322/70835] //external/toybox:toybox clang toys/posix/id.c [linux_glibc]
+[ 76% 54323/70835] //external/toybox:toybox clang toys/posix/mkdir.c [linux_glibc]
+[ 76% 54324/70835] //external/toybox:toybox clang toys/posix/nl.c [linux_glibc]
+[ 76% 54325/70835] //external/toybox:toybox clang toys/posix/ls.c [linux_glibc]
+[ 76% 54326/70835] //external/toybox:toybox clang toys/posix/od.c [linux_glibc]
+[ 76% 54327/70835] //external/toybox:toybox clang toys/posix/paste.c [linux_glibc]
+[ 76% 54328/70835] //external/toybox:toybox clang toys/posix/printf.c [linux_glibc]
+[ 76% 54329/70835] //external/toybox:toybox clang toys/posix/pwd.c [linux_glibc]
+[ 76% 54330/70835] //external/toybox:toybox clang toys/posix/patch.c [linux_glibc]
+[ 76% 54331/70835] //external/toybox:toybox clang toys/posix/rmdir.c [linux_glibc]
+[ 76% 54332/70835] //external/toybox:toybox clang toys/posix/rm.c [linux_glibc]
+[ 76% 54333/70835] //external/toybox:toybox clang toys/posix/sleep.c [linux_glibc]
+[ 76% 54334/70835] //external/toybox:toybox clang toys/posix/sort.c [linux_glibc]
+[ 76% 54335/70835] //external/toybox:toybox clang toys/posix/tail.c [linux_glibc]
+[ 76% 54336/70835] //external/toybox:toybox clang toys/posix/sed.c [linux_glibc]
+[ 76% 54337/70835] //external/toybox:toybox clang toys/posix/tee.c [linux_glibc]
+[ 76% 54338/70835] //external/toybox:toybox clang toys/posix/test.c [linux_glibc]
+[ 76% 54339/70835] //external/toybox:toybox clang toys/posix/touch.c [linux_glibc]
+[ 76% 54340/70835] //external/toybox:toybox clang toys/posix/true.c [linux_glibc]
+[ 76% 54341/70835] //external/toybox:toybox clang toys/posix/uname.c [linux_glibc]
+[ 76% 54342/70835] //external/toybox:toybox clang toys/posix/tar.c [linux_glibc]
+[ 76% 54343/70835] //external/toybox:toybox clang toys/posix/uniq.c [linux_glibc]
+[ 76% 54344/70835] //external/toybox:toybox clang toys/posix/wc.c [linux_glibc]
+[ 76% 54345/70835] //external/toybox:toybox clang toys/posix/xargs.c [linux_glibc]
+[ 76% 54346/70835] //external/toybox:toybox clang toys/other/taskset.c [linux_glibc]
+[ 76% 54347/70835] //external/toybox:toybox_vendor clang lib/commas.c
+[ 76% 54348/70835] //external/toybox:toybox_vendor clang lib/args.c
+[ 76% 54349/70835] //external/toybox:toybox_vendor clang lib/dirtree.c
+[ 76% 54350/70835] //external/toybox:toybox_vendor clang lib/env.c
+[ 76% 54351/70835] //external/toybox:toybox_vendor clang lib/help.c
+[ 76% 54352/70835] //external/toybox:toybox clang toys/posix/ps.c [linux_glibc]
+[ 76% 54353/70835] //external/toybox:toybox link toybox [linux_glibc]
+[ 76% 54354/70835] //external/toybox:toybox_vendor clang lib/linestack.c
+[ 76% 54355/70835] //external/toybox:toybox install toybox [linux_glibc]
+[ 76% 54356/70835] host Prebuilt: toybox (out/host/linux-x86/obj/EXECUTABLES/toybox_intermediates/toybox)
+[ 76% 54357/70835] Install: out/host/linux-x86/bin/toybox
+[ 76% 54358/70835] //external/toybox:toybox_vendor clang lib/llist.c
+[ 76% 54359/70835] //external/toybox:toybox_vendor clang lib/net.c
+[ 76% 54360/70835] //external/toybox:toybox_vendor clang lib/lib.c
+[ 76% 54361/70835] //external/toybox:toybox_vendor clang lib/portability.c
+[ 76% 54362/70835] //external/toybox:toybox_vendor clang lib/tty.c
+[ 76% 54363/70835] //external/toybox:toybox_vendor clang main.c
+[ 76% 54364/70835] //external/toybox:toybox_vendor clang toys/lsb/gzip.c
+[ 76% 54365/70835] //external/toybox:toybox_vendor clang toys/lsb/hostname.c
+[ 76% 54366/70835] //external/toybox:toybox_vendor clang lib/xwrap.c
+[ 76% 54367/70835] //external/toybox:toybox_vendor clang toys/lsb/md5sum.c
+[ 76% 54368/70835] //external/toybox:toybox_vendor clang toys/lsb/mktemp.c
+[ 76% 54369/70835] //external/toybox:toybox_vendor clang toys/lsb/seq.c
+[ 76% 54370/70835] //external/toybox:toybox_vendor clang toys/net/microcom.c
+[ 76% 54371/70835] //external/toybox:toybox_vendor clang toys/other/setsid.c
+[ 76% 54372/70835] //external/toybox:toybox_vendor clang toys/other/readlink.c
+[ 76% 54373/70835] //external/toybox:toybox_vendor clang toys/other/dos2unix.c
+[ 76% 54374/70835] //external/toybox:toybox_vendor clang toys/other/truncate.c
+[ 76% 54375/70835] //external/toybox:toybox_vendor clang toys/other/timeout.c
+[ 76% 54376/70835] //external/toybox:toybox_vendor clang toys/other/stat.c
+[ 76% 54377/70835] //external/toybox:toybox_vendor clang toys/other/which.c
+[ 76% 54378/70835] //external/toybox:toybox_vendor clang toys/other/xxd.c
+[ 76% 54379/70835] //external/toybox:toybox_vendor clang toys/other/yes.c
+[ 76% 54380/70835] //external/toybox:toybox_vendor clang toys/pending/dd.c
+[ 76% 54381/70835] //external/toybox:toybox_vendor clang toys/pending/expr.c
+[ 76% 54382/70835] //external/toybox:toybox_vendor clang toys/pending/getopt.c
+[ 76% 54383/70835] //external/toybox:toybox_vendor clang toys/pending/tr.c
+[ 76% 54384/70835] //external/toybox:toybox_vendor clang toys/pending/diff.c
+[ 76% 54385/70835] //external/toybox:toybox_vendor clang toys/posix/basename.c
+[ 76% 54386/70835] //external/toybox:toybox_vendor clang toys/posix/chmod.c
+[ 76% 54387/70835] //external/toybox:toybox_vendor clang toys/posix/cat.c
+[ 76% 54388/70835] //external/toybox:toybox_vendor clang toys/posix/cmp.c
+[ 76% 54389/70835] //external/toybox:toybox_vendor clang toys/posix/comm.c
+[ 76% 54390/70835] //external/toybox:toybox_vendor clang toys/posix/cpio.c
+[ 76% 54391/70835] //external/toybox:toybox_vendor clang toys/posix/cp.c
+[ 76% 54392/70835] //external/toybox:toybox_vendor clang toys/posix/cut.c
+[ 76% 54393/70835] //external/toybox:toybox_vendor clang toys/posix/dirname.c
+[ 76% 54394/70835] //external/toybox:toybox_vendor clang toys/posix/date.c
+[ 76% 54395/70835] //external/toybox:toybox_vendor clang toys/posix/du.c
+[ 76% 54396/70835] //external/toybox:toybox_vendor clang toys/posix/echo.c
+[ 76% 54397/70835] //external/toybox:toybox_vendor clang toys/posix/env.c
+[ 76% 54398/70835] //external/toybox:toybox_vendor clang toys/posix/getconf.c
+[ 76% 54399/70835] //external/toybox:toybox_vendor clang toys/posix/find.c
+[ 76% 54400/70835] //external/toybox:toybox_vendor clang toys/posix/grep.c
+[ 76% 54401/70835] //external/toybox:toybox_vendor clang toys/posix/head.c
+[ 76% 54402/70835] //external/toybox:toybox_vendor clang toys/posix/id.c
+[ 76% 54403/70835] //external/toybox:toybox_vendor clang toys/posix/ln.c
+[ 76% 54404/70835] //external/toybox:toybox_vendor clang toys/posix/mkdir.c
+[ 76% 54405/70835] //external/toybox:toybox_vendor clang toys/posix/nl.c
+[ 76% 54406/70835] //external/toybox:toybox_vendor clang toys/posix/od.c
+[ 76% 54407/70835] //external/toybox:toybox_vendor clang toys/posix/ls.c
+[ 76% 54408/70835] //system/sepolicy:product_sepolicy.cil Building cil for product_sepolicy.cil
+[ 76% 54409/70835] //external/toybox:toybox_vendor clang toys/posix/paste.c
+[ 76% 54410/70835] //external/toybox:toybox_vendor clang toys/posix/pwd.c
+[ 76% 54411/70835] //external/toybox:toybox_vendor clang toys/posix/printf.c
+[ 76% 54412/70835] //external/toybox:toybox_vendor clang toys/posix/rm.c
+[ 76% 54413/70835] //external/toybox:toybox_vendor clang toys/posix/patch.c
+[ 76% 54414/70835] //external/toybox:toybox_vendor clang toys/posix/rmdir.c
+[ 76% 54415/70835] //external/toybox:toybox_vendor clang toys/posix/sleep.c
+[ 76% 54416/70835] //external/toybox:toybox_vendor clang toys/posix/tail.c
+[ 76% 54417/70835] //external/toybox:toybox_vendor clang toys/posix/sort.c
+[ 76% 54418/70835] //external/toybox:toybox_vendor clang toys/posix/tee.c
+[ 76% 54419/70835] //external/toybox:toybox_vendor clang toys/posix/sed.c
+[ 76% 54420/70835] //external/toybox:toybox_vendor clang toys/posix/test.c
+[ 76% 54421/70835] //external/toybox:toybox_vendor clang toys/posix/touch.c
+[ 76% 54422/70835] //external/toybox:toybox_vendor clang toys/posix/true.c
+[ 76% 54423/70835] //external/toybox:toybox_vendor clang toys/posix/uname.c
+[ 76% 54424/70835] //external/toybox:toybox_vendor clang toys/posix/uniq.c
+[ 76% 54425/70835] //external/toybox:toybox_vendor clang toys/posix/tar.c
+[ 76% 54426/70835] //external/toybox:toybox_vendor clang toys/posix/wc.c
+[ 76% 54427/70835] //external/toybox:toybox_vendor clang toys/posix/xargs.c
+[ 76% 54428/70835] //external/toybox:toybox_vendor clang toys/android/getenforce.c
+[ 76% 54429/70835] //external/toybox:toybox_vendor clang toys/other/taskset.c
+[ 76% 54430/70835] //external/toybox:toybox_vendor clang toys/android/load_policy.c
+[ 76% 54431/70835] //external/toybox:toybox_vendor clang toys/android/log.c
+[ 76% 54432/70835] //external/toybox:toybox_vendor clang toys/android/restorecon.c
+[ 76% 54433/70835] //external/toybox:toybox_vendor clang toys/android/runcon.c
+[ 76% 54434/70835] //external/toybox:toybox_vendor clang toys/android/sendevent.c
+[ 76% 54435/70835] //external/toybox:toybox_vendor clang toys/android/setenforce.c
+[ 76% 54436/70835] //external/toybox:toybox_vendor clang toys/lsb/killall.c
+[ 76% 54437/70835] //external/toybox:toybox_vendor clang toys/lsb/dmesg.c
+[ 76% 54438/70835] //external/toybox:toybox_vendor clang toys/lsb/mknod.c
+[ 76% 54439/70835] //external/toybox:toybox_vendor clang toys/lsb/pidof.c
+[ 76% 54440/70835] //external/toybox:toybox_vendor clang toys/lsb/sync.c
+[ 76% 54441/70835] //external/toybox:toybox_vendor clang toys/posix/ps.c
+[ 76% 54442/70835] //external/toybox:toybox_vendor clang toys/lsb/mount.c
+[ 76% 54443/70835] //external/toybox:toybox_vendor clang toys/lsb/umount.c
+[ 76% 54444/70835] //external/toybox:toybox_vendor clang toys/net/netcat.c
+[ 76% 54445/70835] //external/toybox:toybox_vendor clang toys/net/ifconfig.c
+[ 76% 54446/70835] //external/toybox:toybox_vendor clang toys/net/netstat.c
+[ 76% 54447/70835] //external/toybox:toybox_vendor clang toys/net/ping.c
+[ 76% 54448/70835] //external/toybox:toybox_vendor clang toys/net/rfkill.c
+[ 76% 54449/70835] //external/toybox:toybox_vendor clang toys/net/tunctl.c
+[ 76% 54450/70835] //external/toybox:toybox_vendor clang toys/other/blkdiscard.c
+[ 76% 54451/70835] //external/toybox:toybox_vendor clang toys/other/acpi.c
+[ 76% 54452/70835] //external/toybox:toybox_vendor clang toys/other/base64.c
+[ 76% 54453/70835] //external/toybox:toybox_vendor clang toys/other/blockdev.c
+[ 76% 54454/70835] //external/toybox:toybox_vendor clang toys/other/chcon.c
+[ 76% 54455/70835] //external/toybox:toybox_vendor clang toys/other/chroot.c
+[ 76% 54456/70835] //external/toybox:toybox_vendor clang toys/other/blkid.c
+[ 76% 54457/70835] //external/toybox:toybox_vendor clang toys/other/clear.c
+[ 76% 54458/70835] //external/toybox:toybox_vendor clang toys/other/fallocate.c
+[ 76% 54459/70835] //external/toybox:toybox_vendor clang toys/other/chrt.c
+[ 76% 54460/70835] //external/toybox:toybox_vendor clang toys/other/devmem.c
+[ 76% 54461/70835] //external/toybox:toybox_vendor clang toys/other/flock.c
+[ 76% 54462/70835] //external/toybox:toybox_vendor clang toys/other/freeramdisk.c
+[ 76% 54463/70835] //external/toybox:toybox_vendor clang toys/other/free.c
+[ 76% 54464/70835] //external/toybox:toybox_vendor clang toys/other/fmt.c
+[ 76% 54465/70835] //external/toybox:toybox_vendor clang toys/other/fsfreeze.c
+[ 76% 54466/70835] //external/toybox:toybox_vendor clang toys/other/fsync.c
+[ 76% 54467/70835] //external/toybox:toybox_vendor clang toys/other/hwclock.c
+[ 76% 54468/70835] //external/toybox:toybox_vendor clang toys/other/help.c
+[ 76% 54469/70835] //external/toybox:toybox_vendor clang toys/other/inotifyd.c
+[ 76% 54470/70835] //external/toybox:toybox_vendor clang toys/other/insmod.c
+[ 76% 54471/70835] //external/toybox:toybox_vendor clang toys/other/ionice.c
+[ 76% 54472/70835] //external/toybox:toybox_vendor clang toys/other/i2ctools.c
+[ 76% 54473/70835] //external/toybox:toybox_vendor clang toys/other/losetup.c
+[ 76% 54474/70835] //external/toybox:toybox_vendor clang toys/other/lsmod.c
+[ 76% 54475/70835] //external/toybox:toybox_vendor clang toys/other/lsattr.c
+[ 76% 54476/70835] //external/toybox:toybox_vendor clang toys/other/lspci.c
+[ 76% 54477/70835] //external/toybox:toybox_vendor clang toys/other/lsusb.c
+[ 76% 54478/70835] //external/toybox:toybox_vendor clang toys/other/mkswap.c
+[ 76% 54479/70835] //external/toybox:toybox_vendor clang toys/other/makedevs.c
+[ 76% 54480/70835] //external/toybox:toybox_vendor clang toys/other/modinfo.c
+[ 76% 54481/70835] //external/toybox:toybox_vendor clang toys/other/mountpoint.c
+[ 76% 54482/70835] //external/toybox:toybox_vendor clang toys/other/nbd_client.c
+[ 76% 54483/70835] //external/toybox:toybox_vendor clang toys/other/partprobe.c
+[ 76% 54484/70835] //external/toybox:toybox_vendor clang toys/other/pivot_root.c
+[ 76% 54485/70835] //external/toybox:toybox_vendor clang toys/other/nsenter.c
+[ 76% 54486/70835] //external/toybox:toybox_vendor clang toys/other/printenv.c
+[ 76% 54487/70835] //external/toybox:toybox_vendor clang toys/other/pwdx.c
+[ 76% 54488/70835] //external/toybox:toybox_vendor clang toys/other/rev.c
+[ 76% 54489/70835] //external/toybox:toybox_vendor clang toys/other/pmap.c
+[ 76% 54490/70835] //external/toybox:toybox_vendor clang toys/other/rmmod.c
+[ 76% 54491/70835] //external/toybox:toybox_vendor clang toys/other/swapoff.c
+[ 76% 54492/70835] //external/toybox:toybox_vendor clang toys/other/setfattr.c
+[ 76% 54493/70835] //external/toybox:toybox_vendor clang toys/other/rtcwake.c
+[ 76% 54494/70835] //external/toybox:toybox_vendor clang toys/other/swapon.c
+[ 76% 54495/70835] //external/toybox:toybox_vendor clang toys/other/tac.c
+[ 76% 54496/70835] //external/toybox:toybox_vendor clang toys/other/uptime.c
+[ 76% 54497/70835] //external/toybox:toybox_vendor clang toys/other/sysctl.c
+[ 76% 54498/70835] //external/toybox:toybox_vendor clang toys/other/usleep.c
+[ 76% 54499/70835] //external/toybox:toybox_vendor clang toys/other/uuidgen.c
+[ 76% 54500/70835] //external/toybox:toybox_vendor clang toys/other/vconfig.c
+[ 76% 54501/70835] //external/toybox:toybox_vendor clang toys/other/vmstat.c
+[ 76% 54502/70835] //external/toybox:toybox_vendor clang toys/pending/getfattr.c
+[ 76% 54503/70835] //external/toybox:toybox_vendor clang toys/other/watch.c
+[ 76% 54504/70835] //external/toybox:toybox_vendor clang toys/pending/lsof.c
+[ 76% 54505/70835] //external/toybox:toybox_vendor clang toys/pending/more.c
+[ 76% 54506/70835] //external/toybox:toybox_vendor clang toys/pending/modprobe.c
+[ 76% 54507/70835] //external/toybox:toybox_vendor clang toys/pending/stty.c
+[ 76% 54508/70835] //external/toybox:toybox_vendor clang toys/pending/readelf.c
+[ 76% 54509/70835] //external/toybox:toybox_vendor clang toys/pending/traceroute.c
+[ 76% 54510/70835] //external/toybox:toybox_vendor clang toys/posix/cal.c
+[ 76% 54511/70835] //external/toybox:toybox_vendor clang toys/posix/chgrp.c
+[ 76% 54512/70835] //external/toybox:toybox_vendor clang toys/posix/cksum.c
+[ 76% 54513/70835] //external/toybox:toybox_vendor clang toys/posix/expand.c
+[ 76% 54514/70835] //external/toybox:toybox_vendor clang toys/posix/df.c
+[ 76% 54515/70835] //external/toybox:toybox_vendor clang toys/posix/false.c
+[ 76% 54516/70835] //external/toybox:toybox_vendor clang toys/posix/iconv.c
+[ 76% 54517/70835] //external/toybox:toybox_vendor clang toys/posix/kill.c
+[ 76% 54518/70835] //external/toybox:toybox_vendor clang toys/pending/vi.c
+[ 76% 54519/70835] //external/toybox:toybox_vendor clang toys/posix/mkfifo.c
+[ 76% 54520/70835] //external/toybox:toybox_vendor clang toys/posix/nice.c
+[ 76% 54521/70835] //external/toybox:toybox_vendor clang toys/posix/nohup.c
+[ 76% 54522/70835] //external/toybox:toybox_vendor clang toys/posix/file.c
+[ 76% 54523/70835] //external/toybox:toybox_vendor clang toys/posix/renice.c
+[ 76% 54524/70835] //external/toybox:toybox_vendor clang toys/posix/strings.c
+[ 76% 54525/70835] //external/toybox:toybox_vendor clang toys/posix/split.c
+[ 76% 54526/70835] //external/toybox:toybox_vendor clang toys/posix/tty.c
+[ 76% 54527/70835] //external/toybox:toybox_vendor clang toys/posix/time.c
+[ 76% 54528/70835] //external/toybox:toybox_vendor clang toys/posix/unlink.c
+[ 76% 54529/70835] //external/toybox:toybox_vendor clang toys/posix/ulimit.c
+[ 76% 54530/70835] //external/perfetto:traced clang++ src/traced/service/main.cc
+[ 76% 54531/70835] //external/toybox:toybox_vendor clang toys/posix/uuencode.c
+[ 76% 54532/70835] //external/toybox:toybox_vendor clang toys/posix/uudecode.c
+[ 76% 54533/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
+[ 76% 54534/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
+[ 76% 54535/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
+[ 76% 54536/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
+[ 76% 54537/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
+[ 76% 54538/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
+[ 76% 54539/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
+[ 76% 54540/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
+[ 76% 54541/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
+[ 76% 54542/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
+[ 77% 54543/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
+[ 77% 54544/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
+[ 77% 54545/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
+[ 77% 54546/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
+[ 77% 54547/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
+[ 77% 54548/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
+[ 77% 54549/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
+[ 77% 54550/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
+[ 77% 54551/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
+[ 77% 54552/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
+[ 77% 54553/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
+[ 77% 54554/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
+[ 77% 54555/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
+[ 77% 54556/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
+[ 77% 54557/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
+[ 77% 54558/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
+[ 77% 54559/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
+[ 77% 54560/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
+[ 77% 54561/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
+[ 77% 54562/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
+[ 77% 54563/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
+[ 77% 54564/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
+[ 77% 54565/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
+[ 77% 54566/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
+[ 77% 54567/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
+[ 77% 54568/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
+[ 77% 54569/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
+[ 77% 54570/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
+[ 77% 54571/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
+[ 77% 54572/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
+[ 77% 54573/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
+[ 77% 54574/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
+[ 77% 54575/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
+[ 77% 54576/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc
+[ 77% 54577/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc
+[ 77% 54578/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
+[ 77% 54579/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc
+[ 77% 54580/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc
+[ 77% 54581/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc
+[ 77% 54582/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc
+[ 77% 54583/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc
+[ 77% 54584/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc
+[ 77% 54585/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc
+[ 77% 54586/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc
+[ 77% 54587/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc
+[ 77% 54588/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc
+[ 77% 54589/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc
+[ 77% 54590/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc
+[ 77% 54591/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc
+[ 77% 54592/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc
+[ 77% 54593/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc
+[ 77% 54594/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc
+[ 77% 54595/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc
+[ 77% 54596/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc
+[ 77% 54597/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc
+[ 77% 54598/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc
+[ 77% 54599/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc
+[ 77% 54600/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc
+[ 77% 54601/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc
+[ 77% 54602/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc
+[ 77% 54603/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc
+[ 77% 54604/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc
+[ 77% 54605/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc
+[ 77% 54606/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc
+[ 77% 54607/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc
+[ 77% 54608/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc
+[ 77% 54609/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc
+[ 77% 54610/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc
+[ 77% 54611/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc
+[ 77% 54612/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc
+[ 77% 54613/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc
+[ 77% 54614/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc
+[ 77% 54615/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc
+[ 77% 54616/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc
+[ 77% 54617/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc
+[ 77% 54618/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc
+[ 77% 54619/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc
+[ 77% 54620/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc
+[ 77% 54621/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc
+[ 77% 54622/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc
+[ 77% 54623/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc
+[ 77% 54624/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc
+[ 77% 54625/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc
+[ 77% 54626/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc
+[ 77% 54627/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc
+[ 77% 54628/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc
+[ 77% 54629/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc
+[ 77% 54630/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc
+[ 77% 54631/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc
+[ 77% 54632/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc
+[ 77% 54633/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc
+[ 77% 54634/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc
+[ 77% 54635/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc
+[ 77% 54636/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc
+[ 77% 54637/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc
+[ 77% 54638/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc
+[ 77% 54639/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc
+[ 77% 54640/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc
+[ 77% 54641/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc
+[ 77% 54642/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc
+[ 77% 54643/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc
+[ 77% 54644/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc
+[ 77% 54645/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc
+[ 77% 54646/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc
+[ 77% 54647/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc
+[ 77% 54648/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc
+[ 77% 54649/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc
+[ 77% 54650/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc
+[ 77% 54651/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc
+[ 77% 54652/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc
+[ 77% 54653/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc
+[ 77% 54654/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc
+[ 77% 54655/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc
+[ 77% 54656/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc
+[ 77% 54657/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc
+[ 77% 54658/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc
+[ 77% 54659/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc
+[ 77% 54660/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc
+[ 77% 54661/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc
+[ 77% 54662/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc
+[ 77% 54663/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc
+[ 77% 54664/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc
+[ 77% 54665/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc
+[ 77% 54666/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc
+[ 77% 54667/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc
+[ 77% 54668/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc
+[ 77% 54669/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc
+[ 77% 54670/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc
+[ 77% 54671/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc
+[ 77% 54672/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc
+[ 77% 54673/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc
+[ 77% 54674/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc
+[ 77% 54675/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc
+[ 77% 54676/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc
+[ 77% 54677/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc
+[ 77% 54678/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc
+[ 77% 54679/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc
+[ 77% 54680/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc
+[ 77% 54681/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc
+[ 77% 54682/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc
+[ 77% 54683/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc
+[ 77% 54684/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc
+[ 77% 54685/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc
+[ 77% 54686/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc
+[ 77% 54687/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc
+[ 77% 54688/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc
+[ 77% 54689/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc
+[ 77% 54690/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc
+[ 77% 54691/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc
+[ 77% 54692/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc
+[ 77% 54693/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc
+[ 77% 54694/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc
+[ 77% 54695/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc
+[ 77% 54696/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc
+[ 77% 54697/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc
+[ 77% 54698/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
+[ 77% 54699/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc
+[ 77% 54700/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc
+[ 77% 54701/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc
+[ 77% 54702/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc
+[ 77% 54703/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc
+[ 77% 54704/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc
+[ 77% 54705/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc
+[ 77% 54706/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.gen.cc
+[ 77% 54707/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.gen.cc
+[ 77% 54708/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.gen.cc
+[ 77% 54709/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.gen.cc
+[ 77% 54710/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.gen.cc
+[ 77% 54711/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.gen.cc
+[ 77% 54712/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.gen.cc
+[ 77% 54713/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.gen.cc
+[ 77% 54714/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.gen.cc
+[ 77% 54715/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.gen.cc
+[ 77% 54716/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pbzero.cc
+[ 77% 54717/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pbzero.cc
+[ 77% 54718/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pbzero.cc
+[ 77% 54719/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pbzero.cc
+[ 77% 54720/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pbzero.cc
+[ 77% 54721/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pbzero.cc
+[ 77% 54722/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pbzero.cc
+[ 77% 54723/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pbzero.cc
+[ 77% 54724/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pbzero.cc
+[ 77% 54725/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pbzero.cc
+[ 77% 54726/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pbzero.cc
+[ 77% 54727/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pbzero.cc
+[ 77% 54728/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc
+[ 77% 54729/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc
+[ 77% 54730/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc
+[ 77% 54731/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc
+[ 77% 54732/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc
+[ 77% 54733/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.gen.cc
+[ 77% 54734/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc
+[ 77% 54735/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc
+[ 77% 54736/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc
+[ 77% 54737/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc
+[ 77% 54738/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc
+[ 77% 54739/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc
+[ 77% 54740/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc
+[ 77% 54741/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.gen.cc
+[ 77% 54742/70835] //external/perfetto:traced_perf clang++ src/android_internal/lazy_library_loader.cc
+[ 77% 54743/70835] //external/perfetto:traced_perf clang++ src/base/ctrl_c_handler.cc
+[ 77% 54744/70835] //external/perfetto:traced_perf clang++ src/android_stats/statsd_logging_helper.cc
+[ 77% 54745/70835] //external/perfetto:traced_perf clang++ src/base/event_fd.cc
+[ 77% 54746/70835] //external/perfetto:traced_perf clang++ src/base/file_utils.cc
+[ 77% 54747/70835] //external/perfetto:traced_perf clang++ src/base/getopt_compat.cc
+[ 77% 54748/70835] //external/perfetto:traced_perf clang++ src/base/logging.cc
+[ 77% 54749/70835] //external/perfetto:traced_perf clang++ src/base/metatrace.cc
+[ 77% 54750/70835] //external/perfetto:traced_perf clang++ src/base/paged_memory.cc
+[ 77% 54751/70835] //external/perfetto:traced_perf clang++ src/base/pipe.cc
+[ 77% 54752/70835] //external/perfetto:traced_perf clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc
+[ 77% 54753/70835] //external/perfetto:traced_perf clang++ src/base/periodic_task.cc
+[ 77% 54754/70835] //external/perfetto:traced_perf clang++ src/base/status.cc
+[ 77% 54755/70835] //external/perfetto:traced_perf clang++ src/base/string_view.cc
+[ 77% 54756/70835] //external/perfetto:traced_perf clang++ src/base/string_splitter.cc
+[ 77% 54757/70835] //external/perfetto:traced_perf clang++ src/base/string_utils.cc
+[ 77% 54758/70835] //external/perfetto:traced_perf clang++ src/base/subprocess.cc
+[ 77% 54759/70835] //external/perfetto:traced_perf clang++ src/base/subprocess_windows.cc
+[ 77% 54760/70835] //external/perfetto:traced_perf clang++ src/base/thread_checker.cc
+[ 77% 54761/70835] //external/perfetto:traced_perf clang++ src/base/subprocess_posix.cc
+[ 77% 54762/70835] //external/perfetto:traced_perf clang++ src/base/temp_file.cc
+[ 77% 54763/70835] //external/perfetto:traced_perf clang++ src/base/time.cc
+[ 77% 54764/70835] //external/perfetto:traced_perf clang++ src/base/utils.cc
+[ 77% 54765/70835] //external/perfetto:traced_perf clang++ src/base/version.cc
+[ 77% 54766/70835] //external/perfetto:traced_perf clang++ src/base/virtual_destructors.cc
+[ 77% 54767/70835] //external/perfetto:traced_perf clang++ src/base/uuid.cc
+[ 77% 54768/70835] //external/perfetto:traced_perf clang++ src/base/waitable_event.cc
+[ 77% 54769/70835] //external/perfetto:traced_perf clang++ src/base/thread_task_runner.cc
+[ 77% 54770/70835] //external/perfetto:traced_perf clang++ src/base/unix_task_runner.cc
+[ 77% 54771/70835] //external/perfetto:traced_perf clang++ src/base/watchdog_posix.cc
+[ 77% 54772/70835] //external/perfetto:traced_perf clang++ src/ipc/service_proxy.cc
+[ 77% 54773/70835] //external/perfetto:traced_perf clang++ src/base/unix_socket.cc
+== STATS 18:07:39Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   87G   59G  60% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3903         771          52       11313       11752
+Mem:           15988        3477        1410          52       11100       12162
 Swap:              0           0           0
