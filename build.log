@@ -50479,9 +50479,400 @@ out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_
 [ 64% 45395/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex29]
 [ 64% 45396/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex29]
 [ 64% 45397/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex29]
-== STATS 17:19:02Z
+[ 64% 45398/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [apex29]
+[ 64% 45399/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [apex29]
+[ 64% 45400/70835] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [apex29]
+[ 64% 45401/70835] //system/libhidl:libhidlbase clang++ transport/Static.cpp [apex29]
+[ 64% 45402/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex29]
+[ 64% 45403/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [apex29]
+[ 64% 45404/70835] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [apex29]
+[ 64% 45405/70835] //external/rust/crates/bindgen:bindgen rustc src/main.rs [linux_glibc]
+[ 64% 45406/70835] //external/rust/crates/bindgen:bindgen install bindgen [linux_glibc]
+[ 64% 45407/70835] //frameworks/native/libs/binder/rust:libbinder_ndk_bindgen bindgen sys/BinderBindings.hpp
+[ 64% 45408/70835] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
+[ 64% 45409/70835] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
+[ 64% 45410/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [apex29]
+[ 64% 45411/70835] //system/core/libcutils:libcutils_bindgen bindgen rust/cutils.h
+system/core/libcutils/rust/cutils.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45412/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [apex29]
+[ 64% 45413/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp [apex29]
+[ 64% 45414/70835] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [apex29]
+[ 64% 45415/70835] //system/libhidl:libhidlbase clang++ base/Status.cpp [apex29]
+[ 64% 45416/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp [apex29]
+[ 64% 45417/70835] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [apex29]
+[ 64% 45418/70835] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [apex29]
+[ 64% 45419/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex29]
+[ 64% 45420/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex29]
+[ 64% 45421/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex29]
+[ 64% 45422/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp [apex29]
+[ 64% 45423/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [apex29]
+[ 64% 45424/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [apex29]
+[ 64% 45425/70835] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [apex29]
+[ 64% 45426/70835] //system/libhidl:libhidlbase clang++ transport/Static.cpp [apex29]
+[ 64% 45427/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [apex29]
+[ 64% 45428/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [apex29]
+[ 64% 45429/70835] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [apex29]
+[ 64% 45430/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [apex29]
+[ 64% 45431/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp [apex29]
+[ 64% 45432/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [apex29]
+[ 64% 45433/70835] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp
+[ 64% 45434/70835] //system/libhidl:libhidlbase clang++ base/Status.cpp
+[ 64% 45435/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp [apex29]
+[ 64% 45436/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp [apex29]
+[ 64% 45437/70835] //system/libhidl:libhidlbase static link libhidlbase.a [apex29]
+[ 64% 45438/70835] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp
+[ 64% 45439/70835] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp
+[ 64% 45440/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp
+[ 64% 45441/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp
+[ 64% 45442/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp
+[ 64% 45443/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp
+[ 64% 45444/70835] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp
+[ 64% 45445/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp
+[ 64% 45446/70835] //system/libhidl:libhidlbase clang++ transport/Static.cpp
+[ 64% 45447/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp
+[ 64% 45448/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp
+[ 64% 45449/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp
+[ 64% 45450/70835] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp
+[ 64% 45451/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp
+[ 64% 45452/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp
+[ 64% 45453/70835] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp
+[ 64% 45454/70835] //system/libhidl:libhidlbase clang++ base/Status.cpp
+[ 64% 45455/70835] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp
+[ 64% 45456/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp
+[ 64% 45457/70835] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp
+[ 64% 45458/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp
+[ 64% 45459/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp
+[ 64% 45460/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp
+[ 64% 45461/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp
+[ 64% 45462/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp
+[ 64% 45463/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp
+[ 64% 45464/70835] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp
+[ 64% 45465/70835] //system/libhidl:libhidlbase clang++ transport/Static.cpp
+[ 64% 45466/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp
+[ 64% 45467/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp
+[ 64% 45468/70835] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp
+[ 64% 45469/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp
+[ 64% 45470/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp
+[ 64% 45471/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp
+[ 64% 45472/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp
+[ 64% 45473/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp
+[ 64% 45474/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp [apex29]
+[ 64% 45475/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp [apex29]
+[ 64% 45476/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp [apex29]
+[ 64% 45477/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ HidlMemoryToken.cpp
+[ 64% 45478/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp [apex29]
+[ 64% 45479/70835] //system/libhidl/libhidlmemory:libhidlmemory static link libhidlmemory.a [apex29]
+[ 64% 45480/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp
+[ 64% 45481/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp
+[ 64% 45482/70835] //system/hwservicemanager:libhwservicemanager clang++ AccessControl.cpp
+[ 64% 45483/70835] //system/libhidl/libhidlmemory:libhidlmemory clang++ mapping.cpp
+[ 64% 45484/70835] //system/hwservicemanager:libhwservicemanager clang++ HidlService.cpp
+[ 64% 45485/70835] //system/hwservicemanager:libhwservicemanager clang++ Vintf.cpp
+[ 64% 45486/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ CommandVibrator.cpp
+[ 64% 45487/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandAlwaysOnDisable.cpp
+[ 64% 45488/70835] //system/hwservicemanager:libhwservicemanager clang++ ServiceManager.cpp
+[ 64% 45489/70835] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a
+[ 64% 45490/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandAlwaysOnEnable.cpp
+[ 64% 45491/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandCompose.cpp
+[ 64% 45492/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetBandwidthAmplitudeMap.cpp
+[ 64% 45493/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandComposePwle.cpp
+[ 64% 45494/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCapabilities.cpp
+[ 64% 45495/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCompositionDelayMax.cpp
+[ 64% 45496/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetCompositionSizeMax.cpp
+[ 64% 45497/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetFrequencyMinimum.cpp
+[ 64% 45498/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetFrequencyResolution.cpp
+[ 64% 45499/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPrimitiveDuration.cpp
+[ 64% 45500/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPwleCompositionSizeMax.cpp
+[ 64% 45501/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetPwlePrimitiveDurationMax.cpp
+[ 64% 45502/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetQFactor.cpp
+[ 64% 45503/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetResonantFrequency.cpp
+[ 64% 45504/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedAlwaysOnEffects.cpp
+[ 64% 45505/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedBraking.cpp
+[ 64% 45506/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedEffects.cpp
+[ 64% 45507/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandGetSupportedPrimitives.cpp
+[ 64% 45508/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandOff.cpp
+[ 64% 45509/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandOn.cpp
+[ 64% 45510/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandPerform.cpp
+[ 64% 45511/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSetAmplitude.cpp
+[ 64% 45512/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSetExternalControl.cpp
+[ 64% 45513/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSupportsAmplitudeControl.cpp
+[ 64% 45514/70835] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/IIdmap2.cpp
+[ 64% 45515/70835] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInternalEntry.cpp
+[ 64% 45516/70835] //frameworks/native/libs/incidentcompanion:libincidentcompanion gen aidl
+[ 64% 45517/70835] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInternal.cpp
+[ 64% 45518/70835] //frameworks/native/cmds/idlcli:libidlcli clang++ vibrator/CommandSupportsExternalControl.cpp
+[ 64% 45519/70835] //frameworks/base/cmds/idmap2:libidmap2daidl clang++ android/os/FabricatedOverlayInfo.cpp
+[ 64% 45520/70835] //frameworks/native/cmds/dumpstate:dumpstate clang++ TaskQueue.cpp
+[ 64% 45521/70835] //frameworks/native/cmds/dumpstate:dumpstate clang++ DumpstateService.cpp
+[ 64% 45522/70835] //frameworks/native/cmds/idlcli:libidlcli static link libidlcli.a
+[ 64% 45523/70835] //frameworks/base/cmds/idmap2:libidmap2daidl static link libidmap2daidl.a
+[ 64% 45524/70835] //frameworks/native/cmds/dumpstate:dumpstate clang++ DumpPool.cpp
+[ 64% 45525/70835] //frameworks/native/cmds/dumpstate:dumpstate clang++ main.cpp
+[ 64% 45526/70835] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentAuthListener.cpp
+[ 64% 45527/70835] //frameworks/base/libs/incident:libincidentpriv gen aidl
+[ 64% 45528/70835] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ android/os/IIncidentCompanion.cpp
+[ 64% 45529/70835] //frameworks/base/cmds/incident:incident clang++ incident_sections.cpp
+[ 64% 45530/70835] //frameworks/native/libs/incidentcompanion:libincidentcompanion clang++ src/IncidentManager.cpp
+[ 64% 45531/70835] //frameworks/native/libs/incidentcompanion:libincidentcompanion static link libincidentcompanion.a
+[ 64% 45532/70835] //frameworks/base/cmds/incident:incident clang++ main.cpp
+[ 64% 45533/70835] //frameworks/base/libs/incident:libincident clang++ src/incident_report.cpp
+[ 64% 45534/70835] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentDumpCallback.cpp
+[ 64% 45535/70835] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentManager.cpp
+[ 64% 45536/70835] //frameworks/base/libs/incident:libincidentpriv clang++ android/os/IIncidentReportStatusListener.cpp
+[ 64% 45537/70835] //frameworks/base/core/java:libincremental_aidl-cpp gen aidl
+[ 64% 45538/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp gen aidl
+[ 64% 45539/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderType.cpp
+[ 64% 45540/70835] //frameworks/base/libs/incident:libincidentpriv clang++ src/IncidentReportArgs.cpp
+[ 64% 45541/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/DataLoaderParamsParcel.cpp
+[ 64% 45542/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/FileSystemControlParcel.cpp
+[ 64% 45543/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoader.cpp
+[ 64% 45544/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileLocation.cpp
+[ 64% 45545/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/InstallationFileParcel.cpp
+[ 64% 45546/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoaderManager.cpp
+[ 64% 45547/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IDataLoaderStatusListener.cpp
+[ 64% 45548/70835] //frameworks/base/core/java:libdataloader_aidl-cpp clang++ android/content/pm/IPackageInstallerSessionFileSystemConnector.cpp
+[ 64% 45549/70835] //frameworks/base/core/java:libdataloader_aidl-cpp static link libdataloader_aidl-cpp.a
+[ 64% 45550/70835] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IIncrementalServiceConnector.cpp
+[ 64% 45551/70835] //frameworks/base/core/java:libincremental_aidl-cpp clang++ android/os/incremental/IncrementalFileSystemControlParcel.cpp
+[ 64% 45552/70835] //frameworks/base/core/java:libincremental_aidl-cpp static link libincremental_aidl-cpp.a
+[ 64% 45553/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/IStorageLoadingProgressListener.cpp
+[ 64% 45554/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/IncrementalNewFileParams.cpp
+[ 64% 45555/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/IStorageHealthListener.cpp
+[ 64% 45556/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/IIncrementalService.cpp
+[ 64% 45557/70835] //frameworks/native/libs/input:libinput gen aidl
+[ 64% 45558/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/PerUidReadTimeouts.cpp
+[ 64% 45559/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp clang++ android/os/incremental/StorageHealthCheckParams.cpp
+[ 64% 45560/70835] //frameworks/base/core/java:libincremental_manager_aidl-cpp static link libincremental_manager_aidl-cpp.a
+[ 64% 45561/70835] //frameworks/native/libs/input:libinput clang++ InputEventLabels.cpp
+[ 64% 45562/70835] //frameworks/native/libs/input:libinput clang++ InputDevice.cpp
+[ 64% 45563/70835] //frameworks/native/libs/input:libinput clang++ Input.cpp
+[ 64% 45564/70835] //frameworks/native/libs/input:libinput clang++ Keyboard.cpp
+[ 64% 45565/70835] //frameworks/native/libs/input:libinput clang++ KeyCharacterMap.cpp
+[ 64% 45566/70835] //frameworks/native/libs/input:libinput clang++ PropertyMap.cpp
+[ 64% 45567/70835] //frameworks/native/cmds/dumpstate:dumpstate clang++ dumpstate.cpp
+[ 64% 45568/70835] //frameworks/native/libs/input:libinput clang++ VelocityControl.cpp
+[ 64% 45569/70835] //frameworks/native/libs/input:libinput clang++ TouchVideoFrame.cpp
+[ 64% 45570/70835] //frameworks/native/libs/input:libinput clang++ KeyLayoutMap.cpp
+[ 64% 45571/70835] //frameworks/native/libs/input:libinput clang++ android/os/BlockUntrustedTouchesMode.cpp
+[ 64% 45572/70835] //frameworks/native/libs/input:libinput clang++ VirtualKeyMap.cpp
+[ 64% 45573/70835] //frameworks/native/libs/input:libinput clang++ VelocityTracker.cpp
+[ 64% 45574/70835] //frameworks/native/libs/input:libinput clang++ android/os/InputEventInjectionResult.cpp
+[ 64% 45575/70835] //frameworks/native/libs/input:libinput clang++ android/os/InputEventInjectionSync.cpp
+[ 64% 45576/70835] //frameworks/native/libs/input:libinput clang++ android/os/IInputConstants.cpp
+[ 64% 45577/70835] //frameworks/native/libs/input:libinput gen aidl [linux_glibc]
+[ 64% 45578/70835] //frameworks/native/libs/input:libinput clang++ android/os/IInputFlinger.cpp
+[ 64% 45579/70835] //frameworks/native/libs/input:libinput clang++ InputTransport.cpp
+[ 64% 45580/70835] //frameworks/native/services/inputflinger:libinputflinger_base clang++ InputListener.cpp
+[ 64% 45581/70835] //frameworks/native/libs/input:libinput clang++ Keyboard.cpp [linux_glibc]
+[ 64% 45582/70835] //frameworks/native/libs/input:libinput clang++ Input.cpp [linux_glibc]
+[ 64% 45583/70835] //frameworks/native/libs/input:libinput clang++ InputDevice.cpp [linux_glibc]
+[ 64% 45584/70835] //frameworks/native/libs/input:libinput clang++ PropertyMap.cpp [linux_glibc]
+[ 64% 45585/70835] //frameworks/native/libs/input:libinput clang++ InputEventLabels.cpp [linux_glibc]
+[ 64% 45586/70835] //frameworks/native/libs/input:libinput clang++ KeyCharacterMap.cpp [linux_glibc]
+[ 64% 45587/70835] //frameworks/native/libs/input:libinput clang++ KeyLayoutMap.cpp [linux_glibc]
+[ 64% 45588/70835] //frameworks/native/libs/input:libinput clang++ TouchVideoFrame.cpp [linux_glibc]
+[ 64% 45589/70835] //frameworks/native/libs/input:libinput clang++ VelocityControl.cpp [linux_glibc]
+[ 64% 45590/70835] //frameworks/native/libs/input:libinput clang++ VelocityTracker.cpp [linux_glibc]
+[ 64% 45591/70835] //frameworks/native/libs/input:libinput clang++ android/os/IInputConstants.cpp [linux_glibc]
+[ 64% 45592/70835] //frameworks/native/libs/input:libinput clang++ VirtualKeyMap.cpp [linux_glibc]
+[ 64% 45593/70835] //frameworks/native/services/inputflinger:libinputflinger_base clang++ InputThread.cpp
+[ 64% 45594/70835] //frameworks/native/services/inputflinger:libinputflinger_base clang++ VibrationElement.cpp
+[ 64% 45595/70835] //frameworks/native/libs/input:libinput clang++ android/os/IInputFlinger.cpp [linux_glibc]
+[ 64% 45596/70835] //system/iorap:libiorap-binder gen aidl
+[ 64% 45597/70835] //frameworks/native/services/inputflinger:libinputflinger_base clang++ InputReaderBase.cpp
+[ 64% 45598/70835] //frameworks/native/libs/input:libinput clang++ InputTransport.cpp [linux_glibc]
+[ 64% 45599/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/inode.cc
+[ 64% 45600/70835] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ attestation_record.cpp
+[ 64% 45601/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/inode_result.cc
+[ 64% 45602/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/data_source.cc
+[ 64% 45603/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/out_of_process_inode_resolver.cc
+[ 64% 45604/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/main.cc
+[ 64% 45605/70835] //system/iorap:iorap.prefetcherd clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 64% 45606/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/inode_resolver.cc
+[ 64% 45607/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/main.cc
+[ 64% 45608/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/main_client.cc
+[ 64% 45609/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/minijail.cc
+[ 64% 45610/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/read_ahead.cc
+[ 64% 45611/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/session.cc
+[ 64% 45612/70835] //frameworks/native/libs/input:libinput static link libinput.a [linux_glibc]
+[ 64% 45613/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/prefetcher_daemon.cc
+[ 64% 45614/70835] //system/iorap:iorap.prefetcherd clang++ src/prefetcher/session_manager.cc
+[ 64% 45615/70835] //system/iorap:libiorap-binder clang++ com/google/android/startop/iorap/ITaskListener.cpp
+[ 64% 45616/70835] //system/iorap:libiorap-binder clang++ com/google/android/startop/iorap/IIorap.cpp
+[ 64% 45617/70835] //system/iorap:libiorap-binder clang++ src/binder/package_change_observer.cc
+[ 64% 45618/70835] //system/iorap:libiorap-binder clang++ src/binder/iiorap_impl.cc
+[ 64% 45619/70835] //system/iorap:libiorap-binder clang++ src/binder/package_manager_remote.cc
+[ 64% 45620/70835] //system/iorap:libiorap-binder clang++ src/binder/package_version_map.cc
+[ 64% 45621/70835] //system/iorap:libiorap-binder static link libiorap-binder.a
+[ 64% 45622/70835] //system/iorap:libiorap-db clang++ src/db/clean_up.cc
+[ 64% 45623/70835] //system/iorap:libiorap-db clang++ src/db/file_models.cc
+[ 64% 45624/70835] //system/iorap:libiorap-db clang++ src/db/main.cc
+[ 64% 45625/70835] //system/iorap:libiorap-db clang++ src/db/models.cc
+[ 64% 45626/70835] //system/iorap:libiorap-db static link libiorap-db.a
+[ 64% 45627/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/inode.cc
+[ 64% 45628/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/data_source.cc
+[ 64% 45629/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/inode_result.cc
+[ 64% 45630/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/main.cc
+[ 64% 45631/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/out_of_process_inode_resolver.cc
+[ 64% 45632/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/inode_resolver.cc
+[ 64% 45633/70835] //system/iorap:libiorap-prefetcher clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 64% 45634/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/main.cc
+[ 64% 45635/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/minijail.cc
+[ 64% 45636/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/main_client.cc
+[ 64% 45637/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/read_ahead.cc
+[ 64% 45638/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/prefetcher_daemon.cc
+[ 64% 45639/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/session.cc
+[ 64% 45640/70835] //system/iorap:libiorap-prefetcher clang++ src/prefetcher/session_manager.cc
+[ 64% 45641/70835] //system/iorap:libiorap-prefetcher static link libiorap-prefetcher.a
+[ 64% 45642/70835] //system/iorap:libiorap-serialize clang++ src/serialize/protobuf_io.cc
+[ 64% 45643/70835] //system/iorap:libiorap-serialize clang++ proto/system/iorap/src/serialize/TraceFile.pb.cc
+[ 64% 45644/70835] //system/iorap:libiorap-serialize static link libiorap-serialize.a
+[ 64% 45645/70835] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster.cpp
+[ 64% 45646/70835] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster3.cpp
+[ 64% 45647/70835] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster4.cpp
+[ 64% 45648/70835] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support clang++ attestation_record.cpp
+[ 64% 45649/70835] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support clang++ key_param_output.cpp
+[ 64% 45650/70835] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support clang++ authorization_set.cpp
+[ 64% 45651/70835] //system/keymaster:libkeymint clang++ android_keymaster/keymaster_configuration.cpp
+[ 64% 45652/70835] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support clang++ keymaster_utils.cpp
+[ 64% 45653/70835] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_engine.cpp
+[ 64% 45654/70835] //system/keymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_engine.cpp
+[ 64% 45655/70835] //system/keymaster:libkeymint clang-tidy android_keymaster/keymaster_configuration.cpp
+[ 64% 45656/70835] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_key.cpp
+[ 64% 45657/70835] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_operation.cpp
+[ 64% 45658/70835] //system/keymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_key.cpp
+[ 64% 45659/70835] //system/keymaster:libkeymint clang-tidy legacy_support/keymaster_passthrough_operation.cpp
+[ 64% 45660/70835] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintOperation.cpp
+[ 64% 45661/70835] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintDevice.cpp
+[ 64% 45662/70835] //system/keymaster:libkeymint clang-tidy ng/AndroidKeyMintOperation.cpp
+[ 64% 45663/70835] //system/iorap:iorap.inode2filename clang++ src/inode2filename/search_directories.cc
+[ 64% 45664/70835] //system/keymaster:libkeymint clang++ ng/AndroidRemotelyProvisionedComponentDevice.cpp
+[ 64% 45665/70835] //system/keymaster:libkeymint clang++ ng/AndroidSharedSecret.cpp
+[ 64% 45666/70835] //system/keymaster:libkeymint clang-tidy ng/AndroidKeyMintDevice.cpp
+[ 64% 45667/70835] //system/keymaster:libkeymint clang++ ng/AndroidSecureClock.cpp
+[ 64% 45668/70835] //system/iorap:libiorap-inode2filename clang++ src/inode2filename/search_directories.cc
+[ 64% 45669/70835] //system/iorap:libiorap-inode2filename static link libiorap-inode2filename.a
+[ 64% 45670/70835] //system/keymaster:libkeymint clang-tidy ng/AndroidSharedSecret.cpp
+[ 64% 45671/70835] //system/keymaster:libkeymint clang-tidy ng/AndroidRemotelyProvisionedComponentDevice.cpp
+[ 64% 45672/70835] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp
+[ 64% 45673/70835] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp
+[ 64% 45674/70835] //system/security/keystore:libkeystore-attestation-application-id gen aidl
+[ 64% 45675/70835] //system/keymaster:libkeymint clang-tidy ng/AndroidSecureClock.cpp
+[ 64% 45676/70835] //system/security/keystore:libkeystore-attestation-application-id clang++ android/security/keymaster/IKeyAttestationApplicationIdProvider.cpp
+[ 64% 45677/70835] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp
+[ 64% 45678/70835] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp
+[ 64% 45679/70835] //system/security/keystore:libkeystore-attestation-application-id clang++ keystore_attestation_id.cpp
+[ 64% 45680/70835] //system/security/keystore2/aaid:libkeystore2_aaid_bindgen bindgen aaid.hpp
+system/security/keystore2/aaid/aaid.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45681/70835] //system/security/keystore:libkeystore-attestation-application-id clang++ KeyAttestationApplicationId.cpp
+[ 64% 45682/70835] //system/security/keystore2/apc_compat:libkeystore2_apc_compat_bindgen bindgen apc_compat.hpp
+system/security/keystore2/apc_compat/apc_compat.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45683/70835] //system/security/keystore:libkeystore-attestation-application-id clang++ Signature.cpp
+[ 64% 45684/70835] //system/security/keystore2/src/crypto:libkeystore2_crypto_bindgen bindgen crypto.hpp
+[ 64% 45685/70835] //system/security/keystore2/system_property:libkeystore2_system_property_bindgen bindgen system_property_bindgen.hpp
+system/security/keystore2/system_property/system_property_bindgen.hpp:16:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45686/70835] //system/security/keystore:libkeystore-attestation-application-id clang++ KeyAttestationPackageInfo.cpp
+[ 64% 45687/70835] //system/security/keystore2/src/vintf:libkeystore2_vintf_bindgen bindgen vintf.hpp
+[ 64% 45688/70835] //system/logging/liblog:liblog_event_list_bindgen bindgen rust/liblog_wrapper.h
+system/logging/liblog/rust/liblog_wrapper.h:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header], err: false
+[ 64% 45689/70835] AIDL cpp system/extras/partition_tools/aidl/android/lpdump/ILpdump.aidl
+[ 64% 45690/70835] //system/security/keystore2/apc_compat:libkeystore2_apc_compat clang++ apc_compat.cpp
+[ 64% 45691/70835] //system/extras/partition_tools/aidl:liblpdump_interface-cpp clang++ android/lpdump/ILpdump.cpp
+[ 64% 45692/70835] //frameworks/native/cmds/lshal:liblshal clang++ DebugCommand.cpp
+[ 64% 45693/70835] //system/security/keystore2/src/km_compat:libkm_compat_service clang++ km_compat_service.cpp
+[ 64% 45694/70835] //frameworks/native/cmds/lshal:liblshal clang++ HelpCommand.cpp
+[ 64% 45695/70835] //frameworks/native/cmds/lshal:liblshal clang++ Lshal.cpp
+[ 64% 45696/70835] //system/extras/partition_tools/aidl:liblpdump_interface-cpp clang-tidy android/lpdump/ILpdump.cpp
+[ 64% 45697/70835] //frameworks/native/cmds/lshal:liblshal clang++ PipeRelay.cpp
+[ 64% 45698/70835] //frameworks/native/cmds/lshal:liblshal clang++ TextTable.cpp
+[ 64% 45699/70835] //frameworks/native/cmds/lshal:liblshal clang++ utils.cpp
+[ 64% 45700/70835] //frameworks/native/cmds/lshal:liblshal clang++ TableEntry.cpp
+[ 64% 45701/70835] //bionic/libm:libm.arm.map generate libm.arm.map
+[ 64% 45702/70835] //frameworks/av/media/libmedia:libmedia gen aidl
+[ 64% 45703/70835] //frameworks/native/cmds/lshal:liblshal clang++ WaitCommand.cpp
+[ 64% 45704/70835] //frameworks/av/media/libmedia:libmedia_codeclist clang++ IMediaCodecList.cpp
+[ 64% 45705/70835] //frameworks/av/media/libmedia:libmedia_codeclist clang++ MediaCodecInfo.cpp
+[ 64% 45706/70835] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant clang++ CodecServiceRegistrant.cpp
+[ 64% 45707/70835] //frameworks/av/services/mediacodec/registrant:libmedia_codecserviceregistrant clang++ CodecServiceRegistrant.cpp [com.android.media.swcodec]
+[ 64% 45708/70835] //frameworks/av/media/libmedia:libmedia_omx gen aidl
+[ 64% 45709/70835] //system/security/keystore2/src/km_compat:libkm_compat clang++ km_compat.cpp
+[ 64% 45710/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ android/IOMXBufferSource.cpp
+[ 64% 45711/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ MediaCodecBuffer.cpp
+[ 64% 45712/70835] //frameworks/base/media/jni:libmedia_jni_utils clang++ android_media_Utils.cpp
+[ 64% 45713/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ IOMX.cpp
+[ 64% 45714/70835] //frameworks/native/cmds/lshal:liblshal clang++ ListCommand.cpp
+[ 64% 45715/70835] //frameworks/native/cmds/lshal:liblshal static link liblshal.a
+[ 64% 45716/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ OMXBuffer.cpp
+[ 64% 45717/70835] //frameworks/av/media/libmedia:libmedia_omx gen aidl
+[ 64% 45718/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxBufferSource.cpp
+[ 64% 45719/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ android/IOMXBufferSource.cpp
+[ 64% 45720/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxObserver.cpp
+[ 64% 45721/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ MediaCodecBuffer.cpp
+[ 64% 45722/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ IOMX.cpp
+[ 64% 45723/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxNode.cpp
+[ 64% 45724/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ OMXBuffer.cpp
+[ 64% 45725/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxBufferSource.cpp
+[ 64% 45726/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxObserver.cpp
+[ 64% 45727/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ PluginMetricsReporting.cpp
+[ 64% 45728/70835] //frameworks/av/media/libmedia:libmedia_omx clang++ omx/1.0/WOmxNode.cpp
+[ 64% 45729/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer clang++ DrmMetricsConsumer.cpp
+[ 64% 45730/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ PluginMetricsReporting.cpp
+[ 64% 45731/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ DrmMetrics.cpp
+[ 64% 45732/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_full clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc
+[ 64% 45733/70835] //frameworks/av/services/medialog:libmedialogservice clang++ IMediaLogService.cpp
+[ 64% 45734/70835] //frameworks/av/media/ndk:libmediandk_utils clang++ NdkMediaDataSourceCallbacks.cpp
+[ 64% 45735/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ DrmMetrics.cpp
+[ 64% 45736/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_lite clang++ proto/frameworks/av/drm/libmediadrm/protos/metrics.pb.cc
+[ 64% 45737/70835] //system/memory/libmemtrack:libmemtrack clang++ memtrack.cpp
+[ 64% 45738/70835] //frameworks/av/services/medialog:libmedialogservice clang++ MediaLogService.cpp
+[ 64% 45739/70835] //bootable/recovery/minadbd:libminadbd_services clang++ fuse_adb_provider.cpp
+[ 64% 45740/70835] //frameworks/native/services/memtrackproxy:libmemtrackproxy clang++ MemtrackProxy.cpp
+[ 64% 45741/70835] //external/minijail:libminijail_gen_constants generate libconstants.c
+[ 64% 45742/70835] //external/minijail:libminijail_gen_constants generate libconstants.c [apex10000]
+[ 64% 45743/70835] //external/minijail:libminijail_gen_constants generate libconstants.c [apex29]
+[ 64% 45744/70835] //external/minijail:libminijail_gen_constants generate libconstants.c
+[ 64% 45745/70835] //bootable/recovery/minadbd:libminadbd_services clang++ fuse_adb_provider.cpp
+[ 64% 45746/70835] //external/minijail:libminijail_gen_syscall generate libsyscalls.c
+[ 64% 45747/70835] //external/minijail:libminijail_gen_constants generate libconstants.c
+[ 64% 45748/70835] //external/minijail:libminijail_gen_syscall generate libsyscalls.c [apex10000]
+[ 64% 45749/70835] //external/minijail:libminijail_gen_syscall generate libsyscalls.c [apex29]
+[ 64% 45750/70835] //external/minijail:libminijail_gen_syscall generate libsyscalls.c
+[ 64% 45751/70835] //external/minijail:libminijail_gen_syscall generate libsyscalls.c
+[ 64% 45752/70835] //external/minijail:libminijail_generated clang libsyscalls.c
+[ 64% 45753/70835] //external/minijail:libminijail_generated clang libsyscalls.c [apex10000]
+[ 64% 45754/70835] //external/minijail:libminijail_generated clang libconstants.c
+[ 64% 45755/70835] //external/minijail:libminijail_generated static link libminijail_generated.a
+[ 64% 45756/70835] //external/minijail:libminijail_generated clang libconstants.c [apex10000]
+[ 64% 45757/70835] //external/minijail:libminijail_generated clang libsyscalls.c [apex29]
+[ 64% 45758/70835] //external/minijail:libminijail static link libminijail.a [apex10000]
+[ 64% 45759/70835] //external/minijail:libminijail_generated clang libsyscalls.c
+[ 64% 45760/70835] //external/minijail:libminijail_generated clang libconstants.c [apex29]
+[ 64% 45761/70835] //external/minijail:libminijail_generated static link libminijail_generated.a [apex29]
+[ 64% 45762/70835] //external/minijail:libminijail_generated clang libsyscalls.c
+[ 64% 45763/70835] //external/minijail:libminijail_generated clang libconstants.c
+[ 64% 45764/70835] //external/minijail:libminijail static link libminijail.a
+[ 64% 45765/70835] //external/minijail:libminijail_generated clang libconstants.c
+[ 64% 45766/70835] //external/minijail:libminijail_generated static link libminijail_generated.a
+[ 64% 45767/70835] //bootable/recovery/minadbd:libminadbd_services clang++ minadbd_services.cpp
+[ 64% 45768/70835] //bootable/recovery/minadbd:libminadbd_services static link libminadbd_services.a
+[ 64% 45769/70835] target Prebuilt: libminadbd_services (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libminadbd_services_intermediates/libminadbd_services.a)
+[ 64% 45770/70835] //bootable/recovery/minadbd:libminadbd_services clang++ minadbd_services.cpp
+[ 64% 45771/70835] //bootable/recovery/minadbd:libminadbd_services static link libminadbd_services.a
+[ 64% 45772/70835] //frameworks/av/media/libnblog:libnblog clang++ Entry.cpp
+[ 64% 45773/70835] //frameworks/native/libs/nativewindow:libnativewindow clang++ ANativeWindow.cpp
+[ 64% 45774/70835] //frameworks/native/libs/nativewindow:libnativewindow clang++ AHardwareBuffer.cpp
+[ 64% 45775/70835] //frameworks/native/libs/nativewindow:libnativewindow static link libnativewindow.a
+[ 64% 45776/70835] //frameworks/av/media/libnblog:libnblog clang++ Reader.cpp
+[ 64% 45777/70835] //frameworks/av/media/libnblog:libnblog clang++ Merger.cpp
+[ 64% 45778/70835] //frameworks/av/media/libnblog:libnblog clang++ Timeline.cpp
+[ 64% 45779/70835] //frameworks/av/media/libnblog:libnblog clang++ PerformanceAnalysis.cpp
+[ 64% 45780/70835] //frameworks/av/media/libnblog:libnblog clang++ ReportPerformance.cpp
+[ 64% 45781/70835] //frameworks/av/media/libnblog:libnblog clang++ Writer.cpp
+[ 64% 45782/70835] //art/openjdkjvm:libopenjdkjvm clang++ OpenjdkJvm.cc [apex31]
+[ 64% 45783/70835] //art/openjdkjvmti:libopenjdkjvmti clang++ alloc_manager.cc [apex31]
+== STATS 17:22:04Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   79G   67G  54% /
+/dev/root       146G   79G   67G  55% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4469         481          50       11037       11117
+Mem:           15988        3711        1482          50       10795       11914
 Swap:              0           0           0
