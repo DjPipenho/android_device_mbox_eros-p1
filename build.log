@@ -76984,9 +76984,149 @@ frameworks/base/packages/SystemUI/monet/src/com/android/systemui/monet/ColorSche
 [ 98% 70085/70835] cp out/soong/.intermediates/frameworks/base/services/core/protolog.conf.json.gz/android_arm_armv8-a_cortex-a53/protolog.conf.json.gz
 [ 98% 70086/70835] target Prebuilt: protolog.conf.json.gz (out/target/product/eros-p1/obj/ETC/protolog.conf.json.gz_intermediates/protolog.conf.json.gz)
 [ 98% 70087/70835] Install: out/target/product/eros-p1/system/etc/protolog.conf.json.gz
-== STATS 19:29:46Z
+[ 98% 70088/70835] //frameworks/base/services/core:services.core.protologsrc generate services.core.protolog.srcjar
+[ 98% 70089/70835] //frameworks/base/services/coverage:services.coverage turbine
+[ 98% 70090/70835] //frameworks/base/services/coverage:services.coverage for turbine
+[ 98% 70091/70835] //frameworks/base/services/coverage:services.coverage javac
+[ 98% 70092/70835] //frameworks/base/services/net:services.net turbine
+[ 98% 70093/70835] //frameworks/base/services/net:services.net for turbine
+[ 98% 70094/70835] //packages/modules/Permission/PermissionController:PermissionController r8 [apex30]
+Warning: Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
+Missing class android.support.annotation.VisibleForTesting (referenced from: android.os.Handler kotlinx.coroutines.android.HandlerDispatcherKt.asHandler(android.os.Looper, boolean))
+Missing class org.jetbrains.annotations.NotNull (referenced from: kotlin.coroutines.CoroutineContext androidx.lifecycle.LifecycleCoroutineScopeImpl.coroutineContext and 1728 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: android.os.Bundle androidx.navigation.NavBackStackEntryState.args and 510 other contexts)
+[ 98% 70095/70835] //packages/modules/Permission/PermissionController:PermissionController align [apex30]
+[ 98% 70096/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Permission/PermissionController/PermissionController/android_common_apex30/PermissionController-unsigned.apk out/soong/.intermediates/packages/modules/Permission/PermissionController/PermissionController/android_common_apex30/aligned/PermissionController.jar out/soong/.intermediates/packages/modules/Permission/PermissionController/PermissionController/android_common_apex30/package-res.apk
+[ 98% 70097/70835] //frameworks/base/services/net:services.net javac
+[ 98% 70098/70835] //frameworks/base/services/net:services.net for javac
+[ 98% 70099/70835] //packages/modules/Permission/PermissionController:PermissionController signapk [apex30]
+[ 98% 70100/70835] //frameworks/base/services/wifi:services.wifi turbine
+[ 98% 70101/70835] //frameworks/base/services/wifi:services.wifi for turbine
+[ 98% 70102/70835] Copy: out/target/product/eros-p1/obj/ETC/PermissionController.com.android.permission_intermediates/package.apk
+[ 98% 70103/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/priv-app/PermissionController/PermissionController.apk
+[ 98% 70104/70835] //frameworks/base/cmds/sm:sm turbine
+[ 98% 70105/70835] //frameworks/base/cmds/sm:sm for turbine
+[ 98% 70106/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/sm_intermediates/classes-header.jar
+[ 98% 70107/70835] //frameworks/base/services/wifi:services.wifi javac
+[ 98% 70108/70835] //frameworks/base/cmds/svc:svc turbine
+[ 98% 70109/70835] //frameworks/base/cmds/svc:svc for turbine
+[ 98% 70110/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/svc_intermediates/classes-header.jar
+[ 98% 70111/70835] //frameworks/base/cmds/sm:sm javac
+[ 98% 70112/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/sm_intermediates/classes.jar
+[ 98% 70113/70835] //frameworks/base/cmds/svc:svc javac
+[ 98% 70114/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/svc_intermediates/classes.jar
+[ 98% 70115/70835] //frameworks/base/cmds/sm:sm d8
+[ 98% 70116/70835] //frameworks/base/cmds/sm:sm align
+[ 98% 70117/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/sm_intermediates/javalib.jar
+[ 98% 70118/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/sm_intermediates/javalib.jar
+[ 98% 70119/70835] Install: out/target/product/eros-p1/system/framework/sm.jar
+[ 98% 70120/70835] Install: out/target/product/eros-p1/system/bin/sm
+[ 98% 70121/70835] //frameworks/base/cmds/svc:svc d8
+[ 98% 70122/70835] //frameworks/base/cmds/svc:svc align
+[ 98% 70123/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/svc_intermediates/javalib.jar
+[ 98% 70124/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/svc_intermediates/javalib.jar
+[ 98% 70125/70835] Install: out/target/product/eros-p1/system/framework/svc.jar
+[ 98% 70126/70835] //frameworks/base/cmds/telecom:telecom turbine
+[ 99% 70127/70835] //frameworks/base/cmds/telecom:telecom for turbine
+[ 99% 70128/70835] Install: out/target/product/eros-p1/system/bin/svc
+[ 99% 70129/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telecom_intermediates/classes-header.jar
+[ 99% 70130/70835] //system/timezone/distro/core:time_zone_distro turbine
+[ 99% 70131/70835] //system/timezone/distro/core:time_zone_distro for turbine
+[ 99% 70132/70835] //frameworks/base:framework-minus-apex jarjar
+[ 99% 70133/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/classes.jar
+[ 99% 70134/70835] //frameworks/base/cmds/telecom:telecom javac
+[ 99% 70135/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telecom_intermediates/classes.jar
+[ 99% 70136/70835] //system/timezone/distro/core:time_zone_distro javac
+[ 99% 70137/70835] //system/timezone/distro/installer:time_zone_distro_installer turbine
+[ 99% 70138/70835] //system/timezone/distro/installer:time_zone_distro_installer for turbine
+[ 99% 70139/70835] //frameworks/base/cmds/telecom:telecom d8
+[ 99% 70140/70835] //frameworks/base/cmds/telecom:telecom align
+[ 99% 70141/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telecom_intermediates/javalib.jar
+[ 99% 70142/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/telecom_intermediates/javalib.jar
+[ 99% 70143/70835] Install: out/target/product/eros-p1/system/framework/telecom.jar
+[ 99% 70144/70835] Install: out/target/product/eros-p1/system/bin/telecom
+[ 99% 70145/70835] //external/ims/rcs/rcsservice:ucepresencelib turbine
+[ 99% 70146/70835] //external/ims/rcs/rcsservice:ucepresencelib for turbine
+[ 99% 70147/70835] //system/timezone/distro/installer:time_zone_distro_installer javac
+[ 99% 70148/70835] //frameworks/opt/net/ims:ims-common turbine
+[ 99% 70149/70835] //frameworks/opt/net/ims:ims-common for turbine
+[ 99% 70150/70835] //frameworks/opt/net/ims:ims-common jarjar
+[ 99% 70151/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ims-common_intermediates/classes-header.jar
+[ 99% 70152/70835] //external/ims/rcs/rcsservice:ucepresencelib javac
+[ 99% 70153/70835] //frameworks/opt/net/ims:ims-common javac
+[ 99% 70154/70835] //frameworks/opt/net/ims:ims-common for javac
+[ 99% 70155/70835] //frameworks/base/cmds/uiautomator/library:uiautomator.core turbine
+[ 99% 70156/70835] //frameworks/base/cmds/uiautomator/library:uiautomator.core for turbine
+[ 99% 70157/70835] //frameworks/opt/net/ims:ims-common jarjar
+[ 99% 70158/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/ims-common_intermediates/classes.jar
+[ 99% 70159/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator turbine
+[ 99% 70160/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator for turbine
+[ 99% 70161/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/classes-header.jar
+[ 99% 70162/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator javac
+[ 99% 70163/70835] //frameworks/base/cmds/uiautomator/library:uiautomator.core javac
+[ 99% 70164/70835] //frameworks/base/cmds/uiautomator/library:uiautomator.core for javac
+[ 99% 70165/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator for javac
+[ 99% 70166/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/classes.jar
+[ 99% 70167/70835] //frameworks/opt/net/ims:ims-common d8
+[ 99% 70168/70835] //frameworks/opt/net/ims:ims-common align
+[ 99% 70169/70835] //frameworks/base/cmds/uinput:uinput turbine
+[ 99% 70170/70835] //frameworks/base/cmds/uinput:uinput for turbine
+[ 99% 70171/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/classes-header.jar
+[ 99% 70172/70835] //frameworks/base/cmds/uinput:uinput javac
+[ 99% 70173/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/classes.jar
+[ 99% 70174/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator d8
+[ 99% 70175/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator align
+[ 99% 70176/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uiautomator_intermediates/javalib.jar
+[ 99% 70177/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/uiautomator_intermediates/javalib.jar
+[ 99% 70178/70835] Install: out/target/product/eros-p1/system/framework/uiautomator.jar
+[ 99% 70179/70835] Install: out/target/product/eros-p1/system/bin/uiautomator
+[ 99% 70180/70835] //frameworks/base/cmds/uinput:uinput d8
+[ 99% 70181/70835] //frameworks/base/cmds/uinput:uinput align
+[ 99% 70182/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/uinput_intermediates/javalib.jar
+[ 99% 70183/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/uinput_intermediates/javalib.jar
+[ 99% 70184/70835] Install: out/target/product/eros-p1/system/framework/uinput.jar
+[ 99% 70185/70835] Install: out/target/product/eros-p1/system/bin/uinput
+[ 99% 70186/70835] //frameworks/opt/net/voip:voip-common turbine
+[ 99% 70187/70835] //frameworks/opt/net/voip:voip-common for turbine
+[ 99% 70188/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/voip-common_intermediates/classes-header.jar
+[ 99% 70189/70835] //frameworks/opt/telephony:telephony-common turbine
+[ 99% 70190/70835] //frameworks/opt/telephony:telephony-common for turbine
+[ 99% 70191/70835] //frameworks/opt/telephony:telephony-common jarjar
+[ 99% 70192/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/telephony-common_intermediates/classes-header.jar
+[ 99% 70193/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider javac
+[ 99% 70194/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider for javac
+[ 99% 70195/70835] Copy: out/target/common/obj/APPS/SettingsProvider_intermediates/classes.jar
+[ 99% 70196/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SettingsProvider_intermediates/classes.jar
+[ 99% 70197/70835] //frameworks/base/apex/media/framework:updatable-media r8 [apex29]
+[ 99% 70198/70835] //frameworks/base/services:services-non-updatable-stubs metalava merged
+[ 99% 70199/70835] //frameworks/base:android_system_server_stubs_current turbine
+[ 99% 70200/70835] //frameworks/base:android_system_server_stubs_current for turbine
+[ 99% 70201/70835] //frameworks/base:android_system_server_stubs_current javac
+[ 99% 70202/70835] //frameworks/base:android_system_server_stubs_current for javac
+[ 99% 70203/70835] //packages/modules/Connectivity/service:service-connectivity-pre-jarjar turbine [apex30]
+[ 99% 70204/70835] //packages/modules/Connectivity/service:service-connectivity-pre-jarjar for turbine [apex30]
+[ 99% 70205/70835] //packages/modules/Connectivity/service:service-connectivity for turbine [apex30]
+[ 99% 70206/70835] //packages/modules/Connectivity/service:service-connectivity jarjar [apex30]
+[ 99% 70207/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-connectivity.com.android.tethering_intermediates/classes-header.jar
+[ 99% 70208/70835] //packages/modules/Connectivity/service:service-connectivity-pre-jarjar javac [apex30]
+[ 99% 70209/70835] //packages/modules/Connectivity/service:service-connectivity-pre-jarjar for javac [apex30]
+[ 99% 70210/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider r8
+[ 99% 70211/70835] Copy: out/target/common/obj/APPS/SettingsProvider_intermediates/proguard_dictionary
+[ 99% 70212/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SettingsProvider_intermediates/proguard_dictionary
+[ 99% 70213/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/SettingsProvider_intermediates/proguard_usage.zip
+[ 99% 70214/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider align
+[ 99% 70215/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/SettingsProvider/SettingsProvider/android_common/SettingsProvider-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SettingsProvider/SettingsProvider/android_common/aligned/SettingsProvider.jar out/soong/.intermediates/frameworks/base/packages/SettingsProvider/SettingsProvider/android_common/package-res.apk
+[ 99% 70216/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider signapk
+[ 99% 70217/70835] Copy: out/target/product/eros-p1/obj/APPS/SettingsProvider_intermediates/package.apk
+[ 99% 70218/70835] Install: out/target/product/eros-p1/system/priv-app/SettingsProvider/SettingsProvider.apk
+[ 99% 70219/70835] //packages/modules/Connectivity/service:service-connectivity jarjar [apex30]
+[ 99% 70220/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-connectivity.com.android.tethering_intermediates/classes.jar
+[ 99% 70221/70835] //frameworks/base/apex/media/service:service-media-s turbine [apex29]
+[ 99% 70222/70835] //frameworks/base/apex/media/service:service-media-s for turbine [apex29]
+[ 99% 70223/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-media-s.com.android.media_intermediates/classes-header.jar
+== STATS 19:32:48Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  104G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        7047        2342          52        6598        8563
+Mem:           15988        6133        3032          52        6821        9475
 Swap:              0           0           0
