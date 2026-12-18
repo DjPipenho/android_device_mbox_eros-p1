@@ -74960,9 +74960,251 @@ WARNING: All illegal access operations will be denied in a future release
 [ 96% 68540/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system for turbine
 [ 96% 68541/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider align [apex30]
 [ 96% 68542/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system javac
-== STATS 19:02:23Z
+[ 96% 68543/70835] //frameworks/base/apex/media/framework:framework-media.stubs.system d8
+[ 96% 68544/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared for turbine [apex30]
+[ 96% 68545/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source.module_lib metalava merged
+[ 96% 68546/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source metalava merged
+[ 96% 68547/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.module_lib turbine
+[ 96% 68548/70835] //packages/modules/Permission/framework-s:framework-permission-s turbine [apex30]
+[ 96% 68549/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.module_lib for turbine
+[ 96% 68550/70835] //packages/modules/Permission/framework-s:framework-permission-s for turbine [apex30]
+[ 96% 68551/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs turbine
+[ 96% 68552/70835] //packages/modules/Permission/framework-s:framework-permission-s jarjar [apex30]
+[ 96% 68553/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs for turbine
+[ 96% 68554/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/classes-header.jar
+[ 96% 68555/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs javac
+[ 96% 68556/70835] //packages/modules/Permission/framework-s:framework-permission-s javac [apex30]
+[ 96% 68557/70835] //packages/modules/Permission/framework-s:framework-permission-s-shared javac [apex30]
+[ 96% 68558/70835] //packages/modules/Permission/framework-s:framework-permission-s for javac [apex30]
+[ 96% 68559/70835] //packages/modules/Permission/framework-s:framework-permission-s.impl aidl
+[ 96% 68560/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.source.system metalava merged
+[ 96% 68561/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs d8
+[ 96% 68562/70835] //packages/modules/Permission/framework-s:framework-permission-s jarjar [apex30]
+[ 96% 68563/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission-s.com.android.permission_intermediates/classes.jar
+[ 96% 68564/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68565/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system turbine
+[ 96% 68566/70835] //packages/modules/Permission/framework-s:framework-permission-s.impl turbine
+[ 96% 68567/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system for turbine
+[ 96% 68568/70835] //packages/modules/Permission/framework-s:framework-permission-s.impl for turbine
+[ 96% 68569/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source aidl
+[ 96% 68570/70835] //packages/modules/Permission/framework-s:framework-permission-s.impl jarjar
+[ 96% 68571/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.module_lib aidl
+[ 96% 68572/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system javac
+[ 96% 68573/70835] //packages/modules/Permission/framework-s:framework-permission-s d8 [apex30]
+[ 96% 68574/70835] //packages/modules/Permission/framework-s:framework-permission-s align [apex30]
+[ 96% 68575/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.system aidl
+[ 96% 68576/70835] //packages/providers/MediaProvider/apex/framework:framework-mediaprovider.stubs.system d8
+[ 96% 68577/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 96% 68578/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 96% 68579/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 96% 68580/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 96% 68581/70835] //packages/providers/MediaProvider/apex:com.android.mediaprovider-bootclasspath-fragment align [apex30]
+[ 96% 68582/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/javalib.jar
+[ 96% 68583/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-mediaprovider.com.android.mediaprovider_intermediates/javalib.jar
+[ 96% 68584/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/javalib/framework-mediaprovider.jar
+[ 96% 68585/70835] //packages/modules/Scheduling/framework:framework-scheduling aidl [apex10000]
+[ 96% 68586/70835] //packages/modules/Scheduling/framework:framework-scheduling turbine [apex10000]
+[ 96% 68587/70835] //packages/modules/Scheduling/framework:framework-scheduling for turbine [apex10000]
+[ 96% 68588/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/classes-header.jar
+[ 96% 68589/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source metalava merged
+[ 96% 68590/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.module_lib metalava merged
+[ 96% 68591/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs turbine
+[ 96% 68592/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs for turbine
+[ 96% 68593/70835] //packages/modules/Scheduling/framework:framework-scheduling javac [apex10000]
+[ 96% 68594/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-scheduling.com.android.scheduling_intermediates/classes.jar
+[ 96% 68595/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.module_lib turbine
+[ 96% 68596/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.module_lib for turbine
+[ 96% 68597/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs javac
+[ 96% 68598/70835] //packages/modules/Scheduling/framework:framework-scheduling.impl aidl
+[ 96% 68599/70835] //packages/modules/Scheduling/framework:framework-scheduling.impl turbine
+[ 96% 68600/70835] //packages/modules/Scheduling/framework:framework-scheduling.impl for turbine
+[ 96% 68601/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source aidl
+[ 96% 68602/70835] //packages/modules/Scheduling/framework:framework-scheduling d8 [apex10000]
+[ 96% 68603/70835] //packages/modules/Scheduling/framework:framework-scheduling align [apex10000]
+[ 96% 68604/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.module_lib aidl
+[ 96% 68605/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.source.system metalava merged
+[ 96% 68606/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs d8
+[ 96% 68607/70835] //packages/modules/Permission:com.android.permission-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68608/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system turbine
+[ 96% 68609/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system for turbine
+[ 96% 68610/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.system aidl
+[ 96% 68611/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system javac
+[ 96% 68612/70835] //packages/modules/Permission/framework-s:framework-permission-s.stubs.system d8
+[ 96% 68613/70835] //packages/modules/StatsD/framework:framework-statsd aidl [apex30]
+[ 96% 68614/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source metalava merged
+[ 96% 68615/70835] //packages/modules/StatsD/framework:framework-statsd turbine [apex30]
+[ 96% 68616/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs javac
+[ 96% 68617/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs turbine
+[ 96% 68618/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs for turbine
+[ 96% 68619/70835] //packages/modules/StatsD/framework:framework-statsd for turbine [apex30]
+[ 96% 68620/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/classes-header.jar
+[ 96% 68621/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.module_lib metalava merged
+[ 96% 68622/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.module_lib turbine
+[ 96% 68623/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.module_lib for turbine
+[ 96% 68624/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs d8
+warning: lstat out/soong/.intermediates/packages/modules/Scheduling/framework/framework-scheduling.stubs/android_common/dex/classes*.dex: file does not exist
+[ 96% 68625/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.source.system metalava merged
+[ 96% 68626/70835] //packages/modules/StatsD/framework:framework-statsd.impl aidl
+[ 96% 68627/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source aidl
+[ 96% 68628/70835] //packages/modules/Scheduling/apex:com.android.scheduling-bootclasspath-fragment modular hiddenapi removed dex signatures [apex10000]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68629/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system turbine
+[ 96% 68630/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system for turbine
+[ 96% 68631/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system javac
+[ 96% 68632/70835] //packages/modules/StatsD/framework:framework-statsd javac [apex30]
+[ 96% 68633/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-statsd.com.android.os.statsd_intermediates/classes.jar
+[ 96% 68634/70835] //packages/modules/StatsD/framework:framework-statsd.impl turbine
+[ 96% 68635/70835] //packages/modules/StatsD/framework:framework-statsd.impl for turbine
+[ 96% 68636/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source.module_lib aidl
+[ 96% 68637/70835] //packages/modules/Scheduling/framework:framework-scheduling.stubs.system d8
+[ 96% 68638/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source.system aidl
+[ 96% 68639/70835] //packages/modules/StatsD/framework:framework-statsd d8 [apex30]
+[ 96% 68640/70835] //packages/modules/StatsD/framework:framework-statsd align [apex30]
+[ 96% 68641/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering aidl [apex30]
+[ 96% 68642/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering turbine [apex30]
+[ 96% 68643/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering for turbine [apex30]
+[ 96% 68644/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering jarjar [apex30]
+[ 96% 68645/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/classes-header.jar
+[ 96% 68646/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source metalava merged
+[ 96% 68647/70835] //packages/modules/StatsD/framework:framework-statsd.stubs turbine
+[ 96% 68648/70835] //packages/modules/StatsD/framework:framework-statsd.stubs for turbine
+[ 96% 68649/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering javac [apex30]
+[ 96% 68650/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering jarjar [apex30]
+[ 96% 68651/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-tethering.com.android.tethering_intermediates/classes.jar
+[ 96% 68652/70835] //packages/modules/StatsD/framework:framework-statsd.stubs javac
+[ 96% 68653/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source.module_lib metalava merged
+[ 96% 68654/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.source.system metalava merged
+[ 96% 68655/70835] //packages/modules/StatsD/apex:com.android.os.statsd-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68656/70835] //packages/modules/StatsD/framework:framework-statsd.stubs d8
+[ 96% 68657/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.module_lib turbine
+[ 96% 68658/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.module_lib for turbine
+[ 96% 68659/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.system turbine
+[ 96% 68660/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.system javac
+[ 96% 68661/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.system for turbine
+[ 96% 68662/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering d8 [apex30]
+[ 96% 68663/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering align [apex30]
+[ 96% 68664/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl aidl
+[ 96% 68665/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl turbine
+[ 96% 68666/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl for turbine
+[ 96% 68667/70835] //packages/modules/StatsD/framework:framework-statsd.stubs.system d8
+[ 96% 68668/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source aidl
+[ 96% 68669/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.impl jarjar
+[ 96% 68670/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.module_lib aidl
+[ 96% 68671/70835] //packages/providers/MediaProvider:MediaProvider javac
+[ 96% 68672/70835] //packages/providers/MediaProvider:MediaProvider javac [apex30]
+[ 96% 68673/70835] //packages/providers/MediaProvider:MediaProvider for javac
+[ 96% 68674/70835] //packages/providers/MediaProvider:MediaProvider for javac [apex30]
+[ 96% 68675/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.system aidl
+[ 96% 68676/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source metalava merged
+[ 96% 68677/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs turbine
+[ 96% 68678/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs for turbine
+[ 96% 68679/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs javac
+[ 96% 68680/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.module_lib metalava merged
+[ 96% 68681/70835] //packages/modules/Wifi/framework:framework-wifi aidl 0 [apex30]
+[ 96% 68682/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.module_lib turbine
+[ 96% 68683/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.module_lib for turbine
+[ 96% 68684/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs d8
+warning: lstat out/soong/.intermediates/packages/modules/Connectivity/Tethering/common/TetheringLib/framework-tethering.stubs/android_common/dex/classes*.dex: file does not exist
+[ 96% 68685/70835] //packages/modules/Wifi/framework:framework-wifi aidl 1 [apex30]
+[ 96% 68686/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.module_lib javac
+[ 96% 68687/70835] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar aidl 1
+[ 96% 68688/70835] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar aidl 0
+[ 96% 68689/70835] //frameworks/base:framework-wifi-util-lib turbine
+[ 96% 68690/70835] //frameworks/base:framework-wifi-util-lib for turbine
+[ 96% 68691/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.module_lib d8
+[ 96% 68692/70835] //frameworks/base:framework-wifi-util-lib turbine [apex30]
+[ 96% 68693/70835] //frameworks/base:framework-wifi-util-lib for turbine [apex30]
+[ 96% 68694/70835] //packages/modules/Wifi/framework:framework-wifi.impl aidl 1
+[ 96% 68695/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.source.system metalava merged
+[ 96% 68696/70835] //packages/modules/Wifi/framework:framework-wifi.impl aidl 0
+[ 96% 68697/70835] //packages/modules/Connectivity/Tethering/apex:com.android.tethering-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 96% 68698/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.system turbine
+[ 96% 68699/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.system for turbine
+[ 96% 68700/70835] //frameworks/base:framework-wifi-util-lib javac [apex30]
+[ 96% 68701/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source aidl 1
+[ 96% 68702/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source aidl 0
+[ 96% 68703/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.system javac
+[ 96% 68704/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.module_lib aidl 1
+[ 96% 68705/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.system aidl 1
+[ 96% 68706/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os aidl
+[ 96% 68707/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.module_lib aidl 0
+[ 96% 68708/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os turbine
+[ 96% 68709/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os for turbine
+[ 97% 68710/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.system aidl 0
+[ 97% 68711/70835] //packages/modules/Connectivity/Tethering/common/TetheringLib:framework-tethering.stubs.system d8
+[ 97% 68712/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os javac
+[ 97% 68713/70835] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar turbine
+[ 97% 68714/70835] //packages/modules/Wifi/framework:framework-wifi-pre-jarjar for turbine
+[ 97% 68715/70835] //packages/modules/Wifi/framework:framework-wifi.impl turbine
+[ 97% 68716/70835] //packages/modules/Wifi/framework:framework-wifi.impl for turbine
+[ 97% 68717/70835] //packages/modules/Wifi/framework:framework-wifi.impl jarjar
+[ 97% 68718/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os aidl [apex10000]
+[ 97% 68719/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os turbine [apex10000]
+[ 97% 68720/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os for turbine [apex10000]
+[ 97% 68721/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os javac [apex10000]
+[ 97% 68722/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os aidl [apex30]
+[ 97% 68723/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os turbine [apex30]
+[ 97% 68724/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os for turbine [apex30]
+[ 97% 68725/70835] //packages/modules/Wifi/framework:framework-wifi turbine [apex30]
+[ 97% 68726/70835] //packages/modules/Wifi/framework:framework-wifi for turbine [apex30]
+[ 97% 68727/70835] //packages/modules/Wifi/framework:framework-wifi jarjar [apex30]
+[ 97% 68728/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/classes-header.jar
+[ 97% 68729/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source metalava merged
+[ 97% 68730/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.module_lib metalava merged
+[ 97% 68731/70835] //packages/modules/Wifi/framework:framework-wifi.stubs turbine
+[ 97% 68732/70835] //packages/modules/Wifi/framework:framework-wifi.stubs for turbine
+[ 97% 68733/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.source.system metalava merged
+[ 97% 68734/70835] //packages/modules/Wifi/framework:framework-wifi.stubs javac
+[ 97% 68735/70835] //packages/modules/Wifi/apex:com.android.wifi-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 97% 68736/70835] //packages/modules/Wifi/framework:framework-wifi javac [apex30]
+[ 97% 68737/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.module_lib turbine
+[ 97% 68738/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.module_lib for turbine
+[ 97% 68739/70835] //frameworks/base:framework-updatable-stubs-module_libs_api for turbine
+[ 97% 68740/70835] //frameworks/base:android-non-updatable.stubs turbine
+[ 97% 68741/70835] //packages/modules/Wifi/framework:framework-wifi.stubs d8
+[ 97% 68742/70835] //frameworks/base:android-non-updatable.stubs for turbine
+[ 97% 68743/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.system turbine
+[ 97% 68744/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.system for turbine
+[ 97% 68745/70835] //frameworks/base:android_stubs_current for turbine
+[ 97% 68746/70835] //frameworks/base/packages/ExtShared:ExtShared javac
+[ 97% 68747/70835] Copy: out/target/common/obj/APPS/ExtShared_intermediates/classes.jar
+[ 97% 68748/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExtShared_intermediates/classes.jar
+[ 97% 68749/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.system javac
+[ 97% 68750/70835] //frameworks/base/packages/InputDevices:InputDevices javac
+[ 97% 68751/70835] Copy: out/target/common/obj/APPS/InputDevices_intermediates/classes.jar
+[ 97% 68752/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/InputDevices_intermediates/classes.jar
+== STATS 19:05:25Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  102G   44G  70% /
+/dev/root       146G  102G   45G  70% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4460        4450          52        7078       11149
+Mem:           15988        4419        4630          52        6939       11190
 Swap:              0           0           0
