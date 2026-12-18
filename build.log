@@ -56479,9 +56479,1133 @@ warning: argument unused during compilation: '-enable-trivial-auto-var-init-zero
 [ 72% 51276/70835] //packages/modules/StatsD/statsd:statsd clang++ src/state/StateManager.cpp [com.android.os.statsd]
 [ 72% 51277/70835] //packages/modules/StatsD/statsd:statsd clang++ src/stats_log_util.cpp [com.android.os.statsd]
 [ 72% 51278/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/statsd_metadata.pb.cc [com.android.os.statsd]
-== STATS 17:55:29Z
+[ 72% 51279/70835] //packages/modules/StatsD/statsd:statsd clang++ src/StatsLogProcessor.cpp [com.android.os.statsd]
+[ 72% 51280/70835] //packages/modules/StatsD/statsd:statsd clang++ src/storage/StorageManager.cpp [com.android.os.statsd]
+[ 72% 51281/70835] //packages/modules/StatsD/statsd:statsd clang++ src/StatsService.cpp [com.android.os.statsd]
+[ 72% 51282/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/statsd_config.pb.cc [com.android.os.statsd]
+[ 72% 51283/70835] //packages/modules/StatsD/statsd:statsd clang++ src/utils/MultiConditionTrigger.cpp [com.android.os.statsd]
+[ 72% 51284/70835] //packages/modules/StatsD/statsd:statsd clang++ src/subscriber/IncidentdReporter.cpp [com.android.os.statsd]
+[ 72% 51285/70835] //packages/modules/NetworkStack:statsprotos protoc
+[ 72% 51286/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/uid_data.pb.cc [com.android.os.statsd]
+[ 72% 51287/70835] //external/strace:strace clang access.c
+[ 72% 51288/70835] //external/strace:strace clang affinity.c
+[ 72% 51289/70835] //external/strace:strace clang aio.c
+[ 72% 51290/70835] //packages/modules/StatsD/statsd:statsd clang++ src/subscriber/SubscriberReporter.cpp [com.android.os.statsd]
+[ 72% 51291/70835] //external/strace:strace clang bind.c
+[ 72% 51292/70835] //external/strace:strace clang bjm.c
+[ 72% 51293/70835] //external/strace:strace clang basic_filters.c
+[ 72% 51294/70835] //external/strace:strace clang block.c
+[ 72% 51295/70835] //external/strace:strace clang bpf_filter.c
+[ 72% 51296/70835] //external/strace:strace clang bpf_seccomp_filter.c
+[ 72% 51297/70835] //external/strace:strace clang bpf.c
+[ 72% 51298/70835] //external/strace:strace clang bpf_sock_filter.c
+[ 72% 51299/70835] //external/strace:strace clang cacheflush.c
+[ 72% 51300/70835] //external/strace:strace clang capability.c
+[ 72% 51301/70835] //external/strace:strace clang chdir.c
+[ 72% 51302/70835] //external/strace:strace clang chmod.c
+[ 72% 51303/70835] //external/strace:strace clang btrfs.c
+[ 72% 51304/70835] //external/strace:strace clang copy_file_range.c
+[ 72% 51305/70835] //external/strace:strace clang clone.c
+[ 72% 51306/70835] //external/strace:strace clang delay.c
+[ 72% 51307/70835] //external/strace:strace clang count.c
+[ 72% 51308/70835] //external/strace:strace clang dirent.c
+[ 72% 51309/70835] //external/strace:strace clang desc.c
+[ 72% 51310/70835] //external/strace:strace clang dirent64.c
+[ 72% 51311/70835] //external/strace:strace clang dyxlat.c
+[ 72% 51312/70835] //external/strace:strace clang dm.c
+[ 72% 51313/70835] //external/strace:strace clang epoll.c
+[ 72% 51314/70835] //external/strace:strace clang error_prints.c
+[ 72% 51315/70835] //external/strace:strace clang evdev_mpers.c
+[ 72% 51316/70835] //external/strace:strace clang evdev.c
+[ 72% 51317/70835] //system/core/storaged:storaged clang++ main.cpp
+[ 72% 51318/70835] //external/strace:strace clang eventfd.c
+[ 72% 51319/70835] //external/strace:strace clang fadvise.c
+[ 72% 51320/70835] //external/strace:strace clang fallocate.c
+[ 72% 51321/70835] //external/strace:strace clang execve.c
+[ 72% 51322/70835] //external/strace:strace clang fchownat.c
+[ 72% 51323/70835] //external/strace:strace clang fanotify.c
+[ 72% 51324/70835] //external/strace:strace clang fcntl.c
+[ 72% 51325/70835] //external/strace:strace clang fetch_bpf_fprog.c
+[ 72% 51326/70835] //external/strace:strace clang fetch_indirect_syscall_args.c
+[ 72% 51327/70835] //external/strace:strace clang fetch_struct_flock.c
+[ 72% 51328/70835] //external/strace:strace clang fetch_struct_keyctl_kdf_params.c
+[ 72% 51329/70835] //external/strace:strace clang fetch_struct_mmsghdr.c
+[ 72% 51330/70835] //external/strace:strace clang fetch_struct_msghdr.c
+[ 72% 51331/70835] //external/strace:strace clang fetch_struct_stat.c
+[ 72% 51332/70835] //external/strace:strace clang fetch_struct_stat64.c
+[ 72% 51333/70835] //external/strace:strace clang fetch_struct_statfs.c
+[ 72% 51334/70835] //external/strace:strace clang fetch_struct_xfs_quotastat.c
+[ 72% 51335/70835] //external/strace:strace clang file_handle.c
+[ 72% 51336/70835] //external/strace:strace clang file_ioctl.c
+[ 72% 51337/70835] //external/strace:strace clang flock.c
+[ 72% 51338/70835] //external/strace:strace clang fstatfs.c
+[ 72% 51339/70835] //external/strace:strace clang filter_qualify.c
+[ 72% 51340/70835] //external/strace:strace clang fstatfs64.c
+[ 72% 51341/70835] //external/strace:strace clang fs_x_ioctl.c
+[ 72% 51342/70835] //external/strace:strace clang getcpu.c
+[ 72% 51343/70835] //external/strace:strace clang futex.c
+[ 72% 51344/70835] //external/strace:strace clang getcwd.c
+[ 72% 51345/70835] //external/strace:strace clang getpagesize.c
+[ 72% 51346/70835] //external/strace:strace clang getrandom.c
+[ 72% 51347/70835] //external/strace:strace clang get_robust_list.c
+[ 72% 51348/70835] //external/strace:strace clang hdio.c
+[ 72% 51349/70835] //external/strace:strace clang hostname.c
+[ 72% 51350/70835] //external/strace:strace clang inotify_ioctl.c
+[ 72% 51351/70835] //external/strace:strace clang inotify.c
+[ 72% 51352/70835] //external/strace:strace clang ioperm.c
+[ 72% 51353/70835] //external/strace:strace clang io.c
+[ 72% 51354/70835] //external/strace:strace clang ioctl.c
+[ 72% 51355/70835] //external/strace:strace clang iopl.c
+[ 72% 51356/70835] //external/strace:strace clang ioprio.c
+[ 72% 51357/70835] //external/strace:strace clang ipc.c
+[ 72% 51358/70835] //external/strace:strace clang ipc_msgctl.c
+[ 72% 51359/70835] //external/strace:strace clang ipc_msg.c
+[ 72% 51360/70835] //external/strace:strace clang ipc_sem.c
+[ 72% 51361/70835] //external/strace:strace clang ipc_shm.c
+[ 72% 51362/70835] //external/strace:strace clang ipc_shmctl.c
+[ 72% 51363/70835] //external/strace:strace clang kcmp.c
+[ 72% 51364/70835] //packages/modules/StatsD/statsd:statsd clang++ src/main.cpp [com.android.os.statsd]
+[ 72% 51365/70835] //external/strace:strace clang kvm.c
+[ 72% 51366/70835] //external/strace:strace clang ldt.c
+[ 72% 51367/70835] //external/strace:strace clang kexec.c
+[ 72% 51368/70835] //external/strace:strace clang listen.c
+[ 72% 51369/70835] //external/strace:strace clang keyctl.c
+[ 72% 51370/70835] //external/strace:strace clang link.c
+[ 72% 51371/70835] //external/strace:strace clang lookup_dcookie.c
+[ 72% 51372/70835] //external/strace:strace clang lseek.c
+[ 72% 51373/70835] //external/strace:strace clang membarrier.c
+[ 72% 51374/70835] //external/strace:strace clang loop.c
+[ 72% 51375/70835] //external/strace:strace clang memfd_create.c
+[ 72% 51376/70835] //external/strace:strace clang mem.c
+[ 72% 51377/70835] //external/strace:strace clang mknod.c
+[ 72% 51378/70835] //external/strace:strace clang mmap_notify.c
+[ 72% 51379/70835] //external/strace:strace clang mmap_cache.c
+[ 72% 51380/70835] //external/strace:strace clang mount.c
+[ 72% 51381/70835] //external/strace:strace clang mmsghdr.c
+[ 72% 51382/70835] //external/strace:strace clang mq.c
+[ 72% 51383/70835] //external/strace:strace clang nbd_ioctl.c
+[ 72% 51384/70835] //external/strace:strace clang mtd.c
+[ 72% 51385/70835] //external/strace:strace clang msghdr.c
+[ 72% 51386/70835] //external/strace:strace clang netlink_crypto.c
+[ 72% 51387/70835] //external/strace:strace clang netlink.c
+[ 72% 51388/70835] //external/strace:strace clang netlink_inet_diag.c
+[ 72% 51389/70835] //external/strace:strace clang netlink_kobject_uevent.c
+[ 72% 51390/70835] //external/strace:strace clang net.c
+[ 72% 51391/70835] //external/strace:strace clang netlink_netfilter.c
+[ 72% 51392/70835] //external/strace:strace clang netlink_netlink_diag.c
+[ 72% 51393/70835] //external/strace:strace clang netlink_packet_diag.c
+[ 72% 51394/70835] //external/strace:strace clang netlink_selinux.c
+[ 72% 51395/70835] //external/strace:strace clang netlink_route.c
+[ 72% 51396/70835] //external/strace:strace clang netlink_sock_diag.c
+[ 72% 51397/70835] //external/strace:strace clang netlink_unix_diag.c
+[ 72% 51398/70835] //external/strace:strace clang netlink_smc_diag.c
+[ 72% 51399/70835] //external/strace:strace clang nsfs.c
+[ 72% 51400/70835] //external/strace:strace clang number_set.c
+[ 72% 51401/70835] //external/strace:strace clang nlattr.c
+[ 72% 51402/70835] //external/strace:strace clang numa.c
+[ 72% 51403/70835] //external/strace:strace clang oldstat.c
+[ 72% 51404/70835] //external/strace:strace clang open.c
+[ 72% 51405/70835] //external/strace:strace clang perf_ioctl.c
+[ 72% 51406/70835] //external/strace:strace clang perf.c
+[ 72% 51407/70835] //external/strace:strace clang personality.c
+[ 72% 51408/70835] //external/strace:strace clang pathtrace.c
+[ 72% 51409/70835] //external/strace:strace clang pkeys.c
+[ 72% 51410/70835] //external/strace:strace clang print_aio_sigset.c
+[ 72% 51411/70835] //external/strace:strace clang poll.c
+[ 72% 51412/70835] //external/strace:strace clang prctl.c
+[ 72% 51413/70835] //external/strace:strace clang print_dev_t.c
+[ 72% 51414/70835] //external/strace:strace clang print_group_req.c
+[ 72% 51415/70835] //external/strace:strace clang print_ifindex.c
+[ 72% 51416/70835] //external/strace:strace clang print_mac.c
+[ 72% 51417/70835] //external/strace:strace clang print_mq_attr.c
+[ 72% 51418/70835] //external/strace:strace clang print_msgbuf.c
+[ 72% 51419/70835] //external/strace:strace clang print_sigevent.c
+[ 72% 51420/70835] //external/strace:strace clang print_sg_req_info.c
+[ 72% 51421/70835] //external/strace:strace clang print_statfs.c
+[ 72% 51422/70835] //external/strace:strace clang print_time.c
+[ 72% 51423/70835] //external/strace:strace clang print_struct_stat.c
+[ 72% 51424/70835] //external/strace:strace clang print_timex.c
+[ 72% 51425/70835] //external/strace:strace clang printmode.c
+[ 72% 51426/70835] //external/strace:strace clang print_timeval.c
+[ 72% 51427/70835] //external/strace:strace clang print_timespec.c
+[ 72% 51428/70835] //external/strace:strace clang printrusage.c
+[ 72% 51429/70835] //external/strace:strace clang process_vm.c
+[ 72% 51430/70835] //external/strace:strace clang process.c
+[ 72% 51431/70835] //external/strace:strace clang ptp.c
+[ 72% 51432/70835] //external/strace:strace clang printsiginfo.c
+[ 72% 51433/70835] //external/strace:strace clang readlink.c
+[ 72% 51434/70835] //external/strace:strace clang readahead.c
+[ 72% 51435/70835] //external/strace:strace clang reboot.c
+[ 72% 51436/70835] //external/strace:strace clang quota.c
+[ 72% 51437/70835] //external/strace:strace clang renameat.c
+[ 72% 51438/70835] //external/strace:strace clang retval.c
+[ 72% 51439/70835] //external/strace:strace clang rtc.c
+[ 72% 51440/70835] //external/strace:strace clang resource.c
+[ 72% 51441/70835] //external/strace:strace clang rtnl_addr.c
+[ 72% 51442/70835] //external/strace:strace clang rtnl_dcb.c
+[ 72% 51443/70835] //external/strace:strace clang rtnl_addrlabel.c
+[ 72% 51444/70835] //external/strace:strace clang rtnl_neigh.c
+[ 72% 51445/70835] //external/strace:strace clang rtnl_mdb.c
+[ 72% 51446/70835] //external/strace:strace clang rtnl_neightbl.c
+[ 72% 51447/70835] //external/strace:strace clang rtnl_link.c
+[ 72% 51448/70835] //external/strace:strace clang rtnl_netconf.c
+[ 72% 51449/70835] //external/strace:strace clang rtnl_nsid.c
+[ 72% 51450/70835] //external/strace:strace clang rtnl_route.c
+[ 72% 51451/70835] //external/strace:strace clang rtnl_tc_action.c
+[ 72% 51452/70835] //external/strace:strace clang rtnl_rule.c
+[ 72% 51453/70835] //external/strace:strace clang rt_sigframe.c
+[ 72% 51454/70835] //external/strace:strace clang rt_sigreturn.c
+[ 72% 51455/70835] //external/strace:strace clang rtnl_tc.c
+[ 72% 51456/70835] //external/strace:strace clang seccomp.c
+[ 72% 51457/70835] //external/strace:strace clang sched.c
+[ 72% 51458/70835] //external/strace:strace clang scsi.c
+[ 72% 51459/70835] //external/strace:strace clang sendfile.c
+[ 72% 51460/70835] //external/strace:strace clang shutdown.c
+[ 72% 51461/70835] //external/strace:strace clang sigaltstack.c
+[ 72% 51462/70835] //external/strace:strace clang sg_io_v3.c
+[ 72% 51463/70835] //external/strace:strace clang sg_io_v4.c
+[ 72% 51464/70835] //external/strace:strace clang sigreturn.c
+[ 72% 51465/70835] //external/strace:strace clang signalfd.c
+[ 72% 51466/70835] //external/strace:strace clang signal.c
+[ 72% 51467/70835] //external/strace:strace clang socketcall.c
+[ 72% 51468/70835] //external/strace:strace clang sock.c
+[ 72% 51469/70835] //external/strace:strace clang sram_alloc.c
+[ 72% 51470/70835] //external/strace:strace clang stat.c
+[ 72% 51471/70835] //external/strace:strace clang sockaddr.c
+[ 72% 51472/70835] //external/strace:strace clang stat64.c
+[ 72% 51473/70835] //external/strace:strace clang statfs.c
+[ 72% 51474/70835] //external/strace:strace clang statfs64.c
+[ 72% 51475/70835] //external/strace:strace clang socketutils.c
+[ 72% 51476/70835] //external/strace:strace clang statx.c
+[ 72% 51477/70835] //external/strace:strace clang string_to_uint.c
+[ 72% 51478/70835] //external/strace:strace clang swapon.c
+[ 72% 51479/70835] //external/strace:strace clang sync_file_range.c
+[ 72% 51480/70835] //external/strace:strace clang sync_file_range2.c
+[ 72% 51481/70835] //external/strace:strace clang sysinfo.c
+[ 72% 51482/70835] //external/strace:strace clang sysctl.c
+[ 72% 51483/70835] //external/strace:strace clang syslog.c
+[ 72% 51484/70835] //external/strace:strace clang sysmips.c
+[ 72% 51485/70835] //external/strace:strace clang syscall.c
+[ 72% 51486/70835] //external/strace:strace clang term.c
+[ 72% 51487/70835] //external/strace:strace clang time.c
+[ 72% 51488/70835] //external/strace:strace clang times.c
+[ 72% 51489/70835] //external/strace:strace clang truncate.c
+[ 72% 51490/70835] //external/strace:strace clang ubi.c
+[ 72% 51491/70835] //external/strace:strace clang ucopy.c
+[ 72% 51492/70835] //external/strace:strace clang uid16.c
+[ 72% 51493/70835] //external/strace:strace clang strace.c
+[ 72% 51494/70835] //external/strace:strace clang umask.c
+[ 72% 51495/70835] //external/strace:strace clang uid.c
+[ 72% 51496/70835] //external/strace:strace clang umount.c
+[ 72% 51497/70835] //external/strace:strace clang uname.c
+[ 72% 51498/70835] //external/strace:strace clang upeek.c
+[ 72% 51499/70835] //external/strace:strace clang upoke.c
+[ 72% 51500/70835] //external/strace:strace clang ustat.c
+[ 72% 51501/70835] //external/strace:strace clang userfaultfd.c
+[ 72% 51502/70835] //external/strace:strace clang utime.c
+[ 72% 51503/70835] //external/strace:strace clang utimes.c
+[ 72% 51504/70835] //external/strace:strace clang wait.c
+[ 72% 51505/70835] //external/strace:strace clang xattr.c
+[ 72% 51506/70835] //external/strace:strace clang xmalloc.c
+[ 72% 51507/70835] compile out/soong/.primary/symbol_inject/obj/symbol_inject.a
+[ 72% 51508/70835] //external/strace:strace clang util.c
+[ 72% 51509/70835] //build/soong/cc/symbolfile:symbolfile python library archive [linux_glibc]
+[ 72% 51510/70835] //build/soong/cc/ndkstubgen:ndkstubgen host python archive [linux_glibc]
+[ 72% 51511/70835] //build/soong/cc/ndkstubgen:ndkstubgen install ndkstubgen [linux_glibc]
+[ 72% 51512/70835] //bionic/libc:syscalls-arm.S write genrule.sbox.textproto
+[ 72% 51513/70835] //external/strace:strace clang xlat.c
+[ 72% 51514/70835] //system/tools/sysprop:sysprop_api_checker protoc sysprop.proto [linux_glibc]
+[ 72% 51515/70835] //external/strace:strace clang v4l2.c
+[ 72% 51516/70835] link out/soong/.primary/symbol_inject/obj/a.out
+[ 72% 51517/70835] cp out/soong/host/linux-x86/bin/symbol_inject
+[ 72% 51518/70835] //frameworks/base/tools/aapt:aapt inject version symbol [linux_glibc]
+[ 72% 51519/70835] //frameworks/base/tools/aapt:aapt install aapt [linux_glibc]
+[ 72% 51520/70835] //bionic/libc:syscalls-arm.S generate syscalls-arm.S
+[ 72% 51521/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation verify <uses-library>
+[ 72% 51522/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager verify <uses-library>
+[ 72% 51523/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService verify <uses-library>
+[ 72% 51524/70835] //frameworks/base/packages/ExtShared:ExtShared verify <uses-library>
+[ 72% 51525/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider verify <uses-library>
+[ 72% 51526/70835] //frameworks/base/packages/FusedLocation:FusedLocation verify <uses-library>
+[ 72% 51527/70835] //system/tools/sysprop:sysprop_api_checker clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
+[ 72% 51528/70835] //frameworks/base/packages/InputDevices:InputDevices verify <uses-library>
+[ 72% 51529/70835] //frameworks/base/packages/LocalTransport:LocalTransport verify <uses-library>
+[ 72% 51530/70835] //packages/providers/MediaProvider:MediaProvider verify <uses-library>
+[ 72% 51531/70835] //packages/providers/MediaProvider:MediaProvider verify <uses-library> [apex30]
+[ 72% 51532/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy verify <uses-library>
+[ 72% 51533/70835] //packages/modules/NetworkStack:NetworkStack verify <uses-library>
+[ 72% 51534/70835] //packages/modules/Wifi/OsuLogin:OsuLogin verify <uses-library> [apex30]
+[ 72% 51535/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor verify <uses-library>
+[ 72% 51536/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller verify <uses-library>
+[ 72% 51537/70835] //packages/modules/Permission/PermissionController:PermissionController verify <uses-library> [apex30]
+[ 72% 51538/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler verify <uses-library>
+[ 72% 51539/70835] //frameworks/base/packages/services/Proxy:ProxyHandler verify <uses-library>
+[ 72% 51540/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources verify <uses-library> [apex30]
+[ 72% 51541/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources verify <uses-library> [apex30]
+[ 72% 51542/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider verify <uses-library>
+[ 72% 51543/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup verify <uses-library>
+[ 72% 51544/70835] //frameworks/base/packages/SoundPicker:SoundPicker verify <uses-library>
+[ 72% 51545/70835] //frameworks/base/packages/Shell:Shell verify <uses-library>
+[ 72% 51546/70835] //frameworks/base/packages/StatementService:StatementService verify <uses-library>
+[ 72% 51547/70835] //packages/modules/Connectivity/Tethering:Tethering verify <uses-library> [apex30]
+[ 72% 51548/70835] //frameworks/base/packages/SystemUI:SystemUI verify <uses-library>
+[ 72% 51549/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs verify <uses-library>
+[ 72% 51550/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs verify <uses-library>
+[ 72% 51551/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup verify <uses-library>
+[ 72% 51552/70835] //bionic/libc:libc_syscalls clang syscalls-arm.S
+[ 72% 51553/70835] //frameworks/base/tools/aapt2:aapt2 inject version symbol [linux_glibc]
+[ 72% 51554/70835] //bionic/libc:libc_syscalls clang syscalls-arm.S [apex10000]
+[ 72% 51555/70835] //bionic/libc:libc static link libc.a
+[ 72% 51556/70835] //frameworks/base/tools/aapt2:aapt2 install aapt2 [linux_glibc]
+[ 72% 51557/70835] target Prebuilt: libc (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libc_intermediates/libc.a)
+[ 72% 51558/70835] //bionic/libc:libc static link libc.a [apex10000]
+[ 72% 51559/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager aapt2 compile frameworks/base/packages/CompanionDeviceManager/res
+[ 72% 51560/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation aapt2 compile frameworks/base/packages/BackupRestoreConfirmation/res
+[ 72% 51561/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager resource file list
+[ 72% 51562/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation resource file list
+[ 72% 51563/70835] //frameworks/base/packages/ExtShared:ExtShared aapt2 compile frameworks/base/packages/ExtShared/res
+[ 72% 51564/70835] //frameworks/base/packages/ExtShared:ExtShared resource file list
+[ 72% 51565/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService aapt2 compile frameworks/base/packages/DynamicSystemInstallationService/res
+[ 72% 51566/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider aapt2 compile frameworks/base/packages/ExternalStorageProvider/res
+[ 72% 51567/70835] host Prebuilt: aapt2 (out/host/linux-x86/obj/EXECUTABLES/aapt2_intermediates/aapt2)
+[ 72% 51568/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService resource file list
+[ 72% 51569/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider resource file list
+[ 72% 51570/70835] //frameworks/base/packages/FusedLocation:FusedLocation aapt2 compile frameworks/base/packages/FusedLocation/res
+[ 72% 51571/70835] //frameworks/base/packages/FusedLocation:FusedLocation resource file list
+[ 72% 51572/70835] //frameworks/base/packages/InputDevices:InputDevices aapt2 compile frameworks/base/packages/InputDevices/res
+[ 72% 51573/70835] //frameworks/base/packages/InputDevices:InputDevices aapt2 compile frameworks/base/packages/InputDevices/res 2
+[ 72% 51574/70835] //frameworks/base/packages/InputDevices:InputDevices resource file list
+[ 72% 51575/70835] //packages/providers/MediaProvider:MediaProvider aapt2 compile packages/providers/MediaProvider/res 2
+[ 72% 51576/70835] Install: out/host/linux-x86/bin/aapt2
+[ 72% 51577/70835] //packages/providers/MediaProvider:MediaProvider aapt2 compile packages/providers/MediaProvider/res 2 [apex30]
+[ 72% 51578/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib aapt2 compile packages/modules/NetworkStack/res
+[ 72% 51579/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib resource file list
+[ 72% 51580/70835] //packages/providers/MediaProvider:MediaProvider aapt2 compile packages/providers/MediaProvider/res
+[ 72% 51581/70835] //packages/providers/MediaProvider:MediaProvider aapt2 compile packages/providers/MediaProvider/res [apex30]
+[ 72% 51582/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor aapt2 compile frameworks/base/packages/services/PacProcessor/res
+[ 72% 51583/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor resource file list
+[ 72% 51584/70835] //packages/modules/Wifi/OsuLogin:OsuLogin aapt2 compile packages/modules/Wifi/OsuLogin/res [apex30]
+[ 72% 51585/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller aapt2 compile frameworks/base/packages/PackageInstaller/res
+[ 72% 51586/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller aapt2 compile frameworks/base/packages/PackageInstaller/res 2
+[ 72% 51587/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller aapt2 compile frameworks/base/packages/PackageInstaller/res 3
+[ 72% 51588/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 compile packages/modules/Permission/PermissionController/res [apex30]
+[ 72% 51589/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 compile packages/modules/Permission/PermissionController/res 2 [apex30]
+[ 72% 51590/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib aapt2 link
+[ 72% 51591/70835] //packages/modules/NetworkStack:NetworkStack overlay resource file list
+[ 72% 51592/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 compile packages/modules/Permission/PermissionController/res 3 [apex30]
+[ 72% 51593/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 compile packages/modules/Permission/PermissionController/res 5 [apex30]
+[ 72% 51594/70835] //packages/modules/NetworkStack:NetworkStack aapt2 link
+[ 72% 51595/70835] //packages/modules/Permission/PermissionController:PermissionController aapt2 compile packages/modules/Permission/PermissionController/res 4 [apex30]
+[ 72% 51596/70835] Copy: out/target/common/obj/APPS/NetworkStack_intermediates/package-export.apk
+[ 72% 51597/70835] //frameworks/base/packages/services/Proxy:ProxyHandler aapt2 compile frameworks/base/packages/services/Proxy/res
+[ 72% 51598/70835] //frameworks/base/packages/services/Proxy:ProxyHandler resource file list
+[ 72% 51599/70835] //system/tools/sysprop:sysprop_api_checker clang++ Common.cpp [linux_glibc]
+[ 72% 51600/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler aapt2 compile frameworks/base/packages/PrintSpooler/res
+[ 72% 51601/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler aapt2 compile frameworks/base/packages/PrintSpooler/res 2
+[ 72% 51602/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources aapt2 compile packages/modules/Connectivity/service/ServiceConnectivityResources/res [apex30]
+[ 72% 51603/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources aapt2 compile packages/modules/Wifi/service/ServiceWifiResources/res 2 [apex30]
+[ 72% 51604/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources resource file list [apex30]
+[ 72% 51605/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources aapt2 compile packages/modules/Wifi/service/ServiceWifiResources/res [apex30]
+[ 72% 51606/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources aapt2 compile packages/modules/Wifi/service/ServiceWifiResources/res 3 [apex30]
+[ 72% 51607/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources resource file list [apex30]
+[ 72% 51608/70835] //frameworks/base/packages/SettingsLib:SettingsLib aapt2 compile frameworks/base/packages/SettingsLib/res
+[ 72% 51609/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference aapt2 compile frameworks/base/packages/SettingsLib/ActionButtonsPreference/res
+[ 72% 51610/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon aapt2 compile frameworks/base/packages/SettingsLib/AdaptiveIcon/res
+[ 72% 51611/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference aapt2 compile frameworks/base/packages/SettingsLib/AppPreference/res
+[ 72% 51612/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference aapt2 compile frameworks/base/packages/SettingsLib/AppPreference/res [apex30]
+[ 72% 51613/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference aapt2 compile frameworks/base/packages/SettingsLib/BannerMessagePreference/res
+[ 72% 51614/70835] //frameworks/base/packages/SettingsLib:SettingsLib aapt2 compile frameworks/base/packages/SettingsLib/res 3
+[ 72% 51615/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference aapt2 compile frameworks/base/packages/SettingsLib/BarChartPreference/res
+[ 72% 51616/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference aapt2 compile frameworks/base/packages/SettingsLib/BarChartPreference/res [apex30]
+[ 72% 51617/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity aapt2 compile frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/res
+[ 72% 51618/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity aapt2 compile frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity/res [apex30]
+[ 72% 51619/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets aapt2 compile frameworks/base/packages/SettingsLib/EntityHeaderWidgets/res
+[ 72% 51620/70835] //packages/modules/Connectivity/service/ServiceConnectivityResources:ServiceConnectivityResources aapt2 link [apex30]
+[ 72% 51621/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Connectivity/service/ServiceConnectivityResources/ServiceConnectivityResources/android_common_apex30/ServiceConnectivityResources-unsigned.apk out/soong/.intermediates/packages/modules/Connectivity/service/ServiceConnectivityResources/ServiceConnectivityResources/android_common_apex30/package-res.apk
+[ 72% 51622/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference aapt2 compile frameworks/base/packages/SettingsLib/FooterPreference/res [apex30]
+[ 72% 51623/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference aapt2 compile frameworks/base/packages/SettingsLib/FooterPreference/res
+[ 72% 51624/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils aapt2 compile frameworks/base/packages/SettingsLib/HelpUtils/res
+[ 72% 51625/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils resource file list
+[ 72% 51626/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference aapt2 compile frameworks/base/packages/SettingsLib/IllustrationPreference/res
+[ 72% 51627/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference aapt2 compile frameworks/base/packages/SettingsLib/LayoutPreference/res
+[ 72% 51628/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference aapt2 compile frameworks/base/packages/SettingsLib/LayoutPreference/res [apex30]
+[ 72% 51629/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils aapt2 compile frameworks/base/packages/SettingsLib/HelpUtils/res [apex30]
+[ 72% 51630/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils resource file list [apex30]
+[ 72% 51631/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar aapt2 compile frameworks/base/packages/SettingsLib/ProgressBar/res
+[ 72% 51632/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference aapt2 compile frameworks/base/packages/SettingsLib/MainSwitchPreference/res
+[ 72% 51633/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar aapt2 compile frameworks/base/packages/SettingsLib/ProgressBar/res [apex30]
+[ 72% 51634/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar resource file list
+[ 72% 51635/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference aapt2 compile frameworks/base/packages/SettingsLib/RadioButtonPreference/res
+[ 72% 51636/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar resource file list [apex30]
+[ 72% 51637/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference aapt2 compile frameworks/base/packages/SettingsLib/RadioButtonPreference/res [apex30]
+[ 72% 51638/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils aapt2 compile frameworks/base/packages/SettingsLib/RestrictedLockUtils/res
+[ 72% 51639/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils aapt2 compile frameworks/base/packages/SettingsLib/RestrictedLockUtils/res [apex30]
+[ 72% 51640/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget aapt2 compile frameworks/base/packages/SettingsLib/SearchWidget/res
+[ 72% 51641/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils resource file list
+[ 72% 51642/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils resource file list [apex30]
+[ 72% 51643/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget resource file list
+[ 72% 51644/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner aapt2 compile frameworks/base/packages/SettingsLib/SettingsSpinner/res
+[ 72% 51645/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme aapt2 compile frameworks/base/packages/SettingsLib/SettingsTheme/res
+[ 72% 51646/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme aapt2 compile frameworks/base/packages/SettingsLib/SettingsTheme/res [apex30]
+[ 72% 51647/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget aapt2 compile frameworks/base/packages/SettingsLib/SearchWidget/res [apex30]
+[ 72% 51648/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference aapt2 compile frameworks/base/packages/SettingsLib/TopIntroPreference/res
+[ 72% 51649/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget resource file list [apex30]
+[ 72% 51650/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference aapt2 compile frameworks/base/packages/SettingsLib/TwoTargetPreference/res
+[ 72% 51651/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference aapt2 compile frameworks/base/packages/SettingsLib/TwoTargetPreference/res [apex30]
+[ 72% 51652/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference aapt2 compile frameworks/base/packages/SettingsLib/UsageProgressBarPreference/res
+[ 72% 51653/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils aapt2 compile frameworks/base/packages/SettingsLib/Utils/res
+[ 72% 51654/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils aapt2 compile frameworks/base/packages/SettingsLib/Utils/res [apex30]
+[ 72% 51655/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils resource file list
+[ 72% 51656/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils resource file list [apex30]
+[ 72% 51657/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider aapt2 compile frameworks/base/packages/SettingsProvider/res 2
+[ 72% 51658/70835] //frameworks/base/packages/SettingsLib:SettingsLib aapt2 compile frameworks/base/packages/SettingsLib/res 2
+[ 72% 51659/70835] //frameworks/base/packages/StatementService:StatementService aapt2 compile frameworks/base/packages/StatementService/res
+[ 72% 51660/70835] //frameworks/base/packages/Shell:Shell aapt2 compile frameworks/base/packages/Shell/res
+[ 72% 51661/70835] //frameworks/base/packages/SoundPicker:SoundPicker aapt2 compile frameworks/base/packages/SoundPicker/res
+[ 72% 51662/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res-product
+[ 72% 51663/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider aapt2 compile frameworks/base/packages/SettingsProvider/res
+[ 72% 51664/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res-keyguard 2
+[ 72% 51665/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res-keyguard
+[ 72% 51666/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res
+[ 72% 51667/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 2
+[ 72% 51668/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 3
+[ 72% 51669/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 4
+[ 72% 51670/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 5
+[ 72% 51671/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 8
+[ 72% 51672/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 9
+[ 72% 51673/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 10
+[ 72% 51674/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 11
+[ 72% 51675/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 6
+[ 72% 51676/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 7
+[ 72% 51677/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 12
+[ 72% 51678/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 13
+[ 72% 51679/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib aapt2 compile frameworks/base/packages/SystemUI/animation/res
+[ 72% 51680/70835] //frameworks/base/packages/SystemUI/animation:SystemUIAnimationLib resource file list
+[ 72% 51681/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 15
+[ 72% 51682/70835] //packages/modules/Connectivity/Tethering:Tethering aapt2 compile packages/modules/Connectivity/Tethering/res [apex30]
+[ 72% 51683/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 14
+[ 72% 51684/70835] //packages/modules/Connectivity/Tethering:Tethering aapt2 compile packages/modules/Connectivity/Tethering/res 2 [apex30]
+[ 72% 51685/70835] //packages/modules/Connectivity/Tethering:Tethering aapt2 compile packages/modules/Connectivity/Tethering/res 3 [apex30]
+[ 72% 51686/70835] //packages/modules/Connectivity/Tethering:Tethering aapt2 compile packages/modules/Connectivity/Tethering/res 4 [apex30]
+[ 72% 51687/70835] //frameworks/base/packages/SystemUI:SystemUI-core aapt2 compile frameworks/base/packages/SystemUI/res 16
+[ 72% 51688/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib aapt2 compile packages/modules/Connectivity/Tethering/res 2 [apex30]
+[ 72% 51689/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib aapt2 compile packages/modules/Connectivity/Tethering/res 4 [apex30]
+[ 72% 51690/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib aapt2 compile packages/modules/Connectivity/Tethering/res 3 [apex30]
+[ 72% 51691/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib aapt2 compile packages/modules/Connectivity/Tethering/res [apex30]
+[ 72% 51692/70835] //device/google/atv/overlay/TvSettingsProviderOverlay:TvSettingsProviderOverlay aapt2 compile device/google/atv/overlay/TvSettingsProviderOverlay/res
+[ 72% 51693/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib resource file list [apex30]
+[ 72% 51694/70835] //device/google/atv/overlay/TvSettingsProviderOverlay:TvSettingsProviderOverlay resource file list
+[ 72% 51695/70835] //device/google/atv/overlay/TvWifiOverlay:TvWifiOverlay aapt2 compile device/google/atv/overlay/TvWifiOverlay/res
+[ 72% 51696/70835] //device/google/atv/overlay/TvWifiOverlay:TvWifiOverlay resource file list
+[ 72% 51697/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs aapt2 compile device/google/atv/FrameworkPackageStubs/res
+[ 72% 51698/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs resource file list
+[ 72% 51699/70835] //device/google/atv/overlay/TvFrameworkOverlay:TvFrameworkOverlay aapt2 compile device/google/atv/overlay/TvFrameworkOverlay/res
+[ 72% 51700/70835] //device/google/atv/overlay/TvFrameworkOverlay:TvFrameworkOverlay resource file list
+[ 72% 51701/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs aapt2 compile frameworks/base/packages/VpnDialogs/res
+[ 72% 51702/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs resource file list
+[ 72% 51703/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib aapt2 compile frameworks/opt/net/wifi/libs/WifiTrackerLib/res
+[ 72% 51704/70835] //frameworks/opt/net/wifi/libs/WifiTrackerLib:WifiTrackerLib aapt2 compile frameworks/opt/net/wifi/libs/WifiTrackerLib/res 2
+[ 72% 51705/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-rotary-lib/src/main/res [apex30]
+[ 72% 51706/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-rotary-lib/src/main/res-overlayable [apex30]
+[ 72% 51707/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aapt2 compile frameworks/base/libs/WindowManager/Shell/res
+[ 72% 51708/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aapt2 compile frameworks/base/libs/WindowManager/Shell/res 3
+[ 72% 51709/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-ui-lib/src/main/res-overlayable [apex30]
+[ 73% 51710/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-ui-lib/src/main/res-private [apex30]
+[ 73% 51711/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aapt2 compile frameworks/base/libs/WindowManager/Shell/res 2
+[ 73% 51712/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-ui-lib/src/main/res [apex30]
+[ 73% 51713/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources aapt2 compile packages/apps/Car/libs/car-ui-lib/car-ui-lib/src/main/res 2 [apex30]
+[ 73% 51714/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res
+[ 73% 51715/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 2
+[ 73% 51716/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 3
+[ 73% 51717/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 4
+[ 73% 51718/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 5
+[ 73% 51719/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 6
+[ 73% 51720/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 7
+[ 73% 51721/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 8
+[ 73% 51722/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 9
+[ 73% 51723/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 10
+[ 73% 51724/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 11
+[ 73% 51725/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 14
+[ 73% 51726/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 13
+[ 73% 51727/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 12
+[ 73% 51728/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 16
+[ 73% 51729/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 15
+[ 73% 51730/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 17
+[ 73% 51731/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 18
+[ 73% 51732/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 20
+[ 73% 51733/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 21
+[ 73% 51734/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 24
+[ 73% 51735/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 23
+[ 73% 51736/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 22
+[ 73% 51737/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 27
+[ 73% 51738/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 26
+[ 73% 51739/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 19
+[ 73% 51740/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 28
+[ 73% 51741/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 31
+[ 73% 51742/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 29
+[ 73% 51743/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 30
+[ 73% 51744/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 32
+[ 73% 51745/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 33
+[ 73% 51746/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 35
+[ 73% 51747/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 34
+[ 73% 51748/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 36
+[ 73% 51749/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 38
+[ 73% 51750/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 37
+[ 73% 51751/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 39
+[ 73% 51752/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 42
+[ 73% 51753/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 41
+[ 73% 51754/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 40
+[ 73% 51755/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 25
+[ 73% 51756/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 43
+[ 73% 51757/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 45
+[ 73% 51758/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 44
+[ 73% 51759/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 46
+[ 73% 51760/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 50
+[ 73% 51761/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 48
+[ 73% 51762/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 49
+[ 73% 51763/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 51
+[ 73% 51764/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 53
+[ 73% 51765/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 54
+[ 73% 51766/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 52
+[ 73% 51767/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 56
+[ 73% 51768/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 57
+[ 73% 51769/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 55
+[ 73% 51770/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 59
+[ 73% 51771/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 58
+[ 73% 51772/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 60
+[ 73% 51773/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 61
+[ 73% 51774/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 63
+[ 73% 51775/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 62
+[ 73% 51776/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 65
+[ 73% 51777/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 66
+[ 73% 51778/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 67
+[ 73% 51779/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 69
+[ 73% 51780/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 68
+[ 73% 51781/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 71
+[ 73% 51782/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 64
+[ 73% 51783/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 70
+[ 73% 51784/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 73
+[ 73% 51785/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 74
+[ 73% 51786/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 75
+[ 73% 51787/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 72
+[ 73% 51788/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 76
+[ 73% 51789/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 78
+[ 73% 51790/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 77
+[ 73% 51791/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 80
+[ 73% 51792/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 81
+[ 73% 51793/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 82
+[ 73% 51794/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 83
+[ 73% 51795/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 79
+[ 73% 51796/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 84
+[ 73% 51797/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 85
+[ 73% 51798/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 86
+[ 73% 51799/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 87
+[ 73% 51800/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 88
+[ 73% 51801/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 89
+[ 73% 51802/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 90
+[ 73% 51803/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 91
+[ 73% 51804/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 92
+[ 73% 51805/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 93
+[ 73% 51806/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 94
+[ 73% 51807/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 95
+[ 73% 51808/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 96
+[ 73% 51809/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 97
+[ 73% 51810/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 98
+[ 73% 51811/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 99
+[ 73% 51812/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 100
+[ 73% 51813/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 101
+[ 73% 51814/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 102
+[ 73% 51815/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 105
+[ 73% 51816/70835] //frameworks/libs/systemui/iconloaderlib:iconloader aapt2 compile frameworks/libs/systemui/iconloaderlib/res
+[ 73% 51817/70835] //frameworks/libs/systemui/iconloaderlib:iconloader aapt2 compile frameworks/libs/systemui/iconloaderlib/res [apex30]
+[ 73% 51818/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base aapt2 compile frameworks/libs/systemui/iconloaderlib/res
+[ 73% 51819/70835] //bionic/libc:libc_common_shared static link libc_common_shared.a
+[ 73% 51820/70835] //bionic/libc:libc link libc.so
+[ 73% 51821/70835] //bionic/libc:libc generate bss symbol order libc.so.symbol_order
+[ 73% 51822/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 103
+[ 73% 51823/70835] //bionic/libc:libc link libc.so
+[ 73% 51824/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 104
+[ 73% 51825/70835] Copy: out/target/product/eros-p1/symbols/system/lib/bootstrap/libc.so
+[ 73% 51826/70835] //bionic/libc:libc_common_shared static link libc_common_shared.a [apex10000]
+[ 73% 51827/70835] //bionic/libc:libc_nomalloc static link libc_nomalloc.a
+[ 73% 51828/70835] //bionic/libc:libc strip libc.so
+[ 73% 51829/70835] target Prebuilt: libc.bootstrap (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.bootstrap_intermediates/libc.bootstrap.so)
+[ 73% 51830/70835] //bionic/libc:libc_nomalloc static link libc_nomalloc.a [apex10000]
+[ 73% 51831/70835] //bionic/libc:libc link libc.so [apex10000]
+[ 73% 51832/70835] //bionic/libc:libc generate bss symbol order libc.so.symbol_order [apex10000]
+[ 73% 51833/70835] //bionic/libc:libc_syscalls clang syscalls-arm.S
+[ 73% 51834/70835] //bionic/libc:libc generate toc libc.so
+[ 73% 51835/70835] //bionic/libc:libc link libc.so [apex10000]
+[ 73% 51836/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.runtime/lib/bionic/libc.so
+[ 73% 51837/70835] //bionic/libc:libc strip libc.so [apex10000]
+[ 73% 51838/70835] //bionic/libc:libc_common_shared static link libc_common_shared.a
+[ 73% 51839/70835] //bionic/libc:libc_nomalloc static link libc_nomalloc.a
+[ 73% 51840/70835] target Prebuilt: libc.com.android.runtime (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.com.android.runtime_intermediates/libc.so)
+[ 73% 51841/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/lib/bionic/libc.so
+[ 73% 51842/70835] //bionic/libc:libc generate toc libc.so [apex10000]
+[ 73% 51843/70835] //bionic/libc:libc link libc.so
+[ 73% 51844/70835] //bionic/libc:libc generate bss symbol order libc.so.symbol_order
+[ 73% 51845/70835] //bionic/libm:libm link libm.so
+[ 73% 51846/70835] Copy: out/target/product/eros-p1/symbols/system/lib/bootstrap/libm.so
+[ 73% 51847/70835] //bionic/libm:libm link libm.so [apex10000]
+[ 73% 51848/70835] //bionic/libc:libc link libc.so
+[ 73% 51849/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.runtime/lib/bionic/libm.so
+[ 73% 51850/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libc.so
+[ 73% 51851/70835] //bionic/libm:libm strip libm.so
+[ 73% 51852/70835] //bionic/libc:libc strip libc.so
+[ 73% 51853/70835] target Prebuilt: libm.bootstrap (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libm.bootstrap_intermediates/libm.bootstrap.so)
+[ 73% 51854/70835] //bionic/libm:libm strip libm.so [apex10000]
+[ 73% 51855/70835] target Prebuilt: libc.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libc.recovery_intermediates/libc.recovery.so)
+[ 73% 51856/70835] target Prebuilt: libm.com.android.runtime (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libm.com.android.runtime_intermediates/libm.so)
+[ 73% 51857/70835] Install: out/target/product/eros-p1/system/lib/bootstrap/libm.so
+[ 73% 51858/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/lib/bionic/libm.so
+[ 73% 51859/70835] //bionic/libm:libm generate toc libm.so [apex10000]
+[ 73% 51860/70835] //bionic/libm:libm generate toc libm.so
+[ 73% 51861/70835] //bionic/libc:libc generate toc libc.so
+[ 73% 51862/70835] //external/lzma/C:liblzma link liblzma.so [apex10000]
+[ 73% 51863/70835] //external/lzma/C:liblzma strip liblzma.so [apex10000]
+[ 73% 51864/70835] //bionic/libm:libm link libm.so
+[ 73% 51865/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libm.so
+[ 73% 51866/70835] //external/lzma/C:liblzma generate toc liblzma.so [apex10000]
+[ 73% 51867/70835] //bionic/libm:libm strip libm.so
+[ 73% 51868/70835] target Prebuilt: libm.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libm.recovery_intermediates/libm.recovery.so)
+[ 73% 51869/70835] //bionic/libm:libm generate toc libm.so
+[ 73% 51870/70835] //bionic/linker:linker link linker
+[ 73% 51871/70835] //bionic/linker:linker prefix symbols linker
+[ 73% 51872/70835] Copy: out/target/product/eros-p1/symbols/system/bin/bootstrap/linker
+[ 73% 51873/70835] //bionic/linker:linker link linker [apex10000]
+[ 73% 51874/70835] //bionic/linker:linker prefix symbols linker [apex10000]
+[ 73% 51875/70835] //bionic/linker:linker strip linker
+[ 73% 51876/70835] target Prebuilt: linker (out/target/product/eros-p1/obj/EXECUTABLES/linker_intermediates/linker)
+[ 73% 51877/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.runtime/bin/linker
+[ 73% 51878/70835] Install: out/target/product/eros-p1/system/bin/bootstrap/linker
+[ 73% 51879/70835] Symlink: out/target/product/eros-p1/system/bin/bootstrap/linker_asan -> linker
+[ 73% 51880/70835] //external/lottie:lottie aapt2 compile external/lottie/lottie/src/main/res
+[ 73% 51881/70835] //bionic/linker:linker link linker
+[ 73% 51882/70835] //bionic/linker:linker strip linker [apex10000]
+[ 73% 51883/70835] target Prebuilt: linker.com.android.runtime (out/target/product/eros-p1/obj/EXECUTABLES/linker.com.android.runtime_intermediates/linker)
+[ 73% 51884/70835] //bionic/linker:linker prefix symbols linker
+[ 73% 51885/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/bin/linker
+[ 73% 51886/70835] Symlink: out/target/product/eros-p1/system/apex/com.android.runtime/bin/linker_asan -> linker
+[ 73% 51887/70835] //external/mdnsresponder:mdnsd link mdnsd
+[ 73% 51888/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mdnsd
+[ 73% 51889/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/linker
+[ 73% 51890/70835] //bionic/linker:linker strip linker
+[ 73% 51891/70835] target Prebuilt: linker.recovery (out/target/product/eros-p1/obj/EXECUTABLES/linker.recovery_intermediates/linker)
+[ 73% 51892/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/linker
+[ 73% 51893/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/linker_asan -> linker
+[ 73% 51894/70835] //external/mdnsresponder:mdnsd strip mdnsd
+[ 73% 51895/70835] target Prebuilt: mdnsd (out/target/product/eros-p1/obj/EXECUTABLES/mdnsd_intermediates/mdnsd)
+[ 73% 51896/70835] Install: out/target/product/eros-p1/system/bin/mdnsd
+[ 73% 51897/70835] //frameworks/base/core/res:remote-color-resources-compile-colors generate values_colors.arsc.flat
+[ 73% 51898/70835] //external/selinux/secilc:secilc link secilc
+[ 73% 51899/70835] Copy: out/target/product/eros-p1/symbols/system/bin/secilc
+[ 73% 51900/70835] //frameworks/base/core/res:remote-color-resources-compile-public generate values_public.arsc.flat
+[ 73% 51901/70835] //system/core/fs_mgr/libsnapshot:snapuserd link snapuserd
+[ 73% 51902/70835] //external/selinux/secilc:secilc strip secilc
+[ 73% 51903/70835] target Prebuilt: secilc (out/target/product/eros-p1/obj/EXECUTABLES/secilc_intermediates/secilc)
+[ 73% 51904/70835] Copy: out/target/product/eros-p1/symbols/system/bin/snapuserd
+[ 73% 51905/70835] //frameworks/base/core/res:remote-color-resources-apk generate remote-color-resources.apk
+[ 73% 51906/70835] Install: out/target/product/eros-p1/system/bin/secilc
+[ 73% 51907/70835] //frameworks/base/core/res:remote-color-resources-arsc generate remote_views_color_resources.arsc
+Archive:  out/soong/.intermediates/frameworks/base/core/res/remote-color-resources-apk/gen/remote-color-resources.apk
+ extracting: out/soong/.temp/sbox/dfd5e2aa43132e1da12f85868104b741e7ae7bc4/out/remote-color-resources-arsc/resources.arsc  
+Created out/soong/.temp/sbox/dfd5e2aa43132e1da12f85868104b741e7ae7bc4/out/res/raw/remote_views_color_resources.arsc
+[ 73% 51908/70835] //frameworks/base/core/res:remote-color-resources-arsc-zip generate remote_views_color_resources.zip
+[ 73% 51909/70835] //system/core/fs_mgr/libsnapshot:snapuserd strip snapuserd
+[ 73% 51910/70835] target Prebuilt: snapuserd (out/target/product/eros-p1/obj/EXECUTABLES/snapuserd_intermediates/snapuserd)
+[ 73% 51911/70835] Install: out/target/product/eros-p1/system/bin/snapuserd
+[ 73% 51912/70835] //system/tools/sysprop:sysprop_api_checker clang++ CodeWriter.cpp [linux_glibc]
+[ 73% 51913/70835] //system/tools/sysprop:sysprop_api_dump protoc sysprop.proto [linux_glibc]
+[ 73% 51914/70835] //system/tools/sysprop:sysprop_api_checker clang++ ApiCheckerMain.cpp [linux_glibc]
+[ 73% 51915/70835] //system/tools/sysprop:sysprop_api_checker clang++ ApiChecker.cpp [linux_glibc]
+[ 73% 51916/70835] //system/tools/sysprop:sysprop_api_checker link sysprop_api_checker [linux_glibc]
+[ 73% 51917/70835] //system/tools/sysprop:sysprop_api_checker install sysprop_api_checker [linux_glibc]
+[ 73% 51918/70835] //system/tools/sysprop:sysprop_api_dump clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
+[ 73% 51919/70835] //system/tools/sysprop:sysprop_api_dump clang++ CodeWriter.cpp [linux_glibc]
+[ 73% 51920/70835] //system/tools/sysprop:sysprop_cpp protoc sysprop.proto [linux_glibc]
+[ 73% 51921/70835] //system/tools/sysprop:sysprop_api_dump clang++ ApiDumpMain.cpp [linux_glibc]
+[ 73% 51922/70835] //system/tools/sysprop:sysprop_cpp clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
+[ 73% 51923/70835] //system/tools/sysprop:sysprop_cpp clang++ CodeWriter.cpp [linux_glibc]
+[ 73% 51924/70835] //system/tools/sysprop:sysprop_api_dump clang++ Common.cpp [linux_glibc]
+[ 73% 51925/70835] //system/tools/sysprop:sysprop_api_dump link sysprop_api_dump [linux_glibc]
+[ 73% 51926/70835] //system/tools/sysprop:sysprop_api_dump install sysprop_api_dump [linux_glibc]
+[ 73% 51927/70835] //system/libsysprop/srcs:PlatformProperties_sysprop_library PlatformProperties api dump
+[ 73% 51928/70835] //system/libsysprop/srcs:PlatformProperties_sysprop_library PlatformProperties check api
+[ 73% 51929/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties_sysprop_library SurfaceFlingerProperties api dump
+[ 73% 51930/70835] //frameworks/native/services/surfaceflinger/sysprop:SurfaceFlingerProperties_sysprop_library SurfaceFlingerProperties check api
+[ 73% 51931/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex_sysprop_library com.android.sysprop.apex api dump
+[ 73% 51932/70835] //system/apex/apexd/sysprop:com.android.sysprop.apex_sysprop_library com.android.sysprop.apex check api
+[ 73% 51933/70835] //system/core/init/sysprop:com.android.sysprop.init_sysprop_library com.android.sysprop.init api dump
+[ 73% 51934/70835] //system/core/init/sysprop:com.android.sysprop.init_sysprop_library com.android.sysprop.init check api
+[ 73% 51935/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization_sysprop_library com.android.sysprop.localization api dump
+[ 73% 51936/70835] //frameworks/base/core/sysprop:com.android.sysprop.localization_sysprop_library com.android.sysprop.localization check api
+[ 73% 51937/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog_sysprop_library com.android.sysprop.watchdog api dump
+[ 73% 51938/70835] //frameworks/base/core/sysprop:com.android.sysprop.watchdog_sysprop_library com.android.sysprop.watchdog check api
+[ 73% 51939/70835] //system/tools/sysprop:sysprop_cpp clang++ CppMain.cpp [linux_glibc]
+[ 73% 51940/70835] //system/tools/sysprop:sysprop_java protoc sysprop.proto [linux_glibc]
+[ 73% 51941/70835] //system/tools/sysprop:sysprop_cpp clang++ Common.cpp [linux_glibc]
+[ 73% 51942/70835] //system/tools/sysprop:sysprop_cpp clang++ CppGen.cpp [linux_glibc]
+[ 73% 51943/70835] //system/tools/sysprop:sysprop_cpp link sysprop_cpp [linux_glibc]
+[ 73% 51944/70835] //system/tools/sysprop:sysprop_cpp install sysprop_cpp [linux_glibc]
+[ 73% 51945/70835] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties sysprop InputFlingerProperties.sysprop
+[ 73% 51946/70835] //frameworks/native/services/inputflinger/sysprop:libInputFlingerProperties clang++ sysprop/InputFlingerProperties.sysprop.cpp
+[ 73% 51947/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop
+[ 73% 51948/70835] //system/tools/sysprop:sysprop_java clang++ proto/system/tools/sysprop/sysprop.pb.cc [linux_glibc]
+[ 73% 51949/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop [apex29]
+[ 73% 51950/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp
+[ 73% 51951/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop
+[ 73% 51952/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp [apex29]
+[ 73% 51953/70835] //frameworks/base/cmds/app_process:app_process clang++ app_main.cpp
+[ 73% 51954/70835] //frameworks/base/cmds/bootanimation:bootanimation clang++ BootAnimationUtil.cpp
+[ 73% 51955/70835] //frameworks/base/cmds/bootanimation:bootanimation clang++ bootanimation_main.cpp
+[ 73% 51956/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp
+[ 73% 51957/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties static link libLibGuiProperties.a
+[ 73% 51958/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties sysprop LibGuiProperties.sysprop
+[ 73% 51959/70835] //frameworks/base/cmds/bootanimation:bootanimation clang++ audioplay.cpp
+[ 73% 51960/70835] //frameworks/native/libs/gui/sysprop:libLibGuiProperties clang++ sysprop/LibGuiProperties.sysprop.cpp
+[ 73% 51961/70835] //system/tools/sysprop:sysprop_java clang++ Common.cpp [linux_glibc]
+[ 73% 51962/70835] //frameworks/wilhelm/src:libOpenMAXAL clang++ assert.cpp
+[ 73% 51963/70835] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_entry.cpp
+[ 73% 51964/70835] //frameworks/wilhelm/src:libOpenMAXAL clang++ xa_iid.cpp
+[ 73% 51965/70835] //frameworks/wilhelm/src:libOpenSLES clang++ assert.cpp
+[ 73% 51966/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/AdbProperties.sysprop [apex31]
+[ 73% 51967/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ApkVerityProperties.sysprop [apex31]
+[ 73% 51968/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CarProperties.sysprop [apex31]
+[ 73% 51969/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/ContactsProperties.sysprop [apex31]
+[ 73% 51970/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/CryptoProperties.sysprop [apex31]
+[ 73% 51971/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DeviceProperties.sysprop [apex31]
+[ 73% 51972/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/DisplayProperties.sysprop [apex31]
+[ 73% 51973/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/HdmiProperties.sysprop [apex31]
+[ 73% 51974/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/MediaProperties.sysprop [apex31]
+[ 73% 51975/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/NetworkProperties.sysprop [apex31]
+[ 73% 51976/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/OtaProperties.sysprop [apex31]
+[ 73% 51977/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/PowerProperties.sysprop [apex31]
+[ 73% 51978/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SetupWizardProperties.sysprop [apex31]
+[ 73% 51979/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/SocProperties.sysprop [apex31]
+[ 73% 51980/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TelephonyProperties.sysprop [apex31]
+[ 73% 51981/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/TraceProperties.sysprop [apex31]
+[ 73% 51982/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/VndkProperties.sysprop [apex31]
+[ 73% 51983/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/VoldProperties.sysprop [apex31]
+[ 73% 51984/70835] //system/libsysprop/srcs:libPlatformProperties sysprop android/sysprop/WifiProperties.sysprop [apex31]
+[ 73% 51985/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/AdbProperties.sysprop.cpp [apex31]
+[ 73% 51986/70835] //frameworks/wilhelm/src:libOpenSLES clang++ sl_entry.cpp
+[ 73% 51987/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/ApkVerityProperties.sysprop.cpp [apex31]
+[ 73% 51988/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/CarProperties.sysprop.cpp [apex31]
+[ 73% 51989/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/ContactsProperties.sysprop.cpp [apex31]
+[ 73% 51990/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/CryptoProperties.sysprop.cpp [apex31]
+[ 73% 51991/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/DeviceProperties.sysprop.cpp [apex31]
+[ 73% 51992/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/DisplayProperties.sysprop.cpp [apex31]
+[ 73% 51993/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/HdmiProperties.sysprop.cpp [apex31]
+[ 73% 51994/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/MediaProperties.sysprop.cpp [apex31]
+[ 73% 51995/70835] //frameworks/wilhelm/src:libOpenSLES clang++ sl_iid.cpp
+[ 73% 51996/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/NetworkProperties.sysprop.cpp [apex31]
+[ 73% 51997/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/OtaProperties.sysprop.cpp [apex31]
+[ 73% 51998/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/PowerProperties.sysprop.cpp [apex31]
+[ 73% 51999/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/SetupWizardProperties.sysprop.cpp [apex31]
+[ 73% 52000/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/SocProperties.sysprop.cpp [apex31]
+[ 73% 52001/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/TraceProperties.sysprop.cpp [apex31]
+[ 73% 52002/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/VndkProperties.sysprop.cpp [apex31]
+[ 73% 52003/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/VoldProperties.sysprop.cpp [apex31]
+[ 73% 52004/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/TelephonyProperties.sysprop.cpp [apex31]
+[ 73% 52005/70835] //system/libsysprop/srcs:libPlatformProperties clang++ sysprop/android/sysprop/WifiProperties.sysprop.cpp [apex31]
+[ 73% 52006/70835] //system/libsysprop/srcs:libPlatformProperties static link libPlatformProperties.a [apex31]
+[ 73% 52007/70835] //frameworks/rs:libRS_internal clang++ rsApiAllocation.cpp
+[ 73% 52008/70835] //frameworks/rs:libRS_internal clang++ rsApiDevice.cpp
+[ 73% 52009/70835] //frameworks/rs:libRS_internal clang++ rsApiContext.cpp
+[ 73% 52010/70835] //frameworks/rs:libRS_internal clang++ rsApiFileA3D.cpp
+[ 73% 52011/70835] //frameworks/rs:libRS_internal clang++ rsApiElement.cpp
+[ 73% 52012/70835] //frameworks/rs:libRS_internal clang++ rsApiMesh.cpp
+[ 73% 52013/70835] //frameworks/rs:libRS_internal clang++ rsApiType.cpp
+[ 73% 52014/70835] //frameworks/rs:libRS_internal clang++ rsAnimation.cpp
+[ 73% 52015/70835] //frameworks/rs:libRS_internal clang++ rsAllocation.cpp
+[ 73% 52016/70835] //frameworks/rs:libRS_internal clang++ rsComponent.cpp
+[ 73% 52017/70835] //frameworks/rs:libRS_internal clang++ rsClosure.cpp
+[ 73% 52018/70835] //frameworks/rs:libRS_internal clang++ rsCppUtils.cpp
+[ 73% 52019/70835] //frameworks/rs:libRS_internal clang++ rsContext.cpp
+[ 73% 52020/70835] //frameworks/rs:libRS_internal clang++ rsDevice.cpp
+[ 73% 52021/70835] //frameworks/rs:libRS_internal clang++ rsDriverLoader.cpp
+[ 73% 52022/70835] //frameworks/rs:libRS_internal clang++ rsElement.cpp
+[ 73% 52023/70835] //frameworks/rs:libRS_internal clang++ rsFBOCache.cpp
+[ 73% 52024/70835] //frameworks/rs:libRS_internal clang++ rsFifoSocket.cpp
+[ 73% 52025/70835] //frameworks/rs:libRS_internal clang++ rsFileA3D.cpp
+[ 73% 52026/70835] //frameworks/rs:libRS_internal clang++ rsGrallocConsumer.cpp
+[ 73% 52027/70835] //frameworks/rs:libRS_internal clang++ rsFont.cpp
+[ 73% 52028/70835] //frameworks/rs:libRS_internal clang++ rsMatrix2x2.cpp
+[ 73% 52029/70835] //frameworks/rs:libRS_internal clang++ rsObjectBase.cpp
+[ 73% 52030/70835] //frameworks/rs:libRS_internal clang++ rsMatrix3x3.cpp
+[ 73% 52031/70835] //frameworks/rs:libRS_internal clang++ rsMatrix4x4.cpp
+[ 73% 52032/70835] //frameworks/rs:libRS_internal clang++ rsMutex.cpp
+[ 73% 52033/70835] //frameworks/rs:libRS_internal clang++ rsMesh.cpp
+[ 73% 52034/70835] //frameworks/rs:libRS_internal clang++ rsProgram.cpp
+[ 73% 52035/70835] //frameworks/rs:libRS_internal clang++ rsProgramFragment.cpp
+[ 73% 52036/70835] //frameworks/rs:libRS_internal clang++ rsProgramStore.cpp
+[ 73% 52037/70835] //frameworks/rs:libRS_internal clang++ rsProgramRaster.cpp
+[ 73% 52038/70835] //frameworks/rs:libRS_internal clang++ rsProgramVertex.cpp
+[ 73% 52039/70835] //frameworks/rs:libRS_internal clang++ rsSampler.cpp
+[ 73% 52040/70835] //frameworks/rs:libRS_internal clang++ rsScript.cpp
+[ 73% 52041/70835] //frameworks/rs:libRS_internal clang++ rsScriptC.cpp
+[ 73% 52042/70835] //frameworks/rs:libRS_internal clang++ rsScriptC_Lib.cpp
+[ 73% 52043/70835] //frameworks/rs:libRS_internal clang++ rsScriptC_LibGL.cpp
+[ 73% 52044/70835] //frameworks/rs:libRS_internal clang++ rsScriptGroup2.cpp
+[ 73% 52045/70835] //frameworks/rs:libRS_internal clang++ rsScriptIntrinsic.cpp
+[ 73% 52046/70835] //frameworks/rs:libRS_internal clang++ rsSignal.cpp
+[ 73% 52047/70835] //frameworks/rs:libRS_internal clang++ rsScriptGroup.cpp
+[ 73% 52048/70835] //frameworks/rs:libRS_internal clang++ rsStream.cpp
+[ 73% 52049/70835] //frameworks/rs:libRS_internal clang++ rsThreadIO.cpp
+[ 73% 52050/70835] //frameworks/rs:libRS_internal clang++ rsType.cpp
+[ 73% 52051/70835] //frameworks/rs:libRS_internal clang++ gensrcs/frameworks/rs/rsgApi.cpp
+[ 73% 52052/70835] //frameworks/rs:libRS_internal clang++ gensrcs/frameworks/rs/rsgApiReplay.cpp
+[ 73% 52053/70835] //frameworks/rs/cpp:libRScpp clang++ RenderScript.cpp
+[ 73% 52054/70835] //frameworks/rs/cpp:libRScpp clang++ BaseObj.cpp
+[ 73% 52055/70835] //frameworks/rs/cpp:libRScpp clang++ Type.cpp
+[ 73% 52056/70835] //frameworks/rs/cpp:libRScpp clang++ Element.cpp
+[ 73% 52057/70835] //frameworks/rs/cpp:libRScpp clang++ Script.cpp
+[ 73% 52058/70835] //frameworks/rs/cpp:libRScpp clang++ ScriptC.cpp
+[ 73% 52059/70835] //frameworks/rs/cpp:libRScpp clang++ Allocation.cpp
+[ 73% 52060/70835] //frameworks/rs/cpp:libRScpp clang++ ScriptIntrinsics.cpp
+[ 73% 52061/70835] //frameworks/rs/cpp:libRScpp clang++ rsCppUtils.cpp
+[ 73% 52062/70835] //frameworks/native/services/surfaceflinger/sysprop:libSurfaceFlingerProperties sysprop SurfaceFlingerProperties.sysprop
+[ 73% 52063/70835] //frameworks/rs/cpp:libRScpp clang++ Sampler.cpp
+[ 73% 52064/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_tls.cpp
+[ 73% 52065/70835] //frameworks/rs/cpp:libRScpp clang++ ScriptIntrinsicBLAS.cpp
+[ 73% 52066/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_cache.cpp
+[ 73% 52067/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_object.cpp
+[ 73% 52068/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl.cpp
+[ 73% 52069/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_display.cpp
+[ 73% 52070/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_layers.cpp
+[ 73% 52071/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/eglApi.cpp
+[ 73% 52072/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/Loader.cpp
+[ 73% 52073/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_angle_platform.cpp
+[ 73% 52074/70835] //frameworks/base/core/res:framework-res aapt2 compile frameworks/base/core/res/res 47
+[ 73% 52075/70835] //frameworks/base/core/res:framework-res resource file list
+[ 73% 52076/70835] //system/hardware/interfaces/suspend/1.0/default:libSuspendProperties sysprop SuspendProperties.sysprop
+[ 73% 52077/70835] //frameworks/native/services/surfaceflinger/sysprop:libSurfaceFlingerProperties clang++ sysprop/SurfaceFlingerProperties.sysprop.cpp
+[ 73% 52078/70835] //frameworks/native/opengl/libs:libEGL clang++ EGL/egl_platform_entries.cpp
+[ 73% 52079/70835] //system/hardware/interfaces/suspend/1.0/default:android.system.suspend@1.0-service clang++ main.cpp
+[ 73% 52080/70835] //frameworks/native/services/surfaceflinger:libSurfaceFlingerProp clang++ SurfaceFlingerProperties.cpp
+[ 73% 52081/70835] //system/hardware/interfaces/suspend/1.0/default:android.system.suspend@1.0-service clang++ SuspendControlService.cpp
+[ 73% 52082/70835] //frameworks/native/services/surfaceflinger/sysprop:libSurfaceFlingerProperties static link libSurfaceFlingerProperties.a
+[ 73% 52083/70835] //system/hardware/interfaces/suspend/1.0/default:libSuspendProperties clang++ sysprop/SuspendProperties.sysprop.cpp
+[ 73% 52084/70835] //system/hardware/interfaces/suspend/1.0/default:android.system.suspend@1.0-service clang++ SystemSuspend.cpp
+[ 73% 52085/70835] //system/hardware/interfaces/suspend/1.0/default:android.system.suspend@1.0-service clang++ WakeLockEntryList.cpp
+[ 73% 52086/70835] //system/hardware/interfaces/suspend/1.0/default:android.system.suspend@1.0-service clang++ WakeupList.cpp
+[ 73% 52087/70835] //frameworks/av/media/extractors/aac:libaacextractor clang++ AACExtractor.cpp [com.android.media]
+[ 73% 52088/70835] //frameworks/av/media/extractors/amr:libamrextractor clang++ AMRExtractor.cpp [apex29]
+[ 73% 52089/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ NdkCameraMetadata.cpp
+[ 73% 52090/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ NdkCameraManager.cpp
+[ 73% 52091/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ NdkCaptureRequest.cpp
+[ 73% 52092/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ NdkCameraDevice.cpp
+[ 73% 52093/70835] //frameworks/base/cmds/bootanimation:libbootanimation clang++ BootAnimation.cpp
+[ 73% 52094/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ impl/ACameraMetadata.cpp
+[ 73% 52095/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ NdkCameraCaptureSession.cpp
+[ 73% 52096/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ impl/ACameraManager.cpp
+[ 73% 52097/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ impl/ACameraCaptureSession.cpp
+[ 73% 52098/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/ICameraServiceListener.cpp
+[ 73% 52099/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/ICameraServiceProxy.cpp
+[ 73% 52100/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/ICameraService.cpp
+[ 73% 52101/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/camera2/ICameraDeviceCallbacks.cpp
+[ 73% 52102/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/camera2/ICameraOfflineSession.cpp
+[ 73% 52103/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/camera2/ICameraInjectionCallback.cpp
+[ 73% 52104/70835] //frameworks/av/camera/ndk:libcamera2ndk clang++ impl/ACameraDevice.cpp
+[ 73% 52105/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/camera2/ICameraInjectionSession.cpp
+[ 73% 52106/70835] //frameworks/av/camera:libcamera_client clang++ android/hardware/camera2/ICameraDeviceUser.cpp
+[ 73% 52107/70835] //frameworks/av/camera:libcamera_client clang++ CameraParameters.cpp
+[ 73% 52108/70835] //frameworks/av/camera:libcamera_client clang++ CameraMetadata.cpp
+[ 73% 52109/70835] //frameworks/av/camera:libcamera_client clang++ CaptureResult.cpp
+[ 73% 52110/70835] //frameworks/av/camera:libcamera_client clang++ Camera.cpp
+[ 73% 52111/70835] //frameworks/av/camera:libcamera_client clang++ CameraParameters2.cpp
+[ 73% 52112/70835] //frameworks/av/camera:libcamera_client clang++ CameraSessionStats.cpp
+[ 73% 52113/70835] //frameworks/av/camera:libcamera_client clang++ ICameraRecordingProxy.cpp
+[ 73% 52114/70835] //frameworks/av/camera:libcamera_client clang++ ICameraClient.cpp
+[ 73% 52115/70835] //frameworks/av/camera:libcamera_client clang++ ICamera.cpp
+[ 73% 52116/70835] //frameworks/av/camera:libcamera_client clang++ camera2/CaptureRequest.cpp
+[ 73% 52117/70835] //frameworks/av/camera:libcamera_client clang++ camera2/ConcurrentCamera.cpp
+[ 73% 52118/70835] //frameworks/av/camera:libcamera_client clang++ camera2/OutputConfiguration.cpp
+[ 73% 52119/70835] //frameworks/av/camera:libcamera_client clang++ camera2/SubmitInfo.cpp
+[ 73% 52120/70835] //frameworks/av/camera:libcamera_client clang++ CameraUtils.cpp
+[ 73% 52121/70835] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop
+[ 73% 52122/70835] //frameworks/av/camera:libcamera_client clang++ camera2/SessionConfiguration.cpp
+[ 73% 52123/70835] //frameworks/av/camera:libcamera_client clang++ VendorTagDescriptor.cpp
+[ 73% 52124/70835] //system/core/healthd:charger clang++ charger.cpp
+[ 73% 52125/70835] //system/core/healthd:libcharger_sysprop sysprop charger.sysprop
+[ 73% 52126/70835] //system/core/healthd:charger clang++ charger_utils.cpp
+[ 73% 52127/70835] //frameworks/av/camera:libcamera_client clang++ CameraBase.cpp
+[ 73% 52128/70835] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp
+[ 73% 52129/70835] //system/core/healthd:libcharger_sysprop static link libcharger_sysprop.a
+[ 73% 52130/70835] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp
+[ 73% 52131/70835] //system/core/healthd:libcharger_sysprop static link libcharger_sysprop.a
+[ 73% 52132/70835] //system/core/healthd:charger clang++ charger_utils.cpp
+[ 73% 52133/70835] //system/core/healthd:charger clang++ charger.cpp
+[ 73% 52134/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl_client@1.1 clang++ types.cpp
+[ 73% 52135/70835] //frameworks/av/media/codec2/hidl/client:libcodec2_client clang++ output.cpp
+[ 73% 52136/70835] //system/apex/apexd/sysprop:libcom.android.sysprop.apex sysprop ApexProperties.sysprop
+[ 73% 52137/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl_client@1.2 clang++ types.cpp
+[ 73% 52138/70835] //system/apex/apexd:apexd clang++ apexd_main.cpp
+[ 73% 52139/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl_client@1.0 clang++ types.cpp
+[ 73% 52140/70835] //system/apex/apexd/sysprop:libcom.android.sysprop.apex clang++ sysprop/ApexProperties.sysprop.cpp
+[ 73% 52141/70835] //system/apex/apexd/sysprop:libcom.android.sysprop.apex static link libcom.android.sysprop.apex.a
+[ 73% 52142/70835] target Prebuilt: libcom.android.sysprop.apex (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libcom.android.sysprop.apex_intermediates/libcom.android.sysprop.apex.a)
+[ 73% 52143/70835] //system/apex/apexd/sysprop:libcom.android.sysprop.apex sysprop ApexProperties.sysprop
+[ 73% 52144/70835] //system/apex/apexd/sysprop:libcom.android.sysprop.apex clang++ sysprop/ApexProperties.sysprop.cpp
+[ 73% 52145/70835] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental sysprop IncrementalProperties.sysprop
+[ 73% 52146/70835] //system/apex/apexd:libapexservice clang++ apexservice.cpp
+[ 73% 52147/70835] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental clang++ sysprop/IncrementalProperties.sysprop.cpp
+[ 73% 52148/70835] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental static link libcom.android.sysprop.incremental.a
+[ 73% 52149/70835] //system/core/init/sysprop:libcom.android.sysprop.init sysprop InitProperties.sysprop
+[ 73% 52150/70835] //system/core/init/sysprop:libcom.android.sysprop.init clang++ sysprop/InitProperties.sysprop.cpp
+[ 73% 52151/70835] //system/core/init/sysprop:libcom.android.sysprop.init sysprop InitProperties.sysprop
+[ 73% 52152/70835] //system/core/init/sysprop:libcom.android.sysprop.init clang++ sysprop/InitProperties.sysprop.cpp
+[ 73% 52153/70835] //frameworks/av/media/codec2/hidl/client:libcodec2_client clang++ client.cpp
+[ 73% 52154/70835] //system/apex/apexd:apexd clang-tidy apexd_main.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/apex/apexd/apexd_checkpoint_vold.h:54:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  VoldCheckpointInterface(sp<os::IVold>&& vold_service);
+  ^
+  explicit 
+[ 73% 52155/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/CachedSet.cpp
+[ 73% 52156/70835] //system/apex/apexd:libapexservice clang-tidy apexservice.cpp
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:88:47: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ApexManifest_CompressedApexMetadata& operator=(const ApexManifest_CompressedApexMetadata& from) {
+                                              ^
+out/soong/.intermediates/system/apex/proto/lib_apex_manifest_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/apex_manifest.pb.h:225:24: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ApexManifest& operator=(const ApexManifest& from) {
+                       ^
+out/soong/.intermediates/system/apex/proto/lib_apex_session_state_proto/android_arm_armv8-a_cortex-a53_static/gen/proto/system/apex/proto/session_state.pb.h:117:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline SessionState& operator=(const SessionState& from) {
+                       ^
+[ 73% 52157/70835] //system/apex/apexd:libapexservice static link libapexservice.a
+[ 73% 52158/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/Flattener.cpp
+[ 73% 52159/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/TexturePool.cpp
+[ 73% 52160/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/Planner.cpp
+[ 73% 52161/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/Predictor.cpp
+[ 73% 52162/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/planner/LayerState.cpp
+[ 73% 52163/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/ClientCompositionRequestCache.cpp
+[ 73% 52164/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/DisplaySurface.cpp
+[ 73% 52165/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/DumpHelpers.cpp
+[ 73% 52166/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/DisplayColorProfile.cpp
+[ 73% 52167/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/HwcBufferCache.cpp
+[ 73% 52168/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/LayerFECompositionState.cpp
+[ 73% 52169/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/CompositionEngine.cpp
+[ 73% 52170/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/OutputCompositionState.cpp
+[ 73% 52171/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/Display.cpp
+[ 73% 52172/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/OutputLayerCompositionState.cpp
+[ 73% 52173/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/OutputLayer.cpp
+[ 73% 52174/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/RenderSurface.cpp
+[ 73% 52175/70835] //frameworks/native/services/displayservice:libdisplayservicehidl clang++ DisplayService.cpp
+[ 73% 52176/70835] //frameworks/native/services/displayservice:libdisplayservicehidl clang++ DisplayEventReceiver.cpp
+[ 73% 52177/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_init.cpp
+[ 73% 52178/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_native_buffer.cpp
+[ 73% 52179/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_gl_frame.cpp
+[ 73% 52180/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_native_frame.cpp
+[ 73% 52181/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine clang++ src/Output.cpp
+[ 73% 52182/70835] //frameworks/native/services/surfaceflinger/CompositionEngine:libcompositionengine static link libcompositionengine.a
+[ 73% 52183/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_util.cpp
+[ 73% 52184/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_native_program.cpp
+[ 73% 52185/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/geometry.cpp
+[ 73% 52186/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_gl_environment.cpp
+[ 73% 52187/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_shader_program.cpp
+[ 73% 52188/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/native_frame.cpp
+[ 73% 52189/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni clang++ jni/jni_vertex_frame.cpp
+[ 73% 52190/70835] //frameworks/base/media/mca/filterfw:libfilterfw_jni static link libfilterfw_jni.a
+[ 73% 52191/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/native_program.cpp
+[ 73% 52192/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/gl_frame.cpp
+[ 73% 52193/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/value.cpp
+[ 73% 52194/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/vertex_frame.cpp
+[ 73% 52195/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/shader_program.cpp
+[ 73% 52196/70835] //frameworks/native/libs/gui:libgui clang++ android/os/PersistableBundle.cpp
+[ 73% 52197/70835] //frameworks/native/libs/gui:libgui clang++ android/view/LayerMetadataKey.cpp
+[ 73% 52198/70835] //frameworks/native/libs/gui:libgui clang++ android/view/Surface.cpp
+[ 73% 52199/70835] //frameworks/native/libs/gui:libgui clang++ android/os/BlockUntrustedTouchesMode.cpp
+[ 73% 52200/70835] //frameworks/av/media/extractors/flac:libflacextractor clang++ FLACExtractor.cpp [com.android.media]
+[ 73% 52201/70835] //frameworks/native/libs/gui:libgui clang++ android/os/InputEventInjectionResult.cpp
+[ 73% 52202/70835] //frameworks/native/libs/gui:libgui clang++ android/os/InputEventInjectionSync.cpp
+[ 73% 52203/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native clang++ core/gl_env.cpp
+[ 73% 52204/70835] //frameworks/base/media/mca/filterfw/native:libfilterfw_native static link libfilterfw_native.a
+[ 73% 52205/70835] //frameworks/native/libs/gui:libgui clang++ android/os/IInputConstants.cpp
+[ 73% 52206/70835] //frameworks/native/libs/gui:libgui clang++ BufferItem.cpp
+[ 73% 52207/70835] //frameworks/native/libs/gui:libgui clang++ BatchBufferOps.cpp
+[ 73% 52208/70835] //frameworks/native/libs/gui:libgui clang++ BufferQueue.cpp
+[ 73% 52209/70835] //frameworks/native/libs/gui:libgui clang++ BufferQueueConsumer.cpp
+[ 73% 52210/70835] //frameworks/native/services/surfaceflinger/FrameTimeline:libframetimeline clang++ FrameTimeline.cpp
+[ 73% 52211/70835] //frameworks/native/services/surfaceflinger/FrameTimeline:libframetimeline static link libframetimeline.a
+[ 73% 52212/70835] //frameworks/native/libs/gui:libgui clang++ BufferQueueCore.cpp
+[ 73% 52213/70835] //frameworks/native/libs/gui:libgui clang++ BufferQueueThreadState.cpp
+[ 73% 52214/70835] //frameworks/native/libs/gui:libgui clang++ FrameTimestamps.cpp
+[ 73% 52215/70835] //frameworks/native/libs/gui:libgui clang++ BufferQueueProducer.cpp
+[ 73% 52216/70835] //frameworks/native/libs/gui:libgui clang++ BufferSlot.cpp
+[ 73% 52217/70835] //frameworks/native/libs/gui:libgui clang++ HdrMetadata.cpp
+[ 73% 52218/70835] //frameworks/native/libs/gui:libgui clang++ GLConsumerUtils.cpp
+[ 73% 52219/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/H2BProducerListener.cpp
+[ 73% 52220/70835] //frameworks/native/libs/gui:libgui clang++ IGraphicBufferProducerFlattenables.cpp
+[ 73% 52221/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/WProducerListener.cpp
+[ 73% 52222/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/Conversion.cpp
+[ 73% 52223/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/H2BProducerListener.cpp
+[ 73% 52224/70835] //frameworks/native/libs/gui:libgui clang++ BitTube.cpp
+[ 73% 52225/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/B2HGraphicBufferProducer.cpp
+[ 73% 52226/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/types.cpp
+[ 73% 52227/70835] //frameworks/native/libs/gui:libgui clang++ BufferHubConsumer.cpp
+[ 73% 52228/70835] //frameworks/native/libs/gui:libgui clang++ BufferItemConsumer.cpp
+[ 73% 52229/70835] //frameworks/native/libs/gui:libgui clang++ BufferHubProducer.cpp
+[ 73% 52230/70835] //frameworks/native/libs/gui:libgui clang++ DebugEGLImageTracker.cpp
+[ 73% 52231/70835] //frameworks/native/libs/gui:libgui clang++ ConsumerBase.cpp
+[ 73% 52232/70835] //frameworks/native/libs/gui:libgui clang++ CpuConsumer.cpp
+[ 73% 52233/70835] //frameworks/native/libs/gui:libgui clang++ DisplayEventDispatcher.cpp
+[ 73% 52234/70835] //frameworks/native/libs/gui:libgui clang++ DisplayEventReceiver.cpp
+[ 73% 52235/70835] //frameworks/native/libs/gui:libgui clang++ BLASTBufferQueue.cpp
+[ 73% 52236/70835] //frameworks/native/libs/gui:libgui clang++ FrameTimelineInfo.cpp
+[ 73% 52237/70835] //frameworks/native/libs/gui:libgui clang++ IConsumerListener.cpp
+[ 73% 52238/70835] //frameworks/native/libs/gui:libgui clang++ GLConsumer.cpp
+[ 73% 52239/70835] //frameworks/native/libs/gui:libgui clang++ IDisplayEventConnection.cpp
+[ 73% 52240/70835] //frameworks/native/libs/gui:libgui clang++ IProducerListener.cpp
+[ 73% 52241/70835] //frameworks/native/libs/gui:libgui clang++ IRegionSamplingListener.cpp
+[ 73% 52242/70835] //frameworks/native/libs/gui:libgui clang++ IGraphicBufferConsumer.cpp
+[ 73% 52243/70835] //frameworks/native/libs/gui:libgui clang++ IGraphicBufferProducer.cpp
+[ 73% 52244/70835] //frameworks/native/libs/gui:libgui clang++ ISurfaceComposerClient.cpp
+[ 73% 52245/70835] //frameworks/native/libs/gui:libgui clang++ ITransactionCompletedListener.cpp
+[ 73% 52246/70835] //frameworks/native/libs/gui:libgui clang++ LayerDebugInfo.cpp
+[ 73% 52247/70835] //frameworks/native/libs/gui:libgui clang++ ISurfaceComposer.cpp
+[ 73% 52248/70835] //frameworks/native/libs/gui:libgui clang++ LayerMetadata.cpp
+[ 73% 52249/70835] //frameworks/native/libs/gui:libgui clang++ OccupancyTracker.cpp
+[ 73% 52250/70835] //frameworks/native/libs/gui:libgui clang++ ScreenCaptureResults.cpp
+[ 73% 52251/70835] //frameworks/native/libs/gui:libgui clang++ StreamSplitter.cpp
+[ 73% 52252/70835] //frameworks/native/libs/gui:libgui clang++ LayerState.cpp
+[ 73% 52253/70835] //frameworks/native/libs/gui:libgui clang++ SyncFeatures.cpp
+[ 73% 52254/70835] //frameworks/native/libs/gui:libgui clang++ SurfaceControl.cpp
+[ 73% 52255/70835] //frameworks/native/libs/gui:libgui clang++ Surface.cpp
+[ 73% 52256/70835] //frameworks/native/libs/gui:libgui clang++ TransactionTracing.cpp
+[ 73% 52257/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/B2HProducerListener.cpp
+[ 73% 52258/70835] //frameworks/native/libs/gui:libgui clang++ view/Surface.cpp
+[ 73% 52259/70835] //frameworks/native/libs/gui:libgui clang++ WindowInfosListenerReporter.cpp
+[ 73% 52260/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/B2HProducerListener.cpp
+[ 73% 52261/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/BlockUntrustedTouchesMode.cpp
+[ 73% 52262/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/IInputConstants.cpp
+[ 73% 52263/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionResult.cpp
+[ 73% 52264/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionSync.cpp
+[ 73% 52265/70835] //frameworks/native/libs/gui:libgui clang++ SurfaceComposerClient.cpp
+[ 73% 52266/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/1.0/H2BGraphicBufferProducer.cpp
+[ 73% 52267/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BatchBufferOps.cpp
+[ 73% 52268/70835] //frameworks/native/libs/gui:libgui clang++ bufferqueue/2.0/H2BGraphicBufferProducer.cpp
+[ 73% 52269/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferItem.cpp
+[ 73% 52270/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueue.cpp
+[ 73% 52271/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueThreadState.cpp
+[ 73% 52272/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueConsumer.cpp
+[ 73% 52273/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueCore.cpp
+[ 73% 52274/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueProducer.cpp
+[ 73% 52275/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferSlot.cpp
+[ 73% 52276/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ FrameTimestamps.cpp
+[ 73% 52277/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ HdrMetadata.cpp
+[ 73% 52278/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ GLConsumerUtils.cpp
+[ 73% 52279/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/H2BProducerListener.cpp
+[ 73% 52280/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/WProducerListener.cpp
+[ 73% 52281/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ IGraphicBufferProducerFlattenables.cpp
+[ 73% 52282/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/Conversion.cpp
+[ 73% 52283/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/H2BProducerListener.cpp
+[ 73% 52284/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/B2HGraphicBufferProducer.cpp
+[ 73% 52285/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IFpsListener.cpp
+[ 73% 52286/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/DisplayBrightness.cpp
+[ 73% 52287/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/types.cpp
+[ 73% 52288/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IHdrLayerInfoListener.cpp
+[ 73% 52289/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ScreenCaptureResults.cpp
+[ 73% 52290/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/BlockUntrustedTouchesMode.cpp [com.android.media.swcodec]
+[ 73% 52291/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITransactionTraceListener.cpp
+[ 73% 52292/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionResult.cpp [com.android.media.swcodec]
+[ 73% 52293/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionSync.cpp [com.android.media.swcodec]
+[ 73% 52294/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITunnelModeEnabledListener.cpp
+[ 73% 52295/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/IInputConstants.cpp [com.android.media.swcodec]
+[ 73% 52296/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IScreenCaptureListener.cpp
+[ 73% 52297/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static static link libgui_bufferqueue_static.a
+[ 73% 52298/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferItem.cpp [com.android.media.swcodec]
+[ 73% 52299/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueue.cpp [com.android.media.swcodec]
+[ 73% 52300/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BatchBufferOps.cpp [com.android.media.swcodec]
+[ 73% 52301/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueConsumer.cpp [com.android.media.swcodec]
+[ 73% 52302/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueThreadState.cpp [com.android.media.swcodec]
+[ 73% 52303/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ FrameTimestamps.cpp [com.android.media.swcodec]
+[ 73% 52304/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueCore.cpp [com.android.media.swcodec]
+[ 73% 52305/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferSlot.cpp [com.android.media.swcodec]
+[ 73% 52306/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ HdrMetadata.cpp [com.android.media.swcodec]
+[ 73% 52307/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueProducer.cpp [com.android.media.swcodec]
+[ 73% 52308/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ GLConsumerUtils.cpp [com.android.media.swcodec]
+[ 73% 52309/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/H2BProducerListener.cpp [com.android.media.swcodec]
+[ 73% 52310/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ IGraphicBufferProducerFlattenables.cpp [com.android.media.swcodec]
+[ 73% 52311/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/WProducerListener.cpp [com.android.media.swcodec]
+[ 73% 52312/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/Conversion.cpp [com.android.media.swcodec]
+[ 73% 52313/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/H2BProducerListener.cpp [com.android.media.swcodec]
+[ 73% 52314/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IFpsListener.cpp [com.android.media.swcodec]
+[ 73% 52315/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/DisplayBrightness.cpp [com.android.media.swcodec]
+[ 73% 52316/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/B2HGraphicBufferProducer.cpp [com.android.media.swcodec]
+[ 73% 52317/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/types.cpp [com.android.media.swcodec]
+[ 73% 52318/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IHdrLayerInfoListener.cpp [com.android.media.swcodec]
+[ 73% 52319/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ScreenCaptureResults.cpp [com.android.media.swcodec]
+[ 73% 52320/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/BlockUntrustedTouchesMode.cpp
+[ 73% 52321/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITransactionTraceListener.cpp [com.android.media.swcodec]
+[ 73% 52322/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionResult.cpp
+[ 73% 52323/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/InputEventInjectionSync.cpp
+[ 73% 52324/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITunnelModeEnabledListener.cpp [com.android.media.swcodec]
+[ 73% 52325/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/os/IInputConstants.cpp
+[ 73% 52326/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IScreenCaptureListener.cpp [com.android.media.swcodec]
+[ 73% 52327/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static static link libgui_bufferqueue_static.a [com.android.media.swcodec]
+[ 73% 52328/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferItem.cpp
+[ 73% 52329/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BatchBufferOps.cpp
+[ 73% 52330/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueue.cpp
+[ 73% 52331/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueThreadState.cpp
+[ 73% 52332/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueConsumer.cpp
+[ 73% 52333/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferSlot.cpp
+[ 73% 52334/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueCore.cpp
+[ 73% 52335/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ FrameTimestamps.cpp
+[ 73% 52336/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ HdrMetadata.cpp
+[ 73% 52337/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ BufferQueueProducer.cpp
+[ 73% 52338/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/H2BProducerListener.cpp
+[ 73% 52339/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ GLConsumerUtils.cpp
+[ 73% 52340/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ IGraphicBufferProducerFlattenables.cpp
+[ 73% 52341/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/WProducerListener.cpp
+[ 73% 52342/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/1.0/Conversion.cpp
+[ 73% 52343/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/H2BProducerListener.cpp
+[ 73% 52344/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IFpsListener.cpp
+[ 73% 52345/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/B2HGraphicBufferProducer.cpp
+[ 73% 52346/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/DisplayBrightness.cpp
+[ 73% 52347/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ bufferqueue/2.0/types.cpp
+[ 73% 52348/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IHdrLayerInfoListener.cpp
+[ 73% 52349/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ScreenCaptureResults.cpp
+[ 73% 52350/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITransactionTraceListener.cpp
+[ 73% 52351/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/ITunnelModeEnabledListener.cpp
+[ 73% 52352/70835] //system/core/healthd:libhealthd_charger clang++ AnimationParser.cpp
+[ 73% 52353/70835] //frameworks/base/libs/hwui:libhwui sysprop HWUIProperties.sysprop
+[ 73% 52354/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static clang++ android/gui/IScreenCaptureListener.cpp
+[ 73% 52355/70835] //system/core/healthd:libhealthd_draw clang++ healthd_draw.cpp
+[ 73% 52356/70835] //frameworks/base/native/android:libandroid clang++ activity_manager.cpp
+[ 73% 52357/70835] //frameworks/base/native/android:libandroid clang++ choreographer.cpp
+[ 73% 52358/70835] //system/core/healthd:libhealthd_charger clang++ healthd_mode_charger.cpp
+[ 73% 52359/70835] //frameworks/base/native/android:libandroid clang++ asset_manager.cpp
+[ 73% 52360/70835] //frameworks/base/native/android:libandroid clang++ hardware_buffer_jni.cpp
+[ 73% 52361/70835] //frameworks/base/native/android:libandroid clang++ configuration.cpp
+[ 73% 52362/70835] //frameworks/base/native/android:libandroid clang++ native_activity.cpp
+[ 73% 52363/70835] //frameworks/base/native/android:libandroid clang++ looper.cpp
+[ 73% 52364/70835] //frameworks/base/native/android:libandroid clang net.c
+[ 73% 52365/70835] //frameworks/base/native/android:libandroid clang++ input.cpp
+[ 73% 52366/70835] target thumb C++: librs_jni <= frameworks/base/rs/jni/android_renderscript_RenderScript.cpp
+[ 73% 52367/70835] //frameworks/base/native/android:libandroid clang++ obb.cpp
+[ 73% 52368/70835] //frameworks/base/native/android:libandroid clang++ permission_manager.cpp
+[ 73% 52369/70835] //frameworks/base/native/android:libandroid clang++ performance_hint.cpp
+[ 73% 52370/70835] //frameworks/base/native/android:libandroid clang++ sharedmem.cpp
+[ 73% 52371/70835] //frameworks/base/native/android:libandroid clang++ sensor.cpp
+[ 73% 52372/70835] //frameworks/base/native/android:libandroid clang++ native_window_jni.cpp
+[ 73% 52373/70835] //frameworks/base/native/android:libandroid clang++ surface_texture.cpp
+[ 73% 52374/70835] //frameworks/base/native/android:libandroid clang++ trace.cpp
+[ 73% 52375/70835] //frameworks/base/native/android:libandroid clang++ storage_manager.cpp
+[ 73% 52376/70835] //frameworks/base/native/android:libandroid clang++ thermal.cpp
+[ 73% 52377/70835] //frameworks/base/core/jni:libandroid_runtime clang++ android_animation_PropertyValuesHolder.cpp
+== STATS 17:58:31Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   85G   61G  59% /
+/dev/root       146G   86G   60G  60% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3489        2116          51       10383       12151
+Mem:           15988        3462        1399          51       11125       12193
 Swap:              0           0           0
