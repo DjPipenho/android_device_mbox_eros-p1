@@ -60739,9 +60739,1037 @@ WARNING: frameworks/base/media/java/android/media/tv/tunerresourcemanager/aidl/a
 [ 78% 55466/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp clang-tidy android/media/tv/tunerresourcemanager/TunerDescramblerRequest.cpp
 [ 78% 55467/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp clang++ android/media/tv/tunerresourcemanager/TunerLnbRequest.cpp
 [ 78% 55468/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp clang-tidy android/media/tv/tunerresourcemanager/TunerFrontendRequest.cpp
-== STATS 18:10:41Z
+[ 78% 55469/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/DescramblerClient.cpp
+[ 78% 55470/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/DemuxClient.cpp
+[ 78% 55471/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/DvrClient.cpp
+[ 78% 55472/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ android_media_tv_Tuner.cpp
+[ 78% 55473/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/LnbClient.cpp
+[ 78% 55474/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/TimeFilterClient.cpp
+[ 78% 55475/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/FilterClient.cpp
+[ 78% 55476/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/FrontendClient.cpp
+[ 78% 55477/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerDescrambler.cpp
+[ 78% 55478/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerDemux.cpp
+[ 78% 55479/70835] //frameworks/base/media/jni:libmedia_tv_tuner clang++ tuner/TunerClient.cpp
+[ 78% 55480/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerDvr.cpp
+[ 78% 55481/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerLnb.cpp
+[ 78% 55482/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerTimeFilter.cpp
+[ 78% 55483/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerFilter.cpp
+[ 78% 55484/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerService.cpp
+[ 78% 55485/70835] //frameworks/av/services/tuner:libtunerservice clang++ TunerFrontend.cpp
+[ 78% 55486/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp clang-tidy android/media/tv/tunerresourcemanager/TunerLnbRequest.cpp
+[ 78% 55487/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/CasSessionRequest.cpp
+[ 78% 55488/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/IResourcesReclaimListener.cpp
+[ 78% 55489/70835] //frameworks/av/services/tuner:mediatuner clang++ main_tunerservice.cpp
+[ 78% 55490/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/ResourceClientProfile.cpp
+[ 78% 55491/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/ITunerResourceManager.cpp
+[ 78% 55492/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/IResourcesReclaimListener.cpp
+[ 78% 55493/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/CasSessionRequest.cpp
+[ 78% 55494/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/TunerCiCamRequest.cpp
+[ 78% 55495/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/TunerDemuxRequest.cpp
+[ 78% 55496/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/ResourceClientProfile.cpp
+[ 78% 55497/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/TunerDescramblerRequest.cpp
+[ 78% 55498/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/ITunerResourceManager.cpp
+[ 78% 55499/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/TunerFrontendRequest.cpp
+[ 78% 55500/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/TunerCiCamRequest.cpp
+[ 78% 55501/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/TunerDemuxRequest.cpp
+[ 78% 55502/70835] cp out/soong/.intermediates/system/timezone/output_data/version/tz_version/android_arm_armv8-a_cortex-a53/tz_version
+[ 78% 55503/70835] target Prebuilt: tz_version (out/target/product/eros-p1/obj/ETC/tz_version_intermediates/tz_version)
+[ 78% 55504/70835] Install: out/target/product/eros-p1/system/usr/share/zoneinfo/tz_version
+[ 78% 55505/70835] cp out/soong/.intermediates/system/timezone/output_data/iana/tzdata/android_arm_armv8-a_cortex-a53/tzdata
+[ 78% 55506/70835] target Prebuilt: tzdata (out/target/product/eros-p1/obj/ETC/tzdata_intermediates/tzdata)
+[ 78% 55507/70835] Install: out/target/product/eros-p1/system/usr/share/zoneinfo/tzdata
+[ 78% 55508/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang++ android/media/tv/tunerresourcemanager/TunerLnbRequest.cpp
+[ 78% 55509/70835] Install: out/target/product/eros-p1/system/lib/bootstrap/libc.so
+[ 78% 55510/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libc.so
+[ 78% 55511/70835] Install: out/target/product/eros-p1/root/system/bin/tzdata_twrp-timestamp
+[ 78% 55512/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libm.so
+[ 78% 55513/70835] //system/timezone/tzdatacheck:tzdatacheck clang++ tzdatacheck.cpp
+[ 78% 55514/70835] cp out/soong/.intermediates/system/core/rootdir/ueventd.rc/android_arm_armv8-a_cortex-a53/ueventd.rc
+[ 78% 55515/70835] target Prebuilt: ueventd.rc (out/target/product/eros-p1/obj/ETC/ueventd.rc_intermediates/ueventd.rc)
+[ 78% 55516/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/TunerDescramblerRequest.cpp
+[ 78% 55517/70835] Install: out/target/product/eros-p1/system/etc/ueventd.rc
+[ 78% 55518/70835] cp out/soong/.intermediates/system/core/rootdir/ueventd.rc/android_recovery_arm_armv8-a_cortex-a53/ueventd.rc
+[ 78% 55519/70835] target Prebuilt: ueventd.rc.recovery (out/target/product/eros-p1/obj/ETC/ueventd.rc.recovery_intermediates/ueventd.rc.recovery)
+[ 78% 55520/70835] //frameworks/base/cmds/uinput:uinput aidl
+[ 78% 55521/70835] Install: out/target/product/eros-p1/recovery/root/system/etc/ueventd.rc
+[ 78% 55522/70835] //system/tools/mkbootimg:unpack_bootimg python library archive [linux_glibc]
+[ 78% 55523/70835] //system/tools/mkbootimg:unpack_bootimg embedded python archive [linux_glibc]
+[ 78% 55524/70835] //system/tools/mkbootimg:unpack_bootimg install unpack_bootimg [linux_glibc]
+[ 78% 55525/70835] host Prebuilt: unpack_bootimg (out/host/linux-x86/obj/EXECUTABLES/unpack_bootimg_intermediates/unpack_bootimg)
+[ 78% 55526/70835] Install: out/host/linux-x86/bin/unpack_bootimg
+[ 78% 55527/70835] //tools/platform-compat/java/android/processor/compat/unsupportedappusage:unsupportedappusage-annotation-processor jar [linux_glibc common]
+[ 78% 55528/70835] //system/unwinding/libunwindstack:unwind_info clang++ tools/unwind_info.cpp
+[ 78% 55529/70835] //bootable/recovery/uncrypt:uncrypt clang++ uncrypt.cpp
+[ 78% 55530/70835] //system/unwinding/libunwindstack:unwind_symbols clang++ tools/unwind_symbols.cpp
+[ 78% 55531/70835] //frameworks/base/graphics/proto:updatable-driver-protos protoc
+[ 78% 55532/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/TunerFrontendRequest.cpp
+[ 78% 55533/70835] //system/update_engine:update_metadata-protos protoc update_engine/update_metadata.proto
+[ 78% 55534/70835] //system/update_engine:update_metadata-protos protoc update_engine/update_metadata.proto
+[ 78% 55535/70835] //system/unwinding/libunwindstack:unwind_reg_info clang++ tools/unwind_reg_info.cpp
+[ 78% 55536/70835] target thumb C++: recovery <= bootable/recovery/fixContexts.cpp
+[ 78% 55537/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform clang-tidy android/media/tv/tunerresourcemanager/TunerLnbRequest.cpp
+[ 78% 55538/70835] target thumb C++: recovery <= bootable/recovery/twrp.cpp
+[ 78% 55539/70835] target thumb C++: recovery <= bootable/recovery/exclude.cpp
+[ 78% 55540/70835] target thumb C++: recovery <= bootable/recovery/find_file.cpp
+[ 78% 55541/70835] target thumb C++: recovery <= bootable/recovery/twrpTar.cpp
+[ 78% 55542/70835] target thumb C++: recovery <= bootable/recovery/infomanager.cpp
+[ 78% 55543/70835] target thumb C++: recovery <= bootable/recovery/progresstracking.cpp
+[ 78% 55544/70835] target thumb C++: recovery <= bootable/recovery/data.cpp
+[ 78% 55545/70835] target thumb C++: recovery <= bootable/recovery/startupArgs.cpp
+[ 78% 55546/70835] target thumb C++: recovery <= bootable/recovery/twrpDigestDriver.cpp
+[ 78% 55547/70835] target thumb C++: recovery <= bootable/recovery/partition.cpp
+[ 78% 55548/70835] target thumb C++: recovery <= bootable/recovery/twrp-functions.cpp
+[ 78% 55549/70835] target thumb C++: recovery <= bootable/recovery/twrpAdbBuFifo.cpp
+[ 78% 55550/70835] target thumb C++: recovery <= bootable/recovery/partitionmanager.cpp
+[ 78% 55551/70835] target thumb C++: recovery <= bootable/recovery/openrecoveryscript.cpp
+[ 78% 55552/70835] target thumb C: recovery <= bootable/recovery/tarWrite.c
+[ 78% 55553/70835] target thumb C++: recovery <= bootable/recovery/BasePartition.cpp
+[ 78% 55554/70835] target thumb C++: recovery <= bootable/recovery/twrpRepacker.cpp
+[ 78% 55555/70835] target thumb C++: init_first_stage <= system/core/init/block_dev_initializer.cpp
+[ 78% 55556/70835] target thumb C++: init_first_stage <= system/core/init/first_stage_console.cpp
+[ 78% 55557/70835] target thumb C++: init_first_stage <= system/core/init/first_stage_main.cpp
+[ 78% 55558/70835] target thumb C++: init_first_stage <= system/core/init/devices.cpp
+[ 78% 55559/70835] target thumb C++: recovery <= bootable/recovery/twrpApex.cpp
+[ 78% 55560/70835] target thumb C++: init_first_stage <= system/core/init/selabel.cpp
+[ 78% 55561/70835] target thumb C++: init_first_stage <= system/core/init/reboot_utils.cpp
+[ 78% 55562/70835] target thumb C++: init_first_stage <= system/core/init/first_stage_init.cpp
+[ 78% 55563/70835] target thumb C++: init_first_stage <= system/core/init/service_utils.cpp
+[ 78% 55564/70835] target thumb C++: init_first_stage <= system/core/init/first_stage_mount.cpp
+[ 78% 55565/70835] target thumb C++: init_first_stage <= system/core/init/switch_root.cpp
+[ 78% 55566/70835] target thumb C++: init_first_stage <= system/core/init/uevent_listener.cpp
+[ 78% 55567/70835] target thumb C++: init_first_stage <= system/core/init/selinux.cpp
+[ 78% 55568/70835] target thumb C++: init_first_stage <= system/core/init/snapuserd_transition.cpp
+[ 78% 55569/70835] //system/core/fastboot:fastbootd clang++ device/fastboot_device.cpp
+[ 78% 55570/70835] target thumb C++: init_first_stage <= system/core/init/util.cpp
+[ 78% 55571/70835] //system/core/fastboot:fastbootd clang++ device/flashing.cpp
+[ 78% 55572/70835] //system/core/fastboot:fastbootd clang++ device/main.cpp
+[ 78% 55573/70835] //system/core/fastboot:fastbootd clang++ device/usb.cpp
+[ 78% 55574/70835] //system/core/fastboot:fastbootd clang++ device/usb_client.cpp
+[ 78% 55575/70835] //system/core/fastboot:fastbootd clang++ device/tcp_client.cpp
+[ 78% 55576/70835] //system/core/fastboot:fastbootd clang++ device/commands.cpp
+[ 78% 55577/70835] //system/core/fastboot:fastbootd clang++ socket.cpp
+[ 78% 55578/70835] //system/core/fastboot:fastbootd clang++ device/utility.cpp
+[ 78% 55579/70835] //system/core/init:init_second_stage clang++ main.cpp
+[ 78% 55580/70835] //bootable/recovery:libaosprecovery clang++ install/asn1_decoder.cpp
+[ 78% 55581/70835] //system/core/fastboot:fastbootd clang++ device/variables.cpp
+[ 78% 55582/70835] //system/core/init:init_second_stage clang++ main.cpp
+[ 78% 55583/70835] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp
+[ 78% 55584/70835] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp
+[ 78% 55585/70835] //bootable/recovery:libaosprecovery clang++ install/package.cpp
+[ 78% 55586/70835] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp
+[ 78% 55587/70835] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp
+[ 78% 55588/70835] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp
+[ 78% 55589/70835] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp
+[ 78% 55590/70835] //bootable/recovery:libaosprecovery clang++ install/install.cpp
+[ 78% 55591/70835] //bootable/recovery:libaosprecovery clang++ install/verifier.cpp
+[ 78% 55592/70835] //system/core/init:libinit clang++ capabilities.cpp
+[ 78% 55593/70835] //system/core/init:libinit clang++ action.cpp
+[ 78% 55594/70835] //system/core/init:libinit clang++ action_parser.cpp
+[ 78% 55595/70835] //system/core/init:libinit clang++ action_manager.cpp
+[ 78% 55596/70835] //system/core/init:libinit clang++ epoll.cpp
+[ 78% 55597/70835] //system/core/init:libinit clang++ import_parser.cpp
+[ 78% 55598/70835] //system/core/init:libinit clang++ interface_utils.cpp
+[ 78% 55599/70835] //system/core/init:libinit clang++ property_type.cpp
+[ 78% 55600/70835] //system/core/init:libinit clang++ keychords.cpp
+[ 78% 55601/70835] //system/core/init:libinit clang++ parser.cpp
+[ 78% 55602/70835] //system/core/init:libinit clang++ rlimit_parser.cpp
+[ 78% 55603/70835] //system/core/init:libinit clang++ service_list.cpp
+[ 78% 55604/70835] //system/core/init:libinit clang++ service_utils.cpp
+[ 78% 55605/70835] //system/core/init:libinit clang++ service.cpp
+[ 78% 55606/70835] //system/core/init:libinit clang++ tokenizer.cpp
+[ 78% 55607/70835] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc
+[ 78% 55608/70835] //system/core/init:libinit clang++ subcontext.cpp
+[ 78% 55609/70835] //system/core/init:libinit clang++ service_parser.cpp
+[ 78% 55610/70835] //system/core/init:libinit clang++ block_dev_initializer.cpp
+[ 78% 55611/70835] //system/core/init:libinit clang++ bootchart.cpp
+[ 78% 55612/70835] //system/core/init:libinit clang++ util.cpp
+[ 78% 55613/70835] //system/core/init:libinit clang++ first_stage_console.cpp
+[ 78% 55614/70835] //system/core/init:libinit clang++ devices.cpp
+[ 78% 55615/70835] //system/core/init:libinit clang++ firmware_handler.cpp
+[ 78% 55616/70835] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp
+[ 78% 55617/70835] //system/core/init:libinit clang++ first_stage_init.cpp
+[ 78% 55618/70835] //system/core/init:libinit clang++ builtins.cpp
+[ 78% 55619/70835] //system/core/init:libinit clang++ lmkd_service.cpp
+[ 78% 55620/70835] //system/core/init:libinit clang++ modalias_handler.cpp
+[ 78% 55621/70835] //system/core/init:libinit clang++ first_stage_mount.cpp
+[ 78% 55622/70835] //system/core/init:libinit clang++ mount_namespace.cpp
+[ 78% 55623/70835] //system/core/init:libinit clang++ mount_handler.cpp
+[ 78% 55624/70835] //system/core/init:libinit clang++ persistent_properties.cpp
+[ 78% 55625/70835] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc
+[ 78% 55626/70835] //system/core/init:libinit clang++ init.cpp
+[ 78% 55627/70835] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc
+[ 78% 55628/70835] //system/core/init:libinit clang++ reboot_utils.cpp
+[ 78% 55629/70835] //system/core/init:libinit clang++ selabel.cpp
+[ 78% 55630/70835] //system/core/init:libinit clang++ security.cpp
+[ 78% 55631/70835] //system/core/init:libinit clang++ property_service.cpp
+[ 78% 55632/70835] //system/core/init:libinit clang++ sigchld_handler.cpp
+[ 78% 55633/70835] //system/core/init:libinit clang++ reboot.cpp
+[ 78% 55634/70835] //system/core/init:libinit clang++ switch_root.cpp
+[ 78% 55635/70835] //system/core/init:libinit clang++ selinux.cpp
+[ 78% 55636/70835] //system/core/init:libinit clang++ uevent_listener.cpp
+[ 78% 55637/70835] //system/core/init:libinit clang++ snapuserd_transition.cpp
+[ 78% 55638/70835] //system/core/fs_mgr/libsnapshot:snapshotctl clang++ snapshotctl.cpp
+[ 78% 55639/70835] //system/core/init:libinit clang++ ueventd.cpp
+[ 78% 55640/70835] //system/core/usbd:usbd clang++ usbd.cpp
+[ 78% 55641/70835] //system/sepolicy:userdebug_plat_sepolicy.conf Transform policy to conf: userdebug_plat_sepolicy.conf
+[ 78% 55642/70835] //system/core/init:libinit clang++ ueventd_parser.cpp
+[ 78% 55643/70835] //frameworks/base/packages/InputDevices:validate_input_devices_keymaps write genrule.sbox.textproto
+[ 78% 55644/70835] //frameworks/base/tools/validatekeymaps:validatekeymaps clang++ Main.cpp [linux_glibc]
+[ 78% 55645/70835] //frameworks/base/tools/validatekeymaps:validatekeymaps link validatekeymaps [linux_glibc]
+[ 78% 55646/70835] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc
+[ 78% 55647/70835] //system/update_engine:update_metadata-protos static link update_metadata-protos.a
+[ 78% 55648/70835] target Prebuilt: update_metadata-protos (out/target/product/eros-p1/obj/STATIC_LIBRARIES/update_metadata-protos_intermediates/update_metadata-protos.a)
+[ 78% 55649/70835] //frameworks/base/packages/InputDevices:validate_input_devices_keymaps generate validate_input_devices_keymaps.srcjar
+[ 78% 55650/70835] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc
+[ 78% 55651/70835] //system/update_engine:update_metadata-protos static link update_metadata-protos.a
+[ 78% 55652/70835] HIDL inheritance hierarchy: vendor.display.config@1.0::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.0/vendor.display.config@1.0-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55653/70835] HIDL inheritance hierarchy: vendor.display.config@1.1::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.1/vendor.display.config@1.1-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55654/70835] HIDL inheritance hierarchy: vendor.display.config@1.10::IDisplayCWBCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.10/vendor.display.config@1.10-inheritance-hierarchy/gen/IDisplayCWBCallback_inheritance_hierarchy.json'
+[ 78% 55655/70835] HIDL inheritance hierarchy: vendor.display.config@1.10::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.10/vendor.display.config@1.10-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55656/70835] HIDL inheritance hierarchy: vendor.display.config@1.11::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.11/vendor.display.config@1.11-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55657/70835] HIDL inheritance hierarchy: vendor.display.config@1.12::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.12/vendor.display.config@1.12-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55658/70835] //system/vold:vdc clang++ vdc.cpp
+[ 78% 55659/70835] HIDL inheritance hierarchy: vendor.display.config@1.13::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.13/vendor.display.config@1.13-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55660/70835] HIDL inheritance hierarchy: vendor.display.config@1.14::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.14/vendor.display.config@1.14-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55661/70835] HIDL inheritance hierarchy: vendor.display.config@1.15::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.15/vendor.display.config@1.15-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55662/70835] HIDL inheritance hierarchy: vendor.display.config@1.15::IDisplayQsyncCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.15/vendor.display.config@1.15-inheritance-hierarchy/gen/IDisplayQsyncCallback_inheritance_hierarchy.json'
+[ 78% 55663/70835] HIDL inheritance hierarchy: vendor.display.config@1.16::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.16/vendor.display.config@1.16-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55664/70835] HIDL inheritance hierarchy: vendor.display.config@1.2::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.2/vendor.display.config@1.2-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55665/70835] HIDL inheritance hierarchy: vendor.display.config@1.3::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.3/vendor.display.config@1.3-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55666/70835] HIDL inheritance hierarchy: vendor.display.config@1.4::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.4/vendor.display.config@1.4-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55667/70835] HIDL inheritance hierarchy: vendor.display.config@1.5::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.5/vendor.display.config@1.5-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55668/70835] HIDL inheritance hierarchy: vendor.display.config@1.6::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.6/vendor.display.config@1.6-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55669/70835] HIDL inheritance hierarchy: vendor.display.config@1.7::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.7/vendor.display.config@1.7-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55670/70835] HIDL inheritance hierarchy: vendor.display.config@1.8::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.8/vendor.display.config@1.8-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55671/70835] HIDL inheritance hierarchy: vendor.display.config@1.9::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/1.9/vendor.display.config@1.9-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55672/70835] HIDL inheritance hierarchy: vendor.display.config@2.0::IDisplayConfig => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/2.0/vendor.display.config@2.0-inheritance-hierarchy/gen/IDisplayConfig_inheritance_hierarchy.json'
+[ 78% 55673/70835] HIDL inheritance hierarchy: vendor.display.config@2.0::IDisplayConfigCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/config/2.0/vendor.display.config@2.0-inheritance-hierarchy/gen/IDisplayConfigCallback_inheritance_hierarchy.json'
+[ 78% 55674/70835] //frameworks/base/mime:vendor.mime.types.minimized write genrule.sbox.textproto
+[ 78% 55675/70835] //frameworks/base/mime:vendor.mime.types.minimized generate vendor.mime.types
+[ 78% 55676/70835] //frameworks/base/mime:mimemap-res.jar generate mimemap-res.jar
+[ 78% 55677/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.0::IBluetoothAudioPort => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.0/vendor.qti.hardware.bluetooth_audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioPort_inheritance_hierarchy.json'
+[ 78% 55678/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.0::IBluetoothAudioProvider => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.0/vendor.qti.hardware.bluetooth_audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioProvider_inheritance_hierarchy.json'
+[ 78% 55679/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.0::IBluetoothAudioProvidersFactory => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.0/vendor.qti.hardware.bluetooth_audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioProvidersFactory_inheritance_hierarchy.json'
+[ 78% 55680/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.1::IBluetoothAudioPort => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.1/vendor.qti.hardware.bluetooth_audio@2.1-inheritance-hierarchy/gen/IBluetoothAudioPort_inheritance_hierarchy.json'
+[ 78% 55681/70835] //system/vold:vdc clang++ Utils.cpp
+[ 78% 55682/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.1::IBluetoothAudioProvider => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.1/vendor.qti.hardware.bluetooth_audio@2.1-inheritance-hierarchy/gen/IBluetoothAudioProvider_inheritance_hierarchy.json'
+[ 78% 55683/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_audio@2.1::IBluetoothAudioProvidersFactory => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/2.1/vendor.qti.hardware.bluetooth_audio@2.1-inheritance-hierarchy/gen/IBluetoothAudioProvidersFactory_inheritance_hierarchy.json'
+[ 78% 55684/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_dun@1.0::IBluetoothDunServer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_dun/1.0/vendor.qti.hardware.bluetooth_dun@1.0-inheritance-hierarchy/gen/IBluetoothDunServer_inheritance_hierarchy.json'
+[ 78% 55685/70835] HIDL inheritance hierarchy: vendor.qti.hardware.bluetooth_dun@1.0::IBluetoothDunServerResponse => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_dun/1.0/vendor.qti.hardware.bluetooth_dun@1.0-inheritance-hierarchy/gen/IBluetoothDunServerResponse_inheritance_hierarchy.json'
+[ 78% 55686/70835] HIDL inheritance hierarchy: vendor.qti.hardware.btconfigstore@1.0::IBTConfigStore => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/btconfigstore/1.0/vendor.qti.hardware.btconfigstore@1.0-inheritance-hierarchy/gen/IBTConfigStore_inheritance_hierarchy.json'
+[ 78% 55687/70835] HIDL inheritance hierarchy: vendor.qti.hardware.btconfigstore@2.0::IBTConfigStore => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/btconfigstore/2.0/vendor.qti.hardware.btconfigstore@2.0-inheritance-hierarchy/gen/IBTConfigStore_inheritance_hierarchy.json'
+[ 78% 55688/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.aon@1.0::IAONService => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/aon/1.0/vendor.qti.hardware.camera.aon@1.0-inheritance-hierarchy/gen/IAONService_inheritance_hierarchy.json'
+[ 78% 55689/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.aon@1.0::IAONServiceCallBack => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/aon/1.0/vendor.qti.hardware.camera.aon@1.0-inheritance-hierarchy/gen/IAONServiceCallBack_inheritance_hierarchy.json'
+[ 78% 55690/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.aon@1.1::IAONService => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/aon/1.1/vendor.qti.hardware.camera.aon@1.1-inheritance-hierarchy/gen/IAONService_inheritance_hierarchy.json'
+[ 78% 55691/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.aon@1.1::IAONServiceCallBack => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/aon/1.1/vendor.qti.hardware.camera.aon@1.1-inheritance-hierarchy/gen/IAONServiceCallBack_inheritance_hierarchy.json'
+[ 78% 55692/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.device@1.0::IQCameraDeviceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/device/1.0/vendor.qti.hardware.camera.device@1.0-inheritance-hierarchy/gen/IQCameraDeviceCallback_inheritance_hierarchy.json'
+[ 78% 55693/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.postproc@1.0::IPostProcService => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/postproc/1.0/vendor.qti.hardware.camera.postproc@1.0-inheritance-hierarchy/gen/IPostProcService_inheritance_hierarchy.json'
+[ 78% 55694/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.postproc@1.0::IPostProcServiceCallBacks => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/postproc/1.0/vendor.qti.hardware.camera.postproc@1.0-inheritance-hierarchy/gen/IPostProcServiceCallBacks_inheritance_hierarchy.json'
+[ 78% 55695/70835] HIDL inheritance hierarchy: vendor.qti.hardware.camera.postproc@1.0::IPostProcSession => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/camera/postproc/1.0/vendor.qti.hardware.camera.postproc@1.0-inheritance-hierarchy/gen/IPostProcSession_inheritance_hierarchy.json'
+[ 78% 55696/70835] HIDL inheritance hierarchy: vendor.qti.hardware.capabilityconfigstore@1.0::ICapabilityConfigStore => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/capabilityconfigstore/1.0/vendor.qti.hardware.capabilityconfigstore@1.0-inheritance-hierarchy/gen/ICapabilityConfigStore_inheritance_hierarchy.json'
+[ 78% 55697/70835] HIDL inheritance hierarchy: vendor.qti.hardware.cryptfshw@1.0::ICryptfsHw => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/cryptfshw/1.0/vendor.qti.hardware.cryptfshw@1.0-inheritance-hierarchy/gen/ICryptfsHw_inheritance_hierarchy.json'
+[ 78% 55698/70835] HIDL inheritance hierarchy: vendor.qti.hardware.debugutils@1.0::IDebugUtils => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/debugutils/1.0/vendor.qti.hardware.debugutils@1.0-inheritance-hierarchy/gen/IDebugUtils_inheritance_hierarchy.json'
+[ 78% 55699/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.allocator@1.0::IQtiAllocator => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/allocator/1.0/vendor.qti.hardware.display.allocator@1.0-inheritance-hierarchy/gen/IQtiAllocator_inheritance_hierarchy.json'
+[ 78% 55700/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.allocator@3.0::IQtiAllocator => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/allocator/3.0/vendor.qti.hardware.display.allocator@3.0-inheritance-hierarchy/gen/IQtiAllocator_inheritance_hierarchy.json'
+[ 78% 55701/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.allocator@4.0::IQtiAllocator => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/allocator/4.0/vendor.qti.hardware.display.allocator@4.0-inheritance-hierarchy/gen/IQtiAllocator_inheritance_hierarchy.json'
+[ 78% 55702/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@1.0::IQtiComposer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/1.0/vendor.qti.hardware.display.composer@1.0-inheritance-hierarchy/gen/IQtiComposer_inheritance_hierarchy.json'
+[ 78% 55703/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@1.0::IQtiComposerClient => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/1.0/vendor.qti.hardware.display.composer@1.0-inheritance-hierarchy/gen/IQtiComposerClient_inheritance_hierarchy.json'
+[ 78% 55704/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@2.0::IQtiComposer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/2.0/vendor.qti.hardware.display.composer@2.0-inheritance-hierarchy/gen/IQtiComposer_inheritance_hierarchy.json'
+[ 78% 55705/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@2.0::IQtiComposerClient => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/2.0/vendor.qti.hardware.display.composer@2.0-inheritance-hierarchy/gen/IQtiComposerClient_inheritance_hierarchy.json'
+[ 78% 55706/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@2.1::IQtiComposer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/2.1/vendor.qti.hardware.display.composer@2.1-inheritance-hierarchy/gen/IQtiComposer_inheritance_hierarchy.json'
+[ 78% 55707/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@2.1::IQtiComposerClient => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/2.1/vendor.qti.hardware.display.composer@2.1-inheritance-hierarchy/gen/IQtiComposerClient_inheritance_hierarchy.json'
+[ 78% 55708/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@3.0::IQtiComposer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/3.0/vendor.qti.hardware.display.composer@3.0-inheritance-hierarchy/gen/IQtiComposer_inheritance_hierarchy.json'
+[ 78% 55709/70835] //system/vold:vdc clang-tidy vdc.cpp
+[ 78% 55710/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@3.0::IQtiComposerClient => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/3.0/vendor.qti.hardware.display.composer@3.0-inheritance-hierarchy/gen/IQtiComposerClient_inheritance_hierarchy.json'
+[ 78% 55711/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@3.1::IQtiComposer => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/3.1/vendor.qti.hardware.display.composer@3.1-inheritance-hierarchy/gen/IQtiComposer_inheritance_hierarchy.json'
+[ 78% 55712/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.demura@1.0::IDemuraFileFinder => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/demura/1.0/vendor.qti.hardware.display.demura@1.0-inheritance-hierarchy/gen/IDemuraFileFinder_inheritance_hierarchy.json'
+[ 78% 55713/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.composer@3.1::IQtiComposerClient => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/composer/3.1/vendor.qti.hardware.display.composer@3.1-inheritance-hierarchy/gen/IQtiComposerClient_inheritance_hierarchy.json'
+[ 78% 55714/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.demura@2.0::IDemuraFileFinder => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/demura/2.0/vendor.qti.hardware.display.demura@2.0-inheritance-hierarchy/gen/IDemuraFileFinder_inheritance_hierarchy.json'
+[ 78% 55715/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapper@1.0::IQtiMapper => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapper/1.0/vendor.qti.hardware.display.mapper@1.0-inheritance-hierarchy/gen/IQtiMapper_inheritance_hierarchy.json'
+[ 78% 55716/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapper@1.1::IQtiMapper => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapper/1.1/vendor.qti.hardware.display.mapper@1.1-inheritance-hierarchy/gen/IQtiMapper_inheritance_hierarchy.json'
+[ 78% 55717/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapper@2.0::IQtiMapper => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapper/2.0/vendor.qti.hardware.display.mapper@2.0-inheritance-hierarchy/gen/IQtiMapper_inheritance_hierarchy.json'
+[ 78% 55718/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapper@3.0::IQtiMapper => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapper/3.0/vendor.qti.hardware.display.mapper@3.0-inheritance-hierarchy/gen/IQtiMapper_inheritance_hierarchy.json'
+[ 78% 55719/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapper@4.0::IQtiMapper => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapper/4.0/vendor.qti.hardware.display.mapper@4.0-inheritance-hierarchy/gen/IQtiMapper_inheritance_hierarchy.json'
+[ 78% 55720/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapperextensions@1.0::IQtiMapperExtensions => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapperextensions/1.0/vendor.qti.hardware.display.mapperextensions@1.0-inheritance-hierarchy/gen/IQtiMapperExtensions_inheritance_hierarchy.json'
+[ 78% 55721/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapperextensions@1.1::IQtiMapperExtensions => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapperextensions/1.1/vendor.qti.hardware.display.mapperextensions@1.1-inheritance-hierarchy/gen/IQtiMapperExtensions_inheritance_hierarchy.json'
+[ 78% 55722/70835] HIDL inheritance hierarchy: vendor.qti.hardware.display.mapperextensions@1.2::IQtiMapperExtensions => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/display/mapperextensions/1.2/vendor.qti.hardware.display.mapperextensions@1.2-inheritance-hierarchy/gen/IQtiMapperExtensions_inheritance_hierarchy.json'
+[ 78% 55723/70835] HIDL inheritance hierarchy: vendor.qti.hardware.fstman@1.0::IFstGroup => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/fstman/1.0/vendor.qti.hardware.fstman@1.0-inheritance-hierarchy/gen/IFstGroup_inheritance_hierarchy.json'
+[ 78% 55724/70835] HIDL inheritance hierarchy: vendor.qti.hardware.fstman@1.0::IFstGroupCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/fstman/1.0/vendor.qti.hardware.fstman@1.0-inheritance-hierarchy/gen/IFstGroupCallback_inheritance_hierarchy.json'
+[ 78% 55725/70835] HIDL inheritance hierarchy: vendor.qti.hardware.perf@1.0::IPerf => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/perf/1.0/vendor.qti.hardware.perf@1.0-inheritance-hierarchy/gen/IPerf_inheritance_hierarchy.json'
+[ 78% 55726/70835] HIDL inheritance hierarchy: vendor.qti.hardware.perf@2.0::IPerf => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/perf/2.0/vendor.qti.hardware.perf@2.0-inheritance-hierarchy/gen/IPerf_inheritance_hierarchy.json'
+[ 78% 55727/70835] HIDL inheritance hierarchy: vendor.qti.hardware.fstman@1.0::IFstManager => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/fstman/1.0/vendor.qti.hardware.fstman@1.0-inheritance-hierarchy/gen/IFstManager_inheritance_hierarchy.json'
+[ 78% 55728/70835] HIDL inheritance hierarchy: vendor.qti.hardware.perf@2.1::IPerf => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/perf/2.1/vendor.qti.hardware.perf@2.1-inheritance-hierarchy/gen/IPerf_inheritance_hierarchy.json'
+[ 78% 55729/70835] HIDL inheritance hierarchy: vendor.qti.hardware.perf@2.1::IPerfCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/perf/2.1/vendor.qti.hardware.perf@2.1-inheritance-hierarchy/gen/IPerfCallback_inheritance_hierarchy.json'
+[ 78% 55730/70835] HIDL inheritance hierarchy: vendor.qti.hardware.perf@2.2::IPerf => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/perf/2.2/vendor.qti.hardware.perf@2.2-inheritance-hierarchy/gen/IPerf_inheritance_hierarchy.json'
+[ 78% 55731/70835] HIDL inheritance hierarchy: vendor.qti.hardware.servicetracker@1.0::IServicetracker => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/servicetracker/1.0/vendor.qti.hardware.servicetracker@1.0-inheritance-hierarchy/gen/IServicetracker_inheritance_hierarchy.json'
+[ 78% 55732/70835] HIDL inheritance hierarchy: vendor.qti.hardware.servicetracker@1.1::IServicetracker => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/servicetracker/1.1/vendor.qti.hardware.servicetracker@1.1-inheritance-hierarchy/gen/IServicetracker_inheritance_hierarchy.json'
+[ 78% 55733/70835] HIDL inheritance hierarchy: vendor.qti.hardware.servicetracker@1.2::IActivityEventInfoCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/servicetracker/1.2/vendor.qti.hardware.servicetracker@1.2-inheritance-hierarchy/gen/IActivityEventInfoCallback_inheritance_hierarchy.json'
+[ 78% 55734/70835] HIDL inheritance hierarchy: vendor.qti.hardware.servicetracker@1.2::IServicetracker => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/servicetracker/1.2/vendor.qti.hardware.servicetracker@1.2-inheritance-hierarchy/gen/IServicetracker_inheritance_hierarchy.json'
+[ 78% 55735/70835] HIDL inheritance hierarchy: vendor.qti.hardware.systemhelper@1.0::ISystemEvent => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/systemhelper/1.0/vendor.qti.hardware.systemhelper@1.0-inheritance-hierarchy/gen/ISystemEvent_inheritance_hierarchy.json'
+[ 78% 55736/70835] HIDL inheritance hierarchy: vendor.qti.hardware.systemhelper@1.0::ISystemEventCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/systemhelper/1.0/vendor.qti.hardware.systemhelper@1.0-inheritance-hierarchy/gen/ISystemEventCallback_inheritance_hierarchy.json'
+[ 78% 55737/70835] HIDL inheritance hierarchy: vendor.qti.hardware.systemhelper@1.0::ISystemResource => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/systemhelper/1.0/vendor.qti.hardware.systemhelper@1.0-inheritance-hierarchy/gen/ISystemResource_inheritance_hierarchy.json'
+[ 78% 55738/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.0::IHostapdVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.0/vendor.qti.hardware.wifi.hostapd@1.0-inheritance-hierarchy/gen/IHostapdVendor_inheritance_hierarchy.json'
+[ 78% 55739/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.0::IHostapdVendorIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.0/vendor.qti.hardware.wifi.hostapd@1.0-inheritance-hierarchy/gen/IHostapdVendorIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55740/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.1::IHostapdVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.1/vendor.qti.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapdVendor_inheritance_hierarchy.json'
+[ 78% 55741/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.1::IHostapdVendorIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.1/vendor.qti.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapdVendorIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55742/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.3::IHostapdVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.3/vendor.qti.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapdVendor_inheritance_hierarchy.json'
+[ 78% 55743/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.3::IHostapdVendorIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.3/vendor.qti.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapdVendorIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55744/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.hostapd@1.2::IHostapdVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/hostapd/1.2/vendor.qti.hardware.wifi.hostapd@1.2-inheritance-hierarchy/gen/IHostapdVendor_inheritance_hierarchy.json'
+[ 78% 55745/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@1.0::ISupplicantVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/1.0/vendor.qti.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55746/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@1.0::ISupplicantVendorStaIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/1.0/vendor.qti.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantVendorStaIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55747/70835] //system/sepolicy:userdebug_plat_sepolicy.cil Building cil for userdebug_plat_sepolicy.cil
+[ 78% 55748/70835] target Prebuilt: userdebug_plat_sepolicy.cil (out/target/product/eros-p1/obj/ETC/userdebug_plat_sepolicy.cil_intermediates/userdebug_plat_sepolicy.cil)
+[ 78% 55749/70835] Install: out/target/product/eros-p1/debug_ramdisk/userdebug_plat_sepolicy.cil
+[ 78% 55750/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@1.0::ISupplicantVendorStaNetwork => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/1.0/vendor.qti.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantVendorStaNetwork_inheritance_hierarchy.json'
+[ 78% 55751/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendor_inheritance_hierarchy.json'
+[ 78% 55752/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorIface_inheritance_hierarchy.json'
+[ 78% 55753/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorNetwork => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorNetwork_inheritance_hierarchy.json'
+[ 78% 55754/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorP2PIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorP2PIface_inheritance_hierarchy.json'
+[ 78% 55755/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorP2PIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorP2PIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55756/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55757/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorStaIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorStaIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55758/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.0::ISupplicantVendorStaNetwork => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.0/vendor.qti.hardware.wifi.supplicant@2.0-inheritance-hierarchy/gen/ISupplicantVendorStaNetwork_inheritance_hierarchy.json'
+[ 78% 55759/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.1::ISupplicantVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.1/vendor.qti.hardware.wifi.supplicant@2.1-inheritance-hierarchy/gen/ISupplicantVendor_inheritance_hierarchy.json'
+[ 78% 55760/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.1::ISupplicantVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.1/vendor.qti.hardware.wifi.supplicant@2.1-inheritance-hierarchy/gen/ISupplicantVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55761/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.3::ISupplicantVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.3/vendor.qti.hardware.wifi.supplicant@2.3-inheritance-hierarchy/gen/ISupplicantVendor_inheritance_hierarchy.json'
+[ 78% 55762/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.3::ISupplicantVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.3/vendor.qti.hardware.wifi.supplicant@2.3-inheritance-hierarchy/gen/ISupplicantVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55763/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.2::ISupplicantVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.2/vendor.qti.hardware.wifi.supplicant@2.2-inheritance-hierarchy/gen/ISupplicantVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55764/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.2::ISupplicantVendor => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.2/vendor.qti.hardware.wifi.supplicant@2.2-inheritance-hierarchy/gen/ISupplicantVendor_inheritance_hierarchy.json'
+[ 78% 55765/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi.supplicant@2.3::ISupplicantVendorStaIfaceCallback => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/supplicant/2.3/vendor.qti.hardware.wifi.supplicant@2.3-inheritance-hierarchy/gen/ISupplicantVendorStaIfaceCallback_inheritance_hierarchy.json'
+[ 78% 55766/70835] //system/sepolicy:vendor_hwservice_contexts building contexts: vendor_hwservice_contexts
+[ 78% 55767/70835] target Prebuilt: vendor_hwservice_contexts (out/target/product/eros-p1/obj/ETC/vendor_hwservice_contexts_intermediates/vendor_hwservice_contexts)
+[ 78% 55768/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_hwservice_contexts
+[ 78% 55769/70835] HIDL inheritance hierarchy: vendor.qti.hardware.wifi@1.0::IWifiVendorStaIface => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/wifi/1.0/vendor.qti.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiVendorStaIface_inheritance_hierarchy.json'
+[ 78% 55770/70835] //system/core/init:vendor_init clang++ vendor_init.cpp
+[ 78% 55771/70835] //system/sepolicy:vendor_file_contexts building contexts: vendor_file_contexts
+[ 78% 55772/70835] //system/core/init:vendor_init clang++ vendor_init.cpp
+[ 78% 55773/70835] target Prebuilt: vendor_file_contexts (out/target/product/eros-p1/obj/ETC/vendor_file_contexts_intermediates/vendor_file_contexts)
+[ 78% 55774/70835] target Prebuilt: vendor_file_contexts.recovery (out/target/product/eros-p1/obj/ETC/vendor_file_contexts.recovery_intermediates/vendor_file_contexts.recovery)
+[ 78% 55775/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_file_contexts
+[ 78% 55776/70835] Install: out/target/product/eros-p1/recovery/root/vendor_file_contexts
+[ 78% 55777/70835] //system/core/init:libinit static link libinit.a
+[ 78% 55778/70835] //system/sepolicy:vendor_service_contexts building contexts: vendor_service_contexts
+[ 78% 55779/70835] target Prebuilt: vendor_service_contexts (out/target/product/eros-p1/obj/ETC/vendor_service_contexts_intermediates/vendor_service_contexts)
+[ 78% 55780/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_service_contexts
+[ 78% 55781/70835] //system/sepolicy:vendor_property_contexts checking namespace of vendor_property_contexts
+******************************
+20 violations found:
+audio.hdmi.expected               u:object_r:system_prop:s0
+mediasw.sft.rawdata               u:object_r:system_prop:s0
+audio.hdmi.available              u:object_r:system_prop:s0
+persist.disp.device_config.hdmi   u:object_r:disp_prop:s0
+persist.disp.margin.hdmi          u:object_r:disp_prop:s0
+persist.disp.dataspace.hdmi       u:object_r:disp_prop:s0
+persist.disp.pixelformat.hdmi     u:object_r:disp_prop:s0
+persist.disp.aspectratio.hdmi     u:object_r:disp_prop:s0
+persist.disp.device_config.cvbs   u:object_r:disp_prop:s0
+persist.disp.margin.cvbs          u:object_r:disp_prop:s0
+persist.disp.dataspace.cvbs       u:object_r:disp_prop:s0
+persist.disp.pixelformat.cvbs     u:object_r:disp_prop:s0
+persist.disp.aspectratio.cvbs     u:object_r:disp_prop:s0
+persist.display.policy            u:object_r:disp_prop:s0
+hdmi.cec.debug                    u:object_r:disp_prop:s0
+debug.gralloc.showmsg             u:object_r:disp_prop:s0
+ro.sys.gralloc_carveout_enable    u:object_r:disp_prop:s0
+ro.sys.ion_flush_cache_range      u:object_r:disp_prop:s0
+dragonbox.sys.rmfile              u:object_r:system_prop:s0
+persist.sys.hdmistrategy          u:object_r:disp_prop:s0
+******************************
+device/allwinner/cupid-common/sepolicy/vendor/property_contexts contains properties which are not properly namespaced.
+This is enforced by VTS, so please fix such offending properties.
+Allowed property prefixes for device/allwinner/cupid-common/sepolicy/vendor/property_contexts: ['ctl.odm.', 'ctl.vendor.', 'ctl.start$odm.', 'ctl.start$vendor.', 'ctl.stop$odm.', 'ctl.stop$vendor.', 'init.svc.odm.', 'init.svc.vendor.', 'ro.boot.', 'ro.hardware.', 'ro.odm.', 'ro.vendor.', 'odm.', 'persist.odm.', 'persist.vendor.', 'vendor.', 'persist.camera.']
+[ 78% 55782/70835] //system/sepolicy:vendor_property_contexts building contexts: vendor_property_contexts
+[ 78% 55783/70835] target Prebuilt: vendor_property_contexts (out/target/product/eros-p1/obj/ETC/vendor_property_contexts_intermediates/vendor_property_contexts)
+[ 78% 55784/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_property_contexts
+[ 78% 55785/70835] target Prebuilt: vendor_property_contexts.recovery (out/target/product/eros-p1/obj/ETC/vendor_property_contexts.recovery_intermediates/vendor_property_contexts.recovery)
+[ 78% 55786/70835] Install: out/target/product/eros-p1/recovery/root/vendor_property_contexts
+[ 78% 55787/70835] //art/tools/veridex:veridex clang++ flow_analysis.cc [linux_glibc]
+[ 78% 55788/70835] Joining JSON objects into array out/soong/.intermediates/hidl_inheritance_hierarchy.json
+[ 78% 55789/70835] //system/tools/hidl/metadata:hidl_metadata_in_cpp generate metadata.cpp [linux_glibc]
+[ 78% 55790/70835] //art/tools/veridex:veridex clang++ hidden_api.cc [linux_glibc]
+[ 78% 55791/70835] //system/tools/hidl/metadata:libhidlmetadata clang++ metadata.cpp [linux_glibc]
+[ 78% 55792/70835] //system/tools/hidl/metadata:libhidlmetadata link libhidlmetadata.so [linux_glibc]
+[ 78% 55793/70835] //system/tools/hidl/metadata:libhidlmetadata generate toc libhidlmetadata.so [linux_glibc]
+[ 78% 55794/70835] //system/core/init:host_init_verifier link host_init_verifier [linux_glibc]
+[ 78% 55795/70835] //system/tools/hidl/metadata:libhidlmetadata install libhidlmetadata.so [linux_glibc]
+[ 78% 55796/70835] host Prebuilt: libhidlmetadata (out/host/linux-x86/obj/SHARED_LIBRARIES/libhidlmetadata_intermediates/libhidlmetadata.so)
+[ 78% 55797/70835] Install: out/host/linux-x86/lib64/libhidlmetadata.so
+[ 78% 55798/70835] //system/core/init:host_init_verifier install host_init_verifier [linux_glibc]
+[ 78% 55799/70835] host Prebuilt: host_init_verifier (out/host/linux-x86/obj/EXECUTABLES/host_init_verifier_intermediates/host_init_verifier)
+[ 78% 55800/70835] Install: out/host/linux-x86/bin/host_init_verifier
+[ 78% 55801/70835] Copy init script: out/target/product/eros-p1/obj/ETC/com.android.adbd.init.rc.com.android.adbd_intermediates/init.rc
+[ 78% 55802/70835] Install: out/target/product/eros-p1/system/apex/com.android.adbd/etc/init.rc
+[ 78% 55803/70835] Copy init script: out/target/product/eros-p1/obj/ETC/com.android.media.swcodec-mediaswcodec.rc.com.android.media.swcodec_intermediates/init.rc
+[ 78% 55804/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/etc/init.rc
+[ 78% 55805/70835] Copy init script: out/target/product/eros-p1/obj/ETC/com.android.media-mediatranscoding.rc.com.android.media_intermediates/init.rc
+[ 78% 55806/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/init.rc
+[ 78% 55807/70835] Copy init script: out/target/product/eros-p1/obj/ETC/com.android.os.statsd.init.rc.com.android.os.statsd_intermediates/init.rc
+[ 78% 55808/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/etc/init.rc
+[ 78% 55809/70835] Copy init script: out/target/product/eros-p1/system/etc/init/atrace.rc
+[ 78% 55810/70835] Copy init script: out/target/product/eros-p1/system/etc/init/atrace_userdebug.rc
+[ 78% 55811/70835] Copy init script: out/target/product/eros-p1/system/etc/init/lpdumpd.rc
+[ 78% 55812/70835] Copy init script: out/target/product/eros-p1/system/etc/init/storaged.rc
+[ 78% 55813/70835] Copy init script: out/target/product/eros-p1/system/etc/init/vdc.rc
+[ 78% 55814/70835] Copy init script: out/target/product/eros-p1/system/etc/init/bpfloader.rc
+[ 78% 55815/70835] //art/tools/veridex:veridex clang++ precise_hidden_api_finder.cc [linux_glibc]
+[ 78% 55816/70835] Copy init script: out/target/product/eros-p1/obj/ETC/init.rc_intermediates/init.rc
+[ 78% 55817/70835] //art/tools/veridex:veridex clang++ hidden_api_finder.cc [linux_glibc]
+[ 78% 55818/70835] Copy init script: out/target/product/eros-p1/system/etc/init/clean_scratch_files.rc
+[ 78% 55819/70835] Copy init script: out/target/product/eros-p1/system/etc/init/traced_perf.rc
+[ 78% 55820/70835] Copy init script: out/target/product/eros-p1/system/etc/init/android.hidl.allocator@1.0-service.rc
+[ 78% 55821/70835] Copy init script: out/target/product/eros-p1/system/etc/init/apexd.rc
+[ 78% 55822/70835] Copy init script: out/target/product/eros-p1/system/etc/init/android.system.suspend@1.0-service.rc
+[ 78% 55823/70835] Copy init script: out/target/product/eros-p1/system/etc/init/audioserver.rc
+[ 78% 55824/70835] Copy init script: out/target/product/eros-p1/system/etc/init/blank_screen.rc
+[ 78% 55825/70835] Copy init script: out/target/product/eros-p1/system/etc/init/bootanim.rc
+[ 78% 55826/70835] Copy init script: out/target/product/eros-p1/system/etc/init/bootstat-debug.rc
+[ 78% 55827/70835] Copy init script: out/target/product/eros-p1/system/etc/init/credstore.rc
+[ 78% 55828/70835] Copy init script: out/target/product/eros-p1/system/etc/init/bootstat.rc
+[ 78% 55829/70835] Copy init script: out/target/product/eros-p1/system/etc/init/drmserver.rc
+[ 78% 55830/70835] Copy init script: out/target/product/eros-p1/system/etc/init/flags_health_check.rc
+[ 78% 55831/70835] Copy init script: out/target/product/eros-p1/system/etc/init/gatekeeperd.rc
+[ 78% 55832/70835] Copy init script: out/target/product/eros-p1/system/etc/init/heapprofd.rc
+[ 78% 55833/70835] Copy init script: out/target/product/eros-p1/system/etc/init/hw/init.usb.configfs.rc
+[ 78% 55834/70835] Copy init script: out/target/product/eros-p1/system/etc/init/hw/init.usb.rc
+[ 78% 55835/70835] Copy init script: out/target/product/eros-p1/system/etc/init/hw/init.zygote32.rc
+[ 78% 55836/70835] Copy init script: out/target/product/eros-p1/system/etc/init/hwservicemanager.rc
+[ 78% 55837/70835] Copy init script: out/target/product/eros-p1/system/etc/init/idmap2d.rc
+[ 78% 55838/70835] Copy init script: out/target/product/eros-p1/system/etc/init/incidentd.rc
+[ 78% 55839/70835] Copy init script: out/target/product/eros-p1/obj/ETC/init-debug.rc_intermediates/init-debug.rc
+[ 78% 55840/70835] Install: out/target/product/eros-p1/system/etc/init/init-debug.rc
+[ 78% 55841/70835] Copy init script: out/target/product/eros-p1/system/etc/init/llkd-debuggable.rc
+[ 78% 55842/70835] Copy init script: out/target/product/eros-p1/system/etc/init/installd.rc
+[ 78% 55843/70835] Copy init script: out/target/product/eros-p1/system/etc/init/llkd.rc
+[ 78% 55844/70835] Copy init script: out/target/product/eros-p1/system/etc/init/lmkd.rc
+[ 78% 55845/70835] Copy init script: out/target/product/eros-p1/system/etc/init/logcatd.rc
+[ 78% 55846/70835] Copy init script: out/target/product/eros-p1/system/etc/init/logd.rc
+[ 78% 55847/70835] Copy init script: out/target/product/eros-p1/system/etc/init/mdnsd.rc
+[ 78% 55848/70835] Copy init script: out/target/product/eros-p1/system/etc/init/mediaextractor.rc
+[ 78% 55849/70835] Copy init script: out/target/product/eros-p1/system/etc/init/mediametrics.rc
+[ 78% 55850/70835] Copy init script: out/target/product/eros-p1/system/etc/init/mediaserver.rc
+[ 78% 55851/70835] Copy init script: out/target/product/eros-p1/system/etc/init/mediatuner.rc
+[ 78% 55852/70835] Copy init script: out/target/product/eros-p1/system/etc/init/odsign.rc
+[ 78% 55853/70835] Copy init script: out/target/product/eros-p1/system/etc/init/perfetto.rc
+[ 78% 55854/70835] Copy init script: out/target/product/eros-p1/system/etc/init/profcollectd.rc
+[ 78% 55855/70835] Copy init script: out/target/product/eros-p1/system/etc/init/recovery-persist.rc
+[ 78% 55856/70835] Copy init script: out/target/product/eros-p1/system/etc/init/rss_hwm_reset.rc
+[ 78% 55857/70835] Copy init script: out/target/product/eros-p1/system/etc/init/servicemanager.rc
+[ 78% 55858/70835] Copy init script: out/target/product/eros-p1/system/etc/init/snapuserd.rc
+[ 78% 55859/70835] Copy init script: out/target/product/eros-p1/system/etc/init/tombstoned.rc
+[ 78% 55860/70835] Copy init script: out/target/product/eros-p1/system/etc/init/uncrypt.rc
+[ 78% 55861/70835] Copy init script: out/target/product/eros-p1/system/etc/init/usbd.rc
+[ 78% 55862/70835] Copy init script: out/target/product/eros-p1/system/etc/init/wificond.rc
+[ 78% 55863/70835] Copy init script: out/target/product/eros-p1/obj/ETC/init_recovery.rc_intermediates/init_recovery.rc
+[ 78% 55864/70835] Install: out/target/product/eros-p1/recovery/root/system/etc/init/hw/init.rc
+[ 78% 55865/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.audio.service.rc
+[ 78% 55866/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.cas@1.2-service.rc
+[ 78% 55867/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.configstore@1.1-service.rc
+[ 78% 55868/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.health@2.0-service.rc
+[ 78% 55869/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/android.hardware.health@2.1-service.rc
+[ 78% 55870/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/boringssl_self_test.rc
+[ 78% 55871/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/hw/init.common.rc
+[ 78% 55872/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/hw/init.device.rc
+[ 78% 55873/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/hw/init.sun50iw9p1.rc
+[ 78% 55874/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/hw/init.sun50iw9p1.usb.rc
+[ 78% 55875/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/init.bluetooth.common.rc
+[ 78% 55876/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/init.display.rc
+[ 78% 55877/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/init.wlan.common.rc
+[ 78% 55878/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/vendor_flash_recovery.rc
+[ 78% 55879/70835] cp out/soong/.intermediates/art/tools/veridex/veridex-appcompat/linux_glibc_x86_64/appcompat.sh
+[ 78% 55880/70835] host Prebuilt: veridex-appcompat (out/host/linux-x86/obj/EXECUTABLES/veridex-appcompat_intermediates/appcompat.sh)
+[ 78% 55881/70835] Install: out/host/linux-x86/bin/appcompat.sh
+[ 78% 55882/70835] //build/soong/scripts/hiddenapi:verify_overlaps python library archive [linux_glibc]
+[ 78% 55883/70835] //build/soong/scripts/hiddenapi:verify_overlaps embedded python archive [linux_glibc]
+[ 78% 55884/70835] //build/soong/scripts/hiddenapi:verify_overlaps install verify_overlaps [linux_glibc]
+[ 78% 55885/70835] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc]
+[ 78% 55886/70835] //system/sepolicy/tools:version_policy link version_policy [linux_glibc]
+[ 78% 55887/70835] //system/sepolicy/tools:version_policy install version_policy [linux_glibc]
+[ 78% 55888/70835] host Prebuilt: version_policy (out/host/linux-x86/obj/EXECUTABLES/version_policy_intermediates/version_policy)
+[ 78% 55889/70835] Install: out/host/linux-x86/bin/version_policy
+[ 78% 55890/70835] Install: out/host/linux-x86/bin/build_sepolicy
+[ 78% 55891/70835] //system/sepolicy:plat_mapping_file Versioning mapping file plat_mapping_file
+[ 78% 55892/70835] target Prebuilt: plat_mapping_file (out/target/product/eros-p1/obj/ETC/plat_mapping_file_intermediates/plat_mapping_file)
+[ 78% 55893/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/32.0.cil
+[ 78% 55894/70835] //system/sepolicy:plat_sepolicy_and_mapping.sha256_gen generate plat_sepolicy_and_mapping.sha256
+[ 78% 55895/70835] cp out/soong/.intermediates/system/sepolicy/plat_sepolicy_and_mapping.sha256/android_arm_armv8-a_cortex-a53/plat_sepolicy_and_mapping.sha256
+[ 78% 55896/70835] target Prebuilt: plat_sepolicy_and_mapping.sha256 (out/target/product/eros-p1/obj/ETC/plat_sepolicy_and_mapping.sha256_intermediates/plat_sepolicy_and_mapping.sha256)
+[ 78% 55897/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_sepolicy_and_mapping.sha256
+[ 78% 55898/70835] cp out/soong/.intermediates/system/sepolicy/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256/android_arm_armv8-a_cortex-a53/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+[ 78% 55899/70835] target Prebuilt: precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 (out/target/product/eros-p1/obj/ETC/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256_intermediates/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256)
+[ 78% 55900/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+[ 78% 55901/70835] //system/sepolicy:system_ext_mapping_file Versioning mapping file system_ext_mapping_file
+[ 78% 55902/70835] target Prebuilt: system_ext_mapping_file (out/target/product/eros-p1/obj/ETC/system_ext_mapping_file_intermediates/system_ext_mapping_file)
+[ 78% 55903/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/mapping/32.0.cil
+[ 78% 55904/70835] //system/sepolicy:product_mapping_file Versioning mapping file product_mapping_file
+[ 78% 55905/70835] //art/tools/veridex:veridex clang++ resolver.cc [linux_glibc]
+[ 78% 55906/70835] //system/sepolicy:system_ext_sepolicy_and_mapping.sha256_gen generate system_ext_sepolicy_and_mapping.sha256
+[ 78% 55907/70835] cp out/soong/.intermediates/system/sepolicy/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256/android_arm_armv8-a_cortex-a53/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+[ 78% 55908/70835] target Prebuilt: precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 (out/target/product/eros-p1/obj/ETC/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256_intermediates/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256)
+[ 78% 55909/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+[ 78% 55910/70835] cp out/soong/.intermediates/system/sepolicy/system_ext_sepolicy_and_mapping.sha256/android_arm_armv8-a_cortex-a53/system_ext_sepolicy_and_mapping.sha256
+[ 78% 55911/70835] target Prebuilt: system_ext_sepolicy_and_mapping.sha256 (out/target/product/eros-p1/obj/ETC/system_ext_sepolicy_and_mapping.sha256_intermediates/system_ext_sepolicy_and_mapping.sha256)
+[ 78% 55912/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_sepolicy_and_mapping.sha256
+[ 78% 55913/70835] //frameworks/base/tools/processors/view_inspector:view-inspector-annotation-processor jar [linux_glibc common]
+[ 78% 55914/70835] //system/sepolicy:plat_pub_versioned.cil Versioning mapping file plat_pub_versioned.cil
+[ 78% 55915/70835] target Prebuilt: plat_pub_versioned.cil (out/target/product/eros-p1/obj/ETC/plat_pub_versioned.cil_intermediates/plat_pub_versioned.cil)
+[ 78% 55916/70835] //art/tools/veridex:veridex clang++ veridex.cc [linux_glibc]
+[ 78% 55917/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/plat_pub_versioned.cil
+[ 78% 55918/70835] //art/tools/veridex:veridex link veridex [linux_glibc]
+[ 78% 55919/70835] //art/tools/veridex:veridex install veridex [linux_glibc]
+[ 78% 55920/70835] host Prebuilt: veridex (out/host/linux-x86/obj/EXECUTABLES/veridex_intermediates/veridex)
+[ 78% 55921/70835] Install: out/host/linux-x86/bin/veridex
+[ 78% 55922/70835] //frameworks/native/cmds/service:vndservice clang++ service.cpp
+[ 78% 55923/70835] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ Access.cpp
+[ 78% 55924/70835] //frameworks/base/startop/view_compiler:viewcompiler clang++ main.cc
+[ 78% 55925/70835] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ main.cpp
+[ 78% 55926/70835] //frameworks/opt/net/voip:voip-common aidl
+[ 78% 55927/70835] //frameworks/opt/net/voip:voip-common write dexpreopt.config
+[ 78% 55928/70835] Copy: out/target/product/eros-p1/dexpreopt_config/voip-common_dexpreopt.config
+[ 78% 55929/70835] build out/target/product/eros-p1/obj/ETC/vendor_sepolicy.cil_intermediates/vendor_sepolicy.cil
+[ 78% 55930/70835] //frameworks/native/cmds/servicemanager:vndservicemanager clang++ ServiceManager.cpp
+[ 78% 55931/70835] //system/vold:vold clang++ main.cpp
+[ 78% 55932/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_sepolicy.cil
+[ 78% 55933/70835] //system/vold:vold clang-tidy main.cpp
+[ 78% 55934/70835] //system/vold:vold_prepare_subdirs clang++ vold_prepare_subdirs.cpp
+[ 78% 55935/70835] //system/vold:vdc clang-tidy Utils.cpp
+[ 78% 55936/70835] //system/vold:vold_prepare_subdirs clang-tidy vold_prepare_subdirs.cpp
+[ 78% 55937/70835] //system/vold:vold_prepare_subdirs clang++ Utils.cpp
+[ 78% 55938/70835] //system/vold:wait_for_keymaster clang++ wait_for_keymaster.cpp
+[ 78% 55939/70835] build out/target/product/eros-p1/obj/ETC/sepolicy_intermediates/sepolicy
+[ 78% 55940/70835] build out/target/product/eros-p1/obj/ETC/plat_seapp_contexts_intermediates/plat_seapp_contexts
+[ 78% 55941/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_seapp_contexts
+[ 78% 55942/70835] build out/target/product/eros-p1/obj/ETC/system_ext_seapp_contexts_intermediates/system_ext_seapp_contexts
+[ 78% 55943/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_seapp_contexts
+[ 78% 55944/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.device.sorted.tmp
+[ 78% 55945/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.concat.tmp
+[ 78% 55946/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+[ 78% 55947/70835] Install: out/target/product/eros-p1/root/file_contexts.bin
+[ 78% 55948/70835] build out/target/product/eros-p1/obj/ETC/vendor_seapp_contexts_intermediates/vendor_seapp_contexts
+[ 78% 55949/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_seapp_contexts
+[ 78% 55950/70835] build out/target/product/eros-p1/obj/ETC/vndservice_contexts_intermediates/vndservice_contexts
+Multiple same specifications for *.
+[ 78% 55951/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vndservice_contexts
+[ 78% 55952/70835] Install: out/target/product/eros-p1/fake_packages/file_contexts_text-timestamp
+[ 78% 55953/70835] build out/target/product/eros-p1/obj/ETC/precompiled_sepolicy_intermediates/precompiled_sepolicy
+[ 78% 55954/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/precompiled_sepolicy
+[ 78% 55955/70835] //system/core/watchdogd:watchdogd clang++ watchdogd.cpp
+[ 78% 55956/70835] //system/core/watchdogd:watchdogd clang++ watchdogd.cpp
+[ 78% 55957/70835] //system/vold:wait_for_keymaster clang-tidy wait_for_keymaster.cpp
+[ 78% 55958/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/adaptive_fir_filter.cc
+[ 78% 55959/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec3_common.cc
+[ 79% 55960/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/adaptive_fir_filter_erl.cc
+[ 79% 55961/70835] //system/vold:wait_for_keymaster clang++ Keymaster.cpp
+[ 79% 55962/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec3_fft.cc
+[ 79% 55963/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/alignment_mixer.cc
+[ 79% 55964/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/aec_state.cc
+[ 79% 55965/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/api_call_jitter_metrics.cc
+[ 79% 55966/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_buffer.cc
+[ 79% 55967/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_delay_buffer.cc
+[ 79% 55968/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_framer.cc
+[ 79% 55969/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor_metrics.cc
+[ 79% 55970/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/block_processor.cc
+[ 79% 55971/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/clockdrift_detector.cc
+[ 79% 55972/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/coarse_filter_update_gain.cc
+[ 79% 55973/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/comfort_noise_generator.cc
+[ 79% 55974/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/decimator.cc
+[ 79% 55975/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/dominant_nearend_detector.cc
+[ 79% 55976/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/downsampled_render_buffer.cc
+[ 79% 55977/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_audibility.cc
+[ 79% 55978/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_delay_estimator.cc
+[ 79% 55979/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_path_variability.cc
+[ 79% 55980/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_canceller3.cc
+[ 79% 55981/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover_metrics.cc
+[ 79% 55982/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/echo_remover.cc
+[ 79% 55983/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erl_estimator.cc
+[ 79% 55984/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/erle_estimator.cc
+[ 79% 55985/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fft_buffer.cc
+[ 79% 55986/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/filter_analyzer.cc
+[ 79% 55987/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/frame_blocker.cc
+[ 79% 55988/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/fullband_erle_estimator.cc
+[ 79% 55989/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter.cc
+[ 79% 55990/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/matched_filter_lag_aggregator.cc
+[ 79% 55991/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/moving_average.cc
+[ 79% 55992/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/refined_filter_update_gain.cc
+[ 79% 55993/70835] //system/vold:wait_for_keymaster clang-tidy Keymaster.cpp
+[ 79% 55994/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_buffer.cc
+[ 79% 55995/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller_metrics.cc
+[ 79% 55996/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_controller.cc
+[ 79% 55997/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_delay_buffer.cc
+[ 79% 55998/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/render_signal_analyzer.cc
+[ 79% 55999/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_decay_estimator.cc
+[ 79% 56000/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/residual_echo_estimator.cc
+[ 79% 56001/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_frequency_response.cc
+[ 79% 56002/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_model.cc
+[ 79% 56003/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/reverb_model_estimator.cc
+[ 79% 56004/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/spectrum_buffer.cc
+[ 79% 56005/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/stationarity_estimator.cc
+[ 79% 56006/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/signal_dependent_erle_estimator.cc
+[ 79% 56007/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subband_erle_estimator.cc
+[ 79% 56008/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subband_nearend_detector.cc
+[ 79% 56009/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor_output.cc
+[ 79% 56010/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor_output_analyzer.cc
+[ 79% 56011/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/subtractor.cc
+[ 79% 56012/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/suppression_filter.cc
+[ 79% 56013/70835] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/aec_dump/null_aec_dump_factory.cc
+[ 79% 56014/70835] //external/webrtc:webrtc_aec_dump__null_aec_dump_factory clang++ modules/audio_processing/include/aec_dump.cc
+[ 79% 56015/70835] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/echo_control_mobile.cc
+[ 79% 56016/70835] //external/webrtc:webrtc_aec3__aec3 clang++ modules/audio_processing/aec3/suppression_gain.cc
+[ 79% 56017/70835] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core.cc
+[ 79% 56018/70835] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_neon.cc
+[ 79% 56019/70835] //external/webrtc:webrtc_aecm__aecm_core clang++ modules/audio_processing/aecm/aecm_core_c.cc
+[ 79% 56020/70835] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_agc.cc
+[ 79% 56021/70835] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_digital_gain_applier.cc
+[ 79% 56022/70835] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator.cc
+[ 79% 56023/70835] //external/webrtc:webrtc_agc2__adaptive_digital clang++ modules/audio_processing/agc2/saturation_protector.cc
+[ 79% 56024/70835] //external/webrtc:webrtc_agc2__biquad_filter clang++ modules/audio_processing/agc2/biquad_filter.cc
+[ 79% 56025/70835] //external/webrtc:webrtc_agc2__common clang++ modules/audio_processing/agc2/agc2_common.cc
+[ 79% 56026/70835] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/fixed_digital_level_estimator.cc
+[ 79% 56027/70835] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/interpolated_gain_curve.cc
+[ 79% 56028/70835] //external/webrtc:webrtc_agc2__fixed_digital clang++ modules/audio_processing/agc2/limiter.cc
+[ 79% 56029/70835] //external/webrtc:webrtc_agc2__gain_applier clang++ modules/audio_processing/agc2/gain_applier.cc
+[ 79% 56030/70835] //external/webrtc:webrtc_agc2__level_estimation_agc clang++ modules/audio_processing/agc2/adaptive_mode_level_estimator_agc.cc
+[ 79% 56031/70835] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/down_sampler.cc
+[ 79% 56032/70835] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_level_estimator.cc
+[ 79% 56033/70835] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/noise_spectrum_estimator.cc
+[ 79% 56034/70835] //external/webrtc:webrtc_agc2__noise_level_estimator clang++ modules/audio_processing/agc2/signal_classifier.cc
+[ 79% 56035/70835] //external/webrtc:webrtc_agc2__rnn_vad_with_level clang++ modules/audio_processing/agc2/vad_with_level.cc
+[ 79% 56036/70835] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/analog_agc.cc
+[ 79% 56037/70835] //external/webrtc:webrtc_agc__legacy_agc clang++ modules/audio_processing/agc/legacy/digital_agc.cc
+[ 79% 56038/70835] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/agc.cc
+[ 79% 56039/70835] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/utility.cc
+[ 79% 56040/70835] //external/webrtc:webrtc_agc__level_estimation clang++ modules/audio_processing/agc/loudness_histogram.cc
+[ 79% 56041/70835] //external/webrtc:webrtc_agc__agc clang++ modules/audio_processing/agc/agc_manager_direct.cc
+[ 79% 56042/70835] //external/webrtc:webrtc_audio__aec3_config clang++ api/audio/echo_canceller3_config.cc
+[ 79% 56043/70835] //external/webrtc:webrtc_api__rtc_error clang++ api/rtc_error.cc
+[ 79% 56044/70835] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/audio_frame.cc
+[ 79% 56045/70835] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/filter_functions.c
+[ 79% 56046/70835] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/isac_vad.c
+[ 79% 56047/70835] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_filter.c
+[ 79% 56048/70835] //external/webrtc:webrtc_audio_coding__isac_vad clang modules/audio_coding/codecs/isac/main/source/pitch_estimator.c
+[ 79% 56049/70835] //external/webrtc:webrtc_audio__audio_frame_api clang++ api/audio/channel_layout.cc
+[ 79% 56050/70835] //external/webrtc:webrtc_audio_processing__apm_logging clang++ modules/audio_processing/logging/apm_data_dumper.cc
+[ 79% 56051/70835] //external/webrtc:webrtc_audio_processing__api clang++ modules/audio_processing/include/audio_processing.cc
+[ 79% 56052/70835] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/three_band_filter_bank.cc
+[ 79% 56053/70835] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/splitting_filter.cc
+[ 79% 56054/70835] //external/webrtc:webrtc_audio_processing__audio_buffer clang++ modules/audio_processing/audio_buffer.cc
+[ 79% 56055/70835] //external/webrtc:webrtc_audio_processing__audio_frame_proxies clang++ modules/audio_processing/include/audio_frame_proxies.cc
+[ 79% 56056/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_builder_impl.cc
+[ 79% 56057/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_control_mobile_impl.cc
+[ 79% 56058/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/circular_buffer.cc
+[ 79% 56059/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/mean_variance_estimator.cc
+[ 79% 56060/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/moving_max.cc
+[ 79% 56061/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/echo_detector/normalized_covariance_estimator.cc
+[ 79% 56062/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_controller2.cc
+[ 79% 56063/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/gain_control_impl.cc
+[ 79% 56064/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/audio_processing_impl.cc
+[ 79% 56065/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/typing_detection.cc
+[ 79% 56066/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/level_estimator.cc
+[ 79% 56067/70835] //external/webrtc:webrtc_audio_processing__audio_processing_statistics clang++ modules/audio_processing/include/audio_processing_statistics.cc
+[ 79% 56068/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/rms_level.cc
+[ 79% 56069/70835] //external/webrtc:webrtc_audio_processing__config clang++ modules/audio_processing/include/config.cc
+[ 79% 56070/70835] //external/webrtc:webrtc_audio_processing__optionally_built_submodule_creators clang++ modules/audio_processing/optionally_built_submodule_creators.cc
+[ 79% 56071/70835] //external/webrtc:webrtc_audio_processing__audio_processing clang++ modules/audio_processing/residual_echo_detector.cc
+[ 79% 56072/70835] //external/webrtc:webrtc_audio_processing__high_pass_filter clang++ modules/audio_processing/high_pass_filter.cc
+[ 79% 56073/70835] //external/webrtc:webrtc_audio_processing__voice_detection clang++ modules/audio_processing/voice_detection.cc
+[ 79% 56074/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/audio_util.cc
+[ 79% 56075/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/audio_converter.cc
+[ 79% 56076/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/real_fourier.cc
+[ 79% 56077/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/channel_buffer.cc
+[ 79% 56078/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/real_fourier_ooura.cc
+[ 79% 56079/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/push_sinc_resampler.cc
+[ 79% 56080/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/sinc_resampler.cc
+[ 79% 56081/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/push_resampler.cc
+[ 79% 56082/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/resampler/resampler.cc
+[ 79% 56083/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/smoothing_filter.cc
+[ 79% 56084/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/vad/vad.cc
+[ 79% 56085/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/wav_file.cc
+[ 79% 56086/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/ring_buffer.c
+[ 79% 56087/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/auto_corr_to_refl_coef.c
+[ 79% 56088/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/auto_correlation.c
+[ 79% 56089/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/window_generator.cc
+[ 79% 56090/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/copy_set_operations.c
+[ 79% 56091/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/cross_correlation.c
+[ 79% 56092/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/division_operations.c
+[ 79% 56093/70835] //external/webrtc:webrtc_common_audio__common_audio clang++ common_audio/wav_header.cc
+[ 79% 56094/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/downsample_fast.c
+[ 79% 56095/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/energy.c
+[ 79% 56096/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/get_hanning_window.c
+[ 79% 56097/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/filter_ma_fast_q12.c
+[ 79% 56098/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/filter_ar.c
+[ 79% 56099/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/get_scaling_square.c
+[ 79% 56100/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/ilbc_specific_functions.c
+[ 79% 56101/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/lpc_to_refl_coef.c
+[ 79% 56102/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/levinson_durbin.c
+[ 79% 56103/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/randomization_functions.c
+[ 79% 56104/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/min_max_operations.c
+[ 79% 56105/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/real_fft.c
+[ 79% 56106/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/refl_coef_to_lpc.c
+[ 79% 56107/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/resample_48khz.c
+[ 79% 56108/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/resample_by_2.c
+[ 79% 56109/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/resample.c
+[ 79% 56110/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/spl_init.c
+[ 79% 56111/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/resample_by_2_internal.c
+[ 79% 56112/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/spl_inl.c
+[ 79% 56113/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/resample_fractional.c
+[ 79% 56114/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/spl_sqrt.c
+[ 79% 56115/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/sqrt_of_one_minus_x_squared.c
+[ 79% 56116/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/splitting_filter.c
+[ 79% 56117/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/vector_scaling_operations.c
+[ 79% 56118/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/vad/vad_gmm.c
+[ 79% 56119/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/vad/vad_core.c
+[ 79% 56120/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/vad/vad_filterbank.c
+[ 79% 56121/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/vad/vad_sp.c
+[ 79% 56122/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/vad/webrtc_vad.c
+[ 79% 56123/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/complex_fft.c
+[ 79% 56124/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/cross_correlation_neon.c
+[ 79% 56125/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/complex_bit_reverse_arm.S
+[ 79% 56126/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/min_max_operations_neon.c
+[ 79% 56127/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/filter_ar_fast_q12_armv7.S
+[ 79% 56128/70835] //external/webrtc:webrtc_common_audio__common_audio_c clang common_audio/signal_processing/downsample_fast_neon.c
+[ 79% 56129/70835] //external/webrtc:webrtc_common_audio__common_audio_cc clang++ common_audio/signal_processing/dot_product_with_scale.cc
+[ 79% 56130/70835] //external/webrtc:webrtc_common_audio__fir_filter_factory clang++ common_audio/fir_filter_factory.cc
+[ 79% 56131/70835] //external/webrtc:webrtc_common_audio__fir_filter_factory clang++ common_audio/fir_filter_c.cc
+[ 79% 56132/70835] //external/webrtc:webrtc_common_audio__fir_filter_factory clang++ common_audio/resampler/sinc_resampler_neon.cc
+[ 79% 56133/70835] //external/webrtc:webrtc_common_audio__fir_filter_factory clang++ common_audio/fir_filter_neon.cc
+[ 79% 56134/70835] //external/webrtc:webrtc_experiments__field_trial_parser clang++ rtc_base/experiments/field_trial_list.cc
+[ 79% 56135/70835] //external/webrtc:webrtc_experiments__field_trial_parser clang++ rtc_base/experiments/field_trial_units.cc
+[ 79% 56136/70835] //external/webrtc:webrtc_experiments__field_trial_parser clang++ rtc_base/experiments/struct_parameters_parser.cc
+[ 79% 56137/70835] //external/webrtc:webrtc_fft__fft clang modules/third_party/fft/fft.c
+[ 79% 56138/70835] //external/webrtc:webrtc_memory__aligned_malloc clang++ rtc_base/memory/aligned_malloc.cc
+[ 79% 56139/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/fast_math.cc
+[ 79% 56140/70835] //external/webrtc:webrtc_experiments__field_trial_parser clang++ rtc_base/experiments/field_trial_parser.cc
+[ 79% 56141/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/histograms.cc
+[ 79% 56142/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/noise_estimator.cc
+[ 79% 56143/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/prior_signal_model.cc
+[ 79% 56144/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/ns_fft.cc
+[ 79% 56145/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/prior_signal_model_estimator.cc
+[ 79% 56146/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/signal_model.cc
+[ 79% 56147/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/quantile_noise_estimator.cc
+[ 79% 56148/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/noise_suppressor.cc
+[ 79% 56149/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/signal_model_estimator.cc
+[ 79% 56150/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/suppression_params.cc
+[ 79% 56151/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/speech_probability_estimator.cc
+[ 79% 56152/70835] //external/webrtc:webrtc_ooura__fft_size_128 clang++ common_audio/third_party/ooura/fft_size_128/ooura_fft.cc
+[ 79% 56153/70835] //external/webrtc:webrtc_ooura__fft_size_128 clang++ common_audio/third_party/ooura/fft_size_128/ooura_fft_neon.cc
+[ 79% 56154/70835] //external/webrtc:webrtc_ooura__fft_size_256 clang++ common_audio/third_party/ooura/fft_size_256/fft4g.cc
+[ 79% 56155/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/common.cc
+[ 79% 56156/70835] //external/webrtc:webrtc_ns__ns clang++ modules/audio_processing/ns/wiener_filter.cc
+[ 79% 56157/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/auto_correlation.cc
+[ 79% 56158/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/features_extraction.cc
+[ 79% 56159/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/lp_residual.cc
+[ 79% 56160/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/pitch_search.cc
+[ 79% 56161/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/pitch_search_internal.cc
+[ 79% 56162/70835] //system/vold:vold_prepare_subdirs clang-tidy Utils.cpp
+[ 79% 56163/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/spectral_features.cc
+[ 79% 56164/70835] //external/webrtc:webrtc_rtc_base__checks clang++ rtc_base/checks.cc
+[ 79% 56165/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/rnn.cc
+[ 79% 56166/70835] //external/webrtc:webrtc_rnn_vad__rnn_vad clang++ modules/audio_processing/agc2/rnn_vad/spectral_features_internal.cc
+[ 79% 56167/70835] //external/webrtc:webrtc_rtc_base__platform_thread_types clang++ rtc_base/platform_thread_types.cc
+[ 79% 56168/70835] //external/webrtc:webrtc_rtc_base__criticalsection clang++ rtc_base/deprecated/recursive_critical_section.cc
+[ 79% 56169/70835] //external/webrtc:webrtc_rtc_base__platform_thread clang++ rtc_base/platform_thread.cc
+[ 79% 56170/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/bit_buffer.cc
+[ 79% 56171/70835] //external/webrtc:webrtc_rtc_base__logging clang++ rtc_base/logging.cc
+[ 79% 56172/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/byte_buffer.cc
+[ 79% 56173/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/buffer_queue.cc
+[ 79% 56174/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/copy_on_write_buffer.cc
+[ 79% 56175/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/location.cc
+[ 79% 56176/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/sample_counter.cc
+[ 79% 56177/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/race_checker.cc
+[ 79% 56178/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/numerics/histogram_percentile_counter.cc
+[ 79% 56179/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/random.cc
+[ 79% 56180/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/event_tracer.cc
+[ 79% 56181/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_tracker.cc
+[ 79% 56182/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/zero_memory.cc
+[ 79% 56183/70835] //external/webrtc:webrtc_rtc_base__rtc_event clang++ rtc_base/event.cc
+[ 79% 56184/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/timestamp_aligner.cc
+[ 79% 56185/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/exp_filter.cc
+[ 79% 56186/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_based_exponential_moving_average.cc
+[ 79% 56187/70835] //external/webrtc:webrtc_rtc_base__rtc_base_approved clang++ rtc_base/rate_statistics.cc
+[ 79% 56188/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/event_rate_counter.cc
+[ 79% 56189/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/moving_average.cc
+[ 79% 56190/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/sample_stats.cc
+[ 79% 56191/70835] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_to_number.cc
+[ 79% 56192/70835] //external/webrtc:webrtc_rtc_base__rtc_numerics clang++ rtc_base/numerics/samples_stats_counter.cc
+[ 79% 56193/70835] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_utils.cc
+[ 79% 56194/70835] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/string_encode.cc
+[ 79% 56195/70835] //external/webrtc:webrtc_spl_sqrt_floor__spl_sqrt_floor clang common_audio/third_party/spl_sqrt_floor/spl_sqrt_floor_arm.S
+[ 79% 56196/70835] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_format.cc
+[ 79% 56197/70835] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_wrapper.cc
+[ 79% 56198/70835] //external/webrtc:webrtc_rtc_base__stringutils clang++ rtc_base/strings/string_builder.cc
+[ 79% 56199/70835] //external/webrtc:webrtc_synchronization__yield clang++ rtc_base/synchronization/yield.cc
+[ 79% 56200/70835] //external/webrtc:webrtc_synchronization__rw_lock_wrapper clang++ rtc_base/synchronization/rw_lock_posix.cc
+[ 79% 56201/70835] //external/webrtc:webrtc_rtc_base__timeutils clang++ rtc_base/time_utils.cc
+[ 79% 56202/70835] //external/webrtc:webrtc_system_wrappers__cpu_features_linux clang system_wrappers/source/cpu_features_linux.c
+[ 79% 56203/70835] //external/webrtc:webrtc_synchronization__mutex clang++ rtc_base/synchronization/mutex.cc
+[ 79% 56204/70835] //external/webrtc:webrtc_synchronization__yield_policy clang++ rtc_base/synchronization/yield_policy.cc
+[ 79% 56205/70835] //external/webrtc:webrtc_system__file_wrapper clang++ rtc_base/system/file_wrapper.cc
+[ 79% 56206/70835] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_features.cc
+[ 79% 56207/70835] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/clock.cc
+[ 79% 56208/70835] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/cpu_info.cc
+[ 79% 56209/70835] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/sleep.cc
+[ 79% 56210/70835] //external/webrtc:webrtc_system_wrappers__field_trial clang++ system_wrappers/source/field_trial.cc
+[ 79% 56211/70835] //external/webrtc:webrtc_system_wrappers__metrics clang++ system_wrappers/source/metrics.cc
+[ 79% 56212/70835] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/moving_moments.cc
+[ 79% 56213/70835] //external/webrtc:webrtc_system_wrappers__system_wrappers clang++ system_wrappers/source/rtp_to_ntp_estimator.cc
+[ 79% 56214/70835] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_detector.cc
+[ 79% 56215/70835] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_node.cc
+[ 79% 56216/70835] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/wpd_tree.cc
+[ 79% 56217/70835] //external/webrtc:webrtc_transient__transient_suppressor_impl clang++ modules/audio_processing/transient/transient_suppressor_impl.cc
+[ 79% 56218/70835] //external/webrtc:webrtc_units__data_rate clang++ api/units/data_rate.cc
+[ 79% 56219/70835] //external/webrtc:webrtc_units__data_size clang++ api/units/data_size.cc
+[ 79% 56220/70835] //external/webrtc:webrtc_units__time_delta clang++ api/units/time_delta.cc
+[ 79% 56221/70835] //external/webrtc:webrtc_units__timestamp clang++ api/units/timestamp.cc
+[ 79% 56222/70835] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/audio_frame_operations.cc
+[ 79% 56223/70835] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixer.cc
+[ 79% 56224/70835] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator.cc
+[ 79% 56225/70835] //external/webrtc:webrtc_utility__cascaded_biquad_filter clang++ modules/audio_processing/utility/cascaded_biquad_filter.cc
+[ 79% 56226/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/gmm.cc
+[ 79% 56227/70835] //external/webrtc:webrtc_utility__audio_frame_operations clang++ audio/utility/channel_mixing_matrix.cc
+[ 79% 56228/70835] //external/webrtc:webrtc_utility__legacy_delay_estimator clang++ modules/audio_processing/utility/delay_estimator_wrapper.cc
+[ 79% 56229/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_internal.cc
+[ 79% 56230/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pitch_based_vad.cc
+[ 79% 56231/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/pole_zero_filter.cc
+[ 79% 56232/70835] //external/webrtc:webrtc_utility__pffft_wrapper clang++ modules/audio_processing/utility/pffft_wrapper.cc
+[ 79% 56233/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/standalone_vad.cc
+[ 79% 56234/70835] //packages/modules/Wifi/service/proto:wifi-lite-protos protoc [apex30]
+[ 79% 56235/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_circular_buffer.cc
+[ 79% 56236/70835] cp out/soong/.intermediates/packages/modules/Wifi/service/wifi.rc/android_arm_armv8-a_cortex-a53/wifi.rc
+[ 79% 56237/70835] target Prebuilt: wifi.rc (out/target/product/eros-p1/obj/ETC/wifi.rc_intermediates/wifi.rc)
+[ 79% 56238/70835] Install: out/target/product/eros-p1/system/etc/init/wifi.rc
+[ 79% 56239/70835] //packages/modules/Wifi/service/proto:wifi-nano-protos protoc [apex30]
+[ 79% 56240/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/vad_audio_proc.cc
+[ 79% 56241/70835] cp out/soong/.intermediates/frameworks/base/cmds/wm/wm/android_arm_armv8-a_cortex-a53/wm
+[ 79% 56242/70835] target Prebuilt: wm (out/target/product/eros-p1/obj/EXECUTABLES/wm_intermediates/wm)
+[ 79% 56243/70835] Install: out/target/product/eros-p1/system/bin/wm
+[ 79% 56244/70835] //frameworks/base/libs/WindowManager/Shell:wm_shell_protolog_src write genrule.sbox.textproto
+[ 79% 56245/70835] cp out/soong/.intermediates/frameworks/base/cmds/abx/xml2abx/android_arm_armv8-a_cortex-a53/xml2abx
+[ 79% 56246/70835] target Prebuilt: xml2abx (out/target/product/eros-p1/obj/EXECUTABLES/xml2abx_intermediates/xml2abx)
+[ 79% 56247/70835] Install: out/target/product/eros-p1/system/bin/xml2abx
+[ 79% 56248/70835] //external/webrtc:webrtc_vad__vad clang++ modules/audio_processing/vad/voice_activity_detector.cc
+[ 79% 56249/70835] //external/webrtc:webrtc_audio_processing static link webrtc_audio_processing.a
+[ 79% 56250/70835] compile out/soong/.primary/zip2zip/test/zip2zip.a
+[ 79% 56251/70835] gotestmain out/soong/.primary/zip2zip/test/test.go
+[ 79% 56252/70835] compile out/soong/.primary/zip2zip/test/test.a
+[ 79% 56253/70835] link out/soong/.primary/zip2zip/test/test
+[ 79% 56254/70835] test zip2zip
+[ 79% 56255/70835] //system/connectivity/wificond:wificond clang++ wifi_keystore_hal_connector.cpp
+[ 79% 56256/70835] compile out/soong/.primary/zip2zip/obj/zip2zip.a
+[ 79% 56257/70835] //build/make/tools/zipalign:zipalign clang++ ZipAlignMain.cpp [linux_glibc]
+[ 79% 56258/70835] //build/make/tools/zipalign:zipalign link zipalign [linux_glibc]
+[ 79% 56259/70835] //build/make/tools/zipalign:zipalign install zipalign [linux_glibc]
+[ 79% 56260/70835] compile out/soong/.primary/zipsync/obj/zipsync.a
+[ 79% 56261/70835] //external/libxml2:xmllint clang xmllint.c [linux_glibc]
+[ 79% 56262/70835] link out/soong/.primary/zip2zip/obj/a.out
+[ 79% 56263/70835] cp out/soong/host/linux-x86/bin/zip2zip
+[ 79% 56264/70835] //external/libxml2:xmllint link xmllint [linux_glibc]
+[ 79% 56265/70835] link out/soong/.primary/zipsync/obj/a.out
+[ 79% 56266/70835] //frameworks/base/packages/CtsShim:CtsShimPrebuilt Uncompress embedded JIN libs
+[ 79% 56267/70835] //frameworks/base/packages/CtsShim:CtsShimPrebuilt align
+[ 79% 56268/70835] Copy: out/target/product/eros-p1/obj/APPS/CtsShimPrebuilt_intermediates/package.apk
+[ 79% 56269/70835] Install: out/target/product/eros-p1/system/app/CtsShimPrebuilt/CtsShimPrebuilt.apk
+[ 79% 56270/70835] //system/connectivity/wificond:wificond clang++ main.cpp
+[ 79% 56271/70835] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt Uncompress embedded JIN libs
+[ 79% 56272/70835] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt Uncompress dex files
+[ 79% 56273/70835] //frameworks/base/packages/CtsShim:CtsShimPrivPrebuilt align
+[ 79% 56274/70835] //device/google/atv/TvSampleLeanbackLauncher:TvSampleLeanbackLauncher Uncompress embedded JIN libs
+[ 79% 56275/70835] Copy: out/target/product/eros-p1/obj/APPS/CtsShimPrivPrebuilt_intermediates/package.apk
+[ 79% 56276/70835] Install: out/target/product/eros-p1/system/priv-app/CtsShimPrivPrebuilt/CtsShimPrivPrebuilt.apk
+[ 79% 56277/70835] //external/libxml2:xmllint install xmllint [linux_glibc]
+[ 79% 56278/70835] Copy xml: out/target/product/eros-p1/system/etc/permissions/android.software.webview.xml
+[ 79% 56279/70835] //device/google/atv/TvSampleLeanbackLauncher:TvSampleLeanbackLauncher Uncompress dex files
+[ 79% 56280/70835] Copy xml: out/target/product/eros-p1/system/etc/permissions/tv_core_hardware.xml
+[ 79% 56281/70835] Copy xml: out/target/product/eros-p1/vendor/etc/a2dp_audio_policy_configuration.xml
+[ 79% 56282/70835] Copy xml: out/target/product/eros-p1/vendor/etc/ac100_paths.xml
+[ 79% 56283/70835] Copy xml: out/target/product/eros-p1/vendor/etc/audio_effects.xml
+[ 79% 56284/70835] Copy xml: out/target/product/eros-p1/vendor/etc/audio_mixer_paths.xml
+[ 79% 56285/70835] Copy xml: out/target/product/eros-p1/vendor/etc/audio_platform_info.xml
+[ 79% 56286/70835] Copy xml: out/target/product/eros-p1/vendor/etc/audio_policy_configuration.xml
+[ 79% 56287/70835] Copy xml: out/target/product/eros-p1/vendor/etc/audio_policy_volumes_drc.xml
+[ 79% 56288/70835] Copy xml: out/target/product/eros-p1/vendor/etc/default_volume_tables.xml
+[ 79% 56289/70835] Copy xml: out/target/product/eros-p1/vendor/etc/media_codecs.xml
+[ 79% 56290/70835] Copy xml: out/target/product/eros-p1/vendor/etc/media_codecs_google_audio.xml
+[ 79% 56291/70835] Copy xml: out/target/product/eros-p1/vendor/etc/media_codecs_google_video.xml
+[ 79% 56292/70835] Copy xml: out/target/product/eros-p1/vendor/etc/media_codecs_performance.xml
+[ 79% 56293/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.bluetooth.xml
+[ 79% 56294/70835] Copy xml: out/target/product/eros-p1/vendor/etc/media_profiles_V1_0.xml
+[ 79% 56295/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.bluetooth_le.xml
+[ 79% 56296/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.camera.front.xml
+[ 79% 56297/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.camera.xml
+[ 79% 56298/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.ethernet.xml
+[ 79% 56299/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.hdmi.cec.xml
+[ 79% 56300/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.opengles.aep.xml
+[ 79% 56301/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.sensor.accelerometer.xml
+[ 79% 56302/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.usb.accessory.xml
+[ 79% 56303/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.usb.host.xml
+[ 79% 56304/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.wifi.direct.xml
+[ 79% 56305/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.wifi.xml
+[ 79% 56306/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.hardware.wifi.passpoint.xml
+[ 79% 56307/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.software.backup.xml
+[ 79% 56308/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.software.ipsec_tunnels.xml
+[ 79% 56309/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.software.verified_boot.xml
+[ 79% 56310/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/android.software.pppoe.xml
+[ 79% 56311/70835] Copy xml: out/target/product/eros-p1/vendor/etc/permissions/tv_core_hardware.xml
+[ 79% 56312/70835] Copy xml: out/target/product/eros-p1/vendor/etc/r_submix_audio_policy_configuration.xml
+[ 79% 56313/70835] Copy xml: out/target/product/eros-p1/vendor/etc/usb_audio_policy_configuration.xml
+[ 79% 56314/70835] Copy xml: out/target/product/eros-p1/product/etc/sysconfig/atv-component-overrides.xml
+[ 79% 56315/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml xmllint-xsd
+[ 79% 56316/70835] //device/google/atv/TvSampleLeanbackLauncher:TvSampleLeanbackLauncher align
+[ 79% 56317/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml xmllint-xsd
+[ 79% 56318/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml xmllint-xsd
+[ 79% 56319/70835] target Prebuilt: framework_compatibility_matrix.3.xml (out/target/product/eros-p1/obj/ETC/framework_compatibility_matrix.3.xml_intermediates/compatibility_matrix.3.xml)
+[ 79% 56320/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml xmllint-xsd
+[ 79% 56321/70835] Install: out/target/product/eros-p1/system/etc/vintf/compatibility_matrix.3.xml
+[ 79% 56322/70835] target Prebuilt: framework_compatibility_matrix.4.xml (out/target/product/eros-p1/obj/ETC/framework_compatibility_matrix.4.xml_intermediates/compatibility_matrix.4.xml)
+[ 79% 56323/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml xmllint-xsd
+[ 79% 56324/70835] Install: out/target/product/eros-p1/system/etc/vintf/compatibility_matrix.4.xml
+[ 79% 56325/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml xmllint-xsd
+[ 79% 56326/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml xmllint-xsd
+[ 79% 56327/70835] target Prebuilt: framework_compatibility_matrix.5.xml (out/target/product/eros-p1/obj/ETC/framework_compatibility_matrix.5.xml_intermediates/compatibility_matrix.5.xml)
+[ 79% 56328/70835] Install: out/target/product/eros-p1/system/etc/vintf/compatibility_matrix.5.xml
+[ 79% 56329/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml xmllint-xsd
+[ 79% 56330/70835] cp out/soong/host/linux-x86/bin/zipsync
+[ 79% 56331/70835] target Prebuilt: framework_compatibility_matrix.6.xml (out/target/product/eros-p1/obj/ETC/framework_compatibility_matrix.6.xml_intermediates/compatibility_matrix.6.xml)
+[ 79% 56332/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps aapt2 compile zip
+[ 79% 56333/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps overlay resource file list
+[ 79% 56334/70835] Install: out/target/product/eros-p1/system/etc/vintf/compatibility_matrix.6.xml
+[ 79% 56335/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core-nodeps aapt2 compile zip
+[ 79% 56336/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps aapt2 compile zip
+[ 79% 56337/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps overlay resource file list
+[ 79% 56338/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps aapt2 compile zip
+[ 79% 56339/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps overlay resource file list
+[ 79% 56340/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater-nodeps aapt2 compile zip
+[ 79% 56341/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout-nodeps aapt2 compile zip
+[ 79% 56342/70835] //prebuilts/sdk/current/support:android-support-core-ui-nodeps aapt2 compile zip
+[ 79% 56343/70835] //prebuilts/sdk/current/support:android-support-core-utils-nodeps aapt2 compile zip
+[ 79% 56344/70835] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps aapt2 compile zip
+[ 79% 56345/70835] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps overlay resource file list
+[ 79% 56346/70835] //prebuilts/sdk/current/support:android-support-compat-nodeps aapt2 compile zip
+[ 79% 56347/70835] //prebuilts/sdk/current/support:android-support-documentfile-nodeps aapt2 compile zip
+[ 79% 56348/70835] //prebuilts/sdk/current/support:android-support-customview-nodeps aapt2 compile zip
+[ 79% 56349/70835] //prebuilts/sdk/current/support:android-support-documentfile-nodeps overlay resource file list
+[ 79% 56350/70835] //prebuilts/sdk/current/support:android-support-fragment-nodeps aapt2 compile zip
+[ 79% 56351/70835] //prebuilts/sdk/current/support:android-support-drawerlayout-nodeps aapt2 compile zip
+[ 79% 56352/70835] //prebuilts/sdk/current/support:android-support-interpolator-nodeps aapt2 compile zip
+[ 79% 56353/70835] //prebuilts/sdk/current/support:android-support-interpolator-nodeps overlay resource file list
+[ 79% 56354/70835] //prebuilts/sdk/current/support:android-support-loader-nodeps aapt2 compile zip
+[ 79% 56355/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps aapt2 compile zip
+[ 79% 56356/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps overlay resource file list
+[ 79% 56357/70835] //prebuilts/sdk/current/support:android-support-media-compat-nodeps aapt2 compile zip
+[ 79% 56358/70835] //prebuilts/sdk/current/support:android-support-print-nodeps aapt2 compile zip
+[ 79% 56359/70835] //prebuilts/sdk/current/support:android-support-print-nodeps overlay resource file list
+[ 79% 56360/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout-nodeps aapt2 compile zip
+[ 79% 56361/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout-nodeps aapt2 compile zip
+[ 79% 56362/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview-nodeps aapt2 compile zip
+[ 79% 56363/70835] //prebuilts/sdk/current/support:android-support-viewpager-nodeps aapt2 compile zip
+[ 79% 56364/70835] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps aapt2 compile zip
+[ 79% 56365/70835] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps overlay resource file list
+[ 79% 56366/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 compile zip
+[ 79% 56367/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps aapt2 compile zip [apex30]
+[ 79% 56368/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56369/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 compile zip
+[ 79% 56370/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps aapt2 compile zip [apex30]
+[ 79% 56371/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 compile zip
+[ 79% 56372/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps overlay resource file list
+[ 79% 56373/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 link
+[ 79% 56374/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental overlay resource file list
+[ 79% 56375/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental aapt2 link
+[ 79% 56376/70835] //system/hardware/interfaces/suspend/aidl:android.system.suspend.control.internal-java javac
+[ 79% 56377/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 compile zip [apex30]
+[ 79% 56378/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps overlay resource file list [apex30]
+[ 79% 56379/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental javac
+[ 79% 56380/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for javac
+[ 79% 56381/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps aapt2 link [apex30]
+[ 79% 56382/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental overlay resource file list [apex30]
+[ 79% 56383/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 compile zip
+[ 79% 56384/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental aapt2 link [apex30]
+[ 79% 56385/70835] target Dex: BatteryStatsViewer
+Warning: An API level of 1000 is not supported by this compiler. Please use an API level of 32 or earlier
+[ 79% 56386/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 compile zip
+[ 79% 56387/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps aapt2 compile zip [apex30]
+[ 79% 56388/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps aapt2 compile zip [apex30]
+[ 79% 56389/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 compile zip
+[ 79% 56390/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 compile zip [apex30]
+[ 79% 56391/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps overlay resource file list
+[ 79% 56392/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps overlay resource file list [apex30]
+[ 79% 56393/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 link
+[ 79% 56394/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime overlay resource file list
+[ 79% 56395/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps aapt2 link [apex30]
+[ 79% 56396/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime overlay resource file list [apex30]
+[ 79% 56397/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime aapt2 link
+[ 79% 56398/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime aapt2 link [apex30]
+[ 79% 56399/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental javac [apex30]
+[ 79% 56400/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental for javac [apex30]
+[ 79% 56401/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 compile zip
+[ 79% 56402/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps aapt2 compile zip [apex30]
+[ 79% 56403/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 compile zip
+[ 79% 56404/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps aapt2 compile zip [apex30]
+[ 79% 56405/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 compile zip
+[ 79% 56406/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps aapt2 compile zip [apex30]
+[ 79% 56407/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56408/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 compile zip
+[ 79% 56409/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps aapt2 compile zip [apex30]
+[ 79% 56410/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 compile zip
+[ 79% 56411/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps overlay resource file list
+[ 79% 56412/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 link
+[ 79% 56413/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter overlay resource file list
+[ 79% 56414/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime javac
+[ 79% 56415/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for javac
+[ 79% 56416/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 compile zip [apex30]
+[ 79% 56417/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps overlay resource file list [apex30]
+[ 79% 56418/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter aapt2 link
+[ 79% 56419/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps aapt2 link [apex30]
+[ 79% 56420/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter overlay resource file list [apex30]
+[ 79% 56421/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime javac [apex30]
+[ 79% 56422/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime for javac [apex30]
+[ 79% 56423/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 compile zip
+[ 79% 56424/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps aapt2 compile zip [apex30]
+[ 79% 56425/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 compile zip
+[ 79% 56426/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps overlay resource file list
+[ 79% 56427/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter aapt2 link [apex30]
+[ 79% 56428/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 link
+[ 79% 56429/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile overlay resource file list
+[ 79% 56430/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile aapt2 link
+[ 79% 56431/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter javac
+[ 79% 56432/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for javac
+[ 79% 56433/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 compile zip [apex30]
+[ 79% 56434/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps overlay resource file list [apex30]
+[ 79% 56435/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter javac [apex30]
+[ 79% 56436/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter for javac [apex30]
+[ 79% 56437/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 compile zip
+[ 79% 56438/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps aapt2 compile zip [apex30]
+[ 79% 56439/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 compile zip
+[ 79% 56440/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps aapt2 compile zip [apex30]
+[ 79% 56441/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps aapt2 compile zip
+[ 79% 56442/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps overlay resource file list
+[ 79% 56443/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps aapt2 link [apex30]
+[ 79% 56444/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile overlay resource file list [apex30]
+[ 79% 56445/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile aapt2 link [apex30]
+[ 79% 56446/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps aapt2 link
+[ 79% 56447/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface overlay resource file list
+[ 79% 56448/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile javac
+[ 79% 56449/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for javac
+[ 79% 56450/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps aapt2 compile zip [apex30]
+[ 79% 56451/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 compile zip
+[ 79% 56452/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface aapt2 link
+[ 79% 56453/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps aapt2 compile zip [apex30]
+[ 79% 56454/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 compile zip
+[ 79% 56455/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps overlay resource file list
+[ 79% 56456/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 link
+[ 79% 56457/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list
+[ 79% 56458/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link
+[ 79% 56459/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile javac [apex30]
+[ 79% 56460/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile for javac [apex30]
+[ 79% 56461/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 compile zip [apex30]
+[ 79% 56462/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps overlay resource file list [apex30]
+[ 79% 56463/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface javac
+[ 79% 56464/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface for javac
+[ 79% 56465/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps aapt2 link [apex30]
+[ 79% 56466/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator overlay resource file list [apex30]
+[ 79% 56467/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator aapt2 link [apex30]
+[ 79% 56468/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps aapt2 compile zip
+== STATS 18:13:44Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   87G   59G  60% /
+/dev/root       146G   88G   59G  61% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3864         923          52       11201       11775
+Mem:           15988        4174         283          52       11531       11354
 Swap:              0           0           0
