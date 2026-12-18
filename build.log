@@ -37980,9 +37980,1223 @@ depmod: WARNING: could not open modules.builtin at /home/runner/work/android_dev
 [ 53% 37683/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ SimplifyLibCalls.cpp
 [ 53% 37684/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ SymbolRewriter.cpp
 [ 53% 37685/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ Utils.cpp
-== STATS 16:45:37Z
+[ 53% 37686/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ UnifyFunctionExitNodes.cpp
+[ 53% 37687/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ ValueMapper.cpp
+[ 53% 37688/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils clang++ SimplifyCFG.cpp
+[ 53% 37689/70835] //external/llvm/lib/Transforms/Utils:libLLVMTransformUtils static link libLLVMTransformUtils.a
+[ 53% 37690/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize clang++ LoadStoreVectorizer.cpp
+[ 53% 37691/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize clang++ Vectorize.cpp
+[ 53% 37692/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize clang++ BBVectorize.cpp
+[ 53% 37693/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ BarrierNoopPass.cpp
+[ 53% 37694/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ ConstantMerge.cpp
+[ 53% 37695/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ ArgumentPromotion.cpp
+[ 53% 37696/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ CrossDSOCFI.cpp
+[ 53% 37697/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ ElimAvailExtern.cpp
+[ 53% 37698/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ ExtractGV.cpp
+[ 53% 37699/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize clang++ SLPVectorizer.cpp
+[ 53% 37700/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ DeadArgumentElimination.cpp
+[ 53% 37701/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ ForceFunctionAttrs.cpp
+[ 53% 37702/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize clang++ LoopVectorize.cpp
+[ 53% 37703/70835] //external/llvm/lib/Transforms/Vectorize:libLLVMVectorize static link libLLVMVectorize.a
+[ 53% 37704/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ GlobalDCE.cpp
+[ 53% 37705/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ FunctionImport.cpp
+[ 53% 37706/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ FunctionAttrs.cpp
+[ 53% 37707/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ IPConstantPropagation.cpp
+[ 53% 37708/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ IPO.cpp
+[ 53% 37709/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ InferFunctionAttrs.cpp
+[ 53% 37710/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ InlineAlways.cpp
+[ 53% 37711/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ InlineSimple.cpp
+[ 53% 37712/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ GlobalOpt.cpp
+[ 53% 37713/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ Inliner.cpp
+[ 53% 37714/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ Internalize.cpp
+[ 53% 37715/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ LoopExtractor.cpp
+[ 53% 37716/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ PartialInlining.cpp
+[ 53% 37717/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ PassManagerBuilder.cpp
+[ 53% 37718/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ LowerTypeTests.cpp
+[ 53% 37719/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ MergeFunctions.cpp
+[ 53% 37720/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ PruneEH.cpp
+[ 53% 37721/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ StripDeadPrototypes.cpp
+[ 53% 37722/70835] //frameworks/compile/libbcc/lib:libbcc clang++ BCCContext.cpp
+[ 53% 37723/70835] //frameworks/compile/libbcc/lib:libbcc clang++ BCCContextImpl.cpp
+[ 53% 37724/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ StripSymbols.cpp
+[ 53% 37725/70835] //frameworks/compile/libbcc/lib:libbcc clang++ CompilerConfig.cpp
+[ 53% 37726/70835] //frameworks/compile/libbcc/lib:libbcc clang++ FileBase.cpp
+[ 53% 37727/70835] //frameworks/compile/libbcc/lib:libbcc clang++ Compiler.cpp
+[ 53% 37728/70835] //frameworks/compile/libbcc/lib:libbcc clang++ Initialization.cpp
+[ 53% 37729/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ SampleProfile.cpp
+[ 53% 37730/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo clang++ WholeProgramDevirt.cpp
+[ 53% 37731/70835] //external/llvm/lib/Transforms/IPO:libLLVMipo static link libLLVMipo.a
+[ 53% 37732/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSAddDebugInfoPass.cpp
+[ 53% 37733/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSEmbedInfo.cpp
+[ 53% 37734/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSCompilerDriver.cpp
+[ 53% 37735/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSGlobalInfoPass.cpp
+[ 53% 37736/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSInvariant.cpp
+[ 53% 37737/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSInvokeHelperPass.cpp
+[ 53% 37738/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSIsThreadablePass.cpp
+[ 53% 37739/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSScreenFunctionsPass.cpp
+[ 53% 37740/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSScriptGroupFusion.cpp
+[ 53% 37741/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSKernelExpand.cpp
+[ 53% 37742/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSX86CallConvPass.cpp
+[ 53% 37743/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSX86TranslateGEPPass.cpp
+[ 53% 37744/70835] //frameworks/compile/libbcc/lib:libbcc clang++ Script.cpp
+[ 53% 37745/70835] //frameworks/compile/libbcc/lib:libbcc clang++ RSFunctionsList.cpp
+[ 53% 37746/70835] //frameworks/compile/libbcc/lib:libbcc clang++ Source.cpp
+[ 53% 37747/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ BitcodeTranslator.cpp
+[ 53% 37748/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ BitcodeWrapper.cpp
+[ 53% 37749/70835] //frameworks/compile/libbcc/tools/bcc:libbcc_binary clang++ Main.cpp
+[ 53% 37750/70835] //frameworks/compile/libbcc/tools/bcc:libbcc_binary static link libbcc_binary.a
+[ 53% 37751/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ MetadataExtractor.cpp
+[ 53% 37752/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ BitcodeTranslator.cpp [linux_glibc]
+[ 53% 37753/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ BitcodeWrapper.cpp [linux_glibc]
+[ 53% 37754/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo clang++ MetadataExtractor.cpp [linux_glibc]
+[ 53% 37755/70835] //system/extras/simpleperf:libsimpleperf_profcollect clang++ profcollect.cpp
+[ 53% 37756/70835] //system/logging/logd:logd clang++ libaudit.cpp
+[ 53% 37757/70835] //system/logging/logd:logd clang++ LogAudit.cpp
+[ 53% 37758/70835] cp out/soong/.intermediates/system/logging/logcat/logpersist.start/android_arm_armv8-a_cortex-a53/logpersist.start
+[ 53% 37759/70835] target Prebuilt: logpersist.start (out/target/product/eros-p1/obj/EXECUTABLES/logpersist.start_intermediates/logpersist.start)
+[ 53% 37760/70835] Install: out/target/product/eros-p1/system/bin/logpersist.start
+[ 53% 37761/70835] Symlink: out/target/product/eros-p1/system/bin/logpersist.cat -> logpersist.start
+[ 53% 37762/70835] Symlink: out/target/product/eros-p1/system/bin/logpersist.stop -> logpersist.start
+[ 53% 37763/70835] cp out/soong/.intermediates/system/logging/logd/logtagd.rc/android_arm_armv8-a_cortex-a53/logtagd.rc
+[ 53% 37764/70835] target Prebuilt: logtagd.rc (out/target/product/eros-p1/obj/ETC/logtagd.rc_intermediates/logtagd.rc)
+[ 53% 37765/70835] Install: out/target/product/eros-p1/system/etc/init/logtagd.rc
+[ 53% 37766/70835] //system/logging/logd:logd clang++ LogKlog.cpp
+[ 53% 37767/70835] //system/logging/logwrapper:logwrapper clang++ logwrapper.cpp
+[ 53% 37768/70835] //system/logging/logwrapper:logwrapper clang++ logwrap.cpp
+[ 53% 37769/70835] //system/logging/logwrapper:logwrapper_vendor clang++ logwrapper.cpp
+[ 53% 37770/70835] //system/logging/logwrapper:logwrapper_vendor clang++ logwrap.cpp
+[ 53% 37771/70835] //system/logging/logd:logd clang++ PkgIds.cpp
+[ 53% 37772/70835] //external/lz4/programs:lz4 clang datagen.c [linux_glibc]
+[ 53% 37773/70835] //external/lz4/programs:lz4 clang bench.c [linux_glibc]
+[ 53% 37774/70835] //external/lz4/programs:lz4 clang lz4io.c [linux_glibc]
+[ 53% 37775/70835] symlink out/soong/.intermediates/prebuilts/build-tools/m4/linux_glibc_x86_64/m4
+[ 53% 37776/70835] build out/target/product/eros-p1/obj/ETC/plat_mac_permissions.xml_intermediates/plat_keys.tmp
+[ 53% 37777/70835] //external/lz4/programs:lz4 clang lz4cli.c [linux_glibc]
+[ 53% 37778/70835] build out/target/product/eros-p1/obj/ETC/plat_mac_permissions.xml_intermediates/plat_mac_permissions.xml
+[ 53% 37779/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_mac_permissions.xml
+[ 53% 37780/70835] build out/target/product/eros-p1/obj/ETC/vendor_sepolicy.cil_intermediates/vendor_policy.conf
+[ 53% 37781/70835] build out/target/product/eros-p1/obj/FAKE/sepolicy_neverallows_intermediates/policy.conf
+[ 53% 37782/70835] build out/target/product/eros-p1/obj/ETC/system_ext_mac_permissions.xml_intermediates/system_ext_keys.tmp
+[ 53% 37783/70835] build out/target/product/eros-p1/obj/FAKE/sepolicy_neverallows_intermediates/policy_2.conf
+[ 53% 37784/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.local.tmp
+[ 53% 37785/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.modules.tmp
+[ 53% 37786/70835] build out/target/product/eros-p1/obj/ETC/file_contexts.bin_intermediates/file_contexts.device.tmp
+[ 53% 37787/70835] build out/target/product/eros-p1/obj/ETC/vendor_mac_permissions.xml_intermediates/vendor_keys.tmp
+[ 53% 37788/70835] build out/target/product/eros-p1/obj/ETC/system_ext_mac_permissions.xml_intermediates/system_ext_mac_permissions.xml
+[ 53% 37789/70835] Install: out/target/product/eros-p1/system/system_ext/etc/selinux/system_ext_mac_permissions.xml
+[ 53% 37790/70835] build out/target/product/eros-p1/obj/ETC/vndservice_contexts_intermediates/vndservice_contexts.tmp
+[ 53% 37791/70835] build out/target/product/eros-p1/obj/ETC/vendor_mac_permissions.xml_intermediates/vendor_mac_permissions.xml
+[ 53% 37792/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/vendor_mac_permissions.xml
+[ 53% 37793/70835] //external/lz4/programs:lz4 link lz4 [linux_glibc]
+[ 53% 37794/70835] //external/lz4/programs:lz4 install lz4 [linux_glibc]
+[ 53% 37795/70835] host Prebuilt: lz4 (out/host/linux-x86/obj/EXECUTABLES/lz4_intermediates/lz4)
+[ 53% 37796/70835] Install: out/host/linux-x86/bin/lz4
+[ 53% 37797/70835] //system/extras/partition_tools:lpmake clang++ lpmake.cc [linux_glibc]
+[ 53% 37798/70835] //system/extras/partition_tools:lpmake link lpmake [linux_glibc]
+[ 53% 37799/70835] //system/extras/partition_tools:lpmake install lpmake [linux_glibc]
+[ 53% 37800/70835] host Prebuilt: lpmake (out/host/linux-x86/obj/EXECUTABLES/lpmake_intermediates/lpmake)
+[ 53% 37801/70835] Install: out/host/linux-x86/bin/lpmake
+[ 53% 37802/70835] //external/f2fs-tools:make_f2fs clang lib/libf2fs_io.c
+[ 53% 37803/70835] build out/target/product/eros-p1/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery.conf
+[ 53% 37804/70835] //external/f2fs-tools:make_f2fs clang mkfs/f2fs_format_main.c
+[ 53% 37805/70835] //prebuilts/manifest-merger:manifest-merger write manifest.txt [linux_glibc common]
+[ 53% 37806/70835] //system/extras/simpleperf:libsimpleperf_etm_decoder clang++ ETMDecoder.cpp
+[ 53% 37807/70835] //system/extras/simpleperf:libsimpleperf_etm_decoder static link libsimpleperf_etm_decoder.a
+[ 53% 37808/70835] //external/f2fs-tools:make_f2fs clang mkfs/f2fs_format_main.c [linux_glibc]
+[ 53% 37809/70835] //external/f2fs-tools:make_f2fs clang lib/libf2fs_io.c [linux_glibc]
+[ 53% 37810/70835] //external/f2fs-tools:make_f2fs link make_f2fs [linux_glibc]
+[ 53% 37811/70835] //external/f2fs-tools:make_f2fs install make_f2fs [linux_glibc]
+[ 53% 37812/70835] host Prebuilt: make_f2fs (out/host/linux-x86/obj/EXECUTABLES/make_f2fs_intermediates/make_f2fs)
+[ 53% 37813/70835] Install: out/host/linux-x86/bin/make_f2fs
+[ 53% 37814/70835] //external/mdnsresponder:mdnsd clang mDNSCore/DNSDigest.c
+[ 53% 37815/70835] //external/mdnsresponder:mdnsd clang mDNSCore/uDNS.c
+[ 53% 37816/70835] //external/mdnsresponder:mdnsd clang mDNSShared/mDNSDebug.c
+[ 53% 37817/70835] //external/mdnsresponder:mdnsd clang mDNSShared/dnssd_ipc.c
+[ 53% 37818/70835] //external/mdnsresponder:mdnsd clang mDNSCore/DNSCommon.c
+[ 53% 37819/70835] //external/mdnsresponder:mdnsd clang mDNSShared/GenLinkedList.c
+[ 53% 37820/70835] //external/mdnsresponder:mdnsd clang mDNSShared/uds_daemon.c
+[ 53% 37821/70835] //external/mdnsresponder:mdnsd clang mDNSShared/PlatformCommon.c
+[ 53% 37822/70835] //external/mdnsresponder:mdnsd clang mDNSPosix/PosixDaemon.c
+[ 53% 37823/70835] create out/soong/.intermediates/frameworks/base/media/media_permission-aidl-java-source/gen/timestamp
+[ 53% 37824/70835] cp out/soong/.intermediates/frameworks/av/services/mediacodec/mediacodec.policy/android_arm_armv8-a_cortex-a53/mediacodec.policy
+[ 53% 37825/70835] target Prebuilt: mediacodec.policy (out/target/product/eros-p1/obj/ETC/mediacodec.policy_intermediates/mediacodec.policy)
+[ 53% 37826/70835] Install: out/target/product/eros-p1/system/etc/seccomp_policy/mediacodec.policy
+[ 53% 37827/70835] cp out/soong/.intermediates/frameworks/av/services/mediaextractor/mediaextractor.policy/android_arm_armv8-a_cortex-a53/mediaextractor.policy
+[ 53% 37828/70835] target Prebuilt: mediaextractor.policy.com.android.media (out/target/product/eros-p1/obj/ETC/mediaextractor.policy.com.android.media_intermediates/mediaextractor.policy)
+[ 53% 37829/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/etc/seccomp_policy/mediaextractor.policy
+[ 53% 37830/70835] //external/mdnsresponder:mdnsd clang mDNSPosix/mDNSUNP.c
+[ 53% 37831/70835] target Prebuilt: mediaextractor.policy (out/target/product/eros-p1/obj/ETC/mediaextractor.policy_intermediates/mediaextractor.policy)
+[ 53% 37832/70835] create out/soong/.intermediates/frameworks/av/media/libmediametrics/mediametricsservice-aidl-cpp-source/gen/timestamp
+[ 53% 37833/70835] cp out/soong/.intermediates/frameworks/av/services/mediacodec/mediaswcodec.policy/android_arm_armv8-a_cortex-a53/mediaswcodec.policy
+[ 53% 37834/70835] Install: out/target/product/eros-p1/system/etc/seccomp_policy/mediaextractor.policy
+[ 53% 37835/70835] target Prebuilt: mediaswcodec.policy.com.android.media.swcodec (out/target/product/eros-p1/obj/ETC/mediaswcodec.policy.com.android.media.swcodec_intermediates/mediaswcodec.policy)
+[ 53% 37836/70835] cp out/soong/.intermediates/frameworks/av/media/libstagefright/data/mediaswcodec.xml/android_arm_armv8-a_cortex-a53/media_codecs.xml
+[ 53% 37837/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/etc/seccomp_policy/mediaswcodec.policy
+[ 53% 37838/70835] target Prebuilt: mediaswcodec.xml.com.android.media.swcodec (out/target/product/eros-p1/obj/ETC/mediaswcodec.xml.com.android.media.swcodec_intermediates/media_codecs.xml)
+[ 53% 37839/70835] create out/soong/.intermediates/frameworks/av/media/libmediatranscoding/mediatranscoding_aidl_interface-java-source/gen/timestamp
+[ 53% 37840/70835] Install: out/target/product/eros-p1/system/apex/com.android.media.swcodec/etc/media_codecs.xml
+[ 53% 37841/70835] gotestmain out/soong/.primary/merge_zips/test/test.go
+[ 53% 37842/70835] create out/soong/.intermediates/frameworks/av/media/libmediatranscoding/mediatranscoding_aidl_interface-ndk_platform-source/gen/timestamp
+[ 53% 37843/70835] //frameworks/base/mime:mimemap-res.jar write genrule.sbox.textproto
+[ 53% 37844/70835] cp out/soong/.intermediates/frameworks/native/cmds/installd/migrate_legacy_obb_data.sh/android_arm_armv8-a_cortex-a53/migrate_legacy_obb_data.sh
+[ 53% 37845/70835] target Prebuilt: migrate_legacy_obb_data.sh (out/target/product/eros-p1/obj/EXECUTABLES/migrate_legacy_obb_data.sh_intermediates/migrate_legacy_obb_data.sh)
+[ 53% 37846/70835] Install: out/target/product/eros-p1/system/bin/migrate_legacy_obb_data.sh
+[ 53% 37847/70835] //external/mdnsresponder:mdnsd clang mDNSPosix/mDNSPosix.c
+[ 53% 37848/70835] //external/zlib:minigzip clang contrib/minigzip/minigzip.c [linux_glibc]
+[ 53% 37849/70835] //external/zlib:minigzip link minigzip [linux_glibc]
+[ 53% 37850/70835] //external/zlib:minigzip install minigzip [linux_glibc]
+[ 53% 37851/70835] //system/core/mkbootfs:mkbootfs clang mkbootfs.c [linux_glibc]
+[ 53% 37852/70835] host Prebuilt: minigzip (out/host/linux-x86/obj/EXECUTABLES/minigzip_intermediates/minigzip)
+[ 53% 37853/70835] Install: out/host/linux-x86/bin/minigzip
+[ 53% 37854/70835] //system/core/mkbootfs:mkbootfs link mkbootfs [linux_glibc]
+[ 53% 37855/70835] //system/core/mkbootfs:mkbootfs install mkbootfs [linux_glibc]
+[ 53% 37856/70835] host Prebuilt: mkbootfs (out/host/linux-x86/obj/EXECUTABLES/mkbootfs_intermediates/mkbootfs)
+[ 53% 37857/70835] Install: out/host/linux-x86/bin/mkbootfs
+[ 53% 37858/70835] //external/e2fsprogs/misc:mke2fs clang util.c
+[ 53% 37859/70835] //external/e2fsprogs/misc:mke2fs clang mk_hugefiles.c
+[ 53% 37860/70835] //external/e2fsprogs/misc:mke2fs clang default_profile.c
+[ 53% 37861/70835] //system/core/mini_keyctl:mini-keyctl clang++ mini_keyctl.cpp
+[ 53% 37862/70835] //external/e2fsprogs/misc:mke2fs clang util.c [linux_glibc]
+[ 53% 37863/70835] //external/e2fsprogs/misc:mke2fs clang mk_hugefiles.c [linux_glibc]
+[ 53% 37864/70835] //external/e2fsprogs/misc:mke2fs clang default_profile.c [linux_glibc]
+[ 53% 37865/70835] cp out/soong/.intermediates/system/extras/ext4_utils/mke2fs.conf/android_arm_armv8-a_cortex-a53/mke2fs.conf
+[ 53% 37866/70835] //external/e2fsprogs/misc:mke2fs clang mke2fs.c
+[ 53% 37867/70835] target Prebuilt: mke2fs.conf (out/target/product/eros-p1/obj/ETC/mke2fs.conf_intermediates/mke2fs.conf)
+[ 53% 37868/70835] cp out/soong/.intermediates/external/erofs-utils/mkerofsimage.sh/linux_glibc_x86_64/mkerofsimage.sh
+[ 53% 37869/70835] Install: out/target/product/eros-p1/system/etc/mke2fs.conf
+[ 53% 37870/70835] host Prebuilt: mkerofsimage.sh (out/host/linux-x86/obj/EXECUTABLES/mkerofsimage.sh_intermediates/mkerofsimage.sh)
+[ 53% 37871/70835] cp out/soong/.intermediates/system/extras/f2fs_utils/mkf2fsuserimg.sh/linux_glibc_x86_64/mkf2fsuserimg.sh
+[ 53% 37872/70835] cp out/soong/.intermediates/external/mksh/mkshrc/android_arm_armv8-a_cortex-a53/mkshrc
+[ 53% 37873/70835] host Prebuilt: mkf2fsuserimg.sh (out/host/linux-x86/obj/EXECUTABLES/mkf2fsuserimg.sh_intermediates/mkf2fsuserimg.sh)
+[ 53% 37874/70835] target Prebuilt: mkshrc (out/target/product/eros-p1/obj/ETC/mkshrc_intermediates/mkshrc)
+[ 53% 37875/70835] cp out/soong/.intermediates/external/mksh/mkshrc_vendor/android_arm_armv8-a_cortex-a53/mkshrc
+[ 53% 37876/70835] Install: out/target/product/eros-p1/system/etc/mkshrc
+[ 53% 37877/70835] target Prebuilt: mkshrc_vendor (out/target/product/eros-p1/obj/ETC/mkshrc_vendor_intermediates/mkshrc_vendor)
+[ 53% 37878/70835] cp out/soong/.intermediates/external/perfetto/mm_events/android_arm_armv8-a_cortex-a53/mm_events
+[ 53% 37879/70835] Install: out/target/product/eros-p1/vendor/etc/mkshrc
+[ 53% 37880/70835] target Prebuilt: mm_events (out/target/product/eros-p1/obj/EXECUTABLES/mm_events_intermediates/mm_events)
+[ 53% 37881/70835] Install: out/target/product/eros-p1/system/bin/mm_events
+[ 53% 37882/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/app/EventLogTags.logtags
+[ 53% 37883/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/app/admin/SecurityLogTags.logtags
+[ 53% 37884/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/content/EventLogTags.logtags
+[ 53% 37885/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/net/EventLogTags.logtags
+[ 53% 37886/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/os/EventLogTags.logtags
+[ 53% 37887/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/speech/tts/EventLogTags.logtags
+[ 53% 37888/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/view/EventLogTags.logtags
+[ 53% 37889/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/android/webkit/EventLogTags.logtags
+[ 53% 37890/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/com/android/internal/app/EventLogTags.logtags
+[ 53% 37891/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/com/android/internal/logging/EventLogTags.logtags
+[ 53% 37892/70835] //external/e2fsprogs/misc:mke2fs clang mke2fs.c [linux_glibc]
+[ 53% 37893/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/com/android/server/DropboxLogTags.logtags
+[ 53% 37894/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.0
+[ 53% 37895/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable logtags core/java/org/chromium/arc/EventLogTags.logtags
+[ 53% 37896/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.1
+[ 53% 37897/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.2
+[ 53% 37898/70835] //external/e2fsprogs/misc:mke2fs link mke2fs [linux_glibc]
+[ 53% 37899/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.3
+[ 53% 37900/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.4
+[ 53% 37901/70835] //external/e2fsprogs/misc:mke2fs install mke2fs [linux_glibc]
+[ 53% 37902/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.5
+[ 53% 37903/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.6
+[ 53% 37904/70835] host Prebuilt: mke2fs (out/host/linux-x86/obj/EXECUTABLES/mke2fs_intermediates/mke2fs)
+[ 53% 37905/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.7
+[ 53% 37906/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.8
+[ 53% 37907/70835] Install: out/host/linux-x86/bin/mke2fs
+[ 53% 37908/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.9
+[ 53% 37909/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.11
+[ 53% 37910/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable write metalava.sbox..textproto.10
+[ 53% 37911/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable Merging to metalava.sbox.textproto
+[ 53% 37912/70835] //device/allwinner/cupid-common:multi_ir prebuilt
+[ 53% 37913/70835] //system/extras/module_ndk_libs/libnativehelper:ndk_jni.h install jni.h
+[ 53% 37914/70835] //external/vulkan-headers:ndk_vulkan_headers install vk_platform.h
+[ 53% 37915/70835] //external/vulkan-headers:ndk_vulkan_headers install vulkan.h
+[ 53% 37916/70835] //external/vulkan-headers:ndk_vulkan_headers install vulkan_core.h
+[ 53% 37917/70835] target Prebuilt: multi_ir (out/target/product/eros-p1/obj/EXECUTABLES/multi_ir_intermediates/multi_ir)
+[ 53% 37918/70835] //external/vulkan-headers:ndk_vulkan_headers install vulkan_android.h
+[ 53% 37919/70835] sed  s/%s/netd_aidl_interface/g  system/tools/aidl/build/message_check_equality_release.txt  >  out/soong/.intermediates/system/netd/server/netd_aidl_interface-api/message_check_equality.txt # hash of input list: 7dc6569591abf4378017db01c6adf1f179f2553a1366e0035c3475d9b881255b
+[ 53% 37920/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/1 files have not been modified
+[ 53% 37921/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/2 files have not been modified
+[ 53% 37922/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/3 files have not been modified
+[ 53% 37923/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/4 files have not been modified
+[ 53% 37924/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/6 files have not been modified
+[ 53% 37925/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/5 files have not been modified
+[ 53% 37926/70835] sed  s/%s/netd_event_listener_interface/g  system/tools/aidl/build/message_check_equality_release.txt  >  out/soong/.intermediates/system/netd/server/netd_event_listener_interface-api/message_check_equality.txt # hash of input list: 7dc6569591abf4378017db01c6adf1f179f2553a1366e0035c3475d9b881255b
+[ 53% 37927/70835] prebuilts/clang/host/linux-x86/clang-r416183b1/bin/clang --target=bpf -c -nostdlibinc -no-canonical-prefixes -O2 -isystem bionic/libc/include -isystem bionic/libc/kernel/uapi -isystem bionic/libc/kernel/uapi/asm-arm64 -isystem bionic/libc/kernel/android/uapi -I       system/core/libcutils/include -I       system/bpf/progs/include -I system/netd/bpf_progs -I system/netd/libnetdbpf/include -I system/netd/libnetdutils/include -Wall -Werror -MD -MF out/soong/.intermediates/system/netd/bpf_progs/netd.o/android_common/obj/system/netd/bpf_progs/netd.o.d -o out/soong/.intermediates/system/netd/bpf_progs/netd.o/android_common/obj/system/netd/bpf_progs/netd.o system/netd/bpf_progs/netd.c
+[ 53% 37928/70835] Verify system/netd/server/aidl_api/netd_aidl_interface/7 files have not been modified
+[ 53% 37929/70835] Verify system/netd/server/aidl_api/netd_event_listener_interface/1 files have not been modified
+[ 53% 37930/70835] sed  s/%s/networkstack-aidl-interfaces/g  system/tools/aidl/build/message_check_equality_release.txt  >  out/soong/.intermediates/packages/modules/NetworkStack/common/networkstackclient/networkstack-aidl-interfaces-api/message_check_equality.txt # hash of input list: 7dc6569591abf4378017db01c6adf1f179f2553a1366e0035c3475d9b881255b
+[ 53% 37931/70835] target Prebuilt: netd.o_netd.o (out/target/product/eros-p1/obj/ETC/netd.o_netd.o_intermediates/netd.o)
+[ 53% 37932/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/1 files have not been modified
+[ 53% 37933/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/2 files have not been modified
+[ 53% 37934/70835] Install: out/target/product/eros-p1/system/etc/bpf/netd.o
+[ 53% 37935/70835] Install: out/target/product/eros-p1/fake_packages/netd.o-timestamp
+[ 53% 37936/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/3 files have not been modified
+[ 53% 37937/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/4 files have not been modified
+[ 53% 37938/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/5 files have not been modified
+[ 53% 37939/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/6 files have not been modified
+[ 53% 37940/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/7 files have not been modified
+[ 53% 37941/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/8 files have not been modified
+[ 53% 37942/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/9 files have not been modified
+[ 53% 37943/70835] Verify packages/modules/NetworkStack/common/networkstackclient/aidl_api/networkstack-aidl-interfaces/10 files have not been modified
+[ 53% 37944/70835] //libcore:notices-for-stubs-jar write genrule.sbox.textproto
+[ 53% 37945/70835] //system/sepolicy:odm_property_contexts building contexts: odm_property_contexts
+[ 53% 37946/70835] create out/soong/.intermediates/system/netd/server/oemnetd_aidl_interface-cpp-source/gen/timestamp
+[ 53% 37947/70835] target Prebuilt: odm_property_contexts (out/target/product/eros-p1/obj/ETC/odm_property_contexts_intermediates/odm_property_contexts)
+[ 53% 37948/70835] //external/apache-http:org.apache.http.legacy write dexpreopt.config
+[ 53% 37949/70835] target Prebuilt: odm_property_contexts.recovery (out/target/product/eros-p1/obj/ETC/odm_property_contexts.recovery_intermediates/odm_property_contexts.recovery)
+[ 53% 37950/70835] Copy: out/target/product/eros-p1/dexpreopt_config/org.apache.http.legacy_dexpreopt.config
+[ 53% 37951/70835] //external/apache-http:org.apache.http.legacy.xml Permission XML
+[ 53% 37952/70835] Install: out/target/product/eros-p1/recovery/root/odm_property_contexts
+[ 53% 37953/70835] target Prebuilt: org.apache.http.legacy.xml (out/target/product/eros-p1/obj/ETC/org.apache.http.legacy.xml_intermediates/org.apache.http.legacy.xml)
+[ 53% 37954/70835] create out/soong/.intermediates/frameworks/base/cmds/idmap2/overlayable_policy_aidl-java-source/gen/timestamp
+[ 53% 37955/70835] //build/make/tools/fs_config:passwd_gen_odm write genrule.sbox.textproto
+[ 53% 37956/70835] //build/make/tools/fs_config:passwd_gen_product write genrule.sbox.textproto
+[ 53% 37957/70835] Install: out/target/product/eros-p1/system/etc/permissions/org.apache.http.legacy.xml
+[ 53% 37958/70835] //build/make/tools/fs_config:passwd_gen_system write genrule.sbox.textproto
+[ 53% 37959/70835] //build/make/tools/fs_config:passwd_gen_system_ext write genrule.sbox.textproto
+[ 53% 37960/70835] //build/make/tools/fs_config:passwd_gen_vendor write genrule.sbox.textproto
+[ 53% 37961/70835] //external/perfetto:perfetto_protos_perfetto_common_cpp_gen write genrule.sbox.textproto
+[ 53% 37962/70835] //external/perfetto:perfetto_protos_perfetto_common_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37963/70835] //external/perfetto:perfetto_protos_perfetto_common_lite_gen write genrule.sbox.textproto
+[ 53% 37964/70835] //external/perfetto:perfetto_protos_perfetto_common_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37965/70835] //external/perfetto:perfetto_protos_perfetto_common_zero_gen write genrule.sbox.textproto
+[ 53% 37966/70835] //external/perfetto:perfetto_protos_perfetto_common_zero_gen_headers write genrule.sbox.textproto
+[ 53% 37967/70835] //external/perfetto:perfetto_protos_perfetto_config_android_cpp_gen write genrule.sbox.textproto
+[ 53% 37968/70835] //external/perfetto:perfetto_protos_perfetto_config_android_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37969/70835] //external/perfetto:perfetto_protos_perfetto_config_android_lite_gen write genrule.sbox.textproto
+[ 53% 37970/70835] //external/perfetto:perfetto_protos_perfetto_config_android_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37971/70835] //external/mdnsresponder:mdnsd clang mDNSCore/mDNS.c
+[ 53% 37972/70835] //external/perfetto:perfetto_protos_perfetto_config_android_zero_gen write genrule.sbox.textproto
+[ 53% 37973/70835] //external/perfetto:perfetto_protos_perfetto_config_android_zero_gen_headers write genrule.sbox.textproto
+[ 53% 37974/70835] //external/perfetto:perfetto_protos_perfetto_config_cpp_gen write genrule.sbox.textproto
+[ 53% 37975/70835] //external/perfetto:perfetto_protos_perfetto_config_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37976/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_cpp_gen write genrule.sbox.textproto
+[ 53% 37977/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37978/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_lite_gen write genrule.sbox.textproto
+[ 53% 37979/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37980/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_zero_gen write genrule.sbox.textproto
+[ 53% 37981/70835] //external/perfetto:perfetto_protos_perfetto_config_ftrace_zero_gen_headers write genrule.sbox.textproto
+[ 53% 37982/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_cpp_gen write genrule.sbox.textproto
+[ 53% 37983/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37984/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_lite_gen write genrule.sbox.textproto
+[ 53% 37985/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37986/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_zero_gen write genrule.sbox.textproto
+[ 53% 37987/70835] //external/perfetto:perfetto_protos_perfetto_config_gpu_zero_gen_headers write genrule.sbox.textproto
+[ 53% 37988/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_cpp_gen write genrule.sbox.textproto
+[ 53% 37989/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37990/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_lite_gen write genrule.sbox.textproto
+[ 53% 37991/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37992/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_zero_gen write genrule.sbox.textproto
+[ 53% 37993/70835] //external/perfetto:perfetto_protos_perfetto_config_inode_file_zero_gen_headers write genrule.sbox.textproto
+[ 53% 37994/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_cpp_gen write genrule.sbox.textproto
+[ 53% 37995/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 37996/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_lite_gen write genrule.sbox.textproto
+[ 53% 37997/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_lite_gen_headers write genrule.sbox.textproto
+[ 53% 37998/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_zero_gen write genrule.sbox.textproto
+[ 53% 37999/70835] //external/perfetto:perfetto_protos_perfetto_config_interceptors_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38000/70835] //external/perfetto:perfetto_protos_perfetto_config_lite_gen write genrule.sbox.textproto
+[ 53% 38001/70835] //external/perfetto:perfetto_protos_perfetto_config_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38002/70835] //external/perfetto:perfetto_protos_perfetto_config_perfetto_config_descriptor write genrule.sbox.textproto
+[ 53% 38003/70835] //external/perfetto:perfetto_protos_perfetto_config_power_cpp_gen write genrule.sbox.textproto
+[ 53% 38004/70835] //external/perfetto:perfetto_protos_perfetto_config_power_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38005/70835] //external/perfetto:perfetto_protos_perfetto_config_power_lite_gen write genrule.sbox.textproto
+[ 53% 38006/70835] //external/perfetto:perfetto_protos_perfetto_config_power_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38007/70835] //external/perfetto:perfetto_protos_perfetto_config_power_zero_gen write genrule.sbox.textproto
+[ 53% 38008/70835] //external/perfetto:perfetto_protos_perfetto_config_power_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38009/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_cpp_gen write genrule.sbox.textproto
+[ 53% 38010/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38011/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_lite_gen write genrule.sbox.textproto
+[ 53% 38012/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38013/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_zero_gen write genrule.sbox.textproto
+[ 53% 38014/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38015/70835] //external/perfetto:perfetto_protos_perfetto_config_process_stats_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38016/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_cpp_gen write genrule.sbox.textproto
+[ 53% 38017/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_lite_gen write genrule.sbox.textproto
+[ 53% 38018/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_zero_gen write genrule.sbox.textproto
+[ 53% 38019/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38020/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_cpp_gen write genrule.sbox.textproto
+[ 53% 38021/70835] //external/perfetto:perfetto_protos_perfetto_config_profiling_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38022/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38023/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_lite_gen write genrule.sbox.textproto
+[ 53% 38024/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38025/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38026/70835] //external/perfetto:perfetto_protos_perfetto_config_sys_stats_zero_gen write genrule.sbox.textproto
+[ 53% 38027/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_cpp_gen write genrule.sbox.textproto
+[ 53% 38028/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38029/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_lite_gen write genrule.sbox.textproto
+[ 53% 38030/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38031/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_zero_gen write genrule.sbox.textproto
+[ 53% 38032/70835] //external/perfetto:perfetto_protos_perfetto_config_track_event_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38033/70835] //external/perfetto:perfetto_protos_perfetto_config_zero_gen write genrule.sbox.textproto
+[ 53% 38034/70835] //external/perfetto:perfetto_protos_perfetto_config_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38035/70835] //external/perfetto:perfetto_protos_perfetto_ipc_cpp_gen write genrule.sbox.textproto
+[ 53% 38036/70835] //external/perfetto:perfetto_protos_perfetto_ipc_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38037/70835] //external/perfetto:perfetto_protos_perfetto_ipc_ipc_gen write genrule.sbox.textproto
+[ 53% 38038/70835] //external/perfetto:perfetto_protos_perfetto_ipc_ipc_gen_headers write genrule.sbox.textproto
+[ 53% 38039/70835] //external/perfetto:perfetto_protos_perfetto_ipc_wire_protocol_cpp_gen write genrule.sbox.textproto
+[ 53% 38040/70835] //external/perfetto:perfetto_protos_perfetto_ipc_wire_protocol_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38041/70835] //external/perfetto:perfetto_protos_perfetto_trace_android_lite_gen write genrule.sbox.textproto
+[ 53% 38042/70835] //external/perfetto:perfetto_protos_perfetto_trace_android_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38043/70835] //external/perfetto:perfetto_protos_perfetto_trace_android_zero_gen write genrule.sbox.textproto
+[ 53% 38044/70835] //external/perfetto:perfetto_protos_perfetto_trace_android_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38045/70835] //external/perfetto:perfetto_protos_perfetto_trace_chrome_lite_gen write genrule.sbox.textproto
+[ 53% 38046/70835] //external/perfetto:perfetto_protos_perfetto_trace_chrome_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38047/70835] //external/perfetto:perfetto_protos_perfetto_trace_chrome_zero_gen write genrule.sbox.textproto
+[ 53% 38048/70835] //external/perfetto:perfetto_protos_perfetto_trace_chrome_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38049/70835] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_lite_gen write genrule.sbox.textproto
+[ 53% 38050/70835] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38051/70835] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_zero_gen write genrule.sbox.textproto
+[ 53% 38052/70835] //external/perfetto:perfetto_protos_perfetto_trace_filesystem_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38053/70835] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38054/70835] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_lite_gen write genrule.sbox.textproto
+[ 53% 38055/70835] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_zero_gen write genrule.sbox.textproto
+[ 53% 38056/70835] //external/perfetto:perfetto_protos_perfetto_trace_ftrace_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38057/70835] //external/perfetto:perfetto_protos_perfetto_trace_gpu_lite_gen write genrule.sbox.textproto
+[ 53% 38058/70835] //external/perfetto:perfetto_protos_perfetto_trace_gpu_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38059/70835] //external/perfetto:perfetto_protos_perfetto_trace_gpu_zero_gen write genrule.sbox.textproto
+[ 53% 38060/70835] //external/perfetto:perfetto_protos_perfetto_trace_gpu_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38061/70835] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_lite_gen write genrule.sbox.textproto
+[ 53% 38062/70835] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38063/70835] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_zero_gen write genrule.sbox.textproto
+[ 53% 38064/70835] //external/perfetto:perfetto_protos_perfetto_trace_interned_data_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38065/70835] //external/perfetto:perfetto_protos_perfetto_trace_minimal_lite_gen write genrule.sbox.textproto
+[ 53% 38066/70835] //external/perfetto:perfetto_protos_perfetto_trace_minimal_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38067/70835] //external/perfetto:perfetto_protos_perfetto_trace_minimal_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38068/70835] //external/perfetto:perfetto_protos_perfetto_trace_minimal_zero_gen write genrule.sbox.textproto
+[ 53% 38069/70835] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_lite_gen write genrule.sbox.textproto
+[ 53% 38070/70835] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38071/70835] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_zero_gen write genrule.sbox.textproto
+[ 53% 38072/70835] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_lite_gen write genrule.sbox.textproto
+[ 53% 38073/70835] //external/perfetto:perfetto_protos_perfetto_trace_non_minimal_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38074/70835] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38075/70835] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_zero_gen write genrule.sbox.textproto
+[ 53% 38076/70835] //external/perfetto:perfetto_protos_perfetto_trace_perfetto_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38077/70835] //external/perfetto:perfetto_protos_perfetto_trace_power_lite_gen write genrule.sbox.textproto
+[ 53% 38078/70835] //external/perfetto:perfetto_protos_perfetto_trace_power_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38079/70835] //external/perfetto:perfetto_protos_perfetto_trace_power_zero_gen write genrule.sbox.textproto
+[ 53% 38080/70835] //external/perfetto:perfetto_protos_perfetto_trace_power_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38081/70835] //external/perfetto:perfetto_protos_perfetto_trace_profiling_lite_gen write genrule.sbox.textproto
+[ 53% 38082/70835] //external/perfetto:perfetto_protos_perfetto_trace_profiling_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38083/70835] //external/perfetto:perfetto_protos_perfetto_trace_profiling_zero_gen write genrule.sbox.textproto
+[ 53% 38084/70835] //external/perfetto:perfetto_protos_perfetto_trace_profiling_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38085/70835] //external/perfetto:perfetto_protos_perfetto_trace_ps_lite_gen write genrule.sbox.textproto
+[ 53% 38086/70835] //external/perfetto:perfetto_protos_perfetto_trace_ps_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38087/70835] //external/perfetto:perfetto_protos_perfetto_trace_ps_zero_gen write genrule.sbox.textproto
+[ 53% 38088/70835] //external/perfetto:perfetto_protos_perfetto_trace_ps_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38089/70835] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_lite_gen write genrule.sbox.textproto
+[ 53% 38090/70835] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38091/70835] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_zero_gen write genrule.sbox.textproto
+[ 53% 38092/70835] //external/perfetto:perfetto_protos_perfetto_trace_sys_stats_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38093/70835] //external/perfetto:perfetto_protos_perfetto_trace_system_info_lite_gen write genrule.sbox.textproto
+[ 53% 38094/70835] //external/perfetto:perfetto_protos_perfetto_trace_system_info_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38095/70835] //external/perfetto:perfetto_protos_perfetto_trace_system_info_zero_gen write genrule.sbox.textproto
+[ 53% 38096/70835] //external/perfetto:perfetto_protos_perfetto_trace_system_info_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38097/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_cpp_gen write genrule.sbox.textproto
+[ 53% 38098/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_lite_gen write genrule.sbox.textproto
+[ 53% 38099/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_cpp_gen_headers write genrule.sbox.textproto
+[ 53% 38100/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_lite_gen_headers write genrule.sbox.textproto
+[ 53% 38101/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_zero_gen write genrule.sbox.textproto
+[ 53% 38102/70835] //external/perfetto:perfetto_protos_perfetto_trace_track_event_zero_gen_headers write genrule.sbox.textproto
+[ 53% 38103/70835] //external/perfetto:perfetto_src_base_version_gen_h write genrule.sbox.textproto
+[ 53% 38104/70835] //external/perfetto:perfetto_src_perfetto_cmd_gen_cc_config_descriptor write genrule.sbox.textproto
+[ 53% 38105/70835] //external/perfetto:perfetto_src_perfetto_cmd_protos_gen write genrule.sbox.textproto
+[ 53% 38106/70835] //external/perfetto:perfetto_src_perfetto_cmd_protos_gen_headers write genrule.sbox.textproto
+[ 53% 38107/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_26.0.cil/android_common/gen/bottom_half
+[ 53% 38108/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_27.0.cil/android_common/gen/bottom_half
+[ 53% 38109/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_28.0.cil/android_common/gen/bottom_half
+[ 53% 38110/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_29.0.cil/android_common/gen/bottom_half
+[ 53% 38111/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_30.0.cil/android_common/gen/bottom_half
+[ 53% 38112/70835] concatenate licenses out/soong/.intermediates/system/sepolicy/plat_31.0.cil/android_common/gen/bottom_half
+[ 53% 38113/70835] //system/sepolicy:plat_hwservice_contexts building contexts: plat_hwservice_contexts
+[ 53% 38114/70835] target Prebuilt: plat_31.0.cil (out/target/product/eros-p1/obj/ETC/plat_31.0.cil_intermediates/plat_31.0.cil)
+[ 53% 38115/70835] target Prebuilt: plat_hwservice_contexts (out/target/product/eros-p1/obj/ETC/plat_hwservice_contexts_intermediates/plat_hwservice_contexts)
+[ 53% 38116/70835] Install: out/target/product/eros-p1/system/etc/selinux/mapping/31.0.cil
+[ 53% 38117/70835] //system/sepolicy:plat_keystore2_key_contexts building contexts: plat_keystore2_key_contexts
+[ 53% 38118/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_hwservice_contexts
+[ 53% 38119/70835] target Prebuilt: plat_keystore2_key_contexts (out/target/product/eros-p1/obj/ETC/plat_keystore2_key_contexts_intermediates/plat_keystore2_key_contexts)
+[ 53% 38120/70835] //system/sepolicy:plat_property_contexts building contexts: plat_property_contexts
+[ 53% 38121/70835] target Prebuilt: plat_property_contexts (out/target/product/eros-p1/obj/ETC/plat_property_contexts_intermediates/plat_property_contexts)
+[ 53% 38122/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_keystore2_key_contexts
+[ 53% 38123/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_property_contexts
+[ 53% 38124/70835] target Prebuilt: plat_property_contexts.recovery (out/target/product/eros-p1/obj/ETC/plat_property_contexts.recovery_intermediates/plat_property_contexts.recovery)
+[ 53% 38125/70835] //system/sepolicy:plat_file_contexts flattened_apex_file_contexts
+[ 53% 38126/70835] Install: out/target/product/eros-p1/recovery/root/plat_property_contexts
+[ 53% 38127/70835] //system/sepolicy:plat_sepolicy_and_mapping.sha256_gen write genrule.sbox.textproto
+[ 53% 38128/70835] //system/sepolicy:plat_sepolicy_vers.txt plat_sepolicy_vers.txt
+[ 53% 38129/70835] target Prebuilt: plat_sepolicy_vers.txt (out/target/product/eros-p1/obj/ETC/plat_sepolicy_vers.txt_intermediates/plat_sepolicy_vers.txt)
+[ 53% 38130/70835] prebuilts/clang/host/linux-x86/clang-r416183b1/bin/clang --target=bpf -c -nostdlibinc -no-canonical-prefixes -O2 -isystem bionic/libc/include -isystem bionic/libc/kernel/uapi -isystem bionic/libc/kernel/uapi/asm-arm64 -isystem bionic/libc/kernel/android/uapi -I       system/core/libcutils/include -I       system/bpf/progs/include -I packages/modules/Connectivity/Tethering/bpf_progs -Wall -Werror -MD -MF out/soong/.intermediates/packages/modules/Connectivity/Tethering/bpf_progs/offload.o/android_common/obj/packages/modules/Connectivity/Tethering/bpf_progs/offload.o.d -o out/soong/.intermediates/packages/modules/Connectivity/Tethering/bpf_progs/offload.o/android_common/obj/packages/modules/Connectivity/Tethering/bpf_progs/offload.o packages/modules/Connectivity/Tethering/bpf_progs/offload.c
+[ 53% 38131/70835] //system/sepolicy:plat_pub_policy.conf Transform policy to conf: plat_pub_policy.conf
+[ 53% 38132/70835] Install: out/target/product/eros-p1/vendor/etc/selinux/plat_sepolicy_vers.txt
+[ 53% 38133/70835] //system/sepolicy:plat_service_contexts building contexts: plat_service_contexts
+[ 53% 38134/70835] //frameworks/base/boot:platform-bootclasspath write bootclasspath.pb.json
+[ 53% 38135/70835] target Prebuilt: offload.o.com.android.tethering (out/target/product/eros-p1/obj/ETC/offload.o.com.android.tethering_intermediates/offload.o)
+[ 53% 38136/70835] //frameworks/base/boot:platform-bootclasspath write updatable-bcp-packages.txt
+[ 53% 38137/70835] target Prebuilt: plat_service_contexts (out/target/product/eros-p1/obj/ETC/plat_service_contexts_intermediates/plat_service_contexts)
+[ 53% 38138/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/etc/bpf/offload.o
+[ 53% 38139/70835] Copy: out/target/product/eros-p1/system/etc/updatable-bcp-packages.txt
+[ 53% 38140/70835] //frameworks/base/boot:platform-systemserverclasspath write systemserverclasspath.pb.json
+[ 53% 38141/70835] Install: out/target/product/eros-p1/system/etc/selinux/plat_service_contexts
+[ 53% 38142/70835] //development/sdk:platform_tools_version write genrule.sbox.textproto
+[ 53% 38143/70835] cp out/soong/.intermediates/frameworks/base/data/etc/platform.xml/android_arm_armv8-a_cortex-a53/platform.xml
+[ 53% 38144/70835] cp out/soong/.intermediates/frameworks/base/cmds/pm/pm/android_arm_armv8-a_cortex-a53/pm
+[ 53% 38145/70835] target Prebuilt: platform.xml (out/target/product/eros-p1/obj/ETC/platform.xml_intermediates/platform.xml)
+[ 53% 38146/70835] target Prebuilt: pm (out/target/product/eros-p1/obj/EXECUTABLES/pm_intermediates/pm)
+[ 53% 38147/70835] //system/sepolicy:plat_sepolicy.conf Transform policy to conf: plat_sepolicy.conf
+[ 53% 38148/70835] Install: out/target/product/eros-p1/system/etc/permissions/platform.xml
+[ 53% 38149/70835] Install: out/target/product/eros-p1/system/bin/pm
+[ 53% 38150/70835] symlink out/soong/.intermediates/prebuilts/build-tools/prebuilt_py3-launcher-autorun/linux_glibc_x86_64/py3-launcher-autorun
+[ 53% 38151/70835] cp out/soong/.intermediates/packages/providers/MediaProvider/preinstalled-packages-com.android.providers.media.module.xml/android_arm_armv8-a_cortex-a53/preinstalled-packages-com.android.providers.media.module.xml
+[ 53% 38152/70835] cp out/soong/.intermediates/frameworks/base/data/etc/preinstalled-packages-platform.xml/android_arm_armv8-a_cortex-a53/preinstalled-packages-platform.xml
+[ 53% 38153/70835] target Prebuilt: preinstalled-packages-com.android.providers.media.module.xml (out/target/product/eros-p1/obj/ETC/preinstalled-packages-com.android.providers.media.module.xml_intermediates/preinstalled-packages-com.android.providers.media.module.xml)
+[ 53% 38154/70835] target Prebuilt: preinstalled-packages-platform.xml (out/target/product/eros-p1/obj/ETC/preinstalled-packages-platform.xml_intermediates/preinstalled-packages-platform.xml)
+[ 53% 38155/70835] Install: out/target/product/eros-p1/system/etc/sysconfig/preinstalled-packages-com.android.providers.media.module.xml
+[ 53% 38156/70835] Install: out/target/product/eros-p1/system/etc/sysconfig/preinstalled-packages-platform.xml
+[ 53% 38157/70835] cp out/soong/.intermediates/frameworks/base/data/etc/privapp-permissions-platform.xml/android_arm_armv8-a_cortex-a53/privapp-permissions-platform.xml
+[ 53% 38158/70835] cp out/soong/.intermediates/frameworks/base/data/etc/privapp_whitelist_com.android.networkstack/android_arm_armv8-a_cortex-a53/com.android.networkstack.xml
+[ 53% 38159/70835] target Prebuilt: privapp-permissions-platform.xml (out/target/product/eros-p1/obj/ETC/privapp-permissions-platform.xml_intermediates/privapp-permissions-platform.xml)
+[ 53% 38160/70835] //prebuilts/sdk/tools:prebuilt_libclang_android prebuilt shared library [linux_glibc]
+[ 53% 38161/70835] target Prebuilt: privapp_whitelist_com.android.networkstack (out/target/product/eros-p1/obj/ETC/privapp_whitelist_com.android.networkstack_intermediates/privapp_whitelist_com.android.networkstack)
+[ 53% 38162/70835] //prebuilts/sdk/tools:prebuilt_libLLVM_android prebuilt shared library [linux_glibc]
+[ 53% 38163/70835] Install: out/target/product/eros-p1/system/etc/permissions/privapp-permissions-platform.xml
+[ 53% 38164/70835] Install: out/target/product/eros-p1/system/etc/permissions/com.android.networkstack.xml
+[ 53% 38165/70835] //prebuilts/sdk/tools:prebuilt_libclang_android install libclang_android.so [linux_glibc]
+[ 53% 38166/70835] cp out/soong/.intermediates/frameworks/base/data/etc/privapp_whitelist_com.android.networkstack.tethering/android_arm_armv8-a_cortex-a53/com.android.networkstack.tethering.xml
+[ 53% 38167/70835] //prebuilts/sdk/tools:prebuilt_libLLVM_android install libLLVM_android.so [linux_glibc]
+[ 53% 38168/70835] target Prebuilt: privapp_whitelist_com.android.networkstack.tethering (out/target/product/eros-p1/obj/ETC/privapp_whitelist_com.android.networkstack.tethering_intermediates/privapp_whitelist_com.android.networkstack.tethering)
+[ 53% 38169/70835] Install: out/target/product/eros-p1/system/etc/permissions/com.android.networkstack.tethering.xml
+[ 53% 38170/70835] cp out/soong/.intermediates/frameworks/base/data/etc/privapp_whitelist_com.android.systemui/android_arm_armv8-a_cortex-a53/com.android.systemui.xml
+[ 53% 38171/70835] target Prebuilt: privapp_whitelist_com.android.systemui (out/target/product/eros-p1/obj/ETC/privapp_whitelist_com.android.systemui_intermediates/privapp_whitelist_com.android.systemui)
+[ 53% 38172/70835] Install: out/target/product/eros-p1/system/system_ext/etc/permissions/com.android.systemui.xml
+[ 53% 38173/70835] cp out/soong/.intermediates/device/google/atv/TvSampleLeanbackLauncher/privapp_whitelist_com.example.sampleleanbacklauncher/android_arm_armv8-a_cortex-a53/com.example.sampleleanbacklauncher.xml
+[ 53% 38174/70835] target Prebuilt: privapp_whitelist_com.example.sampleleanbacklauncher (out/target/product/eros-p1/obj/ETC/privapp_whitelist_com.example.sampleleanbacklauncher_intermediates/privapp_whitelist_com.example.sampleleanbacklauncher)
+[ 53% 38175/70835] host Prebuilt: libLLVM_android (out/host/linux-x86/obj/SHARED_LIBRARIES/libLLVM_android_intermediates/libLLVM_android.so)
+[ 53% 38176/70835] Install: out/target/product/eros-p1/product/etc/permissions/com.example.sampleleanbacklauncher.xml
+[ 53% 38177/70835] //tools/metalava:private-stub-annotations write genrule.sbox.textproto
+[ 53% 38178/70835] Install: out/host/linux-x86/lib64/libLLVM_android.so
+[ 53% 38179/70835] //external/one-true-awk:proctab.c write genrule.sbox.textproto
+[ 53% 38180/70835] //system/sepolicy:product_property_contexts building contexts: product_property_contexts
+[ 53% 38181/70835] target Prebuilt: product_property_contexts (out/target/product/eros-p1/obj/ETC/product_property_contexts_intermediates/product_property_contexts)
+[ 53% 38182/70835] target Prebuilt: product_property_contexts.recovery (out/target/product/eros-p1/obj/ETC/product_property_contexts.recovery_intermediates/product_property_contexts.recovery)
+[ 53% 38183/70835] Install: out/target/product/eros-p1/recovery/root/product_property_contexts
+[ 53% 38184/70835] //system/sepolicy:product_sepolicy.conf Transform policy to conf: product_sepolicy.conf
+[ 53% 38185/70835] create out/soong/.intermediates/system/extras/profcollectd/libprofcollectd/profcollectd_aidl_interface-rust-source/gen/timestamp
+[ 53% 38186/70835] //prebuilts/sdk/tools:prebuilt_libclang_android generate toc libclang_android.so [linux_glibc]
+[ 53% 38187/70835] //prebuilts/sdk/tools:prebuilt_libLLVM_android generate toc libLLVM_android.so [linux_glibc]
+[ 53% 38188/70835] //frameworks/compile/libbcc/tools/bcc_strip_attr:bcc_strip_attr link bcc_strip_attr [linux_glibc]
+[ 53% 38189/70835] //frameworks/compile/libbcc/tools/bcc_strip_attr:bcc_strip_attr install bcc_strip_attr [linux_glibc]
+[ 53% 38190/70835] host Prebuilt: bcc_strip_attr (out/host/linux-x86/obj/EXECUTABLES/bcc_strip_attr_intermediates/bcc_strip_attr)
+[ 53% 38191/70835] Install: out/host/linux-x86/bin/bcc_strip_attr
+[ 53% 38192/70835] bc lib: libclcore.bc (out/target/product/eros-p1/obj/RENDERSCRIPT_BITCODE/libclcore.bc_intermediates/libclcore.bc)
+[ 53% 38193/70835] Install: out/target/product/eros-p1/system/lib/libclcore.bc
+[ 53% 38194/70835] bc lib: libclcore_debug.bc (out/target/product/eros-p1/obj/RENDERSCRIPT_BITCODE/libclcore_debug.bc_intermediates/libclcore_debug.bc)
+[ 53% 38195/70835] Install: out/target/product/eros-p1/system/lib/libclcore_debug.bc
+[ 53% 38196/70835] bc lib: libclcore_debug_g.bc (out/target/product/eros-p1/obj/RENDERSCRIPT_BITCODE/libclcore_debug_g.bc_intermediates/libclcore_debug_g.bc)
+[ 53% 38197/70835] Install: out/target/product/eros-p1/system/lib/libclcore_debug_g.bc
+[ 53% 38198/70835] bc lib: libclcore_g.bc (out/target/product/eros-p1/obj/RENDERSCRIPT_BITCODE/libclcore_g.bc_intermediates/libclcore_g.bc)
+[ 53% 38199/70835] Install: out/target/product/eros-p1/system/lib/libclcore_g.bc
+[ 53% 38200/70835] bc lib: libclcore_neon.bc (out/target/product/eros-p1/obj/RENDERSCRIPT_BITCODE/libclcore_neon.bc_intermediates/libclcore_neon.bc)
+[ 53% 38201/70835] Install: out/target/product/eros-p1/system/lib/libclcore_neon.bc
+[ 53% 38202/70835] //system/memory/libmeminfo/tools:procrank clang++ procrank.cpp
+[ 53% 38203/70835] //art/profman:profman clang++ boot_image_profile.cc [apex31]
+[ 53% 38204/70835] //art/profman:profman clang++ profile_assistant.cc [apex31]
+[ 53% 38205/70835] //art/profman:profman clang++ boot_image_profile.cc [linux_glibc]
+[ 53% 38206/70835] //art/profman:profman clang++ profile_assistant.cc [linux_glibc]
+[ 53% 38207/70835] //frameworks/base/tools/streaming_proto:protoc-gen-cppstream clang++ Errors.cpp [linux_glibc]
+[ 53% 38208/70835] //frameworks/base/tools/streaming_proto:protoc-gen-cppstream clang++ string_utils.cpp [linux_glibc]
+[ 53% 38209/70835] //frameworks/base/tools/streaming_proto:protoc-gen-cppstream clang++ stream_proto_utils.cpp [linux_glibc]
+[ 53% 38210/70835] //art/profman:profman clang++ profman.cc [apex31]
+[ 53% 38211/70835] //frameworks/base/tools/streaming_proto:protoc-gen-cppstream clang++ cpp/main.cpp [linux_glibc]
+[ 53% 38212/70835] //frameworks/base/tools/streaming_proto:protoc-gen-cppstream link protoc-gen-cppstream [linux_glibc]
+[ 53% 38213/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_enum.cc [linux_glibc]
+[ 53% 38214/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_enum_field.cc [linux_glibc]
+[ 53% 38215/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_extension.cc [linux_glibc]
+[ 53% 38216/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_field.cc [linux_glibc]
+[ 53% 38217/70835] //art/profman:profman clang++ profman.cc [linux_glibc]
+[ 53% 38218/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_main.cc [linux_glibc]
+[ 53% 38219/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_file.cc [linux_glibc]
+[ 53% 38220/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_generator.cc [linux_glibc]
+[ 53% 38221/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_helpers.cc [linux_glibc]
+[ 53% 38222/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_map_field.cc [linux_glibc]
+[ 53% 38223/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_message.cc [linux_glibc]
+[ 53% 38224/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream clang++ Errors.cpp [linux_glibc]
+[ 53% 38225/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_message_field.cc [linux_glibc]
+[ 53% 38226/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream clang++ string_utils.cpp [linux_glibc]
+[ 53% 38227/70835] //system/sepolicy:pub_policy.conf Transform policy to conf: pub_policy.conf
+[ 53% 38228/70835] //external/python/cpython2:py2-c-module-_bisect clang Modules/_bisectmodule.c [linux_glibc]
+[ 53% 38229/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream clang++ stream_proto_utils.cpp [linux_glibc]
+[ 53% 38230/70835] //external/protobuf:protoc-gen-javanano clang++ src/google/protobuf/compiler/javanano/javanano_primitive_field.cc [linux_glibc]
+[ 53% 38231/70835] //external/python/cpython2:py2-c-module-_codecs_cn clang Modules/cjkcodecs/_codecs_cn.c [linux_glibc]
+[ 53% 38232/70835] //external/protobuf:protoc-gen-javanano link protoc-gen-javanano [linux_glibc]
+[ 53% 38233/70835] //external/python/cpython2:py2-c-module-_codecs_hk clang Modules/cjkcodecs/_codecs_hk.c [linux_glibc]
+[ 53% 38234/70835] //external/protobuf:protoc-gen-javanano install protoc-gen-javanano [linux_glibc]
+[ 53% 38235/70835] //external/python/cpython2:py2-c-module-_codecs_iso2022 clang Modules/cjkcodecs/_codecs_iso2022.c [linux_glibc]
+[ 53% 38236/70835] //external/python/cpython2:py2-c-module-_codecs_tw clang Modules/cjkcodecs/_codecs_tw.c [linux_glibc]
+[ 53% 38237/70835] //external/python/cpython2:py2-c-module-_codecs_kr clang Modules/cjkcodecs/_codecs_kr.c [linux_glibc]
+[ 53% 38238/70835] //external/python/cpython2:py2-c-module-_codecs_jp clang Modules/cjkcodecs/_codecs_jp.c [linux_glibc]
+[ 53% 38239/70835] //external/python/cpython2:py2-c-module-_csv clang Modules/_csv.c [linux_glibc]
+[ 53% 38240/70835] //external/python/cpython2:py2-c-module-_collections clang Modules/_collectionsmodule.c [linux_glibc]
+[ 53% 38241/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream clang++ java/main.cpp [linux_glibc]
+[ 53% 38242/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/callbacks.c [linux_glibc]
+[ 53% 38243/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream link protoc-gen-javastream [linux_glibc]
+[ 53% 38244/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/callproc.c [linux_glibc]
+[ 53% 38245/70835] //frameworks/base/tools/streaming_proto:protoc-gen-javastream install protoc-gen-javastream [linux_glibc]
+[ 53% 38246/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/prep_cif.c [linux_glibc]
+[ 53% 38247/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/stgdict.c [linux_glibc]
+[ 53% 38248/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/x86/ffi64.c [linux_glibc]
+[ 53% 38249/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/x86/ffi.c [linux_glibc]
+[ 53% 38250/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/x86/sysv.S [linux_glibc]
+[ 54% 38251/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/x86/unix64.S [linux_glibc]
+[ 54% 38252/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/cfield.c [linux_glibc]
+[ 54% 38253/70835] //external/python/cpython2:py2-c-module-_functools clang Modules/_functoolsmodule.c [linux_glibc]
+[ 54% 38254/70835] //external/python/cpython2:py2-c-module-_ctypes_test clang Modules/_ctypes/_ctypes_test.c [linux_glibc]
+[ 54% 38255/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/_ctypes.c [linux_glibc]
+[ 54% 38256/70835] //external/python/cpython2:py2-c-module-_ctypes clang Modules/_ctypes/libffi/src/closures.c [linux_glibc]
+[ 54% 38257/70835] //external/python/cpython2:py2-c-module-_heapq clang Modules/_heapqmodule.c [linux_glibc]
+[ 54% 38258/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/fileio.c [linux_glibc]
+[ 54% 38259/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/bytesio.c [linux_glibc]
+[ 54% 38260/70835] //external/python/cpython2:py2-c-module-_hotshot clang Modules/_hotshot.c [linux_glibc]
+[ 54% 38261/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/iobase.c [linux_glibc]
+[ 54% 38262/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/bufferedio.c [linux_glibc]
+[ 54% 38263/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/_iomodule.c [linux_glibc]
+[ 54% 38264/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/stringio.c [linux_glibc]
+[ 54% 38265/70835] //external/python/cpython2:py2-c-module-_lsprof clang Modules/rotatingtree.c [linux_glibc]
+[ 54% 38266/70835] //external/python/cpython2:py2-c-module-_lsprof clang Modules/_lsprof.c [linux_glibc]
+[ 54% 38267/70835] //external/python/cpython2:py2-c-module-_md5 clang Modules/md5module.c [linux_glibc]
+[ 54% 38268/70835] //external/python/cpython2:py2-c-module-_md5 clang Modules/md5.c [linux_glibc]
+[ 54% 38269/70835] //external/python/cpython2:py2-c-module-_multiprocessing clang Modules/_multiprocessing/multiprocessing.c [linux_glibc]
+[ 54% 38270/70835] //external/python/cpython2:py2-c-module-_io clang Modules/_io/textio.c [linux_glibc]
+[ 54% 38271/70835] //external/python/cpython2:py2-c-module-_multiprocessing clang Modules/_multiprocessing/semaphore.c [linux_glibc]
+[ 54% 38272/70835] //external/python/cpython2:py2-c-module-_json clang Modules/_json.c [linux_glibc]
+[ 54% 38273/70835] //external/python/cpython2:py2-c-module-_multibytecodec clang Modules/cjkcodecs/multibytecodec.c [linux_glibc]
+[ 54% 38274/70835] //external/python/cpython2:py2-c-module-_multiprocessing clang Modules/_multiprocessing/socket_connection.c [linux_glibc]
+[ 54% 38275/70835] //external/python/cpython2:py2-c-module-_random clang Modules/_randommodule.c [linux_glibc]
+[ 54% 38276/70835] //external/python/cpython2:py2-c-module-_sha clang Modules/shamodule.c [linux_glibc]
+[ 54% 38277/70835] //external/python/cpython2:py2-c-module-_sha256 clang Modules/sha256module.c [linux_glibc]
+[ 54% 38278/70835] //external/python/cpython2:py2-c-module-_socket clang Modules/timemodule.c [linux_glibc]
+[ 54% 38279/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/cache.c [linux_glibc]
+[ 54% 38280/70835] //external/python/cpython2:py2-c-module-_sha512 clang Modules/sha512module.c [linux_glibc]
+[ 54% 38281/70835] //external/python/cpython2:py2-c-module-_socket clang Modules/socketmodule.c [linux_glibc]
+[ 54% 38282/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/microprotocols.c [linux_glibc]
+[ 54% 38283/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/prepare_protocol.c [linux_glibc]
+[ 54% 38284/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/connection.c [linux_glibc]
+[ 54% 38285/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/module.c [linux_glibc]
+[ 54% 38286/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/cursor.c [linux_glibc]
+[ 54% 38287/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/row.c [linux_glibc]
+[ 54% 38288/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/util.c [linux_glibc]
+[ 54% 38289/70835] //external/python/cpython2:py2-c-module-_sqlite3 clang Modules/_sqlite/statement.c [linux_glibc]
+[ 54% 38290/70835] //external/python/cpython2:py2-c-module-_struct clang Modules/_struct.c [linux_glibc]
+[ 54% 38291/70835] //external/python/cpython2:py2-c-module-array clang Modules/arraymodule.c [linux_glibc]
+[ 54% 38292/70835] //external/python/cpython2:py2-c-module-_testcapi clang Modules/_testcapimodule.c [linux_glibc]
+[ 54% 38293/70835] //external/python/cpython2:py2-c-module-_ssl clang Modules/_ssl.c [linux_glibc]
+[ 54% 38294/70835] //external/python/cpython2:py2-c-module-binascii clang Modules/binascii.c [linux_glibc]
+[ 54% 38295/70835] //external/python/cpython2:py2-c-module-audioop clang Modules/audioop.c [linux_glibc]
+[ 54% 38296/70835] //external/python/cpython2:py2-c-module-cStringIO clang Modules/cStringIO.c [linux_glibc]
+[ 54% 38297/70835] //external/python/cpython2:py2-c-module-cmath clang Modules/_math.c [linux_glibc]
+[ 54% 38298/70835] //external/python/cpython2:py2-c-module-fcntl clang Modules/fcntlmodule.c [linux_glibc]
+[ 54% 38299/70835] //external/python/cpython2:py2-c-module-future_builtins clang Modules/future_builtins.c [linux_glibc]
+[ 54% 38300/70835] //external/python/cpython2:py2-c-module-cmath clang Modules/cmathmodule.c [linux_glibc]
+[ 54% 38301/70835] //external/python/cpython2:py2-c-module-grp clang Modules/rotatingtree.c [linux_glibc]
+[ 54% 38302/70835] //external/python/cpython2:py2-c-module-grp clang Modules/grpmodule.c [linux_glibc]
+[ 54% 38303/70835] //external/python/cpython2:py2-c-module-math clang Modules/mathmodule.c [linux_glibc]
+[ 54% 38304/70835] //external/python/cpython2:py2-c-module-datetime clang Modules/datetimemodule.c [linux_glibc]
+[ 54% 38305/70835] //external/python/cpython2:py2-c-module-math clang Modules/_math.c [linux_glibc]
+[ 54% 38306/70835] //external/python/cpython2:py2-c-module-mmap clang Modules/mmapmodule.c [linux_glibc]
+[ 54% 38307/70835] //external/python/cpython2:py2-c-module-itertools clang Modules/itertoolsmodule.c [linux_glibc]
+[ 54% 38308/70835] //external/python/cpython2:py2-c-module-cPickle clang Modules/cPickle.c [linux_glibc]
+[ 54% 38309/70835] //external/python/cpython2:py2-c-module-operator clang Modules/operator.c [linux_glibc]
+[ 54% 38310/70835] //external/python/cpython2:py2-c-module-resource clang Modules/resource.c [linux_glibc]
+[ 54% 38311/70835] //external/python/cpython2:py2-c-module-select clang Modules/selectmodule.c [linux_glibc]
+[ 54% 38312/70835] //external/python/cpython2:py2-c-module-syslog clang Modules/syslogmodule.c [linux_glibc]
+[ 54% 38313/70835] //external/python/cpython2:py2-c-module-strop clang Modules/stropmodule.c [linux_glibc]
+[ 54% 38314/70835] //external/python/cpython2:py2-c-module-termios clang Modules/termios.c [linux_glibc]
+[ 54% 38315/70835] //external/python/cpython2:py2-c-module-time clang Modules/timemodule.c [linux_glibc]
+[ 54% 38316/70835] //external/python/cpython2:py2-c-module-pyexpat clang Modules/pyexpat.c [linux_glibc]
+[ 54% 38317/70835] //external/python/cpython2:py2-c-module-xxsubtype clang Modules/xxsubtype.c [linux_glibc]
+[ 54% 38318/70835] //external/python/cpython2:py2-c-module-zlib clang Modules/zlibmodule.c [linux_glibc]
+[ 54% 38319/70835] //external/python/cpython2:py2-interp-object clang Objects/boolobject.c [linux_glibc]
+[ 54% 38320/70835] //external/python/cpython2:py2-c-module-parser clang Modules/parsermodule.c [linux_glibc]
+[ 54% 38321/70835] //external/python/cpython2:py2-interp-object clang Objects/bytes_methods.c [linux_glibc]
+[ 54% 38322/70835] //external/python/cpython2:py2-interp-object clang Objects/bufferobject.c [linux_glibc]
+[ 54% 38323/70835] //external/python/cpython2:py2-c-module-unicodedata clang Modules/unicodedata.c [linux_glibc]
+[ 54% 38324/70835] //external/python/cpython2:py2-interp-object clang Objects/capsule.c [linux_glibc]
+[ 54% 38325/70835] //external/python/cpython2:py2-interp-object clang Objects/cellobject.c [linux_glibc]
+[ 54% 38326/70835] //external/python/cpython2:py2-interp-object clang Objects/abstract.c [linux_glibc]
+[ 54% 38327/70835] //external/python/cpython2:py2-interp-object clang Objects/cobject.c [linux_glibc]
+[ 54% 38328/70835] //external/python/cpython2:py2-interp-object clang Objects/codeobject.c [linux_glibc]
+[ 54% 38329/70835] //external/python/cpython2:py2-interp-object clang Objects/complexobject.c [linux_glibc]
+[ 54% 38330/70835] //external/python/cpython2:py2-interp-object clang Objects/descrobject.c [linux_glibc]
+[ 54% 38331/70835] //external/python/cpython2:py2-interp-object clang Objects/classobject.c [linux_glibc]
+[ 54% 38332/70835] //external/python/cpython2:py2-interp-object clang Objects/enumobject.c [linux_glibc]
+[ 54% 38333/70835] //external/python/cpython2:py2-interp-object clang Objects/genobject.c [linux_glibc]
+[ 54% 38334/70835] //external/python/cpython2:py2-interp-object clang Objects/bytearrayobject.c [linux_glibc]
+[ 54% 38335/70835] //external/python/cpython2:py2-interp-object clang Objects/exceptions.c [linux_glibc]
+[ 54% 38336/70835] //external/python/cpython2:py2-interp-object clang Objects/fileobject.c [linux_glibc]
+[ 54% 38337/70835] //external/python/cpython2:py2-interp-object clang Objects/frameobject.c [linux_glibc]
+[ 54% 38338/70835] //external/python/cpython2:py2-interp-object clang Objects/funcobject.c [linux_glibc]
+[ 54% 38339/70835] //external/python/cpython2:py2-interp-object clang Objects/iterobject.c [linux_glibc]
+[ 54% 38340/70835] //external/python/cpython2:py2-interp-object clang Objects/floatobject.c [linux_glibc]
+[ 54% 38341/70835] //external/python/cpython2:py2-interp-object clang Objects/intobject.c [linux_glibc]
+[ 54% 38342/70835] //external/python/cpython2:py2-interp-object clang Objects/memoryobject.c [linux_glibc]
+[ 54% 38343/70835] //external/python/cpython2:py2-interp-object clang Objects/dictobject.c [linux_glibc]
+[ 54% 38344/70835] //external/python/cpython2:py2-interp-object clang Objects/listobject.c [linux_glibc]
+[ 54% 38345/70835] //external/python/cpython2:py2-interp-object clang Objects/methodobject.c [linux_glibc]
+[ 54% 38346/70835] //external/python/cpython2:py2-interp-object clang Objects/moduleobject.c [linux_glibc]
+[ 54% 38347/70835] //external/python/cpython2:py2-interp-object clang Objects/obmalloc.c [linux_glibc]
+[ 54% 38348/70835] //external/python/cpython2:py2-interp-object clang Objects/rangeobject.c [linux_glibc]
+[ 54% 38349/70835] //external/python/cpython2:py2-interp-object clang Objects/sliceobject.c [linux_glibc]
+[ 54% 38350/70835] //external/python/cpython2:py2-interp-object clang Objects/object.c [linux_glibc]
+[ 54% 38351/70835] //external/python/cpython2:py2-interp-object clang Objects/structseq.c [linux_glibc]
+[ 54% 38352/70835] //external/python/cpython2:py2-interp-object clang Objects/longobject.c [linux_glibc]
+[ 54% 38353/70835] //external/python/cpython2:py2-interp-object clang Objects/setobject.c [linux_glibc]
+[ 54% 38354/70835] //external/python/cpython2:py2-interp-object clang Objects/tupleobject.c [linux_glibc]
+[ 54% 38355/70835] //external/python/cpython2:py2-interp-object clang Objects/weakrefobject.c [linux_glibc]
+[ 54% 38356/70835] //external/python/cpython2:py2-interp-object clang Objects/unicodectype.c [linux_glibc]
+[ 54% 38357/70835] //external/python/cpython2:py2-interp-parser clang Parser/acceler.c [linux_glibc]
+[ 54% 38358/70835] //external/python/cpython2:py2-interp-parser clang Parser/bitset.c [linux_glibc]
+[ 54% 38359/70835] //external/python/cpython2:py2-interp-parser clang Parser/firstsets.c [linux_glibc]
+[ 54% 38360/70835] //external/python/cpython2:py2-interp-object clang Objects/stringobject.c [linux_glibc]
+[ 54% 38361/70835] //external/python/cpython2:py2-interp-parser clang Parser/grammar.c [linux_glibc]
+[ 54% 38362/70835] //external/python/cpython2:py2-interp-parser clang Parser/grammar1.c [linux_glibc]
+[ 54% 38363/70835] //external/python/cpython2:py2-interp-parser clang Parser/listnode.c [linux_glibc]
+[ 54% 38364/70835] //external/python/cpython2:py2-interp-parser clang Parser/metagrammar.c [linux_glibc]
+[ 54% 38365/70835] //external/python/cpython2:py2-interp-parser clang Parser/myreadline.c [linux_glibc]
+[ 54% 38366/70835] //external/python/cpython2:py2-interp-parser clang Parser/node.c [linux_glibc]
+[ 54% 38367/70835] //external/python/cpython2:py2-interp-parser clang Parser/parser.c [linux_glibc]
+[ 54% 38368/70835] //external/python/cpython2:py2-interp-parser clang Parser/parsetok.c [linux_glibc]
+[ 54% 38369/70835] //external/python/cpython2:py2-interp-parser clang Parser/pgen.c [linux_glibc]
+[ 54% 38370/70835] //external/python/cpython2:py2-interp-object clang Objects/typeobject.c [linux_glibc]
+[ 54% 38371/70835] //external/python/cpython2:py2-interp-parser clang Parser/tokenizer.c [linux_glibc]
+[ 54% 38372/70835] //external/python/cpython2:py2-interp-python clang Python/_warnings.c [linux_glibc]
+[ 54% 38373/70835] //external/python/cpython2:py2-interp-python clang Python/asdl.c [linux_glibc]
+[ 54% 38374/70835] //external/python/cpython2:py2-interp-object clang Objects/unicodeobject.c [linux_glibc]
+[ 54% 38375/70835] //external/python/cpython2:py2-interp-python clang Python/bltinmodule.c [linux_glibc]
+[ 54% 38376/70835] //external/python/cpython2:py2-interp-python clang Python/ast.c [linux_glibc]
+[ 54% 38377/70835] //external/python/cpython2:py2-interp-python clang Python/codecs.c [linux_glibc]
+[ 54% 38378/70835] //external/python/cpython2:py2-interp-python clang Python/errors.c [linux_glibc]
+[ 54% 38379/70835] //external/python/cpython2:py2-interp-python clang Python/Python-ast.c [linux_glibc]
+[ 54% 38380/70835] //external/python/cpython2:py2-interp-python clang Python/frozen.c [linux_glibc]
+[ 54% 38381/70835] //external/python/cpython2:py2-interp-python clang Python/frozenmain.c [linux_glibc]
+[ 54% 38382/70835] //external/python/cpython2:py2-interp-python clang Python/future.c [linux_glibc]
+[ 54% 38383/70835] //external/python/cpython2:py2-interp-python clang Python/getcompiler.c [linux_glibc]
+[ 54% 38384/70835] //external/python/cpython2:py2-interp-python clang Python/getcopyright.c [linux_glibc]
+[ 54% 38385/70835] //external/python/cpython2:py2-interp-python clang Python/getplatform.c [linux_glibc]
+[ 54% 38386/70835] //external/python/cpython2:py2-interp-python clang Python/getversion.c [linux_glibc]
+[ 54% 38387/70835] //external/python/cpython2:py2-interp-python clang Python/compile.c [linux_glibc]
+[ 54% 38388/70835] //external/python/cpython2:py2-interp-python clang Python/graminit.c [linux_glibc]
+[ 54% 38389/70835] //external/python/cpython2:py2-interp-python clang Python/importdl.c [linux_glibc]
+[ 54% 38390/70835] //external/python/cpython2:py2-interp-python clang Python/getargs.c [linux_glibc]
+[ 54% 38391/70835] //external/python/cpython2:py2-interp-python clang Python/modsupport.c [linux_glibc]
+[ 54% 38392/70835] //external/python/cpython2:py2-interp-python clang Python/marshal.c [linux_glibc]
+[ 54% 38393/70835] //external/python/cpython2:py2-interp-python clang Python/mystrtoul.c [linux_glibc]
+[ 54% 38394/70835] //external/python/cpython2:py2-interp-python clang Python/import.c [linux_glibc]
+[ 54% 38395/70835] //external/python/cpython2:py2-interp-python clang Python/mysnprintf.c [linux_glibc]
+[ 54% 38396/70835] //external/python/cpython2:py2-interp-python clang Python/pyctype.c [linux_glibc]
+[ 54% 38397/70835] //external/python/cpython2:py2-interp-python clang Python/pyarena.c [linux_glibc]
+[ 54% 38398/70835] //external/python/cpython2:py2-interp-python clang Python/pyfpe.c [linux_glibc]
+[ 54% 38399/70835] //external/python/cpython2:py2-interp-python clang Python/pymath.c [linux_glibc]
+[ 54% 38400/70835] //external/python/cpython2:py2-interp-python clang Python/peephole.c [linux_glibc]
+[ 54% 38401/70835] //external/python/cpython2:py2-interp-python clang Python/pystate.c [linux_glibc]
+[ 54% 38402/70835] //external/python/cpython2:py2-interp-python clang Python/random.c [linux_glibc]
+[ 54% 38403/70835] //external/python/cpython2:py2-interp-python clang Python/structmember.c [linux_glibc]
+[ 54% 38404/70835] //external/python/cpython2:py2-interp-python clang Python/pythonrun.c [linux_glibc]
+[ 54% 38405/70835] //external/python/cpython2:py2-interp-python clang Python/sysmodule.c [linux_glibc]
+[ 54% 38406/70835] //external/python/cpython2:py2-interp-python clang Python/traceback.c [linux_glibc]
+[ 54% 38407/70835] //external/python/cpython2:py2-interp-python clang Python/getopt.c [linux_glibc]
+[ 54% 38408/70835] //external/python/cpython2:py2-interp-python clang Python/symtable.c [linux_glibc]
+[ 54% 38409/70835] //external/python/cpython2:py2-interp-python clang Python/pystrcmp.c [linux_glibc]
+[ 54% 38410/70835] //external/python/cpython2:py2-interp-python clang Python/pystrtod.c [linux_glibc]
+[ 54% 38411/70835] //external/python/cpython2:py2-interp-python clang Python/formatter_unicode.c [linux_glibc]
+[ 54% 38412/70835] //external/python/cpython2:py2-interp-python clang Python/dynload_shlib.c [linux_glibc]
+[ 54% 38413/70835] //external/python/cpython2:py2-interp-python clang Python/ceval.c [linux_glibc]
+[ 54% 38414/70835] //external/python/cpython2:py2-interp-python clang Python/formatter_string.c [linux_glibc]
+[ 54% 38415/70835] //external/python/cpython2:py2-interp-python clang Python/thread.c [linux_glibc]
+[ 54% 38416/70835] //external/python/cpython2:py2-launcher-lib clang Modules/gcmodule.c [linux_glibc]
+[ 54% 38417/70835] //external/python/cpython2:py2-interp-python clang Python/dtoa.c [linux_glibc]
+[ 54% 38418/70835] //external/python/cpython2:py2-launcher-autorun clang++ Launcher/launcher_main.cpp [linux_glibc]
+[ 54% 38419/70835] //external/python/cpython2:py2-launcher-lib clang Modules/getpath.c [linux_glibc]
+[ 54% 38420/70835] //external/python/cpython2:py2-launcher-lib clang Modules/config.c [linux_glibc]
+[ 54% 38421/70835] //external/python/cpython2:py2-launcher-lib clang Modules/getbuildinfo.c [linux_glibc]
+[ 54% 38422/70835] //external/python/cpython2:py2-launcher-lib clang Modules/threadmodule.c [linux_glibc]
+[ 54% 38423/70835] //external/python/cpython2:py2-launcher-lib clang Modules/signalmodule.c [linux_glibc]
+[ 54% 38424/70835] //external/python/cpython2:py2-launcher-lib clang Modules/pwdmodule.c [linux_glibc]
+[ 54% 38425/70835] //external/python/cpython2:py2-launcher-lib clang Modules/errnomodule.c [linux_glibc]
+[ 54% 38426/70835] //external/python/cpython2:py2-launcher-lib clang Modules/_weakref.c [linux_glibc]
+[ 54% 38427/70835] //external/python/cpython2:py2-launcher-lib clang Modules/_codecsmodule.c [linux_glibc]
+[ 54% 38428/70835] //external/python/cpython2:py2-launcher-lib clang Modules/symtablemodule.c [linux_glibc]
+[ 54% 38429/70835] //external/python/cpython2:py2-launcher-lib clang Modules/posixmodule.c [linux_glibc]
+[ 54% 38430/70835] //system/core/reboot:reboot clang reboot.c
+[ 54% 38431/70835] //external/python/cpython2:py2-launcher-lib clang Modules/zipimport.c [linux_glibc]
+[ 54% 38432/70835] //frameworks/base/core/res:remote-color-resources-apk write genrule.sbox.textproto
+[ 54% 38433/70835] //frameworks/base/core/res:remote-color-resources-arsc write genrule.sbox.textproto
+[ 54% 38434/70835] //frameworks/base/core/res:remote-color-resources-arsc-zip write genrule.sbox.textproto
+[ 54% 38435/70835] //system/core/reboot:reboot clang reboot.c
+[ 54% 38436/70835] //frameworks/base/core/res:remote-color-resources-compile-colors write genrule.sbox.textproto
+[ 54% 38437/70835] //frameworks/base/core/res:remote-color-resources-compile-public write genrule.sbox.textproto
+[ 54% 38438/70835] //system/sepolicy:reqd_policy_mask.conf Transform policy to conf: reqd_policy_mask.conf
+[ 54% 38439/70835] //external/python/cpython2:py2-launcher-lib clang Modules/main.c [linux_glibc]
+[ 54% 38440/70835] //external/e2fsprogs/resize:resize2fs clang extent.c
+[ 54% 38441/70835] //external/e2fsprogs/resize:resize2fs clang online.c
+[ 54% 38442/70835] //external/e2fsprogs/resize:resize2fs clang main.c
+[ 54% 38443/70835] //external/e2fsprogs/resize:resize2fs clang resource_track.c
+[ 54% 38444/70835] //external/e2fsprogs/resize:resize2fs clang sim_progress.c
+[ 54% 38445/70835] sed  s/%s/resourceobserver_aidl_interface/g  system/tools/aidl/build/message_check_equality_release.txt  >  out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/message_check_equality.txt # hash of input list: 7dc6569591abf4378017db01c6adf1f179f2553a1366e0035c3475d9b881255b
+[ 54% 38446/70835] create out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourcemanager_aidl_interface-ndk_platform-source/gen/timestamp
+[ 54% 38447/70835] Verify frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1 files have not been modified
+[ 54% 38448/70835] //frameworks/rs:rs_generated_headers write genrule_0.sbox.textproto
+[ 54% 38449/70835] //frameworks/rs:rs_generated_sources write genrule_0.sbox.textproto
+[ 54% 38450/70835] //frameworks/rs:rsg-generator lex spec.l [linux_glibc]
+[ 54% 38451/70835] //external/rnnoise:rnnoise_rnn_vad clang++ src/rnn_vad_weights.cc
+[ 54% 38452/70835] //external/python/cpython2:py2-launcher-lib clang Modules/_sre.c [linux_glibc]
+[ 54% 38453/70835] //external/python/cpython2:py2-launcher-lib static link py2-launcher-lib.a [linux_glibc]
+[ 54% 38454/70835] //frameworks/rs:rsg-generator clang lex/frameworks/rs/spec.c [linux_glibc]
+[ 54% 38455/70835] //frameworks/rs:rsg-generator clang rsg_generator.c [linux_glibc]
+[ 54% 38456/70835] //frameworks/rs:rsg-generator link rsg-generator [linux_glibc]
+[ 54% 38457/70835] //external/e2fsprogs/resize:resize2fs clang resize2fs.c
+[ 54% 38458/70835] //prebuilts/sdk:runtime-i18n-incompatibilities.api.public.latest write genrule.sbox.textproto
+[ 54% 38459/70835] //prebuilts/sdk:runtime-i18n-removed.api.public.latest write genrule.sbox.textproto
+[ 54% 38460/70835] //prebuilts/sdk:runtime-i18n.api.public.latest write genrule.sbox.textproto
+[ 54% 38461/70835] compile out/soong/.primary/sbox_proto/pkg/android/soong/cmd/sbox/sbox_proto.a
+[ 54% 38462/70835] //external/python/cpython2:py2-launcher-autorun link py2-launcher-autorun64 [linux_glibc]
+[ 54% 38463/70835] //system/extras/tests/schedtest:schedtest clang schedtest.c
+[ 54% 38464/70835] //frameworks/native/cmds/rss_hwm_reset:rss_hwm_reset clang++ rss_hwm_reset.cc
+[ 54% 38465/70835] //system/core/run-as:run-as clang++ run-as.cpp
+[ 54% 38466/70835] //external/selinux/secilc:secilc clang secilc.c
+[ 54% 38467/70835] //system/vold:secdiscard clang++ FileDeviceUtils.cpp
+[ 54% 38468/70835] //external/selinux/secilc:secilc clang secilc.c [linux_glibc]
+[ 54% 38469/70835] //external/selinux/secilc:secilc link secilc [linux_glibc]
+[ 54% 38470/70835] //external/selinux/secilc:secilc install secilc [linux_glibc]
+[ 54% 38471/70835] host Prebuilt: secilc (out/host/linux-x86/obj/EXECUTABLES/secilc_intermediates/secilc)
+[ 54% 38472/70835] Install: out/host/linux-x86/bin/secilc
+[ 54% 38473/70835] //external/selinux/libselinux:sefcontext_compile clang src/booleans.c [linux_glibc]
+[ 54% 38474/70835] //external/selinux/libselinux:sefcontext_compile clang src/callbacks.c [linux_glibc]
+[ 54% 38475/70835] //external/selinux/libselinux:sefcontext_compile clang src/freecon.c [linux_glibc]
+[ 54% 38476/70835] //external/selinux/libselinux:sefcontext_compile clang src/label_backends_android.c [linux_glibc]
+[ 54% 38477/70835] //system/core/sdcard:sdcard clang++ sdcard.cpp
+[ 54% 38478/70835] //system/vold:secdiscard clang++ secdiscard.cpp
+[ 54% 38479/70835] //external/selinux/libselinux:sefcontext_compile clang src/label.c [linux_glibc]
+[ 54% 38480/70835] //external/selinux/libselinux:sefcontext_compile clang src/label_support.c [linux_glibc]
+[ 54% 38481/70835] //external/selinux/libselinux:sefcontext_compile clang src/matchpathcon.c [linux_glibc]
+[ 54% 38482/70835] //external/selinux/libselinux:sefcontext_compile clang src/setrans_client.c [linux_glibc]
+[ 54% 38483/70835] //external/selinux/libselinux:sefcontext_compile clang src/sha1.c [linux_glibc]
+[ 54% 38484/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang sepolicy-analyze.c [linux_glibc]
+[ 54% 38485/70835] //external/selinux/libselinux:sefcontext_compile clang utils/sefcontext_compile.c [linux_glibc]
+[ 54% 38486/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang dups.c [linux_glibc]
+[ 54% 38487/70835] //external/selinux/libselinux:sefcontext_compile link sefcontext_compile [linux_glibc]
+[ 54% 38488/70835] //external/selinux/libselinux:sefcontext_compile install sefcontext_compile [linux_glibc]
+[ 54% 38489/70835] host Prebuilt: sefcontext_compile (out/host/linux-x86/obj/EXECUTABLES/sefcontext_compile_intermediates/sefcontext_compile)
+[ 54% 38490/70835] Install: out/host/linux-x86/bin/sefcontext_compile
+[ 54% 38491/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang perm.c [linux_glibc]
+[ 54% 38492/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang neverallow.c [linux_glibc]
+[ 54% 38493/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang typecmp.c [linux_glibc]
+[ 54% 38494/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang booleans.c [linux_glibc]
+[ 54% 38495/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang attribute.c [linux_glibc]
+[ 54% 38496/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze clang utils.c [linux_glibc]
+[ 54% 38497/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze link sepolicy-analyze [linux_glibc]
+[ 54% 38498/70835] //system/sepolicy/tools/sepolicy-analyze:sepolicy-analyze install sepolicy-analyze [linux_glibc]
+[ 54% 38499/70835] host Prebuilt: sepolicy-analyze (out/host/linux-x86/obj/EXECUTABLES/sepolicy-analyze_intermediates/sepolicy-analyze)
+[ 54% 38500/70835] Install: out/host/linux-x86/bin/sepolicy-analyze
+[ 54% 38501/70835] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc
+[ 54% 38502/70835] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc [apex30]
+[ 54% 38503/70835] //system/server_configurable_flags/libflags:server_configurable_flags static link server_configurable_flags.a [apex30]
+[ 54% 38504/70835] //prebuilts/sdk:service-permission-incompatibilities.api.system-server.latest write genrule.sbox.textproto
+[ 54% 38505/70835] //packages/modules/Permission/service:service-permission-javastream-protos write genrule_0.sbox.textproto
+[ 54% 38506/70835] //prebuilts/sdk:service-permission-removed.api.system-server.latest write genrule.sbox.textproto
+[ 54% 38507/70835] //prebuilts/sdk:service-permission.api.system-server.latest write genrule.sbox.textproto
+[ 54% 38508/70835] //packages/modules/Permission/service:service-permission.stubs.source.system_server write metalava.sbox.textproto
+[ 54% 38509/70835] //frameworks/base/services:services write dexpreopt.config
+[ 54% 38510/70835] Copy: out/target/product/eros-p1/dexpreopt_config/services_dexpreopt.config
+[ 54% 38511/70835] //frameworks/base/services:services-non-updatable-stubs write metalava.sbox..textproto.0
+[ 54% 38512/70835] //frameworks/base/services:services-non-updatable-stubs write metalava.sbox..textproto.1
+[ 54% 38513/70835] //frameworks/base/services:services-non-updatable-stubs write metalava.sbox..textproto.2
+[ 54% 38514/70835] //frameworks/base/services:services-non-updatable-stubs write metalava.sbox..textproto.3
+[ 54% 38515/70835] //frameworks/base/services:services-non-updatable-stubs Merging to metalava.sbox.textproto
+[ 54% 38516/70835] //frameworks/base/services/core:services.core.json.gz write genrule.sbox.textproto
+[ 54% 38517/70835] //frameworks/base/services/core:services.core.priorityboosted write genrule.sbox.textproto
+[ 54% 38518/70835] //frameworks/base/services/core:services.core.protologsrc write genrule.sbox.textproto
+[ 54% 38519/70835] //frameworks/base/services/core:services.core.unboosted logtags java/com/android/server/EventLogTags.logtags
+[ 54% 38520/70835] //frameworks/base/services/core:services.core.unboosted logtags java/com/android/server/am/EventLogTags.logtags
+[ 54% 38521/70835] //frameworks/base/services/core:services.core.unboosted logtags java/com/android/server/wm/EventLogTags.logtags
+[ 54% 38522/70835] //frameworks/base/services/core:services.core.unboosted logtags java/com/android/server/policy/EventLogTags.logtags
+[ 54% 38523/70835] cp out/soong/.intermediates/frameworks/base/cmds/settings/settings/android_arm_armv8-a_cortex-a53/settings
+[ 54% 38524/70835] target Prebuilt: settings (out/target/product/eros-p1/obj/EXECUTABLES/settings_intermediates/settings)
+[ 54% 38525/70835] Install: out/target/product/eros-p1/system/bin/settings
+[ 54% 38526/70835] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc [apex29]
+[ 54% 38527/70835] //system/server_configurable_flags/libflags:server_configurable_flags static link server_configurable_flags.a [apex29]
+[ 54% 38528/70835] //external/mksh:sh clang src/lalloc.c
+[ 54% 38529/70835] //system/vold:secdiscard clang-tidy FileDeviceUtils.cpp
+[ 54% 38530/70835] //external/gptfdisk:sgdisk clang++ sgdisk.cc
+[ 54% 38531/70835] //external/mksh:sh clang src/exec.c
+[ 54% 38532/70835] //external/mksh:sh clang src/eval.c
+[ 54% 38533/70835] //external/mksh:sh clang src/expr.c
+[ 54% 38534/70835] //external/mksh:sh clang src/histrap.c
+[ 54% 38535/70835] //external/mksh:sh clang src/edit.c
+[ 54% 38536/70835] //external/mksh:sh clang src/funcs.c
+[ 54% 38537/70835] //system/vold:secdiscard clang-tidy secdiscard.cpp
+[ 54% 38538/70835] //external/mksh:sh clang src/jobs.c
+[ 54% 38539/70835] //external/mksh:sh clang src/shf.c
+[ 54% 38540/70835] //external/mksh:sh clang src/main.c
+[ 54% 38541/70835] //external/mksh:sh clang src/misc.c
+[ 54% 38542/70835] //external/mksh:sh clang src/tree.c
+[ 54% 38543/70835] //external/mksh:sh clang src/lex.c
+[ 54% 38544/70835] //external/mksh:sh clang src/lalloc.c
+[ 54% 38545/70835] //external/mksh:sh clang src/syn.c
+[ 54% 38546/70835] //external/mksh:sh clang src/exec.c
+[ 54% 38547/70835] //external/mksh:sh clang src/var.c
+[ 54% 38548/70835] //external/mksh:sh clang src/expr.c
+[ 54% 38549/70835] //external/mksh:sh clang src/eval.c
+[ 54% 38550/70835] //external/mksh:sh clang src/histrap.c
+[ 54% 38551/70835] //external/mksh:sh clang src/jobs.c
+[ 54% 38552/70835] //external/mksh:sh clang src/funcs.c
+[ 54% 38553/70835] //external/mksh:sh clang src/main.c
+[ 54% 38554/70835] //external/mksh:sh clang src/lex.c
+[ 54% 38555/70835] //external/mksh:sh clang src/misc.c
+[ 54% 38556/70835] //external/mksh:sh clang src/shf.c
+[ 54% 38557/70835] //external/mksh:sh clang src/edit.c
+[ 54% 38558/70835] //external/mksh:sh_vendor clang src/lalloc.c
+[ 54% 38559/70835] //external/mksh:sh clang src/tree.c
+[ 54% 38560/70835] //external/mksh:sh clang src/syn.c
+[ 54% 38561/70835] //external/mksh:sh clang src/var.c
+[ 54% 38562/70835] //external/mksh:sh_vendor clang src/exec.c
+[ 54% 38563/70835] //external/mksh:sh_vendor clang src/expr.c
+[ 54% 38564/70835] //external/mksh:sh_vendor clang src/eval.c
+[ 54% 38565/70835] //external/mksh:sh_vendor clang src/histrap.c
+[ 54% 38566/70835] //external/mksh:sh_vendor clang src/funcs.c
+[ 54% 38567/70835] //external/mksh:sh_vendor clang src/jobs.c
+[ 54% 38568/70835] //external/mksh:sh_vendor clang src/main.c
+[ 54% 38569/70835] //external/mksh:sh_vendor clang src/lex.c
+[ 54% 38570/70835] //external/mksh:sh_vendor clang src/misc.c
+[ 54% 38571/70835] //external/mksh:sh_vendor clang src/shf.c
+[ 54% 38572/70835] //external/mksh:sh_vendor clang src/edit.c
+[ 54% 38573/70835] create out/soong/.intermediates/frameworks/av/media/libshmem/shared-file-region-aidl-cpp-source/gen/timestamp
+[ 54% 38574/70835] //external/mksh:sh_vendor clang src/syn.c
+[ 54% 38575/70835] //external/mksh:sh_vendor clang src/tree.c
+[ 54% 38576/70835] //system/core/libsparse:simg2img clang++ sparse_crc32.cpp [linux_glibc]
+[ 54% 38577/70835] //system/core/libsparse:simg2img clang++ simg2img.cpp [linux_glibc]
+[ 54% 38578/70835] //system/core/libsparse:simg2img link simg2img [linux_glibc]
+[ 54% 38579/70835] //system/core/libsparse:simg2img install simg2img [linux_glibc]
+[ 54% 38580/70835] host Prebuilt: simg2img (out/host/linux-x86/obj/EXECUTABLES/simg2img_intermediates/simg2img)
+[ 54% 38581/70835] Install: out/host/linux-x86/bin/simg2img
+[ 54% 38582/70835] //external/mksh:sh_vendor clang src/var.c
+[ 54% 38583/70835] LLVM TableGen frameworks/compile/slang/RSCCOptions.td => out/soong/.intermediates/frameworks/compile/slang/slang-gen-options/gen/RSCCOptions.inc
+[ 54% 38584/70835] //system/memory/libmeminfo/tools:showmap clang++ showmap.cpp
+[ 54% 38585/70835] //system/extras/simpleperf:simpleperf clang++ main.cpp
+[ 54% 38586/70835] //tools/dexter/slicer:slicer clang++ common.cc
+[ 54% 38587/70835] //system/extras/simpleperf/simpleperf_app_runner:simpleperf_app_runner clang++ simpleperf_app_runner.cpp
+[ 54% 38588/70835] //tools/dexter/slicer:slicer clang++ bytecode_encoder.cc
+[ 54% 38589/70835] //tools/dexter/slicer:slicer clang++ control_flow_graph.cc
+[ 54% 38590/70835] //tools/dexter/slicer:slicer clang++ dex_bytecode.cc
+[ 54% 38591/70835] //tools/dexter/slicer:slicer clang++ dex_format.cc
+[ 54% 38592/70835] //tools/dexter/slicer:slicer clang++ debuginfo_encoder.cc
+[ 54% 38593/70835] //tools/dexter/slicer:slicer clang++ dex_utf8.cc
+[ 54% 38594/70835] //tools/dexter/slicer:slicer clang++ code_ir.cc
+[ 54% 38595/70835] //tools/dexter/slicer:slicer clang++ dex_ir.cc
+[ 54% 38596/70835] //tools/dexter/slicer:slicer clang++ dex_ir_builder.cc
+[ 54% 38597/70835] //tools/dexter/slicer:slicer clang++ instrumentation.cc
+[ 54% 38598/70835] //tools/dexter/slicer:slicer clang++ tryblocks_encoder.cc
+[ 54% 38599/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ bytecode_encoder.cc
+[ 54% 38600/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ common.cc
+[ 54% 38601/70835] //tools/dexter/slicer:slicer clang++ writer.cc
+[ 54% 38602/70835] //tools/dexter/slicer:slicer clang++ reader.cc
+[ 54% 38603/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ control_flow_graph.cc
+[ 54% 38604/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ dex_bytecode.cc
+[ 54% 38605/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ debuginfo_encoder.cc
+[ 54% 38606/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ dex_format.cc
+[ 54% 38607/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ code_ir.cc
+[ 54% 38608/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ dex_utf8.cc
+[ 54% 38609/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ dex_ir_builder.cc
+[ 54% 38610/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ instrumentation.cc
+[ 54% 38611/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ dex_ir.cc
+[ 54% 38612/70835] //external/f2fs-tools:sload_f2fs clang fsck/dir.c
+[ 54% 38613/70835] //external/f2fs-tools:sload_f2fs clang fsck/dict.c
+[ 54% 38614/70835] //external/f2fs-tools:sload_f2fs clang fsck/mkquota.c
+[ 54% 38615/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio.c
+[ 54% 38616/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio_tree.c
+[ 54% 38617/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio_v2.c
+[ 54% 38618/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ tryblocks_encoder.cc
+[ 54% 38619/70835] //external/f2fs-tools:sload_f2fs clang fsck/node.c
+[ 54% 38620/70835] //external/f2fs-tools:sload_f2fs clang fsck/xattr.c
+[ 54% 38621/70835] //external/f2fs-tools:sload_f2fs clang fsck/segment.c
+[ 54% 38622/70835] //external/f2fs-tools:sload_f2fs clang fsck/main.c
+[ 54% 38623/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs.c
+[ 54% 38624/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs_io.c
+[ 54% 38625/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs_zoned.c
+[ 54% 38626/70835] //external/f2fs-tools:sload_f2fs clang lib/nls_utf8.c
+[ 54% 38627/70835] //external/f2fs-tools:sload_f2fs clang fsck/mount.c
+[ 54% 38628/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ writer.cc
+[ 54% 38629/70835] //external/f2fs-tools:sload_f2fs clang fsck/dump.c
+[ 54% 38630/70835] //external/f2fs-tools:sload_f2fs clang fsck/sload.c
+[ 54% 38631/70835] //external/f2fs-tools:sload_f2fs clang fsck/compress.c
+[ 54% 38632/70835] //external/f2fs-tools:sload_f2fs clang fsck/dict.c [linux_glibc]
+[ 54% 38633/70835] //tools/dexter/slicer:slicer_ndk_no_rtti clang++ reader.cc
+[ 54% 38634/70835] //tools/dexter/slicer:slicer_ndk_no_rtti static link slicer_ndk_no_rtti.a
+[ 54% 38635/70835] //external/f2fs-tools:sload_f2fs clang fsck/mkquota.c [linux_glibc]
+[ 54% 38636/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio.c [linux_glibc]
+[ 54% 38637/70835] //external/f2fs-tools:sload_f2fs clang fsck/dir.c [linux_glibc]
+[ 54% 38638/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio_v2.c [linux_glibc]
+[ 54% 38639/70835] //external/f2fs-tools:sload_f2fs clang fsck/node.c [linux_glibc]
+[ 54% 38640/70835] //external/f2fs-tools:sload_f2fs clang fsck/quotaio_tree.c [linux_glibc]
+[ 54% 38641/70835] //external/f2fs-tools:sload_f2fs clang fsck/xattr.c [linux_glibc]
+[ 54% 38642/70835] //external/f2fs-tools:sload_f2fs clang fsck/fsck.c
+[ 54% 38643/70835] //external/f2fs-tools:sload_f2fs clang fsck/segment.c [linux_glibc]
+[ 54% 38644/70835] //external/f2fs-tools:sload_f2fs clang fsck/main.c [linux_glibc]
+[ 54% 38645/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs_io.c [linux_glibc]
+[ 54% 38646/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs_zoned.c [linux_glibc]
+[ 54% 38647/70835] //external/f2fs-tools:sload_f2fs clang lib/libf2fs.c [linux_glibc]
+[ 54% 38648/70835] //external/f2fs-tools:sload_f2fs clang lib/nls_utf8.c [linux_glibc]
+[ 54% 38649/70835] //external/f2fs-tools:sload_f2fs clang fsck/dump.c [linux_glibc]
+[ 54% 38650/70835] //external/f2fs-tools:sload_f2fs clang fsck/sload.c [linux_glibc]
+[ 54% 38651/70835] //external/f2fs-tools:sload_f2fs clang fsck/compress.c [linux_glibc]
+[ 54% 38652/70835] //external/f2fs-tools:sload_f2fs clang fsck/mount.c [linux_glibc]
+[ 54% 38653/70835] //external/f2fs-tools:sload_f2fs clang fsck/fsck.c [linux_glibc]
+[ 54% 38654/70835] //external/f2fs-tools:sload_f2fs link sload_f2fs [linux_glibc]
+[ 54% 38655/70835] //external/f2fs-tools:sload_f2fs install sload_f2fs [linux_glibc]
+[ 54% 38656/70835] host Prebuilt: sload_f2fs (out/host/linux-x86/obj/EXECUTABLES/sload_f2fs_intermediates/sload_f2fs)
+[ 54% 38657/70835] Install: out/host/linux-x86/bin/sload_f2fs
+[ 54% 38658/70835] Install: out/host/linux-x86/bin/mkf2fsuserimg.sh
+[ 54% 38659/70835] //system/core/fs_mgr/libsnapshot:snapuserd clang++ snapuserd_daemon.cpp
+[ 54% 38660/70835] //system/core/fs_mgr/libsnapshot:snapuserd clang++ snapuserd_server.cpp
+[ 54% 38661/70835] compile out/soong/.primary/soong/pkg/android/soong.a
+[ 54% 38662/70835] gotestmain out/soong/.primary/soong-android/test/test.go
+[ 54% 38663/70835] compile out/soong/.primary/soong-android-soongconfig/test/android/soong/android/soongconfig.a
+[ 54% 38664/70835] //system/core/fs_mgr/libsnapshot:snapuserd clang++ snapuserd_worker.cpp
+[ 54% 38665/70835] gotestmain out/soong/.primary/soong-android-soongconfig/test/test.go
+[ 54% 38666/70835] compile out/soong/.primary/soong-android-soongconfig/test/test.a
+[ 54% 38667/70835] //system/core/fs_mgr/libsnapshot:snapuserd clang++ snapuserd.cpp
+[ 54% 38668/70835] compile out/soong/.primary/soong-android-soongconfig/pkg/android/soong/android/soongconfig.a
+[ 54% 38669/70835] gotestmain out/soong/.primary/soong-bazel/test/test.go
+[ 54% 38670/70835] compile out/soong/.primary/soong-bazel/test/android/soong/bazel.a
+[ 54% 38671/70835] compile out/soong/.primary/soong-bazel/test/test.a
+[ 54% 38672/70835] compile out/soong/.primary/soong-bazel/pkg/android/soong/bazel.a
+[ 54% 38673/70835] compile out/soong/.primary/soong-cquery/test/android/soong/bazel/cquery.a
+[ 54% 38674/70835] gotestmain out/soong/.primary/soong-cquery/test/test.go
+[ 54% 38675/70835] link out/soong/.primary/soong-android-soongconfig/test/test
+[ 54% 38676/70835] test android/soong/android/soongconfig
+[ 54% 38677/70835] compile out/soong/.primary/soong-cquery/test/test.a
+[ 54% 38678/70835] compile out/soong/.primary/soong-cquery/pkg/android/soong/bazel/cquery.a
+[ 54% 38679/70835] gotestmain out/soong/.primary/soong-dexpreopt/test/test.go
+[ 54% 38680/70835] compile out/soong/.primary/soong-jar/test/android/soong/jar.a
+[ 54% 38681/70835] gotestmain out/soong/.primary/soong-jar/test/test.go
+[ 54% 38682/70835] link out/soong/.primary/soong-bazel/test/test
+[ 54% 38683/70835] test android/soong/bazel
+[ 54% 38684/70835] compile out/soong/.primary/soong-jar/test/test.a
+[ 54% 38685/70835] link out/soong/.primary/soong-cquery/test/test
+[ 54% 38686/70835] test android/soong/bazel/cquery
+[ 54% 38687/70835] compile out/soong/.primary/soong-jar/pkg/android/soong/jar.a
+[ 54% 38688/70835] gotestmain out/soong/.primary/soong-makedeps/test/test.go
+[ 54% 38689/70835] compile out/soong/.primary/soong-makedeps/test/android/soong/makedeps.a
+[ 54% 38690/70835] compile out/soong/.primary/soong-makedeps/pkg/android/soong/makedeps.a
+[ 54% 38691/70835] compile out/soong/.primary/soong-makedeps/test/test.a
+[ 54% 38692/70835] compile out/soong/.primary/dep_fixer/obj/dep_fixer.a
+[ 54% 38693/70835] //system/core/fs_mgr/libsnapshot:snapuserd clang++ snapuserd_readahead.cpp
+[ 54% 38694/70835] compile out/soong/.primary/soong-remoteexec/test/android/soong/remoteexec.a
+[ 54% 38695/70835] gotestmain out/soong/.primary/soong-remoteexec/test/test.go
+[ 54% 38696/70835] link out/soong/.primary/soong-jar/test/test
+[ 54% 38697/70835] test android/soong/jar
+[ 54% 38698/70835] compile out/soong/.primary/soong-remoteexec/test/test.a
+[ 54% 38699/70835] link out/soong/.primary/dep_fixer/obj/a.out
+[ 54% 38700/70835] compile out/soong/.primary/soong-remoteexec/pkg/android/soong/remoteexec.a
+[ 54% 38701/70835] link out/soong/.primary/soong-makedeps/test/test
+[ 54% 38702/70835] gotestmain out/soong/.primary/soong-response/test/test.go
+[ 54% 38703/70835] test android/soong/makedeps
+[ 54% 38704/70835] cp out/soong/host/linux-x86/bin/dep_fixer
+[ 54% 38705/70835] compile out/soong/.primary/soong-response/pkg/android/soong/response.a
+[ 54% 38706/70835] compile out/soong/.primary/soong-response/test/android/soong/response.a
+[ 54% 38707/70835] //system/core/init:host_init_verifier protoc subcontext.proto [linux_glibc]
+[ 54% 38708/70835] //external/icing/proto:icing-c-proto protoc icing/legacy/index/proto/icing-dynamic-trie-header.proto [apex10000]
+[ 54% 38709/70835] //external/icing/proto:icing-c-proto protoc icing/proto/document_wrapper.proto [apex10000]
+[ 54% 38710/70835] //external/icing/proto:icing-c-proto protoc icing/proto/document.proto [apex10000]
+[ 54% 38711/70835] //external/icing/proto:icing-c-proto protoc icing/proto/initialize.proto [apex10000]
+[ 54% 38712/70835] //external/icing/proto:icing-c-proto protoc icing/proto/persist.proto [apex10000]
+[ 54% 38713/70835] //external/icing/proto:icing-c-proto protoc icing/proto/optimize.proto [apex10000]
+[ 54% 38714/70835] //external/icing/proto:icing-c-proto protoc icing/proto/logging.proto [apex10000]
+[ 54% 38715/70835] //external/icing/proto:icing-c-proto protoc icing/proto/reset.proto [apex10000]
+[ 54% 38716/70835] //external/icing/proto:icing-c-proto protoc icing/proto/scoring.proto [apex10000]
+[ 54% 38717/70835] //external/icing/proto:icing-c-proto protoc icing/proto/schema.proto [apex10000]
+[ 54% 38718/70835] //external/icing/proto:icing-c-proto protoc icing/proto/status.proto [apex10000]
+[ 54% 38719/70835] //external/icing/proto:icing-c-proto protoc icing/proto/search.proto [apex10000]
+[ 54% 38720/70835] //external/icing/proto:icing-c-proto protoc icing/proto/term.proto [apex10000]
+[ 54% 38721/70835] //external/icing/proto:icing-c-proto protoc icing/proto/storage.proto [apex10000]
+[ 54% 38722/70835] //external/icing/proto:icing-c-proto protoc icing/proto/internal/optimize.proto [apex10000]
+[ 54% 38723/70835] //external/icing/proto:icing-c-proto protoc icing/proto/usage.proto [apex10000]
+[ 54% 38724/70835] //frameworks/base/cmds/incidentd:incidentd protoc src/report_file.proto
+[ 54% 38725/70835] //system/iorap:iorap.cmd.compiler protoc src/serialize/TraceFile.proto
+[ 54% 38726/70835] link out/soong/.primary/soong-remoteexec/test/test
+[ 54% 38727/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/legacy/index/proto/icing-dynamic-trie-header.pb.cc [apex10000]
+[ 54% 38728/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/document_wrapper.pb.cc [apex10000]
+[ 54% 38729/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/initialize.pb.cc [apex10000]
+[ 54% 38730/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/optimize.pb.cc [apex10000]
+[ 54% 38731/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/persist.pb.cc [apex10000]
+[ 54% 38732/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/document.pb.cc [apex10000]
+[ 54% 38733/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/logging.pb.cc [apex10000]
+[ 54% 38734/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/reset.pb.cc [apex10000]
+[ 54% 38735/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/scoring.pb.cc [apex10000]
+[ 54% 38736/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/status.pb.cc [apex10000]
+[ 54% 38737/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/schema.pb.cc [apex10000]
+[ 54% 38738/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/term.pb.cc [apex10000]
+[ 54% 38739/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/storage.pb.cc [apex10000]
+[ 54% 38740/70835] //system/iorap:iorap.cmd.maintenance protoc src/serialize/TraceFile.proto
+[ 54% 38741/70835] //system/iorap:iorap.prefetcherd protoc src/serialize/TraceFile.proto
+[ 54% 38742/70835] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto
+[ 54% 38743/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/search.pb.cc [apex10000]
+[ 54% 38744/70835] //system/apex/proto:lib_apex_manifest_proto protoc apex_manifest.proto
+[ 54% 38745/70835] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto
+[ 54% 38746/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/usage.pb.cc [apex10000]
+[ 54% 38747/70835] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [apex10000]
+[ 54% 38748/70835] //external/icing/proto:icing-c-proto clang++ proto/icing/proto/internal/optimize.pb.cc [apex10000]
+[ 54% 38749/70835] //external/icing/proto:icing-c-proto static link icing-c-proto.a [apex10000]
+[ 54% 38750/70835] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto
+[ 54% 38751/70835] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 54% 38752/70835] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a
+[ 54% 38753/70835] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [linux_glibc]
+[ 54% 38754/70835] //system/apex/proto:lib_apex_manifest_proto clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 54% 38755/70835] //system/apex/proto:lib_apex_manifest_proto static link lib_apex_manifest_proto.a
+[ 54% 38756/70835] //system/apex/proto:lib_apex_session_state_proto protoc session_state.proto
+[ 54% 38757/70835] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [apex10000]
+[ 54% 38758/70835] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a [apex10000]
+[ 54% 38759/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto
+[ 54% 38760/70835] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc
+[ 54% 38761/70835] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a
+[ 54% 38762/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [apex10000]
+[ 54% 38763/70835] //system/apex/proto:lib_apex_session_state_proto clang++ proto/system/apex/proto/session_state.pb.cc
+[ 54% 38764/70835] //system/apex/proto:lib_apex_session_state_proto static link lib_apex_session_state_proto.a
+[ 54% 38765/70835] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc]
+[ 54% 38766/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [linux_glibc]
+[ 54% 38767/70835] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a [linux_glibc]
+[ 54% 38768/70835] //system/security/ondevice-signing/proto:lib_odsign_proto protoc odsign_info.proto
+[ 54% 38769/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc
+[ 54% 38770/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a
+[ 54% 38771/70835] //frameworks/base/tools/aapt2:libaapt2 protoc Configuration.proto [linux_glibc]
+[ 54% 38772/70835] //frameworks/base/tools/aapt2:libaapt2 protoc Resources.proto [linux_glibc]
+[ 54% 38773/70835] //frameworks/base/tools/aapt2:libaapt2 protoc ResourcesInternal.proto [linux_glibc]
+[ 54% 38774/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [apex10000]
+[ 54% 38775/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc]
+[ 54% 38776/70835] //system/security/ondevice-signing/proto:lib_odsign_proto clang++ proto/system/security/ondevice-signing/proto/odsign_info.pb.cc
+[ 54% 38777/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Command.cpp [linux_glibc]
+[ 54% 38778/70835] //frameworks/base/tools/aapt2:aapt2 clang++ Main.cpp [linux_glibc]
+[ 54% 38779/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Compile.cpp [linux_glibc]
+[ 54% 38780/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Diff.cpp [linux_glibc]
+[ 54% 38781/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Convert.cpp [linux_glibc]
+[ 54% 38782/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Dump.cpp [linux_glibc]
+[ 54% 38783/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a [apex10000]
+[ 54% 38784/70835] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a [linux_glibc]
+[ 54% 38785/70835] //system/security/ondevice-signing/proto:lib_odsign_proto static link lib_odsign_proto.a
+[ 54% 38786/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/IdAssigner.cpp [linux_glibc]
+[ 54% 38787/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Optimize.cpp [linux_glibc]
+[ 54% 38788/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Util.cpp [linux_glibc]
+[ 54% 38789/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/InlineXmlFormatParser.cpp [linux_glibc]
+[ 54% 38790/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/NinePatch.cpp [linux_glibc]
+[ 54% 38791/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/Png.cpp [linux_glibc]
+[ 54% 38792/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PngChunkFilter.cpp [linux_glibc]
+[ 54% 38793/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PngCrunch.cpp [linux_glibc]
+[ 54% 38794/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/Pseudolocalizer.cpp [linux_glibc]
+[ 54% 38795/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/PseudolocaleGenerator.cpp [linux_glibc]
+[ 54% 38796/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ compile/XmlIdCollector.cpp [linux_glibc]
+[ 54% 38797/70835] //frameworks/base/tools/aapt2:aapt2 clang++ cmd/Link.cpp [linux_glibc]
+[ 54% 38798/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ filter/ConfigFilter.cpp [linux_glibc]
+[ 54% 38799/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ filter/AbiFilter.cpp [linux_glibc]
+[ 54% 38800/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/Archive.cpp [linux_glibc]
+[ 54% 38801/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/Container.cpp [linux_glibc]
+[ 54% 38802/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ configuration/ConfigurationParser.cpp [linux_glibc]
+[ 54% 38803/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/ResChunkPullParser.cpp [linux_glibc]
+[ 54% 38804/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/BinaryResourceParser.cpp [linux_glibc]
+[ 54% 38805/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/XmlFlattener.cpp [linux_glibc]
+[ 54% 38806/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/binary/TableFlattener.cpp [linux_glibc]
+[ 54% 38807/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/BigBufferStream.cpp [linux_glibc]
+[ 54% 38808/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/proto/ProtoSerialize.cpp [linux_glibc]
+[ 54% 38809/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/File.cpp [linux_glibc]
+[ 54% 38810/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/FileStream.cpp [linux_glibc]
+[ 54% 38811/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ format/proto/ProtoDeserialize.cpp [linux_glibc]
+[ 54% 38812/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/StringStream.cpp [linux_glibc]
+[ 54% 38813/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/FileSystem.cpp [linux_glibc]
+[ 54% 38814/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/Util.cpp [linux_glibc]
+[ 54% 38815/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ io/ZipArchive.cpp [linux_glibc]
+[ 54% 38816/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ dump/DumpManifest.cpp [linux_glibc]
+[ 54% 38817/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/AutoVersioner.cpp [linux_glibc]
+[ 54% 38818/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/NoDefaultResourceRemover.cpp [linux_glibc]
+[ 54% 38819/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ProductFilter.cpp [linux_glibc]
+[ 54% 38820/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/PrivateAttributeMover.cpp [linux_glibc]
+[ 54% 38821/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ResourceExcluder.cpp [linux_glibc]
+[ 54% 38822/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ManifestFixer.cpp [linux_glibc]
+[ 54% 38823/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/ReferenceLinker.cpp [linux_glibc]
+[ 54% 38824/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/TableMerger.cpp [linux_glibc]
+[ 54% 38825/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlNamespaceRemover.cpp [linux_glibc]
+[ 54% 38826/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlCompatVersioner.cpp [linux_glibc]
+[ 54% 38827/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ link/XmlReferenceLinker.cpp [linux_glibc]
+[ 54% 38828/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourceDeduper.cpp [linux_glibc]
+[ 54% 38829/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourceFilter.cpp [linux_glibc]
+[ 54% 38830/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/ResourcePathShortener.cpp [linux_glibc]
+[ 54% 38831/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/VersionCollapser.cpp [linux_glibc]
+[ 54% 38832/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Printer.cpp [linux_glibc]
+[ 54% 38833/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Unicode.cpp [linux_glibc]
+[ 54% 38834/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ split/TableSplitter.cpp [linux_glibc]
+[ 54% 38835/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ text/Utf8Iterator.cpp [linux_glibc]
+[ 54% 38836/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ optimize/MultiApkGenerator.cpp [linux_glibc]
+[ 54% 38837/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ util/BigBuffer.cpp [linux_glibc]
+[ 54% 38838/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ process/SymbolTable.cpp [linux_glibc]
+[ 54% 38839/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ util/Util.cpp [linux_glibc]
+[ 54% 38840/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ util/Files.cpp [linux_glibc]
+[ 54% 38841/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ DominatorTree.cpp [linux_glibc]
+[ 54% 38842/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ClassDefinition.cpp [linux_glibc]
+[ 54% 38843/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ Debug.cpp [linux_glibc]
+[ 54% 38844/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ManifestClassGenerator.cpp [linux_glibc]
+[ 54% 38845/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ java/AnnotationProcessor.cpp [linux_glibc]
+[ 54% 38846/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ java/JavaClassGenerator.cpp [linux_glibc]
+[ 54% 38847/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ Resource.cpp [linux_glibc]
+[ 54% 38848/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ java/ProguardRules.cpp [linux_glibc]
+[ 54% 38849/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ LoadedApk.cpp [linux_glibc]
+[ 54% 38850/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceUtils.cpp [linux_glibc]
+[ 54% 38851/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ SdkConstants.cpp [linux_glibc]
+[ 54% 38852/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceTable.cpp [linux_glibc]
+[ 54% 38853/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceParser.cpp [linux_glibc]
+[ 54% 38854/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ trace/TraceBuffer.cpp [linux_glibc]
+[ 54% 38855/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ StringPool.cpp [linux_glibc]
+[ 54% 38856/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ ResourceValues.cpp [linux_glibc]
+[ 54% 38857/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlActionExecutor.cpp [linux_glibc]
+[ 54% 38858/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlUtil.cpp [linux_glibc]
+[ 54% 38859/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/Configuration.pb.cc [linux_glibc]
+[ 54% 38860/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlPullParser.cpp [linux_glibc]
+[ 54% 38861/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ xml/XmlDom.cpp [linux_glibc]
+[ 54% 38862/70835] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto
+[ 54% 38863/70835] //packages/modules/adb/proto:libadb_protos protoc key_type.proto
+[ 54% 38864/70835] //packages/modules/adb/proto:libadb_protos protoc pairing.proto
+[ 54% 38865/70835] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp
+[ 54% 38866/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ ValueTransformer.cpp [linux_glibc]
+[ 54% 38867/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/ResourcesInternal.pb.cc [linux_glibc]
+[ 54% 38868/70835] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp
+[ 54% 38869/70835] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp
+[ 54% 38870/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc
+[ 54% 38871/70835] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [apex10000]
+[ 54% 38872/70835] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [apex10000]
+[ 54% 38873/70835] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [apex10000]
+[ 54% 38874/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc
+[ 54% 38875/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc
+[ 54% 38876/70835] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp [apex10000]
+[ 54% 38877/70835] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [apex10000]
+[ 54% 38878/70835] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [apex10000]
+[ 54% 38879/70835] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a [apex10000]
+[ 54% 38880/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc [apex10000]
+[ 54% 38881/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection clang++ pairing_connection.cpp [apex10000]
+[ 54% 38882/70835] //packages/modules/adb/pairing_connection:libadb_pairing_connection static link libadb_pairing_connection.a [apex10000]
+[ 54% 38883/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc [apex10000]
+[ 54% 38884/70835] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto
+[ 54% 38885/70835] //packages/modules/adb/proto:libadb_protos protoc key_type.proto
+[ 54% 38886/70835] //packages/modules/adb/proto:libadb_protos protoc pairing.proto
+[ 54% 38887/70835] //packages/modules/adb/pairing_connection:libadb_pairing_server clang++ pairing_server.cpp [apex10000]
+[ 54% 38888/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc [apex10000]
+[ 54% 38889/70835] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp
+[ 54% 38890/70835] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a [apex10000]
+[ 54% 38891/70835] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp
+[ 54% 38892/70835] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp
+[ 54% 38893/70835] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a
+[ 54% 38894/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/key_type.pb.cc
+[ 54% 38895/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc
+[ 54% 38896/70835] //packages/modules/adb/proto:libadb_protos clang++ proto/packages/modules/adb/proto/pairing.pb.cc
+[ 54% 38897/70835] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a
+[ 54% 38898/70835] //frameworks/base/tools/aapt2:libaapt2 clang++ proto/frameworks/base/tools/aapt2/Resources.pb.cc [linux_glibc]
+[ 54% 38899/70835] //frameworks/base/tools/aapt2:libaapt2 static link libaapt2.a [linux_glibc]
+== STATS 16:48:39Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   74G   72G  51% /
+/dev/root       146G   75G   71G  52% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3364         693          50       11930       12295
+Mem:           15988        3037         894          50       12056       12609
 Swap:              0           0           0
