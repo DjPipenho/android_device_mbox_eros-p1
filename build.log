@@ -77124,9 +77124,120 @@ Missing class org.jetbrains.annotations.Nullable (referenced from: android.os.Bu
 [ 99% 70221/70835] //frameworks/base/apex/media/service:service-media-s turbine [apex29]
 [ 99% 70222/70835] //frameworks/base/apex/media/service:service-media-s for turbine [apex29]
 [ 99% 70223/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-media-s.com.android.media_intermediates/classes-header.jar
-== STATS 19:32:48Z
+[ 99% 70224/70835] //frameworks/opt/telephony:telephony-common javac
+[ 99% 70225/70835] //frameworks/base/apex/media/service:service-media-s javac [apex29]
+[ 99% 70226/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-media-s.com.android.media_intermediates/classes.jar
+[ 99% 70227/70835] //packages/modules/Permission/service:service-permission-shared turbine
+[ 99% 70228/70835] //packages/modules/Permission/service:service-permission-shared for turbine
+[ 99% 70229/70835] //packages/modules/Permission/service:service-permission-shared turbine [apex30]
+[ 99% 70230/70835] //packages/modules/Permission/service:service-permission-shared for turbine [apex30]
+[ 99% 70231/70835] //frameworks/base/apex/media/service:service-media-s d8 [apex29]
+[ 99% 70232/70835] //frameworks/base/apex/media/service:service-media-s align [apex29]
+[ 99% 70233/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-media-s.com.android.media_intermediates/javalib.jar
+[ 99% 70234/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-media-s.com.android.media_intermediates/javalib.jar
+[ 99% 70235/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/javalib/service-media-s.jar
+[ 99% 70236/70835] //packages/modules/Permission/service:service-permission turbine [apex30]
+[ 99% 70237/70835] //packages/modules/Permission/service:service-permission for turbine [apex30]
+[ 99% 70238/70835] //packages/modules/Permission/service:service-permission jarjar [apex30]
+[ 99% 70239/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-permission.com.android.permission_intermediates/classes-header.jar
+[ 99% 70240/70835] //packages/modules/Connectivity/service:service-connectivity d8 [apex30]
+[ 99% 70241/70835] //packages/modules/Connectivity/service:service-connectivity align [apex30]
+[ 99% 70242/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 99% 70243/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-connectivity.com.android.tethering_intermediates/javalib.jar
+[ 99% 70244/70835] Install: out/target/product/eros-p1/system/apex/com.android.tethering/javalib/service-connectivity.jar
+[ 99% 70245/70835] //packages/modules/Permission/service:service-permission javac [apex30]
+[ 99% 70246/70835] //packages/modules/Permission/service:service-permission-shared javac [apex30]
+[ 99% 70247/70835] //packages/modules/Permission/service:service-permission for javac [apex30]
+[ 99% 70248/70835] //packages/modules/Scheduling/service:service-scheduling turbine [apex10000]
+[ 99% 70249/70835] //packages/modules/Scheduling/service:service-scheduling for turbine [apex10000]
+[ 99% 70250/70835] //packages/modules/Permission/service:service-permission jarjar [apex30]
+[ 99% 70251/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-permission.com.android.permission_intermediates/classes.jar
+[ 99% 70252/70835] //packages/modules/Scheduling/service:service-scheduling jarjar [apex10000]
+[ 99% 70253/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-scheduling.com.android.scheduling_intermediates/classes-header.jar
+[ 99% 70254/70835] //packages/modules/Permission/service:service-permission d8 [apex30]
+[ 99% 70255/70835] //packages/modules/Permission/service:service-permission align [apex30]
+[ 99% 70256/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-permission.com.android.permission_intermediates/javalib.jar
+[ 99% 70257/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-permission.com.android.permission_intermediates/javalib.jar
+[ 99% 70258/70835] Install: out/target/product/eros-p1/system/apex/com.android.permission/javalib/service-permission.jar
+[ 99% 70259/70835] //packages/modules/Scheduling/service:service-scheduling javac [apex10000]
+[ 99% 70260/70835] //packages/modules/Scheduling/service:service-scheduling for javac [apex10000]
+[ 99% 70261/70835] //packages/modules/Scheduling/service:service-scheduling jarjar [apex10000]
+[ 99% 70262/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-scheduling.com.android.scheduling_intermediates/classes.jar
+[ 99% 70263/70835] //packages/modules/StatsD/service:service-statsd turbine [apex30]
+[ 99% 70264/70835] //packages/modules/StatsD/service:service-statsd for turbine [apex30]
+[ 99% 70265/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-statsd.com.android.os.statsd_intermediates/classes-header.jar
+[ 99% 70266/70835] //packages/modules/Permission/service:service-permission.stubs.source.system_server metalava merged
+[ 99% 70267/70835] //packages/modules/Permission/service:service-permission.stubs.system_server turbine
+[ 99% 70268/70835] //packages/modules/Permission/service:service-permission.stubs.system_server for turbine
+[ 99% 70269/70835] //packages/modules/StatsD/service:service-statsd javac [apex30]
+[ 99% 70270/70835] //packages/modules/StatsD/service:service-statsd for javac [apex30]
+[ 99% 70271/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-statsd.com.android.os.statsd_intermediates/classes.jar
+[ 99% 70272/70835] //packages/modules/Scheduling/service:service-scheduling d8 [apex10000]
+[ 99% 70273/70835] //packages/modules/Scheduling/service:service-scheduling align [apex10000]
+[ 99% 70274/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 99% 70275/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-scheduling.com.android.scheduling_intermediates/javalib.jar
+[ 99% 70276/70835] Install: out/target/product/eros-p1/system/apex/com.android.scheduling/javalib/service-scheduling.jar
+[ 99% 70277/70835] //frameworks/base/apex/appsearch/service:statslog-appsearch-lib turbine [apex10000]
+[ 99% 70278/70835] //frameworks/base/apex/appsearch/service:statslog-appsearch-lib for turbine [apex10000]
+[ 99% 70279/70835] //packages/modules/StatsD/service:service-statsd d8 [apex30]
+[ 99% 70280/70835] //frameworks/base:framework-minus-apex d8
+[ 99% 70281/70835] //frameworks/base/apex/appsearch/service:service-appsearch turbine [apex10000]
+[ 99% 70282/70835] //frameworks/base/apex/appsearch/service:service-appsearch for turbine [apex10000]
+[ 99% 70283/70835] //frameworks/base:framework-minus-apex align
+[ 99% 70284/70835] //packages/modules/StatsD/service:service-statsd align [apex30]
+[ 99% 70285/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 99% 70286/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-statsd.com.android.os.statsd_intermediates/javalib.jar
+[ 99% 70287/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/javalib/service-statsd.jar
+[ 99% 70288/70835] //frameworks/base/apex/appsearch/service:service-appsearch jarjar [apex10000]
+[ 99% 70289/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-appsearch.com.android.appsearch_intermediates/classes-header.jar
+[ 99% 70290/70835] //frameworks/opt/telephony:telephony-common for javac
+[ 99% 70291/70835] //frameworks/base/apex/appsearch/service:statslog-appsearch-lib javac [apex10000]
+[ 99% 70292/70835] //frameworks/base/apex/media/framework:updatable-media align [apex29]
+[ 99% 70293/70835] //frameworks/base/apex/appsearch/service:service-appsearch javac [apex10000]
+[ 99% 70294/70835] //frameworks/base/apex/appsearch/service:service-appsearch for javac [apex10000]
+[ 99% 70295/70835] //frameworks/base/services/core:services.core.unboosted turbine
+[ 99% 70296/70835] //frameworks/base/services/core:services.core.unboosted for turbine
+[ 99% 70297/70835] //frameworks/base/apex/appsearch/service:service-appsearch jarjar [apex10000]
+[ 99% 70298/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-appsearch.com.android.appsearch_intermediates/classes.jar
+[ 99% 70299/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi stub flags [apex29]
+[ 99% 70300/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi annotation flags [apex29]
+[ 99% 70301/70835] //frameworks/opt/telephony:telephony-common jarjar
+[ 99% 70302/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment modular hiddenapi all flags [apex29]
+[ 99% 70303/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment hiddenapi encode dex [apex29]
+[ 99% 70304/70835] //frameworks/av/apex:com.android.media-bootclasspath-fragment align [apex29]
+[ 99% 70305/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/javalib.jar
+[ 99% 70306/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/javalib.jar
+[ 99% 70307/70835] Install: out/target/product/eros-p1/system/apex/com.android.media/javalib/updatable-media.jar
+[ 99% 70308/70835] //frameworks/base/services/core:services.core.unboosted javac0
+[ 99% 70309/70835] //frameworks/base/apex/appsearch/service:service-appsearch d8 [apex10000]
+[ 99% 70310/70835] //frameworks/base/apex/appsearch/service:service-appsearch align [apex10000]
+[ 99% 70311/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/service-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 99% 70312/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/service-appsearch.com.android.appsearch_intermediates/javalib.jar
+[ 99% 70313/70835] Install: out/target/product/eros-p1/system/apex/com.android.appsearch/javalib/service-appsearch.jar
+[ 99% 70314/70835] //frameworks/base/services/core:services.core.unboosted javac3
+[ 99% 70315/70835] //frameworks/base/services/core:services.core.unboosted javac1
+[ 99% 70316/70835] //frameworks/base/services/core:services.core.unboosted javac2
+[ 99% 70317/70835] //frameworks/base/services/core:services.core.unboosted javac4
+[ 99% 70318/70835] //frameworks/base/services/core:services.core.unboosted javac5
+[ 99% 70319/70835] //frameworks/base/services/core:services.core.unboosted javac7
+[ 99% 70320/70835] //frameworks/base/services/core:services.core.unboosted javac6
+[ 99% 70321/70835] //frameworks/base/services/core:services.core.unboosted javac8
+[ 99% 70322/70835] //frameworks/base/services/core:services.core.unboosted javac9
+[ 99% 70323/70835] //frameworks/base/services/core:services.core.unboosted javac10
+[ 99% 70324/70835] //frameworks/base/services/core:services.core.unboosted javac11
+[ 99% 70325/70835] //frameworks/base/services/core:services.core.unboosted javac12
+[ 99% 70326/70835] //frameworks/base/services/core:services.core.unboosted javac15
+[ 99% 70327/70835] //frameworks/base/services/core:services.core.unboosted javac13
+[ 99% 70328/70835] //frameworks/base/services/core:services.core.unboosted javac14
+[ 99% 70329/70835] //frameworks/base/services/core:services.core.unboosted javac16
+[ 99% 70330/70835] //frameworks/base/services/core:services.core.unboosted javac19
+[ 99% 70331/70835] //frameworks/base/services/core:services.core.unboosted javac18
+[ 99% 70332/70835] //frameworks/base/services/core:services.core.unboosted javac17
+[ 99% 70333/70835] //frameworks/base/services/core:services.core.unboosted javac20
+[ 99% 70334/70835] //frameworks/base/services/core:services.core.unboosted javac22
+== STATS 19:35:51Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  104G   42G  72% /
+/dev/root       146G  105G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        6133        3032          52        6821        9475
+Mem:           15988        3983        4961          52        7043       11626
 Swap:              0           0           0
