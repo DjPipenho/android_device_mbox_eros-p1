@@ -65408,9 +65408,421 @@ warning: macro replacement list should be enclosed in parentheses [bugprone-macr
 [ 83% 59113/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano jarjar
 [ 83% 59114/70835] //external/icu/android_icu4j:core-repackaged-icu4j javac [apex10000]
 [ 83% 59115/70835] //external/icu/android_icu4j:core-icu4j for javac [apex10000]
-== STATS 18:41:05Z
+[ 83% 59116/70835] //frameworks/base:ext d8
+[ 83% 59117/70835] //frameworks/base:ext align
+[ 83% 59118/70835] //frameworks/base:ext for dex resources
+[ 83% 59119/70835] //frameworks/base:ext align
+[ 83% 59120/70835] //external/icu/android_icu4j:core-icu4j jarjar [apex10000]
+[ 83% 59121/70835] //external/icu/android_icu4j:core-icu4j for resources [apex10000]
+[ 83% 59122/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/core-icu4j.com.android.i18n_intermediates/classes.jar
+[ 83% 59123/70835] //libcore/mmodules/core_platform_api:stable-core-platform-api-stubs-system-modules system modules
+[ 83% 59124/70835] //art/build/boot:art-bootclasspath-fragment dexpreopt art jars arm [apex31]
+[ 83% 59125/70835] target Prebuilt: javalib_arm_boot-apache-xml.art.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-apache-xml.art.com.android.art_intermediates/boot-apache-xml.art)
+[ 83% 59126/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-apache-xml.art
+[ 83% 59127/70835] target Prebuilt: javalib_arm_boot-apache-xml.oat.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-apache-xml.oat.com.android.art_intermediates/boot-apache-xml.oat)
+[ 83% 59128/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-apache-xml.oat
+[ 83% 59129/70835] target Prebuilt: javalib_arm_boot-apache-xml.vdex.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-apache-xml.vdex.com.android.art_intermediates/boot-apache-xml.vdex)
+[ 83% 59130/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-apache-xml.vdex
+[ 83% 59131/70835] target Prebuilt: javalib_arm_boot-bouncycastle.art.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-bouncycastle.art.com.android.art_intermediates/boot-bouncycastle.art)
+[ 83% 59132/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-bouncycastle.art
+[ 83% 59133/70835] target Prebuilt: javalib_arm_boot-bouncycastle.oat.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-bouncycastle.oat.com.android.art_intermediates/boot-bouncycastle.oat)
+[ 83% 59134/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-bouncycastle.oat
+[ 83% 59135/70835] target Prebuilt: javalib_arm_boot-bouncycastle.vdex.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-bouncycastle.vdex.com.android.art_intermediates/boot-bouncycastle.vdex)
+[ 83% 59136/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-bouncycastle.vdex
+[ 83% 59137/70835] target Prebuilt: javalib_arm_boot-core-libart.art.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-core-libart.art.com.android.art_intermediates/boot-core-libart.art)
+[ 83% 59138/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-core-libart.art
+[ 83% 59139/70835] target Prebuilt: javalib_arm_boot-core-libart.oat.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-core-libart.oat.com.android.art_intermediates/boot-core-libart.oat)
+[ 83% 59140/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-core-libart.oat
+[ 83% 59141/70835] target Prebuilt: javalib_arm_boot-core-libart.vdex.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-core-libart.vdex.com.android.art_intermediates/boot-core-libart.vdex)
+[ 83% 59142/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-core-libart.vdex
+[ 83% 59143/70835] target Prebuilt: javalib_arm_boot-okhttp.art.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-okhttp.art.com.android.art_intermediates/boot-okhttp.art)
+[ 83% 59144/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-okhttp.art
+[ 83% 59145/70835] target Prebuilt: javalib_arm_boot-okhttp.oat.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-okhttp.oat.com.android.art_intermediates/boot-okhttp.oat)
+[ 83% 59146/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-okhttp.oat
+[ 83% 59147/70835] target Prebuilt: javalib_arm_boot-okhttp.vdex.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot-okhttp.vdex.com.android.art_intermediates/boot-okhttp.vdex)
+[ 83% 59148/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot-okhttp.vdex
+[ 83% 59149/70835] target Prebuilt: javalib_arm_boot.art.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot.art.com.android.art_intermediates/boot.art)
+[ 83% 59150/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot.art
+[ 83% 59151/70835] target Prebuilt: javalib_arm_boot.oat.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot.oat.com.android.art_intermediates/boot.oat)
+[ 83% 59152/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot.oat
+[ 83% 59153/70835] target Prebuilt: javalib_arm_boot.vdex.com.android.art (out/target/product/eros-p1/obj/ETC/javalib_arm_boot.vdex.com.android.art_intermediates/boot.vdex)
+[ 83% 59154/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/javalib/arm/boot.vdex
+[ 83% 59155/70835] Copy: out/target/product/eros-p1/symbols/apex/art_boot_images/javalib/arm/boot.oat
+[ 83% 59156/70835] Copy: out/target/product/eros-p1/symbols/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 83% 59157/70835] Copy: out/target/product/eros-p1/symbols/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 83% 59158/70835] Copy: out/target/product/eros-p1/symbols/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 83% 59159/70835] Copy: out/target/product/eros-p1/symbols/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 83% 59160/70835] target Prebuilt: dexpreopt_bootjar.art_arm (out/target/product/eros-p1/obj/ETC/dexpreopt_bootjar.art_arm_intermediates/boot.art)
+[ 83% 59161/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot.oat
+[ 83% 59162/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-core-libart.art
+[ 83% 59163/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-core-libart.oat
+[ 83% 59164/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-okhttp.art
+[ 83% 59165/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-okhttp.oat
+[ 83% 59166/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-bouncycastle.art
+[ 83% 59167/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-bouncycastle.oat
+[ 83% 59168/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-apache-xml.art
+[ 83% 59169/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-apache-xml.oat
+[ 83% 59170/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/boot.vdex
+[ 83% 59171/70835] Symlink: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot.vdex -> ../boot.vdex
+[ 83% 59172/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/boot-core-libart.vdex
+[ 83% 59173/70835] Symlink: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-core-libart.vdex -> ../boot-core-libart.vdex
+[ 83% 59174/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/boot-okhttp.vdex
+[ 83% 59175/70835] Symlink: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-okhttp.vdex -> ../boot-okhttp.vdex
+[ 83% 59176/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/boot-bouncycastle.vdex
+[ 83% 59177/70835] Symlink: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-bouncycastle.vdex -> ../boot-bouncycastle.vdex
+[ 83% 59178/70835] Copy: out/target/product/eros-p1/apex/art_boot_images/javalib/boot-apache-xml.vdex
+[ 83% 59179/70835] Symlink: out/target/product/eros-p1/apex/art_boot_images/javalib/arm/boot-apache-xml.vdex -> ../boot-apache-xml.vdex
+[ 83% 59180/70835] //frameworks/base/mime:mimemap turbine
+[ 83% 59181/70835] //frameworks/base/mime:mimemap for turbine
+[ 83% 59182/70835] //frameworks/base/mime:mimemap javac
+[ 83% 59183/70835] //frameworks/base/mime:mimemap for javac
+[ 83% 59184/70835] //frameworks/base/graphics/proto:updatable-driver-protos for turbine
+[ 83% 59185/70835] //frameworks/base/graphics/proto:updatable-driver-protos jarjar
+[ 83% 59186/70835] //frameworks/base/graphics/proto:updatable-driver-protos javac
+[ 83% 59187/70835] //frameworks/base/graphics/proto:updatable-driver-protos for javac
+[ 83% 59188/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs javac
+[ 83% 59189/70835] //libcore/mmodules/core_platform_api:stable.core.platform.api.stubs for javac
+[ 83% 59190/70835] //external/icu/android_icu4j:core-icu4j d8
+[ 83% 59191/70835] //external/icu/android_icu4j:core-icu4j align
+[ 83% 59192/70835] //external/icu/android_icu4j:core-icu4j for dex resources
+[ 83% 59193/70835] //external/icu/android_icu4j:core-icu4j align
+[ 83% 59194/70835] //external/icu/android_icu4j:icu4j-platform-compat-config Extract compat/compat_config.xml and install it
+[ 83% 59195/70835] target Prebuilt: icu4j-platform-compat-config (out/target/product/eros-p1/obj/ETC/icu4j-platform-compat-config_intermediates/icu4j-platform-compat-config)
+[ 83% 59196/70835] Install: out/target/product/eros-p1/system/etc/compatconfig/icu4j-platform-compat-config.xml
+[ 83% 59197/70835] //frameworks/base/graphics/proto:updatable-driver-protos jarjar
+[ 83% 59198/70835] //system/libziparchive:ziptool clang++ ziptool.cpp
+[ 83% 59199/70835] write api_levels.json
+[ 83% 59200/70835] //system/libziparchive:ziptool clang++ ziptool.cpp
+[ 83% 59201/70835] //frameworks/native/opengl/libs:libEGL generate stubs libEGL.map.txt
+[ 83% 59202/70835] //frameworks/native/opengl/libs:libEGL clang stub.c
+[ 83% 59203/70835] //frameworks/native/opengl/libs:libEGL link libEGL.so
+[ 83% 59204/70835] //frameworks/native/opengl/libs:libEGL generate toc libEGL.so
+[ 83% 59205/70835] //external/perfetto:heapprofd_client_api generate stubs src/profiling/memory/heapprofd_client_api.map.txt
+[ 83% 59206/70835] //external/perfetto:heapprofd_client_api clang stub.c
+[ 83% 59207/70835] //external/perfetto:heapprofd_client_api link heapprofd_client_api.so
+[ 83% 59208/70835] //external/perfetto:heapprofd_client_api generate toc heapprofd_client_api.so
+[ 83% 59209/70835] //frameworks/native/opengl/libs:libEGL generate stubs libEGL.map.txt
+[ 83% 59210/70835] //frameworks/native/opengl/libs:libEGL clang stub.c
+[ 83% 59211/70835] //frameworks/native/opengl/libs:libEGL link libEGL.so
+[ 83% 59212/70835] //frameworks/native/opengl/libs:libEGL generate toc libEGL.so
+[ 83% 59213/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59214/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 83% 59215/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 83% 59216/70835] target Prebuilt: libEGL.ndk.16 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.16_intermediates/libEGL.so)
+[ 83% 59217/70835] Install: out/soong/ndk/platforms/android-16/arch-arm/usr/lib/libEGL.so
+[ 83% 59218/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59219/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 83% 59220/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 83% 59221/70835] target Prebuilt: libEGL.ndk.17 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.17_intermediates/libEGL.so)
+[ 83% 59222/70835] Install: out/soong/ndk/platforms/android-17/arch-arm/usr/lib/libEGL.so
+[ 83% 59223/70835] //external/icu/android_icu4j:core-icu4j d8 [apex10000]
+[ 83% 59224/70835] //external/icu/android_icu4j:core-icu4j align [apex10000]
+[ 83% 59225/70835] //external/icu/android_icu4j:core-icu4j for dex resources [apex10000]
+[ 83% 59226/70835] //external/icu/android_icu4j:core-icu4j align [apex10000]
+[ 83% 59227/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59228/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 83% 59229/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 83% 59230/70835] target Prebuilt: libEGL.ndk.18 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.18_intermediates/libEGL.so)
+[ 83% 59231/70835] Install: out/soong/ndk/platforms/android-18/arch-arm/usr/lib/libEGL.so
+[ 83% 59232/70835] //frameworks/base:hwbinder-stubs-docs metalava merged
+[ 83% 59233/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59234/70835] //frameworks/native/opengl/libs:libEGL.ndk clang stub.c
+[ 83% 59235/70835] //frameworks/native/opengl/libs:libEGL.ndk link libEGL.so
+[ 83% 59236/70835] target Prebuilt: libEGL.ndk.19 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libEGL.ndk.19_intermediates/libEGL.so)
+[ 83% 59237/70835] Install: out/soong/ndk/platforms/android-19/arch-arm/usr/lib/libEGL.so
+[ 83% 59238/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi stub flags [apex10000]
+[ 83% 59239/70835] //frameworks/base:hwbinder.stubs turbine
+[ 83% 59240/70835] //frameworks/base:hwbinder.stubs for turbine
+[ 83% 59241/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59242/70835] //frameworks/native/opengl/libs:libEGL.ndk generate stubs libEGL.map.txt
+[ 83% 59243/70835] //packages/modules/RuntimeI18n/apex:i18n-bootclasspath-fragment modular hiddenapi annotation flags [apex10000]
+[ 83% 59244/70835] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java turbine
+[ 83% 59245/70835] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java for turbine
+[ 83% 59246/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java turbine
+[ 83% 59247/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java for turbine
+[ 83% 59248/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/classes-header.jar
+[ 83% 59249/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java turbine [apex30]
+[ 83% 59250/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java javac
+[ 83% 59251/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/android.hidl.base-V1.0-java_intermediates/classes.jar
+[ 83% 59252/70835] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java turbine
+[ 83% 59253/70835] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java for turbine
+[ 83% 59254/70835] //hardware/interfaces/audio/common/2.0:android.hardware.audio.common-V2.0-java javac
+[ 83% 59255/70835] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java javac
+[ 83% 59256/70835] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret-V1.0-java for javac
+[ 83% 59257/70835] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java turbine
+[ 83% 59258/70835] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java for turbine
+[ 83% 59259/70835] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java turbine
+[ 83% 59260/70835] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java for turbine
+[ 83% 59261/70835] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java turbine
+[ 83% 59262/70835] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java turbine
+[ 83% 59263/70835] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java for turbine
+[ 83% 59264/70835] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java javac
+[ 83% 59265/70835] //hardware/interfaces/biometrics/face/1.0:android.hardware.biometrics.face-V1.0-java for javac
+[ 83% 59266/70835] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java turbine
+[ 83% 59267/70835] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java for turbine
+[ 83% 59268/70835] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java for turbine
+[ 83% 59269/70835] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java javac
+[ 83% 59270/70835] //hardware/interfaces/biometrics/fingerprint/2.1:android.hardware.biometrics.fingerprint-V2.1-java for javac
+[ 83% 59271/70835] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java javac
+[ 83% 59272/70835] //hardware/interfaces/biometrics/fingerprint/2.2:android.hardware.biometrics.fingerprint-V2.2-java for javac
+[ 83% 59273/70835] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java turbine
+[ 83% 59274/70835] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java for turbine
+[ 83% 59275/70835] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java javac
+[ 83% 59276/70835] //hardware/interfaces/biometrics/fingerprint/2.3:android.hardware.biometrics.fingerprint-V2.3-java for javac
+[ 83% 59277/70835] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java javac
+[ 83% 59278/70835] //hardware/interfaces/boot/1.0:android.hardware.boot-V1.0-java for javac
+[ 83% 59279/70835] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java turbine
+[ 83% 59280/70835] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java for turbine
+[ 83% 59281/70835] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java javac
+[ 83% 59282/70835] //hardware/interfaces/boot/1.1:android.hardware.boot-V1.1-java for javac
+[ 83% 59283/70835] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java javac
+[ 83% 59284/70835] //hardware/interfaces/boot/1.2:android.hardware.boot-V1.2-java for javac
+[ 83% 59285/70835] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java turbine
+[ 83% 59286/70835] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java for turbine
+[ 83% 59287/70835] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java turbine
+[ 83% 59288/70835] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java for turbine
+[ 83% 59289/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java turbine
+[ 83% 59290/70835] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java turbine
+[ 83% 59291/70835] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java for turbine
+[ 83% 59292/70835] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java javac
+[ 83% 59293/70835] //hardware/interfaces/broadcastradio/2.0:android.hardware.broadcastradio-V2.0-java for javac
+[ 83% 59294/70835] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java javac
+[ 83% 59295/70835] //hardware/interfaces/cas/1.0:android.hardware.cas-V1.0-java for javac
+[ 83% 59296/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java for turbine
+[ 83% 59297/70835] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java turbine
+[ 83% 59298/70835] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java for turbine
+[ 83% 59299/70835] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java javac
+[ 83% 59300/70835] //hardware/interfaces/cas/1.1:android.hardware.cas-V1.1-java for javac
+[ 83% 59301/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java turbine
+[ 83% 59302/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java for turbine
+[ 83% 59303/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java javac
+[ 83% 59304/70835] //hardware/interfaces/configstore/1.0:android.hardware.configstore-V1.0-java for javac
+[ 83% 59305/70835] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java javac
+[ 83% 59306/70835] //hardware/interfaces/cas/1.2:android.hardware.cas-V1.2-java for javac
+[ 83% 59307/70835] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java turbine
+[ 83% 59308/70835] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java for turbine
+[ 83% 59309/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java javac
+[ 83% 59310/70835] //hardware/interfaces/configstore/1.1:android.hardware.configstore-V1.1-java for javac
+[ 83% 59311/70835] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java turbine
+[ 83% 59312/70835] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java for turbine
+[ 83% 59313/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss-V1.0-java turbine
+[ 83% 59314/70835] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java turbine
+[ 83% 59315/70835] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java for turbine
+[ 83% 59316/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss-V1.0-java for turbine
+[ 83% 59317/70835] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java javac
+[ 83% 59318/70835] //hardware/interfaces/contexthub/1.0:android.hardware.contexthub-V1.0-java for javac
+[ 83% 59319/70835] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java javac
+[ 83% 59320/70835] //hardware/interfaces/contexthub/1.1:android.hardware.contexthub-V1.1-java for javac
+[ 83% 59321/70835] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java javac
+[ 83% 59322/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss-V1.1-java turbine
+[ 83% 59323/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss-V1.1-java for turbine
+[ 83% 59324/70835] //hardware/interfaces/contexthub/1.2:android.hardware.contexthub-V1.2-java for javac
+[ 83% 59325/70835] //hardware/interfaces/gnss/measurement_corrections/1.0:android.hardware.gnss.measurement_corrections-V1.0-java turbine
+[ 83% 59326/70835] //hardware/interfaces/gnss/measurement_corrections/1.0:android.hardware.gnss.measurement_corrections-V1.0-java for turbine
+[ 83% 59327/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss-V1.1-java javac
+[ 83% 59328/70835] //hardware/interfaces/gnss/measurement_corrections/1.0:android.hardware.gnss.measurement_corrections-V1.0-java javac
+[ 83% 59329/70835] //hardware/interfaces/gnss/visibility_control/1.0:android.hardware.gnss.visibility_control-V1.0-java turbine
+[ 83% 59330/70835] //hardware/interfaces/gnss/visibility_control/1.0:android.hardware.gnss.visibility_control-V1.0-java for turbine
+[ 83% 59331/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss-V1.0-java javac
+[ 83% 59332/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss-V1.0-java for javac
+[ 83% 59333/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss-V1.1-java for javac
+[ 83% 59334/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java turbine
+[ 83% 59335/70835] //hardware/interfaces/gnss/measurement_corrections/1.0:android.hardware.gnss.measurement_corrections-V1.0-java for javac
+[ 83% 59336/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java for turbine
+[ 83% 59337/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss-V2.0-java turbine
+[ 83% 59338/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss-V2.0-java for turbine
+[ 83% 59339/70835] //hardware/interfaces/gnss/visibility_control/1.0:android.hardware.gnss.visibility_control-V1.0-java javac
+[ 83% 59340/70835] //hardware/interfaces/gnss/measurement_corrections/1.1:android.hardware.gnss.measurement_corrections-V1.1-java turbine
+[ 83% 59341/70835] //hardware/interfaces/gnss/measurement_corrections/1.1:android.hardware.gnss.measurement_corrections-V1.1-java for turbine
+[ 83% 59342/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java javac
+[ 83% 59343/70835] //hardware/interfaces/gnss/measurement_corrections/1.1:android.hardware.gnss.measurement_corrections-V1.1-java javac
+[ 83% 59344/70835] //hardware/interfaces/gnss/visibility_control/1.0:android.hardware.gnss.visibility_control-V1.0-java for javac
+[ 83% 59345/70835] //hardware/interfaces/health/1.0:android.hardware.health-V1.0-java for javac
+[ 83% 59346/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss-V2.1-java turbine
+[ 83% 59347/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss-V2.1-java for turbine
+[ 83% 59348/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss-V2.0-java javac
+[ 83% 59349/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss-V2.0-java for javac
+[ 83% 59350/70835] //hardware/interfaces/gnss/measurement_corrections/1.1:android.hardware.gnss.measurement_corrections-V1.1-java for javac
+[ 83% 59351/70835] //hardware/interfaces/health/2.0:android.hardware.health-V2.0-java turbine
+[ 83% 59352/70835] //hardware/interfaces/health/2.0:android.hardware.health-V2.0-java for turbine
+[ 83% 59353/70835] //hardware/interfaces/light/2.0:android.hardware.light-V2.0-java turbine
+[ 83% 59354/70835] //hardware/interfaces/health/2.1:android.hardware.health-V2.1-java turbine
+[ 83% 59355/70835] //hardware/interfaces/health/2.1:android.hardware.health-V2.1-java for turbine
+[ 83% 59356/70835] //hardware/interfaces/light/2.0:android.hardware.light-V2.0-java for turbine
+[ 83% 59357/70835] //hardware/interfaces/health/2.0:android.hardware.health-V2.0-java javac
+[ 83% 59358/70835] //hardware/interfaces/health/2.0:android.hardware.health-V2.0-java for javac
+[ 83% 59359/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss-V2.1-java javac
+[ 83% 59360/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss-V2.1-java for javac
+[ 83% 59361/70835] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock-V1.0-java turbine
+[ 83% 59362/70835] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock-V1.0-java for turbine
+[ 83% 59363/70835] //hardware/interfaces/power/1.0:android.hardware.power-V1.0-java turbine
+[ 83% 59364/70835] //hardware/interfaces/power/1.0:android.hardware.power-V1.0-java for turbine
+[ 83% 59365/70835] //hardware/interfaces/health/2.1:android.hardware.health-V2.1-java javac
+[ 83% 59366/70835] //hardware/interfaces/health/2.1:android.hardware.health-V2.1-java for javac
+[ 83% 59367/70835] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock-V1.0-java javac
+[ 83% 59368/70835] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock-V1.0-java for javac
+[ 83% 59369/70835] //hardware/interfaces/radio/1.0:android.hardware.radio-V1.0-java turbine
+[ 83% 59370/70835] //hardware/interfaces/radio/1.0:android.hardware.radio-V1.0-java for turbine
+[ 83% 59371/70835] //hardware/interfaces/soundtrigger/2.0:android.hardware.soundtrigger-V2.0-java turbine
+[ 83% 59372/70835] //hardware/interfaces/radio/1.1:android.hardware.radio-V1.1-java turbine
+[ 83% 59373/70835] //hardware/interfaces/radio/1.1:android.hardware.radio-V1.1-java for turbine
+[ 83% 59374/70835] //hardware/interfaces/soundtrigger/2.0:android.hardware.soundtrigger-V2.0-java javac
+[ 83% 59375/70835] //hardware/interfaces/radio/1.2:android.hardware.radio-V1.2-java turbine
+[ 83% 59376/70835] //hardware/interfaces/radio/1.2:android.hardware.radio-V1.2-java for turbine
+[ 83% 59377/70835] //hardware/interfaces/radio/1.1:android.hardware.radio-V1.1-java javac
+[ 83% 59378/70835] //hardware/interfaces/radio/1.3:android.hardware.radio-V1.3-java turbine
+[ 83% 59379/70835] //hardware/interfaces/radio/1.3:android.hardware.radio-V1.3-java for turbine
+[ 83% 59380/70835] //hardware/interfaces/radio/1.0:android.hardware.radio-V1.0-java javac
+[ 83% 59381/70835] //hardware/interfaces/radio/1.0:android.hardware.radio-V1.0-java for javac
+[ 83% 59382/70835] //hardware/interfaces/radio/1.1:android.hardware.radio-V1.1-java for javac
+[ 83% 59383/70835] //hardware/interfaces/radio/config/1.0:android.hardware.radio.config-V1.0-java turbine
+[ 83% 59384/70835] //hardware/interfaces/radio/config/1.0:android.hardware.radio.config-V1.0-java for turbine
+[ 83% 59385/70835] //hardware/interfaces/radio/config/1.0:android.hardware.radio.config-V1.0-java-shallow turbine
+[ 83% 59386/70835] //hardware/interfaces/radio/config/1.0:android.hardware.radio.config-V1.0-java-shallow for turbine
+[ 83% 59387/70835] //hardware/interfaces/radio/1.2:android.hardware.radio-V1.2-java javac
+[ 83% 59388/70835] //hardware/interfaces/radio/1.2:android.hardware.radio-V1.2-java for javac
+[ 83% 59389/70835] //hardware/interfaces/radio/config/1.1:android.hardware.radio.config-V1.1-java turbine
+[ 83% 59390/70835] //hardware/interfaces/radio/config/1.1:android.hardware.radio.config-V1.1-java for turbine
+[ 83% 59391/70835] //hardware/interfaces/radio/1.3:android.hardware.radio-V1.3-java javac
+[ 83% 59392/70835] //hardware/interfaces/radio/1.3:android.hardware.radio-V1.3-java for javac
+[ 83% 59393/70835] //hardware/interfaces/radio/config/1.1:android.hardware.radio.config-V1.1-java-shallow turbine
+[ 83% 59394/70835] //hardware/interfaces/radio/config/1.1:android.hardware.radio.config-V1.1-java-shallow for turbine
+[ 83% 59395/70835] //hardware/interfaces/radio/config/1.0:android.hardware.radio.config-V1.0-java-shallow javac
+[ 83% 59396/70835] //hardware/interfaces/radio/config/1.2:android.hardware.radio.config-V1.2-java-shallow turbine
+[ 83% 59397/70835] //hardware/interfaces/radio/config/1.2:android.hardware.radio.config-V1.2-java-shallow for turbine
+[ 83% 59398/70835] //hardware/interfaces/radio/config/1.2:android.hardware.radio.config-V1.2-java turbine
+[ 83% 59399/70835] //hardware/interfaces/radio/config/1.2:android.hardware.radio.config-V1.2-java for turbine
+[ 83% 59400/70835] //hardware/interfaces/radio/config/1.1:android.hardware.radio.config-V1.1-java-shallow javac
+[ 83% 59401/70835] //hardware/interfaces/soundtrigger/2.0:android.hardware.soundtrigger-V2.0-java for turbine
+[ 83% 59402/70835] //hardware/interfaces/soundtrigger/2.0:android.hardware.soundtrigger-V2.0-java for javac
+[ 83% 59403/70835] //hardware/interfaces/radio/deprecated/1.0:android.hardware.radio.deprecated-V1.0-java-shallow turbine
+[ 83% 59404/70835] //hardware/interfaces/radio/deprecated/1.0:android.hardware.radio.deprecated-V1.0-java-shallow for turbine
+[ 83% 59405/70835] //hardware/interfaces/soundtrigger/2.1:android.hardware.soundtrigger-V2.1-java turbine
+[ 83% 59406/70835] //hardware/interfaces/soundtrigger/2.1:android.hardware.soundtrigger-V2.1-java for turbine
+[ 83% 59407/70835] //hardware/interfaces/radio/config/1.2:android.hardware.radio.config-V1.2-java-shallow javac
+[ 83% 59408/70835] //hardware/interfaces/soundtrigger/2.2:android.hardware.soundtrigger-V2.2-java turbine
+[ 83% 59409/70835] //hardware/interfaces/soundtrigger/2.2:android.hardware.soundtrigger-V2.2-java for turbine
+[ 83% 59410/70835] //hardware/interfaces/radio/deprecated/1.0:android.hardware.radio.deprecated-V1.0-java-shallow javac
+[ 83% 59411/70835] //hardware/interfaces/soundtrigger/2.2:android.hardware.soundtrigger-V2.2-java javac
+[ 83% 59412/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java turbine
+[ 83% 59413/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java for turbine
+[ 83% 59414/70835] //hardware/interfaces/soundtrigger/2.1:android.hardware.soundtrigger-V2.1-java javac
+[ 83% 59415/70835] //hardware/interfaces/soundtrigger/2.1:android.hardware.soundtrigger-V2.1-java for javac
+[ 83% 59416/70835] //hardware/interfaces/soundtrigger/2.2:android.hardware.soundtrigger-V2.2-java for javac
+[ 83% 59417/70835] //hardware/interfaces/tv/cec/1.0:android.hardware.tv.cec-V1.0-java turbine
+[ 83% 59418/70835] //hardware/interfaces/thermal/1.1:android.hardware.thermal-V1.1-java turbine
+[ 83% 59419/70835] //hardware/interfaces/thermal/1.1:android.hardware.thermal-V1.1-java for turbine
+[ 83% 59420/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java javac
+[ 83% 59421/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal-V1.0-java for javac
+[ 83% 59422/70835] //hardware/interfaces/tv/cec/1.0:android.hardware.tv.cec-V1.0-java for turbine
+[ 83% 59423/70835] //hardware/interfaces/thermal/2.0:android.hardware.thermal-V2.0-java turbine
+[ 83% 59424/70835] //hardware/interfaces/thermal/2.0:android.hardware.thermal-V2.0-java for turbine
+[ 83% 59425/70835] //hardware/interfaces/thermal/1.1:android.hardware.thermal-V1.1-java javac
+[ 83% 59426/70835] //hardware/interfaces/thermal/1.1:android.hardware.thermal-V1.1-java for javac
+[ 83% 59427/70835] //hardware/interfaces/tv/cec/1.1:android.hardware.tv.cec-V1.1-java turbine
+[ 83% 59428/70835] //hardware/interfaces/tv/cec/1.1:android.hardware.tv.cec-V1.1-java for turbine
+[ 83% 59429/70835] //hardware/interfaces/thermal/2.0:android.hardware.thermal-V2.0-java javac
+[ 83% 59430/70835] //hardware/interfaces/thermal/2.0:android.hardware.thermal-V2.0-java for javac
+[ 83% 59431/70835] //hardware/interfaces/tv/cec/1.0:android.hardware.tv.cec-V1.0-java javac
+[ 83% 59432/70835] //hardware/interfaces/tv/cec/1.0:android.hardware.tv.cec-V1.0-java for javac
+[ 83% 59433/70835] //hardware/interfaces/tv/cec/1.1:android.hardware.tv.cec-V1.1-java javac
+[ 83% 59434/70835] //hardware/interfaces/tv/cec/1.1:android.hardware.tv.cec-V1.1-java for javac
+[ 83% 59435/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java turbine
+[ 83% 59436/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java for turbine
+[ 83% 59437/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget-V1.0-java turbine
+[ 83% 59438/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java turbine
+[ 83% 59439/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java for turbine
+[ 83% 59440/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java javac
+[ 83% 59441/70835] //hardware/interfaces/usb/1.0:android.hardware.usb-V1.0-java for javac
+[ 83% 59442/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget-V1.0-java javac
+[ 83% 59443/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget-V1.0-java for turbine
+[ 83% 59444/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget-V1.0-java for javac
+[ 83% 59445/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java turbine
+[ 83% 59446/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java for turbine
+[ 83% 59447/70835] //hardware/interfaces/usb/gadget/1.1:android.hardware.usb.gadget-V1.1-java turbine
+[ 83% 59448/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java javac
+[ 83% 59449/70835] //hardware/interfaces/usb/1.1:android.hardware.usb-V1.1-java for javac
+[ 83% 59450/70835] //hardware/interfaces/usb/gadget/1.1:android.hardware.usb.gadget-V1.1-java for turbine
+[ 83% 59451/70835] //hardware/interfaces/usb/1.3:android.hardware.usb-V1.3-java turbine
+[ 83% 59452/70835] //hardware/interfaces/usb/1.3:android.hardware.usb-V1.3-java for turbine
+[ 83% 59453/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java javac
+[ 83% 59454/70835] //hardware/interfaces/usb/1.2:android.hardware.usb-V1.2-java for javac
+[ 83% 59455/70835] //hardware/interfaces/usb/gadget/1.2:android.hardware.usb.gadget-V1.2-java turbine
+[ 83% 59456/70835] //hardware/interfaces/usb/gadget/1.2:android.hardware.usb.gadget-V1.2-java for turbine
+[ 83% 59457/70835] //hardware/interfaces/usb/gadget/1.1:android.hardware.usb.gadget-V1.1-java javac
+[ 83% 59458/70835] //hardware/interfaces/usb/gadget/1.1:android.hardware.usb.gadget-V1.1-java for javac
+[ 83% 59459/70835] //hardware/interfaces/usb/1.3:android.hardware.usb-V1.3-java javac
+[ 83% 59460/70835] //hardware/interfaces/usb/1.3:android.hardware.usb-V1.3-java for javac
+[ 83% 59461/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator-V1.0-java turbine
+[ 83% 59462/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator-V1.0-java for turbine
+[ 83% 59463/70835] //hardware/interfaces/usb/gadget/1.2:android.hardware.usb.gadget-V1.2-java javac
+[ 83% 59464/70835] //hardware/interfaces/usb/gadget/1.2:android.hardware.usb.gadget-V1.2-java for javac
+[ 83% 59465/70835] //hardware/interfaces/weaver/1.0:android.hardware.weaver-V1.0-java turbine
+[ 83% 59466/70835] //hardware/interfaces/weaver/1.0:android.hardware.weaver-V1.0-java for turbine
+[ 83% 59467/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator-V1.1-java turbine
+[ 83% 59468/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator-V1.1-java for turbine
+[ 83% 59469/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator-V1.0-java javac
+[ 83% 59470/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator-V1.0-java for javac
+[ 83% 59471/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator-V1.2-java turbine
+[ 83% 59472/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator-V1.2-java for turbine
+[ 83% 59473/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator-V1.1-java javac
+[ 83% 59474/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator-V1.1-java for javac
+[ 83% 59475/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator-V1.3-java turbine
+[ 83% 59476/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator-V1.3-java for turbine
+[ 83% 59477/70835] //hardware/interfaces/weaver/1.0:android.hardware.weaver-V1.0-java javac
+[ 83% 59478/70835] //hardware/interfaces/weaver/1.0:android.hardware.weaver-V1.0-java for javac
+[ 83% 59479/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java for turbine [apex30]
+[ 83% 59480/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator-V1.2-java javac
+[ 83% 59481/70835] //hardware/interfaces/tetheroffload/config/1.0:android.hardware.tetheroffload.config-V1.0-java turbine [apex30]
+[ 83% 59482/70835] //hardware/interfaces/tetheroffload/config/1.0:android.hardware.tetheroffload.config-V1.0-java for turbine [apex30]
+[ 83% 59483/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator-V1.3-java javac
+[ 83% 59484/70835] //hardware/interfaces/tetheroffload/config/1.0:android.hardware.tetheroffload.config-V1.0-java javac [apex30]
+[ 83% 59485/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator-V1.2-java for javac
+[ 83% 59486/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator-V1.3-java for javac
+[ 83% 59487/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java d8
+[ 83% 59488/70835] //hardware/interfaces/tetheroffload/control/1.0:android.hardware.tetheroffload.control-V1.0-java turbine [apex30]
+[ 83% 59489/70835] //hardware/interfaces/tetheroffload/control/1.0:android.hardware.tetheroffload.control-V1.0-java for turbine [apex30]
+[ 83% 59490/70835] //hardware/interfaces/tetheroffload/control/1.0:android.hardware.tetheroffload.control-V1.0-java javac [apex30]
+[ 83% 59491/70835] //hardware/interfaces/tetheroffload/control/1.1:android.hardware.tetheroffload.control-V1.1-java turbine [apex30]
+[ 83% 59492/70835] //hardware/interfaces/tetheroffload/control/1.1:android.hardware.tetheroffload.control-V1.1-java for turbine [apex30]
+[ 83% 59493/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java turbine [apex30]
+[ 83% 59494/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java for turbine [apex30]
+[ 83% 59495/70835] //hardware/interfaces/wifi/1.1:android.hardware.wifi-V1.1-java turbine [apex30]
+[ 83% 59496/70835] //hardware/interfaces/wifi/1.1:android.hardware.wifi-V1.1-java for turbine [apex30]
+[ 83% 59497/70835] //hardware/interfaces/wifi/supplicant/1.0:android.hardware.wifi.supplicant-V1.0-java turbine [apex30]
+[ 83% 59498/70835] //hardware/interfaces/tetheroffload/control/1.1:android.hardware.tetheroffload.control-V1.1-java javac [apex30]
+[ 83% 59499/70835] //hardware/interfaces/wifi/1.2:android.hardware.wifi-V1.2-java turbine [apex30]
+[ 83% 59500/70835] //hardware/interfaces/wifi/1.2:android.hardware.wifi-V1.2-java for turbine [apex30]
+[ 83% 59501/70835] //hardware/interfaces/wifi/1.0:android.hardware.wifi-V1.0-java javac [apex30]
+[ 84% 59502/70835] //hardware/interfaces/wifi/1.1:android.hardware.wifi-V1.1-java javac [apex30]
+[ 84% 59503/70835] //hardware/interfaces/wifi/1.3:android.hardware.wifi-V1.3-java turbine [apex30]
+[ 84% 59504/70835] //hardware/interfaces/wifi/supplicant/1.0:android.hardware.wifi.supplicant-V1.0-java for turbine [apex30]
+[ 84% 59505/70835] //hardware/interfaces/wifi/1.3:android.hardware.wifi-V1.3-java for turbine [apex30]
+[ 84% 59506/70835] //hardware/interfaces/wifi/1.4:android.hardware.wifi-V1.4-java turbine [apex30]
+[ 84% 59507/70835] //hardware/interfaces/wifi/1.4:android.hardware.wifi-V1.4-java for turbine [apex30]
+[ 84% 59508/70835] //hardware/interfaces/wifi/hostapd/1.0:android.hardware.wifi.hostapd-V1.0-java turbine [apex30]
+[ 84% 59509/70835] //hardware/interfaces/wifi/1.2:android.hardware.wifi-V1.2-java javac [apex30]
+[ 84% 59510/70835] //hardware/interfaces/wifi/1.3:android.hardware.wifi-V1.3-java javac [apex30]
+[ 84% 59511/70835] //hardware/interfaces/wifi/hostapd/1.0:android.hardware.wifi.hostapd-V1.0-java for turbine [apex30]
+[ 84% 59512/70835] //hardware/interfaces/wifi/1.5:android.hardware.wifi-V1.5-java turbine [apex30]
+[ 84% 59513/70835] //hardware/interfaces/wifi/1.5:android.hardware.wifi-V1.5-java for turbine [apex30]
+[ 84% 59514/70835] //hardware/interfaces/wifi/hostapd/1.1:android.hardware.wifi.hostapd-V1.1-java turbine [apex30]
+[ 84% 59515/70835] //hardware/interfaces/wifi/hostapd/1.1:android.hardware.wifi.hostapd-V1.1-java for turbine [apex30]
+[ 84% 59516/70835] //hardware/interfaces/wifi/hostapd/1.0:android.hardware.wifi.hostapd-V1.0-java javac [apex30]
+[ 84% 59517/70835] //hardware/interfaces/wifi/1.4:android.hardware.wifi-V1.4-java javac [apex30]
+[ 84% 59518/70835] //hardware/interfaces/wifi/hostapd/1.2:android.hardware.wifi.hostapd-V1.2-java turbine [apex30]
+[ 84% 59519/70835] //hardware/interfaces/wifi/hostapd/1.2:android.hardware.wifi.hostapd-V1.2-java for turbine [apex30]
+[ 84% 59520/70835] //hardware/interfaces/wifi/1.5:android.hardware.wifi-V1.5-java javac [apex30]
+[ 84% 59521/70835] //hardware/interfaces/wifi/hostapd/1.1:android.hardware.wifi.hostapd-V1.1-java javac [apex30]
+[ 84% 59522/70835] //hardware/interfaces/wifi/hostapd/1.3:android.hardware.wifi.hostapd-V1.3-java turbine [apex30]
+[ 84% 59523/70835] //hardware/interfaces/wifi/hostapd/1.3:android.hardware.wifi.hostapd-V1.3-java for turbine [apex30]
+[ 84% 59524/70835] //hardware/interfaces/wifi/hostapd/1.2:android.hardware.wifi.hostapd-V1.2-java javac [apex30]
+[ 84% 59525/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java turbine [apex30]
+[ 84% 59526/70835] //hardware/interfaces/wifi/supplicant/1.1:android.hardware.wifi.supplicant-V1.1-java for turbine [apex30]
+[ 84% 59527/70835] //hardware/interfaces/wifi/hostapd/1.3:android.hardware.wifi.hostapd-V1.3-java javac [apex30]
+== STATS 18:44:07Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   93G   53G  64% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4397        3543          52        8047       11258
+Mem:           15988        3774        3657          52        8556       11881
 Swap:              0           0           0
