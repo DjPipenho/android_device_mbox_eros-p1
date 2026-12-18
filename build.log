@@ -77508,9 +77508,521 @@ Missing class javax.annotation.concurrent.ThreadSafe (referenced from: com.andro
 [ 99% 70581/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller for javac
 [ 99% 70582/70835] Copy: out/target/common/obj/APPS/PackageInstaller_intermediates/classes.jar
 [ 99% 70583/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PackageInstaller_intermediates/classes.jar
-== STATS 19:41:56Z
+[ 99% 70584/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller r8
+[ 99% 70585/70835] Copy: out/target/common/obj/APPS/PackageInstaller_intermediates/proguard_dictionary
+[ 99% 70586/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PackageInstaller_intermediates/proguard_dictionary
+[ 99% 70587/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/PackageInstaller_intermediates/proguard_usage.zip
+[ 99% 70588/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller align
+[ 99% 70589/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/PackageInstaller/PackageInstaller/android_common/PackageInstaller-unsigned.apk out/soong/.intermediates/frameworks/base/packages/PackageInstaller/PackageInstaller/android_common/aligned/PackageInstaller.jar out/soong/.intermediates/frameworks/base/packages/PackageInstaller/PackageInstaller/android_common/package-res.apk
+[ 99% 70590/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller signapk
+[ 99% 70591/70835] Copy: out/target/product/eros-p1/obj/APPS/PackageInstaller_intermediates/package.apk
+[ 99% 70592/70835] Install: out/target/product/eros-p1/system/priv-app/PackageInstaller/PackageInstaller.apk
+[ 99% 70593/70835] //frameworks/base/boot:platform-bootclasspath dexpreopt boot jars arm
+[ 99% 70594/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-core-icu4j.oat
+[ 99% 70595/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-core-icu4j.art
+[ 99% 70596/70835] Copy: out/target/product/eros-p1/system/framework/boot-core-icu4j.vdex
+[ 99% 70597/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-ext.art
+[ 99% 70598/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-core-icu4j.vdex -> ../boot-core-icu4j.vdex
+[ 99% 70599/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-ext.oat
+[ 99% 70600/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-framework-graphics.art
+[ 99% 70601/70835] Copy: out/target/product/eros-p1/system/framework/boot-ext.vdex
+[ 99% 70602/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-framework-graphics.oat
+[ 99% 70603/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-ext.vdex -> ../boot-ext.vdex
+[ 99% 70604/70835] Copy: out/target/product/eros-p1/system/framework/boot-framework-graphics.vdex
+[ 99% 70605/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-framework.oat
+[ 99% 70606/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-framework-graphics.vdex -> ../boot-framework-graphics.vdex
+[ 99% 70607/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-ext.oat
+[ 99% 70608/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-framework-graphics.oat
+[ 99% 70609/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-telephony-common.oat
+[ 99% 70610/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-voip-common.oat
+[ 99% 70611/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-ims-common.oat
+[ 99% 70612/70835] Copy: out/target/product/eros-p1/symbols/system/framework/arm/boot-core-icu4j.oat
+[ 99% 70613/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-framework.oat
+[ 99% 70614/70835] target Prebuilt: dexpreopt_bootjar.boot_arm (out/target/product/eros-p1/obj/ETC/dexpreopt_bootjar.boot_arm_intermediates/boot-framework.art)
+[ 99% 70615/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-telephony-common.oat
+[ 99% 70616/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-telephony-common.art
+[ 99% 70617/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-voip-common.oat
+[ 99% 70618/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-voip-common.art
+[ 99% 70619/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-ims-common.art
+[ 99% 70620/70835] Copy: out/target/product/eros-p1/system/framework/boot-framework.vdex
+[ 99% 70621/70835] Copy: out/target/product/eros-p1/system/framework/arm/boot-ims-common.oat
+[ 99% 70622/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-framework.vdex -> ../boot-framework.vdex
+[ 99% 70623/70835] Copy: out/target/product/eros-p1/system/framework/boot-telephony-common.vdex
+[ 99% 70624/70835] Copy: out/target/product/eros-p1/system/framework/boot-voip-common.vdex
+[ 99% 70625/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-telephony-common.vdex -> ../boot-telephony-common.vdex
+[ 99% 70626/70835] Copy: out/target/product/eros-p1/system/framework/boot-ims-common.vdex
+[ 99% 70627/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-voip-common.vdex -> ../boot-voip-common.vdex
+[ 99% 70628/70835] Symlink: out/target/product/eros-p1/system/framework/arm/boot-ims-common.vdex -> ../boot-ims-common.vdex
+[ 99% 70629/70835] Install: out/target/product/eros-p1/system/framework/arm/boot-framework.art
+[ 99% 70630/70835] Install: out/target/product/eros-p1/system/framework/ext.jar
+[ 99% 70631/70835] Install: out/target/product/eros-p1/system/framework/framework-graphics.jar
+[ 99% 70632/70835] Install: out/target/product/eros-p1/system/framework/ims-common.jar
+[ 99% 70633/70835] Install: out/target/product/eros-p1/system/framework/telephony-common.jar
+[ 99% 70634/70835] Install: out/target/product/eros-p1/system/framework/voip-common.jar
+[ 99% 70635/70835] vendor_am dexpreopt
+[ 99% 70636/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation dexpreopt
+[ 99% 70637/70835] Install: out/target/product/eros-p1/vendor/framework/vendor_am.jar
+[ 99% 70638/70835] Copy: out/target/product/eros-p1/system/priv-app/BackupRestoreConfirmation/oat/arm/BackupRestoreConfirmation.odex
+[ 99% 70639/70835] Copy: out/target/product/eros-p1/system/priv-app/BackupRestoreConfirmation/oat/arm/BackupRestoreConfirmation.vdex
+[ 99% 70640/70835] build out/target/product/eros-p1/obj/NOTICE_VENDOR.txt
+[ 99% 70641/70835] build out/target/product/eros-p1/obj/NOTICE_VENDOR.xml.gz
+[ 99% 70642/70835] build out/target/product/eros-p1/vendor/etc/NOTICE.xml.gz
+[ 99% 70643/70835] Installed file list: out/target/product/eros-p1/installed-files-vendor.txt
+[ 99% 70644/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager dexpreopt
+[ 99% 70645/70835] Copy: out/target/product/eros-p1/system/app/CompanionDeviceManager/oat/arm/CompanionDeviceManager.odex
+[ 99% 70646/70835] Copy: out/target/product/eros-p1/system/app/CompanionDeviceManager/oat/arm/CompanionDeviceManager.vdex
+[ 99% 70647/70835] Target vendor fs image: out/target/product/eros-p1/vendor.img
+[ 99% 70648/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService dexpreopt
+[ 99% 70649/70835] Copy: out/target/product/eros-p1/system/priv-app/DynamicSystemInstallationService/oat/arm/DynamicSystemInstallationService.odex
+[ 99% 70650/70835] Copy: out/target/product/eros-p1/system/priv-app/DynamicSystemInstallationService/oat/arm/DynamicSystemInstallationService.vdex
+[ 99% 70651/70835] //frameworks/base/services:services d8
+[ 99% 70652/70835] //frameworks/base/packages/ExtShared:ExtShared dexpreopt
+[ 99% 70653/70835] Copy: out/target/product/eros-p1/system/app/ExtShared/oat/arm/ExtShared.odex
+[ 99% 70654/70835] Copy: out/target/product/eros-p1/system/app/ExtShared/oat/arm/ExtShared.vdex
+[ 99% 70655/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider dexpreopt
+[ 99% 70656/70835] Copy: out/target/product/eros-p1/system/priv-app/ExternalStorageProvider/oat/arm/ExternalStorageProvider.odex
+[ 99% 70657/70835] Copy: out/target/product/eros-p1/system/priv-app/ExternalStorageProvider/oat/arm/ExternalStorageProvider.vdex
+[ 99% 70658/70835] //frameworks/base/packages/FusedLocation:FusedLocation dexpreopt
+[ 99% 70659/70835] Copy: out/target/product/eros-p1/system/priv-app/FusedLocation/oat/arm/FusedLocation.odex
+[ 99% 70660/70835] Copy: out/target/product/eros-p1/system/priv-app/FusedLocation/oat/arm/FusedLocation.vdex
+[ 99% 70661/70835] //frameworks/base/packages/InputDevices:InputDevices dexpreopt
+[ 99% 70662/70835] Copy: out/target/product/eros-p1/system/priv-app/InputDevices/oat/arm/InputDevices.odex
+[ 99% 70663/70835] Copy: out/target/product/eros-p1/system/priv-app/InputDevices/oat/arm/InputDevices.vdex
+[ 99% 70664/70835] //frameworks/base/packages/LocalTransport:LocalTransport dexpreopt
+[ 99% 70665/70835] Copy: out/target/product/eros-p1/system/priv-app/LocalTransport/oat/arm/LocalTransport.odex
+[ 99% 70666/70835] Copy: out/target/product/eros-p1/system/priv-app/LocalTransport/oat/arm/LocalTransport.vdex
+[ 99% 70667/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy dexpreopt
+[ 99% 70668/70835] Copy: out/target/product/eros-p1/system/priv-app/MediaProviderLegacy/oat/arm/MediaProviderLegacy.odex
+[ 99% 70669/70835] Copy: out/target/product/eros-p1/system/priv-app/MediaProviderLegacy/oat/arm/MediaProviderLegacy.vdex
+[ 99% 70670/70835] //packages/modules/NetworkStack:NetworkStack dexpreopt
+[ 99% 70671/70835] Copy: out/target/product/eros-p1/system/priv-app/NetworkStack/oat/arm/NetworkStack.odex
+[ 99% 70672/70835] Copy: out/target/product/eros-p1/system/priv-app/NetworkStack/oat/arm/NetworkStack.vdex
+[ 99% 70673/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor dexpreopt
+[ 99% 70674/70835] Copy: out/target/product/eros-p1/system/app/PacProcessor/oat/arm/PacProcessor.odex
+[ 99% 70675/70835] Copy: out/target/product/eros-p1/system/app/PacProcessor/oat/arm/PacProcessor.vdex
+[ 99% 70676/70835] //frameworks/base/packages/SystemUI:SystemUI-core kapt
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines_android/android_common/turbine-combined/kotlinx_coroutines_android.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/lottie/lottie/android_common/turbine-combined/lottie.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/libs/WindowManager/Shell/WindowManager-Shell/android_common/combined/WindowManager-Shell.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SettingsLib/SettingsLib/android_common/turbine-combined/SettingsLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/animation/SystemUIAnimationLib/android_common/turbine-combined/SystemUIAnimationLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/monet/monet/android_common/turbine-combined/monet.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/plugin/SystemUIPluginLib/android_common/turbine-combined/SystemUIPluginLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/shared/SystemUISharedLib/android_common/turbine-combined/SystemUISharedLib.jar: warning: library has Kotlin runtime bundled into it
+warning: /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/packages/SystemUI/src/com/android/systemui/dagger/GlobalRootComponent.java:34: warning: [Dagger/DuplicateBindings] com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is bound multiple times:
+public interface GlobalRootComponent {
+       ^
+      @Inject com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment(com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory, com.android.systemui.statusbar.phone.ongoingcall.OngoingCallController, com.android.systemui.statusbar.events.SystemStatusAnimationScheduler, com.android.systemui.statusbar.phone.StatusBarLocationPublisher, com.android.systemui.statusbar.phone.NotificationIconAreaController, com.android.systemui.statusbar.phone.panelstate.PanelExpansionStateManager, com.android.systemui.flags.FeatureFlags, com.android.systemui.statusbar.phone.StatusBarIconController, com.android.systemui.statusbar.phone.StatusBarHideIconsForBouncerManager, com.android.systemui.statusbar.policy.KeyguardStateController, com.android.systemui.statusbar.phone.NotificationPanelViewController, com.android.systemui.statusbar.connectivity.NetworkController, com.android.systemui.plugins.statusbar.StatusBarStateController, com.android.systemui.statusbar.CommandQueue, com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragmentLogger, com.android.systemui.statusbar.OperatorNameViewController.Factory) [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory.create(collapsedStatusBarFragment) [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  This condition was never validated before, and will soon be an error. See https://dagger.dev/conflicting-inject.
+      com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is injected at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentModule.providePhoneStatusBarView(collapsedStatusBarFragment)
+      @com.android.systemui.dagger.qualifiers.RootView com.android.systemui.statusbar.phone.PhoneStatusBarView is requested at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarView() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  The following other entry points also depend on it:
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getBatteryMeterViewController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarViewController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getHeadsUpAppearanceController() [com.android.systemui.dagger.GlobalRootComponent → com.android.systemui.dagger.SysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+warning: /home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/packages/SystemUI/src/com/android/systemui/tv/TvGlobalRootComponent.java:36: warning: [Dagger/DuplicateBindings] com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is bound multiple times:
+public interface TvGlobalRootComponent extends GlobalRootComponent {
+       ^
+      @Inject com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment(com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory, com.android.systemui.statusbar.phone.ongoingcall.OngoingCallController, com.android.systemui.statusbar.events.SystemStatusAnimationScheduler, com.android.systemui.statusbar.phone.StatusBarLocationPublisher, com.android.systemui.statusbar.phone.NotificationIconAreaController, com.android.systemui.statusbar.phone.panelstate.PanelExpansionStateManager, com.android.systemui.flags.FeatureFlags, com.android.systemui.statusbar.phone.StatusBarIconController, com.android.systemui.statusbar.phone.StatusBarHideIconsForBouncerManager, com.android.systemui.statusbar.policy.KeyguardStateController, com.android.systemui.statusbar.phone.NotificationPanelViewController, com.android.systemui.statusbar.connectivity.NetworkController, com.android.systemui.plugins.statusbar.StatusBarStateController, com.android.systemui.statusbar.CommandQueue, com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragmentLogger, com.android.systemui.statusbar.OperatorNameViewController.Factory) [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.Factory.create(collapsedStatusBarFragment) [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  This condition was never validated before, and will soon be an error. See https://dagger.dev/conflicting-inject.
+      com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment is injected at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentModule.providePhoneStatusBarView(collapsedStatusBarFragment)
+      @com.android.systemui.dagger.qualifiers.RootView com.android.systemui.statusbar.phone.PhoneStatusBarView is requested at
+          com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarView() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+  The following other entry points also depend on it:
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getBatteryMeterViewController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getPhoneStatusBarViewController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+      com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent.getHeadsUpAppearanceController() [com.android.systemui.tv.TvGlobalRootComponent → com.android.systemui.tv.TvSysUIComponent → com.android.systemui.statusbar.phone.dagger.StatusBarComponent → com.android.systemui.statusbar.phone.fragment.dagger.StatusBarFragmentComponent]
+[ 99% 70677/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler dexpreopt
+[ 99% 70678/70835] Copy: out/target/product/eros-p1/system/app/PrintSpooler/oat/arm/PrintSpooler.odex
+[ 99% 70679/70835] Copy: out/target/product/eros-p1/system/app/PrintSpooler/oat/arm/PrintSpooler.vdex
+[ 99% 70680/70835] //frameworks/base/packages/services/Proxy:ProxyHandler dexpreopt
+[ 99% 70681/70835] Copy: out/target/product/eros-p1/system/priv-app/ProxyHandler/oat/arm/ProxyHandler.odex
+[ 99% 70682/70835] Copy: out/target/product/eros-p1/system/priv-app/ProxyHandler/oat/arm/ProxyHandler.vdex
+[ 99% 70683/70835] //frameworks/base/packages/PackageInstaller:PackageInstaller dexpreopt
+[ 99% 70684/70835] Copy: out/target/product/eros-p1/system/priv-app/PackageInstaller/oat/arm/PackageInstaller.odex
+[ 99% 70685/70835] Copy: out/target/product/eros-p1/system/priv-app/PackageInstaller/oat/arm/PackageInstaller.vdex
+[ 99% 70686/70835] //frameworks/base/packages/SettingsProvider:SettingsProvider dexpreopt
+[ 99% 70687/70835] Copy: out/target/product/eros-p1/system/priv-app/SettingsProvider/oat/arm/SettingsProvider.odex
+[ 99% 70688/70835] Copy: out/target/product/eros-p1/system/priv-app/SettingsProvider/oat/arm/SettingsProvider.vdex
+[ 99% 70689/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup dexpreopt
+[ 99% 70690/70835] Copy: out/target/product/eros-p1/system/priv-app/SharedStorageBackup/oat/arm/SharedStorageBackup.odex
+[ 99% 70691/70835] Copy: out/target/product/eros-p1/system/priv-app/SharedStorageBackup/oat/arm/SharedStorageBackup.vdex
+[ 99% 70692/70835] //frameworks/base/packages/Shell:Shell dexpreopt
+[ 99% 70693/70835] Copy: out/target/product/eros-p1/system/priv-app/Shell/oat/arm/Shell.odex
+[ 99% 70694/70835] Copy: out/target/product/eros-p1/system/priv-app/Shell/oat/arm/Shell.vdex
+[ 99% 70695/70835] //frameworks/base/packages/SoundPicker:SoundPicker dexpreopt
+[ 99% 70696/70835] Copy: out/target/product/eros-p1/system/priv-app/SoundPicker/oat/arm/SoundPicker.odex
+[ 99% 70697/70835] Copy: out/target/product/eros-p1/system/priv-app/SoundPicker/oat/arm/SoundPicker.vdex
+[ 99% 70698/70835] //device/google/atv/FrameworkPackageStubs:TvFrameworkPackageStubs dexpreopt
+[ 99% 70699/70835] Copy: out/target/product/eros-p1/system/system_ext/app/TvFrameworkPackageStubs/oat/arm/TvFrameworkPackageStubs.odex
+[ 99% 70700/70835] Copy: out/target/product/eros-p1/system/system_ext/app/TvFrameworkPackageStubs/oat/arm/TvFrameworkPackageStubs.vdex
+[ 99% 70701/70835] //frameworks/base/packages/StatementService:StatementService dexpreopt
+[ 99% 70702/70835] Copy: out/target/product/eros-p1/system/priv-app/StatementService/oat/arm/StatementService.odex
+[ 99% 70703/70835] Copy: out/target/product/eros-p1/system/priv-app/StatementService/oat/arm/StatementService.vdex
+[ 99% 70704/70835] //frameworks/base/packages/VpnDialogs:VpnDialogs dexpreopt
+[ 99% 70705/70835] Copy: out/target/product/eros-p1/system/priv-app/VpnDialogs/oat/arm/VpnDialogs.odex
+[ 99% 70706/70835] Copy: out/target/product/eros-p1/system/priv-app/VpnDialogs/oat/arm/VpnDialogs.vdex
+[ 99% 70707/70835] //frameworks/base/packages/WallpaperBackup:WallpaperBackup dexpreopt
+[ 99% 70708/70835] Copy: out/target/product/eros-p1/system/app/WallpaperBackup/oat/arm/WallpaperBackup.odex
+[ 99% 70709/70835] Copy: out/target/product/eros-p1/system/app/WallpaperBackup/oat/arm/WallpaperBackup.vdex
+[ 99% 70710/70835] //frameworks/base/cmds/abx:abx dexpreopt
+[ 99% 70711/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/abx.odex
+[ 99% 70712/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/abx.vdex
+[ 99% 70713/70835] //frameworks/base/cmds/am:am dexpreopt
+[ 99% 70714/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/am.odex
+[ 99% 70715/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/am.vdex
+[ 99% 70716/70835] //system/libhidl/transport/base/1.0:android.hidl.base-V1.0-java dexpreopt
+[ 99% 70717/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.hidl.base-V1.0-java.odex
+[ 99% 70718/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.hidl.base-V1.0-java.vdex
+[ 99% 70719/70835] //system/libhidl/transport/manager/1.0:android.hidl.manager-V1.0-java dexpreopt
+[ 99% 70720/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.hidl.manager-V1.0-java.odex
+[ 99% 70721/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.hidl.manager-V1.0-java.vdex
+[ 99% 70722/70835] //frameworks/base/test-base:android.test.base dexpreopt
+[ 99% 70723/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.base.odex
+[ 99% 70724/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.base.vdex
+[ 99% 70725/70835] //frameworks/base/test-mock:android.test.mock dexpreopt
+[ 99% 70726/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.mock.odex
+[ 99% 70727/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.mock.vdex
+[ 99% 70728/70835] //frameworks/base/test-runner:android.test.runner dexpreopt
+[ 99% 70729/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.runner.odex
+[ 99% 70730/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/android.test.runner.vdex
+[ 99% 70731/70835] //frameworks/base/cmds/appwidget:appwidget dexpreopt
+[ 99% 70732/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/appwidget.odex
+[ 99% 70733/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/appwidget.vdex
+[ 99% 70734/70835] //frameworks/base/cmds/bmgr:bmgr dexpreopt
+[ 99% 70735/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/bmgr.odex
+[ 99% 70736/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/bmgr.vdex
+[ 99% 70737/70835] //frameworks/base/cmds/bu:bu dexpreopt
+[ 99% 70738/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/bu.odex
+[ 99% 70739/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/bu.vdex
+[ 99% 70740/70835] //frameworks/base/libs/usb:com.android.future.usb.accessory dexpreopt
+[ 99% 70741/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.future.usb.accessory.odex
+[ 99% 70742/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.future.usb.accessory.vdex
+[ 99% 70743/70835] //frameworks/base/location/lib:com.android.location.provider dexpreopt
+[ 99% 70744/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.location.provider.odex
+[ 99% 70745/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.location.provider.vdex
+[ 99% 70746/70835] //frameworks/base/media/lib/remotedisplay:com.android.media.remotedisplay dexpreopt
+[ 99% 70747/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.media.remotedisplay.odex
+[ 99% 70748/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.media.remotedisplay.vdex
+[ 99% 70749/70835] //frameworks/base/media/lib/signer:com.android.mediadrm.signer dexpreopt
+[ 99% 70750/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.mediadrm.signer.odex
+[ 99% 70751/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/com.android.mediadrm.signer.vdex
+[ 99% 70752/70835] //frameworks/base/cmds/content:content dexpreopt
+[ 99% 70753/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/content.odex
+[ 99% 70754/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/content.vdex
+[ 99% 70755/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd dexpreopt
+[ 99% 70756/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/incident-helper-cmd.odex
+[ 99% 70757/70835] //frameworks/base/cmds/hid:hid dexpreopt
+[ 99% 70758/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/incident-helper-cmd.vdex
+[ 99% 70759/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/hid.odex
+[ 99% 70760/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/hid.vdex
+[ 99% 70761/70835] //frameworks/base/obex:javax.obex dexpreopt
+[ 99% 70762/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/javax.obex.odex
+[ 99% 70763/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/javax.obex.vdex
+[ 99% 70764/70835] //frameworks/base/cmds/locksettings:locksettings dexpreopt
+[ 99% 70765/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/locksettings.odex
+[ 99% 70766/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/locksettings.vdex
+[ 99% 70767/70835] //frameworks/base/services:services align
+[ 99% 70768/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/services_intermediates/javalib.jar
+[ 99% 70769/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/services_intermediates/javalib.jar
+[ 99% 70770/70835] Install: out/target/product/eros-p1/system/framework/services.jar
+[ 99% 70771/70835] //external/apache-http:org.apache.http.legacy dexpreopt
+[ 99% 70772/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/org.apache.http.legacy.odex
+[ 99% 70773/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/org.apache.http.legacy.vdex
+[ 99% 70774/70835] Copy: out/target/product/eros-p1/system/framework/org.apache.http.legacy.jar.prof
+[ 99% 70775/70835] //frameworks/base/cmds/requestsync:requestsync dexpreopt
+[ 99% 70776/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/requestsync.odex
+[ 99% 70777/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/requestsync.vdex
+[ 99% 70778/70835] //frameworks/base/services:services-platform-compat-config Extract compat/compat_config.xml and install it
+[ 99% 70779/70835] target Prebuilt: services-platform-compat-config (out/target/product/eros-p1/obj/ETC/services-platform-compat-config_intermediates/services-platform-compat-config)
+[ 99% 70780/70835] Install: out/target/product/eros-p1/system/etc/compatconfig/services-platform-compat-config.xml
+[ 99% 70781/70835] Install: out/target/product/eros-p1/system/framework/framework.jar
+[ 99% 70782/70835] //frameworks/base/cmds/svc:svc dexpreopt
+[ 99% 70783/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/svc.odex
+[ 99% 70784/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/svc.vdex
+[ 99% 70785/70835] //frameworks/base/cmds/sm:sm dexpreopt
+[ 99% 70786/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/sm.odex
+[ 99% 70787/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/sm.vdex
+[ 99% 70788/70835] //frameworks/base/cmds/telecom:telecom dexpreopt
+[ 99% 70789/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/telecom.odex
+[ 99% 70790/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/telecom.vdex
+[ 99% 70791/70835] //frameworks/base/cmds/uiautomator/cmds/uiautomator:uiautomator dexpreopt
+[ 99% 70792/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/uiautomator.odex
+[ 99% 70793/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/uiautomator.vdex
+[ 99% 70794/70835] //frameworks/base/cmds/uinput:uinput dexpreopt
+[ 99% 70795/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/uinput.vdex
+[ 99% 70796/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/uinput.odex
+[ 99% 70797/70835] //frameworks/base/services:services dexpreopt
+[ 99% 70798/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/services.art
+[ 99% 70799/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/services.vdex
+[ 99% 70800/70835] Copy: out/target/product/eros-p1/system/framework/services.jar.bprof
+[ 99% 70801/70835] Copy: out/target/product/eros-p1/system/framework/services.jar.prof
+[ 99% 70802/70835] Copy: out/target/product/eros-p1/system/framework/oat/arm/services.odex
+[ 99% 70803/70835] //frameworks/base/packages/SystemUI:SystemUI-core kotlinc
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+warning: some JAR files in the classpath have the Kotlin Runtime library bundled into them. This may cause difficult to debug problems if there's a different version of the Kotlin Runtime library in the classpath. Consider removing these libraries from the classpath
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines/android_common/turbine-combined/kotlinx_coroutines.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/kotlinx.coroutines/kotlinx_coroutines_android/android_common/turbine-combined/kotlinx_coroutines_android.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/external/lottie/lottie/android_common/turbine-combined/lottie.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/libs/WindowManager/Shell/WindowManager-Shell/android_common/combined/WindowManager-Shell.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SettingsLib/SettingsLib/android_common/turbine-combined/SettingsLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/animation/SystemUIAnimationLib/android_common/turbine-combined/SystemUIAnimationLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/monet/monet/android_common/turbine-combined/monet.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/plugin/SystemUIPluginLib/android_common/turbine-combined/SystemUIPluginLib.jar: warning: library has Kotlin runtime bundled into it
+out/soong/.intermediates/frameworks/base/packages/SystemUI/shared/SystemUISharedLib/android_common/turbine-combined/SystemUISharedLib.jar: warning: library has Kotlin runtime bundled into it
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/AuthRippleController.kt:211:31: warning: 'getRealMetrics(DisplayMetrics!): Unit' is deprecated. Deprecated in Java
+        sysuiContext.display?.getRealMetrics(displayMetrics)
+                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:30:37: warning: 'FingerprintManager' is deprecated. Deprecated in Java
+import android.hardware.fingerprint.FingerprintManager
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:64:25: warning: 'FingerprintManager' is deprecated. Deprecated in Java
+    fingerprintManager: FingerprintManager?,
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/biometrics/SidefpsController.kt:120:36: warning: 'TYPE_SYSTEM_ERROR: Int' is deprecated. Deprecated in Java
+        WindowManager.LayoutParams.TYPE_SYSTEM_ERROR,
+                                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlActionCoordinatorImpl.kt:62:61: warning: 'VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java
+    private val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlActionCoordinatorImpl.kt:152:53: warning: 'ACTION_CLOSE_SYSTEM_DIALOGS: String' is deprecated. Deprecated in Java
+                context.sendBroadcast(Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS))
+                                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlViewHolder.kt:257:72: warning: unnecessary non-null assertion (!!) on a non-null receiver of type Behavior
+        val behavior = if (existingBehavior == null || existingBehavior!!::class != clazz) {
+                                                                       ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlsUiControllerImpl.kt:212:33: warning: parameter 'items' is never used
+    private fun showSeedingView(items: List<SelectionItem>) {
+                                ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ControlsUiControllerImpl.kt:219:38: warning: parameter 'items' is never used
+    private fun showInitialSetupView(items: List<SelectionItem>) {
+                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/DetailDialog.kt:135:34: warning: parameter 'v' is never used, could be renamed to _
+            setOnClickListener { v: View ->
+                                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/DetailDialog.kt:140:53: warning: 'ACTION_CLOSE_SYSTEM_DIALOGS: String' is deprecated. Deprecated in Java
+                context.sendBroadcast(Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS))
+                                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/StatusBehavior.kt:78:61: warning: 'ACTION_CLOSE_SYSTEM_DIALOGS: String' is deprecated. Deprecated in Java
+                        context.sendBroadcast(Intent(Intent.ACTION_CLOSE_SYSTEM_DIALOGS))
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ThumbnailBehavior.kt:61:45: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+        shadowColor = cvh.context.resources.getColor(R.color.control_thumbnail_shadow_color)
+                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/controls/ui/ThumbnailBehavior.kt:89:26: warning: 'getColor(Int): Int' is deprecated. Deprecated in Java
+                        .getColor(R.color.control_thumbnail_tint), BlendMode.LUMINOSITY))
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaCarouselController.kt:403:22: warning: the lambda expression is unused. If you mean a block, you can use 'run { ... }'
+                } ?: {
+                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaCarouselController.kt:837:13: warning: parameter 'index' is never used, could be renamed to _
+            index, it ->
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaCarouselScrollHandler.kt:576:13: warning: name shadowed: destIndex
+        val destIndex = Math.min(mediaContent.getChildCount() - 1, destIndex)
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataFilter.kt:141:49: warning: destructured parameter 'key' is never used
+        val activeMedia = userEntries.filter { (key, value) -> value.active }
+                                                ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataFilter.kt:206:37: warning: parameter 'id' is never used
+    internal fun handleUserSwitched(id: Int) {
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:560:21: warning: the value 'artWorkIcon.bitmap' assigned to 'var artworkBitmap: Bitmap? defined in com.android.systemui.media.MediaDataManager.loadMediaDataInBg' is never used
+                    artworkBitmap = artWorkIcon.bitmap
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:646:89: warning: right operand of elvis operator (?:) is useless if it is null
+        val isPlaying = mediaController.playbackState?.let { isPlayingState(it.state) } ?: null
+                                                                                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:708:26: warning: parameter 'info' is never used, could be renamed to _
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:708:32: warning: name shadowed: source
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:708:32: warning: parameter 'source' is never used, could be renamed to _
+                decoder, info, source -> decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDataManager.kt:780:75: warning: unnecessary safe call on a non-null receiver of type MediaData?
+        if (useMediaResumption && removed?.resumeAction != null && removed?.isLocalSession()) {
+                                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:78:35: warning: unnecessary safe call on a non-null receiver of type MediaDeviceManager.Entry?
+        if (entry == null || entry?.token != data.token) {
+                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:164:18: warning: parameter 'fd' is never used
+        fun dump(fd: FileDescriptor, pw: PrintWriter, args: Array<String>) {
+                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaDeviceManager.kt:164:55: warning: parameter 'args' is never used
+        fun dump(fd: FileDescriptor, pw: PrintWriter, args: Array<String>) {
+                                                      ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaResumeListener.kt:208:57: warning: unnecessary non-null assertion (!!) on a non-null receiver of type List<ResolveInfo!>
+                        tryUpdateResumptionList(key, inf!!.get(0).componentInfo.componentName)
+                                                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/MediaSessionBasedFilter.kt:132:83: warning: unnecessary safe call on a non-null receiver of type MediaController?
+                Log.d(TAG, "filtering key=$key local=${data.token} remote=${remote?.sessionToken}")
+                                                                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/media/SeekBarViewModel.kt:229:39: warning: elvis operator (?:) always returns the left operand of non-nullable type Int
+        val duration = _data.duration ?: -1
+                                      ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/AutoAddTracker.kt:124:25: warning: name shadowed: tiles
+                    val tiles = synchronized(autoAdded) {
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/FooterActionsView.kt:152:26: warning: 'setColorFilter(Int, PorterDuff.Mode!): Unit' is deprecated. Deprecated in Java
+            pictureToSet.setColorFilter(
+                         ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/tileimpl/QSTileViewImpl.kt:272:19: warning: parameter 'v' is never used, could be renamed to _
+                { v: View? -> tile.click(this) },
+                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/qs/tileimpl/QSTileViewImpl.kt:273:19: warning: parameter 'view' is never used, could be renamed to _
+                { view: View? ->
+                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/sensorprivacy/SensorUseDialog.kt:24:54: warning: 'FLAG_SHOW_WHEN_LOCKED: Int' is deprecated. Deprecated in Java
+        window!!.addFlags(WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED)
+                                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/LockscreenShadeTransitionController.kt:472:32: warning: 'getter for userId: Int' is deprecated. Deprecated in Java
+            userId = entry.sbn.userId
+                               ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/LockscreenShadeTransitionController.kt:715:13: warning: variable 'x' is never used
+        val x = event.x
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:24:29: warning: 'Allocation' is deprecated. Deprecated in Java
+import android.renderscript.Allocation
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:25:29: warning: 'Element' is deprecated. Deprecated in Java
+import android.renderscript.Element
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:26:29: warning: 'RenderScript' is deprecated. Deprecated in Java
+import android.renderscript.RenderScript
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:27:29: warning: 'ScriptIntrinsicBlur' is deprecated. Deprecated in Java
+import android.renderscript.ScriptIntrinsicBlur
+                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:50:28: warning: 'RenderScript' is deprecated. Deprecated in Java
+        val renderScript = RenderScript.create(context)
+                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:51:20: warning: 'ScriptIntrinsicBlur' is deprecated. Deprecated in Java
+        val blur = ScriptIntrinsicBlur.create(renderScript, Element.U8_4(renderScript))
+                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:51:61: warning: 'Element' is deprecated. Deprecated in Java
+        val blur = ScriptIntrinsicBlur.create(renderScript, Element.U8_4(renderScript))
+                                                            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:52:20: warning: 'Allocation' is deprecated. Deprecated in Java
+        var input: Allocation? = null
+                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:53:21: warning: 'Allocation' is deprecated. Deprecated in Java
+        var output: Allocation? = null
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:72:21: warning: 'Allocation' is deprecated. Deprecated in Java
+            input = Allocation.createFromBitmap(renderScript, inBitmap,
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:73:21: warning: 'Allocation' is deprecated. Deprecated in Java
+                    Allocation.MipmapControl.MIPMAP_NONE, Allocation.USAGE_GRAPHICS_TEXTURE)
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:73:59: warning: 'Allocation' is deprecated. Deprecated in Java
+                    Allocation.MipmapControl.MIPMAP_NONE, Allocation.USAGE_GRAPHICS_TEXTURE)
+                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/MediaArtworkProcessor.kt:74:22: warning: 'Allocation' is deprecated. Deprecated in Java
+            output = Allocation.createFromBitmap(renderScript, outBitmap)
+                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/ChargingRippleView.kt:78:38: warning: name shadowed: animator
+        animator.addUpdateListener { animator ->
+                                     ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/WiredChargingRippleController.kt:75:43: warning: 'TYPE_SYSTEM_OVERLAY: Int' is deprecated. Deprecated in Java
+        type = WindowManager.LayoutParams.TYPE_SYSTEM_OVERLAY
+                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/charging/WiredChargingRippleController.kt:171:25: warning: 'getRealMetrics(DisplayMetrics!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealMetrics(displayMetrics)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/MobileState.kt:113:60: warning: 'getter for isGsm: Boolean' is deprecated. Deprecated in Java
+        return signalStrength != null && !signalStrength!!.isGsm
+                                                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/MobileState.kt:223:21: warning: 'getter for isGsm: Boolean' is deprecated. Deprecated in Java
+            "isGsm=$isGsm," +
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/connectivity/WifiState.kt:30:34: warning: the corresponding parameter in the supertype 'ConnectivityState' is named 'other'. This may cause problems when calling this function with named arguments.
+    public override fun copyFrom(s: ConnectivityState) {
+                                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/PrivacyDotViewController.kt:235:28: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        tl.context.display.getRealSize(size)
+                           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/PrivacyDotViewController.kt:502:13: warning: the corresponding parameter in the supertype 'SystemStatusAnimationCallback' is named 'contentDescription'. This may cause problems when calling this function with named arguments.
+            contentDescr: String?
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/StatusEvent.kt:59:12: warning: 'setBackgroundDrawable(Drawable!): Unit' is deprecated. Deprecated in Java
+        iv.setBackgroundDrawable(ColorDrawable(Color.GREEN))
+           ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/SystemStatusAnimationScheduler.kt:194:21: warning: name shadowed: chipAnimator
+                val chipAnimator = ValueAnimator.ofFloat(1f, 0f)
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/events/SystemStatusAnimationScheduler.kt:205:21: warning: name shadowed: aSet2
+                val aSet2 = AnimatorSet()
+                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/NotificationLaunchAnimatorController.kt:54:13: warning: parameter 'ignored' is never used
+        set(ignored) {
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/NotificationWakeUpCoordinator.kt:334:56: warning: parameter 'linearDozeAmount' is never used
+    private fun overrideDozeAmountIfAnimatingScreenOff(linearDozeAmount: Float): Boolean {
+                                                       ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/notifcollection/NotifEvent.kt:96:18: warning: 'onRankingUpdate(NotificationListenerService.RankingMap!): Unit' is deprecated. Deprecated in Java
+        listener.onRankingUpdate(rankingMap)
+                 ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/render/NodeSpecBuilder.kt:42:13: warning: variable 'currentSection' is never used
+        var currentSection: NotifSection? = null
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/collection/render/NodeSpecBuilder.kt:58:17: warning: the value 'section' assigned to 'var currentSection: NotifSection? defined in com.android.systemui.statusbar.notification.collection.render.NodeSpecBuilder.buildNodeSpec.<anonymous>' is never used
+                currentSection = section
+                ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/people/PeopleNotificationIdentifier.kt:76:31: warning: name shadowed: type
+                    when (val type = upperBound(type, extractPersonTypeInfo(entry.sbn))) {
+                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/ForegroundServiceSectionController.kt:72:9: warning: parameter 'key' is never used
+        key: String,
+        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/ForegroundServiceSectionController.kt:79:13: warning: variable 'isAppCancel' is never used
+        val isAppCancel = reason == REASON_APP_CANCEL || reason == REASON_APP_CANCEL_ALL
+            ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/stack/NotificationSectionsManager.kt:118:75: warning: unchecked cast: View! to T
+        val inflated = layoutInflater.inflate(layoutResId, parent, false) as T
+                                                                          ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/NotificationsQSContainerController.kt:53:37: warning: 'getter for stableInsetBottom: Int' is deprecated. Deprecated in Java
+        bottomStableInsets = insets.stableInsetBottom
+                                    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:127:25: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealSize(point)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:167:25: warning: 'getRealSize(Point!): Unit' is deprecated. Deprecated in Java
+        context.display.getRealSize(point)
+                        ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBarContentInsetsProvider.kt:195:5: warning: '@JvmOverloads' annotation has no effect for methods without default arguments
+    @JvmOverloads
+    ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/UnlockedScreenOffAnimationController.kt:56:36: warning: 'constructor Handler()' is deprecated. Deprecated in Java
+    private val handler: Handler = Handler()
+                                   ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/UnlockedScreenOffAnimationController.kt:81:47: warning: no cast needed
+                    1f - (it.animatedFraction as Float),
+                                              ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/policy/DeviceControlsControllerImpl.kt:94:51: warning: 'CONTROLS_ENABLED: String' is deprecated. Deprecated in Java
+        if (secureSettings.getInt(Settings.Secure.CONTROLS_ENABLED, 1) == 0) {
+                                                  ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/tv/VpnStatusObserver.kt:43:24: warning: 'get(Class<T!>!): T!' is deprecated. Deprecated in Java
+            Dependency.get(SecurityController::class.java)
+                       ^
+frameworks/base/packages/SystemUI/src/com/android/systemui/util/kotlin/nullability.kt:29:1: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of functional types
+inline fun <T> Optional<T>.getOrNull(): T? = orElse(null)
+^
+[ 99% 70804/70835] //frameworks/base/packages/SystemUI:SystemUI-core javac
+[ 99% 70805/70835] //frameworks/base/packages/SystemUI:SystemUI-core for javac
+== STATS 19:44:58Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  105G   41G  73% /
+/dev/root       146G  106G   40G  73% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        7957         385          52        7645        7652
+Mem:           15988        3577        4499          52        7911       12031
 Swap:              0           0           0
