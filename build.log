@@ -73533,9 +73533,1322 @@ warning: macro replacement list should be enclosed in parentheses [bugprone-macr
 [ 94% 67238/70835] //frameworks/base:android-non-updatable.stubs.module_lib for javac
 [ 94% 67239/70835] //packages/modules/Permission/framework:framework-permission turbine [apex30]
 [ 94% 67240/70835] //frameworks/base:android_module_lib_stubs_current for javac
-== STATS 18:56:17Z
+[ 94% 67241/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.source metalava merged
+[ 94% 67242/70835] //frameworks/base/libs/hwui:framework-graphics.stubs turbine
+[ 94% 67243/70835] //frameworks/base/libs/hwui:framework-graphics.stubs for turbine
+[ 94% 67244/70835] //frameworks/base/libs/hwui:framework-graphics.stubs javac
+[ 94% 67245/70835] //art/compiler:libart-compiler link libart-compiler.so [apex31]
+[ 94% 67246/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libart-compiler.so
+[ 94% 67247/70835] //frameworks/base:android-non-updatable.stubs.module_lib d8
+[ 94% 67248/70835] //packages/modules/Permission/framework:framework-permission for turbine [apex30]
+[ 94% 67249/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/classes-header.jar
+[ 94% 67250/70835] //packages/modules/Permission/framework:framework-permission javac [apex30]
+[ 94% 67251/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-permission.com.android.permission_intermediates/classes.jar
+[ 94% 67252/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.source.module_lib metalava merged
+[ 94% 67253/70835] //packages/modules/Permission/framework:framework-permission d8 [apex30]
+[ 94% 67254/70835] //packages/modules/Permission/framework:framework-permission align [apex30]
+[ 94% 67255/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.module_lib turbine
+[ 94% 67256/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.module_lib for turbine
+[ 94% 67257/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.source.system metalava merged
+[ 94% 67258/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.system turbine
+[ 94% 67259/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.system for turbine
+[ 94% 67260/70835] //frameworks/base/libs/hwui:framework-graphics.stubs.system javac
+[ 94% 67261/70835] //packages/modules/Permission/framework:framework-permission.stubs.source metalava merged
+[ 94% 67262/70835] //packages/modules/Permission/framework:framework-permission.stubs.source.module_lib metalava merged
+[ 94% 67263/70835] //packages/modules/Permission/framework:framework-permission.stubs javac
+[ 94% 67264/70835] //packages/modules/Permission/framework:framework-permission.stubs turbine
+[ 94% 67265/70835] //packages/modules/Permission/framework:framework-permission.stubs for turbine
+[ 94% 67266/70835] //packages/modules/Permission/framework:framework-permission.stubs.module_lib turbine
+[ 94% 67267/70835] //packages/modules/Permission/framework:framework-permission.stubs.module_lib for turbine
+[ 94% 67268/70835] //packages/modules/Permission/framework:framework-permission.stubs d8
+warning: lstat out/soong/.intermediates/packages/modules/Permission/framework/framework-permission.stubs/android_common/dex/classes*.dex: file does not exist
+[ 94% 67269/70835] //art/perfetto_hprof:libperfetto_hprof strip libperfetto_hprof.so [apex31]
+[ 94% 67270/70835] target Prebuilt: libperfetto_hprof.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libperfetto_hprof.com.android.art_intermediates/libperfetto_hprof.so)
+[ 94% 67271/70835] //art/compiler:libart-compiler strip libart-compiler.so [apex31]
+[ 94% 67272/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libperfetto_hprof.so
+[ 94% 67273/70835] target Prebuilt: libart-compiler.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libart-compiler.com.android.art_intermediates/libart-compiler.so)
+[ 94% 67274/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libart-compiler.so
+[ 94% 67275/70835] //art/compiler:libart-compiler generate toc libart-compiler.so [apex31]
+[ 94% 67276/70835] //frameworks/av/services/mediaextractor:mediaextractor link mediaextractor
+[ 94% 67277/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mediaextractor
+[ 94% 67278/70835] //art/openjdkjvmti:libopenjdkjvmti link libopenjdkjvmti.so [apex31]
+[ 94% 67279/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libopenjdkjvmti.so
+[ 94% 67280/70835] //art/openjdkjvmti:libopenjdkjvmti strip libopenjdkjvmti.so [apex31]
+[ 94% 67281/70835] target Prebuilt: libopenjdkjvmti.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libopenjdkjvmti.com.android.art_intermediates/libopenjdkjvmti.so)
+[ 94% 67282/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libopenjdkjvmti.so
+[ 94% 67283/70835] //frameworks/av/services/mediaextractor:mediaextractor strip mediaextractor
+[ 94% 67284/70835] target Prebuilt: mediaextractor (out/target/product/eros-p1/obj/EXECUTABLES/mediaextractor_intermediates/mediaextractor)
+[ 94% 67285/70835] Install: out/target/product/eros-p1/system/bin/mediaextractor
+[ 94% 67286/70835] //frameworks/av/media/mediaserver:mediaserver link mediaserver
+[ 94% 67287/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mediaserver
+[ 94% 67288/70835] //frameworks/av/media/mediaserver:mediaserver strip mediaserver
+[ 94% 67289/70835] target Prebuilt: mediaserver (out/target/product/eros-p1/obj/EXECUTABLES/mediaserver_intermediates/mediaserver)
+[ 94% 67290/70835] Install: out/target/product/eros-p1/system/bin/mediaserver
+[ 94% 67291/70835] //packages/modules/Permission/framework:framework-permission.stubs.source.system metalava merged
+[ 94% 67292/70835] //packages/modules/Permission/framework:framework-permission.stubs.system turbine
+[ 94% 67293/70835] //packages/modules/Permission/framework:framework-permission.stubs.system for turbine
+[ 95% 67294/70835] //packages/modules/Permission/framework:framework-permission.stubs.system javac
+[ 95% 67295/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build turbine
+[ 95% 67296/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build for turbine
+[ 95% 67297/70835] //packages/modules/Permission/framework:framework-permission.stubs.system d8
+warning: lstat out/soong/.intermediates/packages/modules/Permission/framework/framework-permission.stubs.system/android_common/dex/classes*.dex: file does not exist
+[ 95% 67298/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.source metalava merged
+[ 95% 67299/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs turbine
+[ 95% 67300/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs for turbine
+[ 95% 67301/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs javac
+[ 95% 67302/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.source.module_lib metalava merged
+[ 95% 67303/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs d8
+warning: lstat out/soong/.intermediates/packages/modules/SdkExtensions/framework/framework-sdkextensions.stubs/android_common/dex/classes*.dex: file does not exist
+[ 95% 67304/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.module_lib turbine
+[ 95% 67305/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.module_lib for turbine
+[ 95% 67306/70835] //packages/modules/IPsec:ike-internals for turbine
+[ 95% 67307/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac
+[ 95% 67308/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build turbine [apex29]
+[ 95% 67309/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build for turbine [apex29]
+[ 95% 67310/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac [apex29]
+[ 95% 67311/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build turbine [apex30]
+[ 95% 67312/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build for turbine [apex30]
+[ 95% 67313/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.source.system metalava merged
+[ 95% 67314/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions turbine [apex30]
+[ 95% 67315/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions for turbine [apex30]
+[ 95% 67316/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions jarjar [apex30]
+[ 95% 67317/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/classes-header.jar
+[ 95% 67318/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi removed dex signatures [apex30]
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by com.intellij.util.ReflectionUtil (file:/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/host/linux-x86/framework/metalava.jar) to method java.util.ResourceBundle.setParent(java.util.ResourceBundle)
+WARNING: Please consider reporting this to the maintainers of com.intellij.util.ReflectionUtil
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[ 95% 67319/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system turbine
+[ 95% 67320/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system for turbine
+[ 95% 67321/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions javac [apex30]
+[ 95% 67322/70835] //packages/modules/IPsec:ike-internals for turbine [apex30]
+[ 95% 67323/70835] //art/dex2oat:dex2oat link dex2oat32 [apex31]
+[ 95% 67324/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/dex2oat32
+[ 95% 67325/70835] //art/dex2oat:dex2oat strip dex2oat32 [apex31]
+[ 95% 67326/70835] target Prebuilt: dex2oat.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/dex2oat.com.android.art_intermediates/dex2oat32)
+[ 95% 67327/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/dex2oat32
+[ 95% 67328/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system javac
+[ 95% 67329/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build javac [apex30]
+[ 95% 67330/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions for javac [apex30]
+[ 95% 67331/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions jarjar [apex30]
+[ 95% 67332/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/classes.jar
+[ 95% 67333/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions turbine
+[ 95% 67334/70835] //packages/modules/IPsec:ike-internals for javac [apex30]
+[ 95% 67335/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions for turbine
+[ 95% 67336/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions.stubs.system d8
+[ 95% 67337/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions turbine [apex10000]
+[ 95% 67338/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions for turbine [apex10000]
+[ 95% 67339/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions d8 [apex30]
+[ 95% 67340/70835] //packages/modules/SdkExtensions/framework:framework-sdkextensions align [apex30]
+[ 95% 67341/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions javac
+[ 95% 67342/70835] //art/oatdump:oatdump link oatdump [apex31]
+[ 95% 67343/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/oatdump
+[ 95% 67344/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi stub flags [apex30]
+[ 95% 67345/70835] //art/oatdump:oatdump strip oatdump [apex31]
+[ 95% 67346/70835] target Prebuilt: oatdump.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/oatdump.com.android.art_intermediates/oatdump)
+[ 95% 67347/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/oatdump
+[ 95% 67348/70835] //art/odrefresh:odrefresh link odrefresh [apex31]
+[ 95% 67349/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/odrefresh
+[ 95% 67350/70835] //art/odrefresh:odrefresh strip odrefresh [apex31]
+[ 95% 67351/70835] target Prebuilt: odrefresh.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/odrefresh.com.android.art_intermediates/odrefresh)
+[ 95% 67352/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/odrefresh
+[ 95% 67353/70835] //frameworks/av/cmds/screenrecord:screenrecord link screenrecord
+[ 95% 67354/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi annotation flags [apex30]
+[ 95% 67355/70835] Copy: out/target/product/eros-p1/symbols/system/bin/screenrecord
+[ 95% 67356/70835] //frameworks/av/cmds/screenrecord:screenrecord strip screenrecord
+[ 95% 67357/70835] target Prebuilt: screenrecord (out/target/product/eros-p1/obj/EXECUTABLES/screenrecord_intermediates/screenrecord)
+[ 95% 67358/70835] Install: out/target/product/eros-p1/system/bin/screenrecord
+[ 95% 67359/70835] //external/sqlite/dist:sqlite3 link sqlite3
+[ 95% 67360/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sqlite3
+[ 95% 67361/70835] //external/sqlite/dist:sqlite3 strip sqlite3
+[ 95% 67362/70835] target Prebuilt: sqlite3 (out/target/product/eros-p1/obj/EXECUTABLES/sqlite3_intermediates/sqlite3)
+[ 95% 67363/70835] Install: out/target/product/eros-p1/system/bin/sqlite3
+[ 95% 67364/70835] //frameworks/libs/modules-utils/java/com/android/internal/util:modules-utils-preconditions javac [apex10000]
+[ 95% 67365/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment modular hiddenapi all flags [apex30]
+[ 95% 67366/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment hiddenapi encode dex [apex30]
+[ 95% 67367/70835] //packages/modules/StatsD/statsd:statsd link statsd [com.android.os.statsd]
+[ 95% 67368/70835] //packages/modules/SdkExtensions:com.android.sdkext-bootclasspath-fragment align [apex30]
+[ 95% 67369/70835] //system/core/storaged:storaged link storaged
+[ 95% 67370/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/javalib.jar
+[ 95% 67371/70835] Copy: out/target/product/eros-p1/symbols/system/bin/storaged
+[ 95% 67372/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/framework-sdkextensions.com.android.sdkext_intermediates/javalib.jar
+[ 95% 67373/70835] Install: out/target/product/eros-p1/system/apex/com.android.sdkext/javalib/framework-sdkextensions.jar
+[ 95% 67374/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.os.statsd/bin/statsd
+[ 95% 67375/70835] //system/core/storaged:storaged strip storaged
+[ 95% 67376/70835] target Prebuilt: storaged (out/target/product/eros-p1/obj/EXECUTABLES/storaged_intermediates/storaged)
+[ 95% 67377/70835] Install: out/target/product/eros-p1/system/bin/storaged
+[ 95% 67378/70835] //external/strace:strace link strace
+[ 95% 67379/70835] Copy: out/target/product/eros-p1/symbols/system/bin/strace
+[ 95% 67380/70835] //external/strace:strace strip strace
+[ 95% 67381/70835] target Prebuilt: strace (out/target/product/eros-p1/obj/EXECUTABLES/strace_intermediates/strace)
+[ 95% 67382/70835] Install: out/target/product/eros-p1/system/bin/strace
+[ 95% 67383/70835] //packages/modules/StatsD/statsd:statsd strip statsd [com.android.os.statsd]
+[ 95% 67384/70835] target Prebuilt: statsd.com.android.os.statsd (out/target/product/eros-p1/obj/EXECUTABLES/statsd.com.android.os.statsd_intermediates/statsd)
+[ 95% 67385/70835] Install: out/target/product/eros-p1/system/apex/com.android.os.statsd/bin/statsd
+[ 95% 67386/70835] //system/core/debuggerd:tombstoned link tombstoned
+[ 95% 67387/70835] Copy: out/target/product/eros-p1/symbols/system/bin/tombstoned
+[ 95% 67388/70835] //system/core/debuggerd:tombstoned strip tombstoned
+[ 95% 67389/70835] target Prebuilt: tombstoned (out/target/product/eros-p1/obj/EXECUTABLES/tombstoned_intermediates/tombstoned)
+[ 95% 67390/70835] Install: out/target/product/eros-p1/system/bin/tombstoned
+[ 95% 67391/70835] //system/core/toolbox:toolbox link toolbox
+[ 95% 67392/70835] Copy: out/target/product/eros-p1/symbols/system/bin/toolbox
+[ 95% 67393/70835] //system/core/toolbox:toolbox strip toolbox
+[ 95% 67394/70835] target Prebuilt: toolbox (out/target/product/eros-p1/obj/EXECUTABLES/toolbox_intermediates/toolbox)
+[ 95% 67395/70835] Install: out/target/product/eros-p1/system/bin/toolbox
+[ 95% 67396/70835] Symlink: out/target/product/eros-p1/system/bin/getevent -> toolbox
+[ 95% 67397/70835] Symlink: out/target/product/eros-p1/system/bin/getprop -> toolbox
+[ 95% 67398/70835] Symlink: out/target/product/eros-p1/system/bin/modprobe -> toolbox
+[ 95% 67399/70835] Symlink: out/target/product/eros-p1/system/bin/setprop -> toolbox
+[ 95% 67400/70835] Symlink: out/target/product/eros-p1/system/bin/start -> toolbox
+[ 95% 67401/70835] Symlink: out/target/product/eros-p1/system/bin/stop -> toolbox
+[ 95% 67402/70835] //system/core/toolbox:toolbox link toolbox
+[ 95% 67403/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/toolbox
+[ 95% 67404/70835] //system/core/toolbox:toolbox strip toolbox
+[ 95% 67405/70835] target Prebuilt: toolbox.recovery (out/target/product/eros-p1/obj/EXECUTABLES/toolbox.recovery_intermediates/toolbox)
+[ 95% 67406/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/toolbox
+[ 95% 67407/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/getevent -> toolbox
+[ 95% 67408/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/getprop -> toolbox
+[ 95% 67409/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/modprobe -> toolbox
+[ 95% 67410/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/setprop -> toolbox
+[ 95% 67411/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/start -> toolbox
+[ 95% 67412/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/stop -> toolbox
+[ 95% 67413/70835] //system/core/toolbox:toolbox_vendor link toolbox
+[ 95% 67414/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/toolbox
+[ 95% 67415/70835] //system/core/toolbox:toolbox_vendor strip toolbox
+[ 95% 67416/70835] target Prebuilt: toolbox_vendor (out/target/product/eros-p1/obj/EXECUTABLES/toolbox_vendor_intermediates/toolbox)
+[ 95% 67417/70835] Install: out/target/product/eros-p1/vendor/bin/toolbox
+[ 95% 67418/70835] Symlink: out/target/product/eros-p1/vendor/bin/getevent -> toolbox
+[ 95% 67419/70835] Symlink: out/target/product/eros-p1/vendor/bin/getprop -> toolbox
+[ 95% 67420/70835] Symlink: out/target/product/eros-p1/vendor/bin/modprobe -> toolbox
+[ 95% 67421/70835] Symlink: out/target/product/eros-p1/vendor/bin/setprop -> toolbox
+[ 95% 67422/70835] Symlink: out/target/product/eros-p1/vendor/bin/start -> toolbox
+[ 95% 67423/70835] Symlink: out/target/product/eros-p1/vendor/bin/stop -> toolbox
+[ 95% 67424/70835] //external/toybox:toybox link toybox
+[ 95% 67425/70835] Copy: out/target/product/eros-p1/symbols/system/bin/toybox
+[ 95% 67426/70835] //external/toybox:toybox strip toybox
+[ 95% 67427/70835] target Prebuilt: toybox (out/target/product/eros-p1/obj/EXECUTABLES/toybox_intermediates/toybox)
+[ 95% 67428/70835] Install: out/target/product/eros-p1/system/bin/toybox
+[ 95% 67429/70835] Symlink: out/target/product/eros-p1/system/bin/[ -> toybox
+[ 95% 67430/70835] Symlink: out/target/product/eros-p1/system/bin/acpi -> toybox
+[ 95% 67431/70835] Symlink: out/target/product/eros-p1/system/bin/base64 -> toybox
+[ 95% 67432/70835] Symlink: out/target/product/eros-p1/system/bin/basename -> toybox
+[ 95% 67433/70835] Symlink: out/target/product/eros-p1/system/bin/blockdev -> toybox
+[ 95% 67434/70835] Symlink: out/target/product/eros-p1/system/bin/cal -> toybox
+[ 95% 67435/70835] Symlink: out/target/product/eros-p1/system/bin/cat -> toybox
+[ 95% 67436/70835] Symlink: out/target/product/eros-p1/system/bin/chattr -> toybox
+[ 95% 67437/70835] Symlink: out/target/product/eros-p1/system/bin/chcon -> toybox
+[ 95% 67438/70835] Symlink: out/target/product/eros-p1/system/bin/chgrp -> toybox
+[ 95% 67439/70835] Symlink: out/target/product/eros-p1/system/bin/chmod -> toybox
+[ 95% 67440/70835] Symlink: out/target/product/eros-p1/system/bin/chown -> toybox
+[ 95% 67441/70835] Symlink: out/target/product/eros-p1/system/bin/chroot -> toybox
+[ 95% 67442/70835] Symlink: out/target/product/eros-p1/system/bin/chrt -> toybox
+[ 95% 67443/70835] Symlink: out/target/product/eros-p1/system/bin/cksum -> toybox
+[ 95% 67444/70835] Symlink: out/target/product/eros-p1/system/bin/clear -> toybox
+[ 95% 67445/70835] Symlink: out/target/product/eros-p1/system/bin/cmp -> toybox
+[ 95% 67446/70835] Symlink: out/target/product/eros-p1/system/bin/comm -> toybox
+[ 95% 67447/70835] Symlink: out/target/product/eros-p1/system/bin/cp -> toybox
+[ 95% 67448/70835] Symlink: out/target/product/eros-p1/system/bin/cpio -> toybox
+[ 95% 67449/70835] Symlink: out/target/product/eros-p1/system/bin/cut -> toybox
+[ 95% 67450/70835] Symlink: out/target/product/eros-p1/system/bin/date -> toybox
+[ 95% 67451/70835] Symlink: out/target/product/eros-p1/system/bin/dd -> toybox
+[ 95% 67452/70835] Symlink: out/target/product/eros-p1/system/bin/devmem -> toybox
+[ 95% 67453/70835] Symlink: out/target/product/eros-p1/system/bin/df -> toybox
+[ 95% 67454/70835] Symlink: out/target/product/eros-p1/system/bin/diff -> toybox
+[ 95% 67455/70835] Symlink: out/target/product/eros-p1/system/bin/dirname -> toybox
+[ 95% 67456/70835] Symlink: out/target/product/eros-p1/system/bin/dmesg -> toybox
+[ 95% 67457/70835] Symlink: out/target/product/eros-p1/system/bin/dos2unix -> toybox
+[ 95% 67458/70835] Symlink: out/target/product/eros-p1/system/bin/du -> toybox
+[ 95% 67459/70835] Symlink: out/target/product/eros-p1/system/bin/echo -> toybox
+[ 95% 67460/70835] Symlink: out/target/product/eros-p1/system/bin/egrep -> toybox
+[ 95% 67461/70835] Symlink: out/target/product/eros-p1/system/bin/env -> toybox
+[ 95% 67462/70835] Symlink: out/target/product/eros-p1/system/bin/expand -> toybox
+[ 95% 67463/70835] Symlink: out/target/product/eros-p1/system/bin/expr -> toybox
+[ 95% 67464/70835] Symlink: out/target/product/eros-p1/system/bin/fallocate -> toybox
+[ 95% 67465/70835] Symlink: out/target/product/eros-p1/system/bin/false -> toybox
+[ 95% 67466/70835] Symlink: out/target/product/eros-p1/system/bin/fgrep -> toybox
+[ 95% 67467/70835] Symlink: out/target/product/eros-p1/system/bin/file -> toybox
+[ 95% 67468/70835] Symlink: out/target/product/eros-p1/system/bin/find -> toybox
+[ 95% 67469/70835] Symlink: out/target/product/eros-p1/system/bin/flock -> toybox
+[ 95% 67470/70835] Symlink: out/target/product/eros-p1/system/bin/fmt -> toybox
+[ 95% 67471/70835] Symlink: out/target/product/eros-p1/system/bin/free -> toybox
+[ 95% 67472/70835] Symlink: out/target/product/eros-p1/system/bin/fsync -> toybox
+[ 95% 67473/70835] Symlink: out/target/product/eros-p1/system/bin/getconf -> toybox
+[ 95% 67474/70835] Symlink: out/target/product/eros-p1/system/bin/getenforce -> toybox
+[ 95% 67475/70835] Symlink: out/target/product/eros-p1/system/bin/grep -> toybox
+[ 95% 67476/70835] Symlink: out/target/product/eros-p1/system/bin/groups -> toybox
+[ 95% 67477/70835] Symlink: out/target/product/eros-p1/system/bin/gunzip -> toybox
+[ 95% 67478/70835] Symlink: out/target/product/eros-p1/system/bin/gzip -> toybox
+[ 95% 67479/70835] Symlink: out/target/product/eros-p1/system/bin/head -> toybox
+[ 95% 67480/70835] Symlink: out/target/product/eros-p1/system/bin/hostname -> toybox
+[ 95% 67481/70835] Symlink: out/target/product/eros-p1/system/bin/hwclock -> toybox
+[ 95% 67482/70835] Symlink: out/target/product/eros-p1/system/bin/i2cdetect -> toybox
+[ 95% 67483/70835] Symlink: out/target/product/eros-p1/system/bin/i2cdump -> toybox
+[ 95% 67484/70835] Symlink: out/target/product/eros-p1/system/bin/i2cget -> toybox
+[ 95% 67485/70835] Symlink: out/target/product/eros-p1/system/bin/i2cset -> toybox
+[ 95% 67486/70835] Symlink: out/target/product/eros-p1/system/bin/iconv -> toybox
+[ 95% 67487/70835] Symlink: out/target/product/eros-p1/system/bin/id -> toybox
+[ 95% 67488/70835] Symlink: out/target/product/eros-p1/system/bin/ifconfig -> toybox
+[ 95% 67489/70835] Symlink: out/target/product/eros-p1/system/bin/inotifyd -> toybox
+[ 95% 67490/70835] Symlink: out/target/product/eros-p1/system/bin/insmod -> toybox
+[ 95% 67491/70835] Symlink: out/target/product/eros-p1/system/bin/install -> toybox
+[ 95% 67492/70835] Symlink: out/target/product/eros-p1/system/bin/ionice -> toybox
+[ 95% 67493/70835] Symlink: out/target/product/eros-p1/system/bin/iorenice -> toybox
+[ 95% 67494/70835] Symlink: out/target/product/eros-p1/system/bin/kill -> toybox
+[ 95% 67495/70835] Symlink: out/target/product/eros-p1/system/bin/killall -> toybox
+[ 95% 67496/70835] Symlink: out/target/product/eros-p1/system/bin/load_policy -> toybox
+[ 95% 67497/70835] Symlink: out/target/product/eros-p1/system/bin/ln -> toybox
+[ 95% 67498/70835] Symlink: out/target/product/eros-p1/system/bin/log -> toybox
+[ 95% 67499/70835] Symlink: out/target/product/eros-p1/system/bin/logname -> toybox
+[ 95% 67500/70835] Symlink: out/target/product/eros-p1/system/bin/losetup -> toybox
+[ 95% 67501/70835] Symlink: out/target/product/eros-p1/system/bin/ls -> toybox
+[ 95% 67502/70835] Symlink: out/target/product/eros-p1/system/bin/lsattr -> toybox
+[ 95% 67503/70835] Symlink: out/target/product/eros-p1/system/bin/lsmod -> toybox
+[ 95% 67504/70835] Symlink: out/target/product/eros-p1/system/bin/lsof -> toybox
+[ 95% 67505/70835] Symlink: out/target/product/eros-p1/system/bin/lspci -> toybox
+[ 95% 67506/70835] Symlink: out/target/product/eros-p1/system/bin/lsusb -> toybox
+[ 95% 67507/70835] Symlink: out/target/product/eros-p1/system/bin/md5sum -> toybox
+[ 95% 67508/70835] Symlink: out/target/product/eros-p1/system/bin/mkdir -> toybox
+[ 95% 67509/70835] Symlink: out/target/product/eros-p1/system/bin/mkfifo -> toybox
+[ 95% 67510/70835] Symlink: out/target/product/eros-p1/system/bin/mknod -> toybox
+[ 95% 67511/70835] Symlink: out/target/product/eros-p1/system/bin/mkswap -> toybox
+[ 95% 67512/70835] Symlink: out/target/product/eros-p1/system/bin/mktemp -> toybox
+[ 95% 67513/70835] Symlink: out/target/product/eros-p1/system/bin/microcom -> toybox
+[ 95% 67514/70835] Symlink: out/target/product/eros-p1/system/bin/modinfo -> toybox
+[ 95% 67515/70835] Symlink: out/target/product/eros-p1/system/bin/more -> toybox
+[ 95% 67516/70835] Symlink: out/target/product/eros-p1/system/bin/mount -> toybox
+[ 95% 67517/70835] Symlink: out/target/product/eros-p1/system/bin/mountpoint -> toybox
+[ 95% 67518/70835] Symlink: out/target/product/eros-p1/system/bin/mv -> toybox
+[ 95% 67519/70835] Symlink: out/target/product/eros-p1/system/bin/nc -> toybox
+[ 95% 67520/70835] Symlink: out/target/product/eros-p1/system/bin/netcat -> toybox
+[ 95% 67521/70835] Symlink: out/target/product/eros-p1/system/bin/netstat -> toybox
+[ 95% 67522/70835] Symlink: out/target/product/eros-p1/system/bin/nice -> toybox
+[ 95% 67523/70835] Symlink: out/target/product/eros-p1/system/bin/nl -> toybox
+[ 95% 67524/70835] Symlink: out/target/product/eros-p1/system/bin/nohup -> toybox
+[ 95% 67525/70835] Symlink: out/target/product/eros-p1/system/bin/nproc -> toybox
+[ 95% 67526/70835] Symlink: out/target/product/eros-p1/system/bin/nsenter -> toybox
+[ 95% 67527/70835] Symlink: out/target/product/eros-p1/system/bin/od -> toybox
+[ 95% 67528/70835] Symlink: out/target/product/eros-p1/system/bin/paste -> toybox
+[ 95% 67529/70835] Symlink: out/target/product/eros-p1/system/bin/patch -> toybox
+[ 95% 67530/70835] Symlink: out/target/product/eros-p1/system/bin/pgrep -> toybox
+[ 95% 67531/70835] Symlink: out/target/product/eros-p1/system/bin/pidof -> toybox
+[ 95% 67532/70835] Symlink: out/target/product/eros-p1/system/bin/pkill -> toybox
+[ 95% 67533/70835] Symlink: out/target/product/eros-p1/system/bin/pmap -> toybox
+[ 95% 67534/70835] Symlink: out/target/product/eros-p1/system/bin/printenv -> toybox
+[ 95% 67535/70835] Symlink: out/target/product/eros-p1/system/bin/printf -> toybox
+[ 95% 67536/70835] Symlink: out/target/product/eros-p1/system/bin/ps -> toybox
+[ 95% 67537/70835] Symlink: out/target/product/eros-p1/system/bin/pwd -> toybox
+[ 95% 67538/70835] Symlink: out/target/product/eros-p1/system/bin/readelf -> toybox
+[ 95% 67539/70835] Symlink: out/target/product/eros-p1/system/bin/readlink -> toybox
+[ 95% 67540/70835] Symlink: out/target/product/eros-p1/system/bin/realpath -> toybox
+[ 95% 67541/70835] Symlink: out/target/product/eros-p1/system/bin/renice -> toybox
+[ 95% 67542/70835] Symlink: out/target/product/eros-p1/system/bin/restorecon -> toybox
+[ 95% 67543/70835] Symlink: out/target/product/eros-p1/system/bin/rm -> toybox
+[ 95% 67544/70835] Symlink: out/target/product/eros-p1/system/bin/rmdir -> toybox
+[ 95% 67545/70835] Symlink: out/target/product/eros-p1/system/bin/rmmod -> toybox
+[ 95% 67546/70835] Symlink: out/target/product/eros-p1/system/bin/rtcwake -> toybox
+[ 95% 67547/70835] Symlink: out/target/product/eros-p1/system/bin/runcon -> toybox
+[ 95% 67548/70835] Symlink: out/target/product/eros-p1/system/bin/sed -> toybox
+[ 95% 67549/70835] Symlink: out/target/product/eros-p1/system/bin/sendevent -> toybox
+[ 95% 67550/70835] Symlink: out/target/product/eros-p1/system/bin/seq -> toybox
+[ 95% 67551/70835] Symlink: out/target/product/eros-p1/system/bin/setenforce -> toybox
+[ 95% 67552/70835] Symlink: out/target/product/eros-p1/system/bin/setsid -> toybox
+[ 95% 67553/70835] Symlink: out/target/product/eros-p1/system/bin/sha1sum -> toybox
+[ 95% 67554/70835] Symlink: out/target/product/eros-p1/system/bin/sha224sum -> toybox
+[ 95% 67555/70835] Symlink: out/target/product/eros-p1/system/bin/sha256sum -> toybox
+[ 95% 67556/70835] Symlink: out/target/product/eros-p1/system/bin/sha384sum -> toybox
+[ 95% 67557/70835] Symlink: out/target/product/eros-p1/system/bin/sha512sum -> toybox
+[ 95% 67558/70835] Symlink: out/target/product/eros-p1/system/bin/sleep -> toybox
+[ 95% 67559/70835] Symlink: out/target/product/eros-p1/system/bin/sort -> toybox
+[ 95% 67560/70835] Symlink: out/target/product/eros-p1/system/bin/split -> toybox
+[ 95% 67561/70835] Symlink: out/target/product/eros-p1/system/bin/stat -> toybox
+[ 95% 67562/70835] Symlink: out/target/product/eros-p1/system/bin/strings -> toybox
+[ 95% 67563/70835] Symlink: out/target/product/eros-p1/system/bin/stty -> toybox
+[ 95% 67564/70835] Symlink: out/target/product/eros-p1/system/bin/swapoff -> toybox
+[ 95% 67565/70835] Symlink: out/target/product/eros-p1/system/bin/swapon -> toybox
+[ 95% 67566/70835] Symlink: out/target/product/eros-p1/system/bin/sync -> toybox
+[ 95% 67567/70835] Symlink: out/target/product/eros-p1/system/bin/sysctl -> toybox
+[ 95% 67568/70835] Symlink: out/target/product/eros-p1/system/bin/tac -> toybox
+[ 95% 67569/70835] Symlink: out/target/product/eros-p1/system/bin/tail -> toybox
+[ 95% 67570/70835] Symlink: out/target/product/eros-p1/system/bin/tar -> toybox
+[ 95% 67571/70835] Symlink: out/target/product/eros-p1/system/bin/taskset -> toybox
+[ 95% 67572/70835] Symlink: out/target/product/eros-p1/system/bin/tee -> toybox
+[ 95% 67573/70835] Symlink: out/target/product/eros-p1/system/bin/test -> toybox
+[ 95% 67574/70835] Symlink: out/target/product/eros-p1/system/bin/time -> toybox
+[ 95% 67575/70835] Symlink: out/target/product/eros-p1/system/bin/timeout -> toybox
+[ 95% 67576/70835] Symlink: out/target/product/eros-p1/system/bin/top -> toybox
+[ 95% 67577/70835] Symlink: out/target/product/eros-p1/system/bin/touch -> toybox
+[ 95% 67578/70835] Symlink: out/target/product/eros-p1/system/bin/tr -> toybox
+[ 95% 67579/70835] Symlink: out/target/product/eros-p1/system/bin/true -> toybox
+[ 95% 67580/70835] Symlink: out/target/product/eros-p1/system/bin/truncate -> toybox
+[ 95% 67581/70835] Symlink: out/target/product/eros-p1/system/bin/tty -> toybox
+[ 95% 67582/70835] Symlink: out/target/product/eros-p1/system/bin/ulimit -> toybox
+[ 95% 67583/70835] Symlink: out/target/product/eros-p1/system/bin/umount -> toybox
+[ 95% 67584/70835] Symlink: out/target/product/eros-p1/system/bin/uname -> toybox
+[ 95% 67585/70835] Symlink: out/target/product/eros-p1/system/bin/uniq -> toybox
+[ 95% 67586/70835] Symlink: out/target/product/eros-p1/system/bin/unix2dos -> toybox
+[ 95% 67587/70835] Symlink: out/target/product/eros-p1/system/bin/unlink -> toybox
+[ 95% 67588/70835] Symlink: out/target/product/eros-p1/system/bin/unshare -> toybox
+[ 95% 67589/70835] Symlink: out/target/product/eros-p1/system/bin/uptime -> toybox
+[ 95% 67590/70835] Symlink: out/target/product/eros-p1/system/bin/usleep -> toybox
+[ 95% 67591/70835] Symlink: out/target/product/eros-p1/system/bin/uudecode -> toybox
+[ 95% 67592/70835] Symlink: out/target/product/eros-p1/system/bin/uuencode -> toybox
+[ 95% 67593/70835] Symlink: out/target/product/eros-p1/system/bin/uuidgen -> toybox
+[ 95% 67594/70835] Symlink: out/target/product/eros-p1/system/bin/vmstat -> toybox
+[ 95% 67595/70835] Symlink: out/target/product/eros-p1/system/bin/watch -> toybox
+[ 95% 67596/70835] Symlink: out/target/product/eros-p1/system/bin/wc -> toybox
+[ 95% 67597/70835] Symlink: out/target/product/eros-p1/system/bin/which -> toybox
+[ 95% 67598/70835] Symlink: out/target/product/eros-p1/system/bin/whoami -> toybox
+[ 95% 67599/70835] Symlink: out/target/product/eros-p1/system/bin/xargs -> toybox
+[ 95% 67600/70835] Symlink: out/target/product/eros-p1/system/bin/xxd -> toybox
+[ 95% 67601/70835] Symlink: out/target/product/eros-p1/system/bin/yes -> toybox
+[ 95% 67602/70835] Symlink: out/target/product/eros-p1/system/bin/zcat -> toybox
+[ 95% 67603/70835] //external/toybox:toybox link toybox
+[ 95% 67604/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/toybox
+[ 95% 67605/70835] //external/toybox:toybox strip toybox
+[ 95% 67606/70835] target Prebuilt: toybox.recovery (out/target/product/eros-p1/obj/EXECUTABLES/toybox.recovery_intermediates/toybox)
+[ 95% 67607/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/toybox
+[ 95% 67608/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/[ -> toybox
+[ 95% 67609/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/acpi -> toybox
+[ 95% 67610/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/base64 -> toybox
+[ 95% 67611/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/basename -> toybox
+[ 95% 67612/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/blockdev -> toybox
+[ 95% 67613/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cal -> toybox
+[ 95% 67614/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cat -> toybox
+[ 95% 67615/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chattr -> toybox
+[ 95% 67616/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chcon -> toybox
+[ 95% 67617/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chgrp -> toybox
+[ 95% 67618/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chmod -> toybox
+[ 95% 67619/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chown -> toybox
+[ 95% 67620/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chroot -> toybox
+[ 95% 67621/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/chrt -> toybox
+[ 95% 67622/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cksum -> toybox
+[ 95% 67623/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/clear -> toybox
+[ 95% 67624/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cmp -> toybox
+[ 95% 67625/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/comm -> toybox
+[ 95% 67626/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cp -> toybox
+[ 95% 67627/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cpio -> toybox
+[ 95% 67628/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/cut -> toybox
+[ 95% 67629/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/date -> toybox
+[ 95% 67630/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/dd -> toybox
+[ 95% 67631/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/devmem -> toybox
+[ 95% 67632/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/df -> toybox
+[ 95% 67633/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/diff -> toybox
+[ 95% 67634/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/dirname -> toybox
+[ 95% 67635/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/dmesg -> toybox
+[ 95% 67636/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/dos2unix -> toybox
+[ 95% 67637/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/du -> toybox
+[ 95% 67638/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/echo -> toybox
+[ 95% 67639/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/egrep -> toybox
+[ 95% 67640/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/env -> toybox
+[ 95% 67641/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/expand -> toybox
+[ 95% 67642/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/expr -> toybox
+[ 95% 67643/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/fallocate -> toybox
+[ 95% 67644/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/false -> toybox
+[ 95% 67645/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/fgrep -> toybox
+[ 95% 67646/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/file -> toybox
+[ 95% 67647/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/find -> toybox
+[ 95% 67648/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/flock -> toybox
+[ 95% 67649/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/fmt -> toybox
+[ 95% 67650/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/free -> toybox
+[ 95% 67651/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/fsync -> toybox
+[ 95% 67652/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/getconf -> toybox
+[ 95% 67653/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/getenforce -> toybox
+[ 95% 67654/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/grep -> toybox
+[ 95% 67655/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/groups -> toybox
+[ 95% 67656/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/gunzip -> toybox
+[ 95% 67657/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/gzip -> toybox
+[ 95% 67658/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/head -> toybox
+[ 95% 67659/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/hostname -> toybox
+[ 95% 67660/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/hwclock -> toybox
+[ 95% 67661/70835] //frameworks/base/libs/hwui:libhwui link libhwui.so
+[ 95% 67662/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/i2cdetect -> toybox
+[ 95% 67663/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/i2cdump -> toybox
+[ 95% 67664/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/i2cget -> toybox
+[ 95% 67665/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/i2cset -> toybox
+[ 95% 67666/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/iconv -> toybox
+[ 95% 67667/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/id -> toybox
+[ 95% 67668/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ifconfig -> toybox
+[ 95% 67669/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/inotifyd -> toybox
+[ 95% 67670/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/insmod -> toybox
+[ 95% 67671/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/install -> toybox
+[ 95% 67672/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ionice -> toybox
+[ 95% 67673/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/iorenice -> toybox
+[ 95% 67674/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/kill -> toybox
+[ 95% 67675/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/killall -> toybox
+[ 95% 67676/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ln -> toybox
+[ 95% 67677/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/load_policy -> toybox
+[ 95% 67678/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/log -> toybox
+[ 95% 67679/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/logname -> toybox
+[ 95% 67680/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/losetup -> toybox
+[ 95% 67681/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ls -> toybox
+[ 95% 67682/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/lsattr -> toybox
+[ 95% 67683/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/lsmod -> toybox
+[ 95% 67684/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/lsof -> toybox
+[ 95% 67685/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/lspci -> toybox
+[ 95% 67686/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/lsusb -> toybox
+[ 95% 67687/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libhwui.so
+[ 95% 67688/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/md5sum -> toybox
+[ 95% 67689/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/microcom -> toybox
+[ 95% 67690/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mkdir -> toybox
+[ 95% 67691/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mkfifo -> toybox
+[ 95% 67692/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mkswap -> toybox
+[ 95% 67693/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mknod -> toybox
+[ 95% 67694/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mktemp -> toybox
+[ 95% 67695/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/modinfo -> toybox
+[ 95% 67696/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/more -> toybox
+[ 95% 67697/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mount -> toybox
+[ 95% 67698/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mountpoint -> toybox
+[ 95% 67699/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/mv -> toybox
+[ 95% 67700/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nc -> toybox
+[ 95% 67701/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/netcat -> toybox
+[ 95% 67702/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/netstat -> toybox
+[ 95% 67703/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nice -> toybox
+[ 95% 67704/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nl -> toybox
+[ 95% 67705/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nohup -> toybox
+[ 95% 67706/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nproc -> toybox
+[ 95% 67707/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/nsenter -> toybox
+[ 95% 67708/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/od -> toybox
+[ 95% 67709/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/paste -> toybox
+[ 95% 67710/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/patch -> toybox
+[ 95% 67711/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/pidof -> toybox
+[ 95% 67712/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/pgrep -> toybox
+[ 95% 67713/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/pkill -> toybox
+[ 95% 67714/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/pmap -> toybox
+[ 95% 67715/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/printenv -> toybox
+[ 95% 67716/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/printf -> toybox
+[ 95% 67717/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ps -> toybox
+[ 95% 67718/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/pwd -> toybox
+[ 95% 67719/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/readelf -> toybox
+[ 95% 67720/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/readlink -> toybox
+[ 95% 67721/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/realpath -> toybox
+[ 95% 67722/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/renice -> toybox
+[ 95% 67723/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/restorecon -> toybox
+[ 95% 67724/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/rm -> toybox
+[ 95% 67725/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/rmdir -> toybox
+[ 95% 67726/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/rmmod -> toybox
+[ 95% 67727/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/rtcwake -> toybox
+[ 95% 67728/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/runcon -> toybox
+[ 95% 67729/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sed -> toybox
+[ 95% 67730/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sendevent -> toybox
+[ 95% 67731/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/setenforce -> toybox
+[ 95% 67732/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/seq -> toybox
+[ 95% 67733/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/setsid -> toybox
+[ 95% 67734/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sha1sum -> toybox
+[ 95% 67735/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sha224sum -> toybox
+[ 95% 67736/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sha256sum -> toybox
+[ 95% 67737/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sha512sum -> toybox
+[ 95% 67738/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sha384sum -> toybox
+[ 95% 67739/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sleep -> toybox
+[ 95% 67740/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sort -> toybox
+[ 95% 67741/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/split -> toybox
+[ 95% 67742/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/stat -> toybox
+[ 95% 67743/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/strings -> toybox
+[ 95% 67744/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/stty -> toybox
+[ 95% 67745/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/swapon -> toybox
+[ 95% 67746/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/swapoff -> toybox
+[ 95% 67747/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sync -> toybox
+[ 95% 67748/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/sysctl -> toybox
+[ 95% 67749/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tac -> toybox
+[ 95% 67750/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tail -> toybox
+[ 95% 67751/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tar -> toybox
+[ 95% 67752/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/taskset -> toybox
+[ 95% 67753/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tee -> toybox
+[ 95% 67754/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/test -> toybox
+[ 95% 67755/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/timeout -> toybox
+[ 95% 67756/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/time -> toybox
+[ 95% 67757/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/top -> toybox
+[ 95% 67758/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tr -> toybox
+[ 95% 67759/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/touch -> toybox
+[ 95% 67760/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/true -> toybox
+[ 95% 67761/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/truncate -> toybox
+[ 95% 67762/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/tty -> toybox
+[ 95% 67763/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ulimit -> toybox
+[ 95% 67764/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/umount -> toybox
+[ 95% 67765/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uname -> toybox
+[ 95% 67766/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uniq -> toybox
+[ 95% 67767/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/unix2dos -> toybox
+[ 95% 67768/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/unshare -> toybox
+[ 95% 67769/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/unlink -> toybox
+[ 95% 67770/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uptime -> toybox
+[ 95% 67771/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/usleep -> toybox
+[ 95% 67772/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uudecode -> toybox
+[ 95% 67773/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uuencode -> toybox
+[ 95% 67774/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/vmstat -> toybox
+[ 95% 67775/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/uuidgen -> toybox
+[ 95% 67776/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/watch -> toybox
+[ 95% 67777/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/wc -> toybox
+[ 95% 67778/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/which -> toybox
+[ 95% 67779/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/whoami -> toybox
+[ 95% 67780/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/xargs -> toybox
+[ 95% 67781/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/yes -> toybox
+[ 95% 67782/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/xxd -> toybox
+[ 95% 67783/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/zcat -> toybox
+[ 95% 67784/70835] //external/toybox:toybox_vendor link toybox_vendor
+[ 95% 67785/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/toybox_vendor
+[ 95% 67786/70835] //external/toybox:toybox_vendor strip toybox_vendor
+[ 95% 67787/70835] target Prebuilt: toybox_vendor (out/target/product/eros-p1/obj/EXECUTABLES/toybox_vendor_intermediates/toybox_vendor)
+[ 95% 67788/70835] Install: out/target/product/eros-p1/vendor/bin/toybox_vendor
+[ 95% 67789/70835] Symlink: out/target/product/eros-p1/vendor/bin/[ -> toybox_vendor
+[ 95% 67790/70835] Symlink: out/target/product/eros-p1/vendor/bin/acpi -> toybox_vendor
+[ 95% 67791/70835] Symlink: out/target/product/eros-p1/vendor/bin/base64 -> toybox_vendor
+[ 95% 67792/70835] Symlink: out/target/product/eros-p1/vendor/bin/basename -> toybox_vendor
+[ 95% 67793/70835] Symlink: out/target/product/eros-p1/vendor/bin/blockdev -> toybox_vendor
+[ 95% 67794/70835] Symlink: out/target/product/eros-p1/vendor/bin/cal -> toybox_vendor
+[ 95% 67795/70835] Symlink: out/target/product/eros-p1/vendor/bin/cat -> toybox_vendor
+[ 95% 67796/70835] Symlink: out/target/product/eros-p1/vendor/bin/chattr -> toybox_vendor
+[ 95% 67797/70835] Symlink: out/target/product/eros-p1/vendor/bin/chcon -> toybox_vendor
+[ 95% 67798/70835] Symlink: out/target/product/eros-p1/vendor/bin/chgrp -> toybox_vendor
+[ 95% 67799/70835] Symlink: out/target/product/eros-p1/vendor/bin/chmod -> toybox_vendor
+[ 95% 67800/70835] Symlink: out/target/product/eros-p1/vendor/bin/chown -> toybox_vendor
+[ 95% 67801/70835] Symlink: out/target/product/eros-p1/vendor/bin/chroot -> toybox_vendor
+[ 95% 67802/70835] Symlink: out/target/product/eros-p1/vendor/bin/chrt -> toybox_vendor
+[ 95% 67803/70835] Symlink: out/target/product/eros-p1/vendor/bin/cksum -> toybox_vendor
+[ 95% 67804/70835] Symlink: out/target/product/eros-p1/vendor/bin/clear -> toybox_vendor
+[ 95% 67805/70835] Symlink: out/target/product/eros-p1/vendor/bin/cmp -> toybox_vendor
+[ 95% 67806/70835] Symlink: out/target/product/eros-p1/vendor/bin/comm -> toybox_vendor
+[ 95% 67807/70835] Symlink: out/target/product/eros-p1/vendor/bin/cp -> toybox_vendor
+[ 95% 67808/70835] Symlink: out/target/product/eros-p1/vendor/bin/cpio -> toybox_vendor
+[ 95% 67809/70835] Symlink: out/target/product/eros-p1/vendor/bin/cut -> toybox_vendor
+[ 95% 67810/70835] Symlink: out/target/product/eros-p1/vendor/bin/date -> toybox_vendor
+[ 95% 67811/70835] Symlink: out/target/product/eros-p1/vendor/bin/dd -> toybox_vendor
+[ 95% 67812/70835] Symlink: out/target/product/eros-p1/vendor/bin/devmem -> toybox_vendor
+[ 95% 67813/70835] Symlink: out/target/product/eros-p1/vendor/bin/df -> toybox_vendor
+[ 95% 67814/70835] Symlink: out/target/product/eros-p1/vendor/bin/diff -> toybox_vendor
+[ 95% 67815/70835] Symlink: out/target/product/eros-p1/vendor/bin/dirname -> toybox_vendor
+[ 95% 67816/70835] Symlink: out/target/product/eros-p1/vendor/bin/dmesg -> toybox_vendor
+[ 95% 67817/70835] Symlink: out/target/product/eros-p1/vendor/bin/dos2unix -> toybox_vendor
+[ 95% 67818/70835] Symlink: out/target/product/eros-p1/vendor/bin/du -> toybox_vendor
+[ 95% 67819/70835] Symlink: out/target/product/eros-p1/vendor/bin/echo -> toybox_vendor
+[ 95% 67820/70835] Symlink: out/target/product/eros-p1/vendor/bin/egrep -> toybox_vendor
+[ 95% 67821/70835] Symlink: out/target/product/eros-p1/vendor/bin/env -> toybox_vendor
+[ 95% 67822/70835] Symlink: out/target/product/eros-p1/vendor/bin/expand -> toybox_vendor
+[ 95% 67823/70835] Symlink: out/target/product/eros-p1/vendor/bin/expr -> toybox_vendor
+[ 95% 67824/70835] Symlink: out/target/product/eros-p1/vendor/bin/fallocate -> toybox_vendor
+[ 95% 67825/70835] Symlink: out/target/product/eros-p1/vendor/bin/false -> toybox_vendor
+[ 95% 67826/70835] Symlink: out/target/product/eros-p1/vendor/bin/fgrep -> toybox_vendor
+[ 95% 67827/70835] Symlink: out/target/product/eros-p1/vendor/bin/file -> toybox_vendor
+[ 95% 67828/70835] Symlink: out/target/product/eros-p1/vendor/bin/find -> toybox_vendor
+[ 95% 67829/70835] Symlink: out/target/product/eros-p1/vendor/bin/flock -> toybox_vendor
+[ 95% 67830/70835] Symlink: out/target/product/eros-p1/vendor/bin/fmt -> toybox_vendor
+[ 95% 67831/70835] //frameworks/base/libs/hwui:libhwui strip libhwui.so
+[ 95% 67832/70835] Symlink: out/target/product/eros-p1/vendor/bin/free -> toybox_vendor
+[ 95% 67833/70835] Symlink: out/target/product/eros-p1/vendor/bin/fsync -> toybox_vendor
+[ 95% 67834/70835] target Prebuilt: libhwui (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhwui_intermediates/libhwui.so)
+[ 95% 67835/70835] Symlink: out/target/product/eros-p1/vendor/bin/getconf -> toybox_vendor
+[ 95% 67836/70835] Symlink: out/target/product/eros-p1/vendor/bin/getenforce -> toybox_vendor
+[ 95% 67837/70835] Symlink: out/target/product/eros-p1/vendor/bin/grep -> toybox_vendor
+[ 95% 67838/70835] Install: out/target/product/eros-p1/system/lib/libhwui.so
+[ 95% 67839/70835] Symlink: out/target/product/eros-p1/vendor/bin/groups -> toybox_vendor
+[ 95% 67840/70835] Symlink: out/target/product/eros-p1/vendor/bin/gunzip -> toybox_vendor
+[ 95% 67841/70835] Symlink: out/target/product/eros-p1/vendor/bin/head -> toybox_vendor
+[ 95% 67842/70835] Symlink: out/target/product/eros-p1/vendor/bin/gzip -> toybox_vendor
+[ 95% 67843/70835] Symlink: out/target/product/eros-p1/vendor/bin/hostname -> toybox_vendor
+[ 95% 67844/70835] Symlink: out/target/product/eros-p1/vendor/bin/hwclock -> toybox_vendor
+[ 95% 67845/70835] Symlink: out/target/product/eros-p1/vendor/bin/i2cdetect -> toybox_vendor
+[ 95% 67846/70835] Symlink: out/target/product/eros-p1/vendor/bin/i2cdump -> toybox_vendor
+[ 95% 67847/70835] Symlink: out/target/product/eros-p1/vendor/bin/i2cset -> toybox_vendor
+[ 95% 67848/70835] Symlink: out/target/product/eros-p1/vendor/bin/i2cget -> toybox_vendor
+[ 95% 67849/70835] Symlink: out/target/product/eros-p1/vendor/bin/iconv -> toybox_vendor
+[ 95% 67850/70835] Symlink: out/target/product/eros-p1/vendor/bin/id -> toybox_vendor
+[ 95% 67851/70835] Symlink: out/target/product/eros-p1/vendor/bin/ifconfig -> toybox_vendor
+[ 95% 67852/70835] Symlink: out/target/product/eros-p1/vendor/bin/inotifyd -> toybox_vendor
+[ 95% 67853/70835] Symlink: out/target/product/eros-p1/vendor/bin/insmod -> toybox_vendor
+[ 95% 67854/70835] Symlink: out/target/product/eros-p1/vendor/bin/install -> toybox_vendor
+[ 95% 67855/70835] Symlink: out/target/product/eros-p1/vendor/bin/ionice -> toybox_vendor
+[ 95% 67856/70835] Symlink: out/target/product/eros-p1/vendor/bin/iorenice -> toybox_vendor
+[ 95% 67857/70835] Symlink: out/target/product/eros-p1/vendor/bin/kill -> toybox_vendor
+[ 95% 67858/70835] Symlink: out/target/product/eros-p1/vendor/bin/ln -> toybox_vendor
+[ 95% 67859/70835] Symlink: out/target/product/eros-p1/vendor/bin/killall -> toybox_vendor
+[ 95% 67860/70835] Symlink: out/target/product/eros-p1/vendor/bin/load_policy -> toybox_vendor
+[ 95% 67861/70835] Symlink: out/target/product/eros-p1/vendor/bin/log -> toybox_vendor
+[ 95% 67862/70835] Symlink: out/target/product/eros-p1/vendor/bin/logname -> toybox_vendor
+[ 95% 67863/70835] Symlink: out/target/product/eros-p1/vendor/bin/losetup -> toybox_vendor
+[ 95% 67864/70835] Symlink: out/target/product/eros-p1/vendor/bin/ls -> toybox_vendor
+[ 95% 67865/70835] Symlink: out/target/product/eros-p1/vendor/bin/lsattr -> toybox_vendor
+[ 95% 67866/70835] Symlink: out/target/product/eros-p1/vendor/bin/lsmod -> toybox_vendor
+[ 95% 67867/70835] Symlink: out/target/product/eros-p1/vendor/bin/lsof -> toybox_vendor
+[ 95% 67868/70835] Symlink: out/target/product/eros-p1/vendor/bin/lsusb -> toybox_vendor
+[ 95% 67869/70835] Symlink: out/target/product/eros-p1/vendor/bin/lspci -> toybox_vendor
+[ 95% 67870/70835] Symlink: out/target/product/eros-p1/vendor/bin/md5sum -> toybox_vendor
+[ 95% 67871/70835] Symlink: out/target/product/eros-p1/vendor/bin/microcom -> toybox_vendor
+[ 95% 67872/70835] Symlink: out/target/product/eros-p1/vendor/bin/mkdir -> toybox_vendor
+[ 95% 67873/70835] Symlink: out/target/product/eros-p1/vendor/bin/mkfifo -> toybox_vendor
+[ 95% 67874/70835] Symlink: out/target/product/eros-p1/vendor/bin/mknod -> toybox_vendor
+[ 95% 67875/70835] Symlink: out/target/product/eros-p1/vendor/bin/mkswap -> toybox_vendor
+[ 95% 67876/70835] Symlink: out/target/product/eros-p1/vendor/bin/mktemp -> toybox_vendor
+[ 95% 67877/70835] Symlink: out/target/product/eros-p1/vendor/bin/modinfo -> toybox_vendor
+[ 95% 67878/70835] Symlink: out/target/product/eros-p1/vendor/bin/more -> toybox_vendor
+[ 95% 67879/70835] Symlink: out/target/product/eros-p1/vendor/bin/mount -> toybox_vendor
+[ 95% 67880/70835] Symlink: out/target/product/eros-p1/vendor/bin/mountpoint -> toybox_vendor
+[ 95% 67881/70835] Symlink: out/target/product/eros-p1/vendor/bin/mv -> toybox_vendor
+[ 95% 67882/70835] Symlink: out/target/product/eros-p1/vendor/bin/nc -> toybox_vendor
+[ 95% 67883/70835] Symlink: out/target/product/eros-p1/vendor/bin/netcat -> toybox_vendor
+[ 95% 67884/70835] Symlink: out/target/product/eros-p1/vendor/bin/netstat -> toybox_vendor
+[ 95% 67885/70835] Symlink: out/target/product/eros-p1/vendor/bin/nice -> toybox_vendor
+[ 95% 67886/70835] Symlink: out/target/product/eros-p1/vendor/bin/nl -> toybox_vendor
+[ 95% 67887/70835] Symlink: out/target/product/eros-p1/vendor/bin/nproc -> toybox_vendor
+[ 95% 67888/70835] Symlink: out/target/product/eros-p1/vendor/bin/nohup -> toybox_vendor
+[ 95% 67889/70835] Symlink: out/target/product/eros-p1/vendor/bin/nsenter -> toybox_vendor
+[ 95% 67890/70835] Symlink: out/target/product/eros-p1/vendor/bin/od -> toybox_vendor
+[ 95% 67891/70835] Symlink: out/target/product/eros-p1/vendor/bin/paste -> toybox_vendor
+[ 95% 67892/70835] Symlink: out/target/product/eros-p1/vendor/bin/patch -> toybox_vendor
+[ 95% 67893/70835] Symlink: out/target/product/eros-p1/vendor/bin/pgrep -> toybox_vendor
+[ 95% 67894/70835] Symlink: out/target/product/eros-p1/vendor/bin/pidof -> toybox_vendor
+[ 95% 67895/70835] Symlink: out/target/product/eros-p1/vendor/bin/pkill -> toybox_vendor
+[ 95% 67896/70835] Symlink: out/target/product/eros-p1/vendor/bin/pmap -> toybox_vendor
+[ 95% 67897/70835] Symlink: out/target/product/eros-p1/vendor/bin/printenv -> toybox_vendor
+[ 95% 67898/70835] Symlink: out/target/product/eros-p1/vendor/bin/printf -> toybox_vendor
+[ 95% 67899/70835] Symlink: out/target/product/eros-p1/vendor/bin/ps -> toybox_vendor
+[ 95% 67900/70835] Symlink: out/target/product/eros-p1/vendor/bin/pwd -> toybox_vendor
+[ 95% 67901/70835] Symlink: out/target/product/eros-p1/vendor/bin/readelf -> toybox_vendor
+[ 95% 67902/70835] Symlink: out/target/product/eros-p1/vendor/bin/readlink -> toybox_vendor
+[ 95% 67903/70835] Symlink: out/target/product/eros-p1/vendor/bin/realpath -> toybox_vendor
+[ 95% 67904/70835] Symlink: out/target/product/eros-p1/vendor/bin/renice -> toybox_vendor
+[ 95% 67905/70835] Symlink: out/target/product/eros-p1/vendor/bin/restorecon -> toybox_vendor
+[ 95% 67906/70835] Symlink: out/target/product/eros-p1/vendor/bin/rm -> toybox_vendor
+[ 95% 67907/70835] Symlink: out/target/product/eros-p1/vendor/bin/rmdir -> toybox_vendor
+[ 95% 67908/70835] Symlink: out/target/product/eros-p1/vendor/bin/rtcwake -> toybox_vendor
+[ 95% 67909/70835] Symlink: out/target/product/eros-p1/vendor/bin/rmmod -> toybox_vendor
+[ 95% 67910/70835] Symlink: out/target/product/eros-p1/vendor/bin/sed -> toybox_vendor
+[ 95% 67911/70835] Symlink: out/target/product/eros-p1/vendor/bin/runcon -> toybox_vendor
+[ 95% 67912/70835] Symlink: out/target/product/eros-p1/vendor/bin/sendevent -> toybox_vendor
+[ 95% 67913/70835] Symlink: out/target/product/eros-p1/vendor/bin/seq -> toybox_vendor
+[ 95% 67914/70835] Symlink: out/target/product/eros-p1/vendor/bin/setenforce -> toybox_vendor
+[ 95% 67915/70835] Symlink: out/target/product/eros-p1/vendor/bin/setsid -> toybox_vendor
+[ 95% 67916/70835] Symlink: out/target/product/eros-p1/vendor/bin/sha1sum -> toybox_vendor
+[ 95% 67917/70835] Symlink: out/target/product/eros-p1/vendor/bin/sha224sum -> toybox_vendor
+[ 95% 67918/70835] Symlink: out/target/product/eros-p1/vendor/bin/sha256sum -> toybox_vendor
+[ 95% 67919/70835] Symlink: out/target/product/eros-p1/vendor/bin/sha384sum -> toybox_vendor
+[ 95% 67920/70835] Symlink: out/target/product/eros-p1/vendor/bin/sha512sum -> toybox_vendor
+[ 95% 67921/70835] Symlink: out/target/product/eros-p1/vendor/bin/sleep -> toybox_vendor
+[ 95% 67922/70835] Symlink: out/target/product/eros-p1/vendor/bin/sort -> toybox_vendor
+[ 95% 67923/70835] Symlink: out/target/product/eros-p1/vendor/bin/split -> toybox_vendor
+[ 95% 67924/70835] Symlink: out/target/product/eros-p1/vendor/bin/stat -> toybox_vendor
+[ 95% 67925/70835] Symlink: out/target/product/eros-p1/vendor/bin/strings -> toybox_vendor
+[ 95% 67926/70835] Symlink: out/target/product/eros-p1/vendor/bin/stty -> toybox_vendor
+[ 95% 67927/70835] Symlink: out/target/product/eros-p1/vendor/bin/swapoff -> toybox_vendor
+[ 95% 67928/70835] Symlink: out/target/product/eros-p1/vendor/bin/swapon -> toybox_vendor
+[ 95% 67929/70835] Symlink: out/target/product/eros-p1/vendor/bin/sync -> toybox_vendor
+[ 95% 67930/70835] Symlink: out/target/product/eros-p1/vendor/bin/sysctl -> toybox_vendor
+[ 95% 67931/70835] Symlink: out/target/product/eros-p1/vendor/bin/tail -> toybox_vendor
+[ 95% 67932/70835] Symlink: out/target/product/eros-p1/vendor/bin/tac -> toybox_vendor
+[ 95% 67933/70835] Symlink: out/target/product/eros-p1/vendor/bin/tar -> toybox_vendor
+[ 95% 67934/70835] Symlink: out/target/product/eros-p1/vendor/bin/taskset -> toybox_vendor
+[ 95% 67935/70835] Symlink: out/target/product/eros-p1/vendor/bin/tee -> toybox_vendor
+[ 95% 67936/70835] Symlink: out/target/product/eros-p1/vendor/bin/test -> toybox_vendor
+[ 95% 67937/70835] Symlink: out/target/product/eros-p1/vendor/bin/time -> toybox_vendor
+[ 95% 67938/70835] Symlink: out/target/product/eros-p1/vendor/bin/timeout -> toybox_vendor
+[ 95% 67939/70835] Symlink: out/target/product/eros-p1/vendor/bin/top -> toybox_vendor
+[ 95% 67940/70835] Symlink: out/target/product/eros-p1/vendor/bin/touch -> toybox_vendor
+[ 95% 67941/70835] Symlink: out/target/product/eros-p1/vendor/bin/tr -> toybox_vendor
+[ 95% 67942/70835] Symlink: out/target/product/eros-p1/vendor/bin/true -> toybox_vendor
+[ 95% 67943/70835] Symlink: out/target/product/eros-p1/vendor/bin/truncate -> toybox_vendor
+[ 95% 67944/70835] Symlink: out/target/product/eros-p1/vendor/bin/tty -> toybox_vendor
+[ 95% 67945/70835] Symlink: out/target/product/eros-p1/vendor/bin/ulimit -> toybox_vendor
+[ 95% 67946/70835] Symlink: out/target/product/eros-p1/vendor/bin/umount -> toybox_vendor
+[ 95% 67947/70835] Symlink: out/target/product/eros-p1/vendor/bin/uname -> toybox_vendor
+[ 95% 67948/70835] Symlink: out/target/product/eros-p1/vendor/bin/uniq -> toybox_vendor
+[ 95% 67949/70835] Symlink: out/target/product/eros-p1/vendor/bin/unix2dos -> toybox_vendor
+[ 95% 67950/70835] Symlink: out/target/product/eros-p1/vendor/bin/unshare -> toybox_vendor
+[ 95% 67951/70835] Symlink: out/target/product/eros-p1/vendor/bin/unlink -> toybox_vendor
+[ 95% 67952/70835] Symlink: out/target/product/eros-p1/vendor/bin/uptime -> toybox_vendor
+[ 95% 67953/70835] Symlink: out/target/product/eros-p1/vendor/bin/usleep -> toybox_vendor
+[ 95% 67954/70835] Symlink: out/target/product/eros-p1/vendor/bin/uuencode -> toybox_vendor
+[ 95% 67955/70835] Symlink: out/target/product/eros-p1/vendor/bin/uudecode -> toybox_vendor
+[ 95% 67956/70835] Symlink: out/target/product/eros-p1/vendor/bin/uuidgen -> toybox_vendor
+[ 95% 67957/70835] Symlink: out/target/product/eros-p1/vendor/bin/vmstat -> toybox_vendor
+[ 95% 67958/70835] Symlink: out/target/product/eros-p1/vendor/bin/wc -> toybox_vendor
+[ 95% 67959/70835] Symlink: out/target/product/eros-p1/vendor/bin/watch -> toybox_vendor
+[ 95% 67960/70835] Symlink: out/target/product/eros-p1/vendor/bin/which -> toybox_vendor
+[ 95% 67961/70835] Symlink: out/target/product/eros-p1/vendor/bin/whoami -> toybox_vendor
+[ 95% 67962/70835] Symlink: out/target/product/eros-p1/vendor/bin/xargs -> toybox_vendor
+[ 95% 67963/70835] Symlink: out/target/product/eros-p1/vendor/bin/xxd -> toybox_vendor
+[ 95% 67964/70835] Symlink: out/target/product/eros-p1/vendor/bin/yes -> toybox_vendor
+[ 95% 67965/70835] Symlink: out/target/product/eros-p1/vendor/bin/zcat -> toybox_vendor
+[ 95% 67966/70835] //frameworks/base/libs/hwui:libhwui generate toc libhwui.so
+[ 95% 67967/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhwui_intermediates/libhwui.so.toc
+[ 95% 67968/70835] //external/perfetto:traced link traced
+[ 95% 67969/70835] Copy: out/target/product/eros-p1/symbols/system/bin/traced
+[ 95% 67970/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support link libwebviewchromium_plat_support.so
+[ 95% 67971/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libwebviewchromium_plat_support.so
+[ 95% 67972/70835] //frameworks/base/native/webview/plat_support:libwebviewchromium_plat_support strip libwebviewchromium_plat_support.so
+[ 95% 67973/70835] target Prebuilt: libwebviewchromium_plat_support (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libwebviewchromium_plat_support_intermediates/libwebviewchromium_plat_support.so)
+[ 95% 67974/70835] Install: out/target/product/eros-p1/system/lib/libwebviewchromium_plat_support.so
+[ 95% 67975/70835] //external/perfetto:traced strip traced
+[ 95% 67976/70835] target Prebuilt: traced (out/target/product/eros-p1/obj/EXECUTABLES/traced_intermediates/traced)
+[ 95% 67977/70835] Install: out/target/product/eros-p1/system/bin/traced
+[ 95% 67978/70835] //frameworks/base/core/jni:libandroid_runtime link libandroid_runtime.so
+[ 95% 67979/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libandroid_runtime.so
+[ 95% 67980/70835] //frameworks/base/core/jni:libandroid_runtime strip libandroid_runtime.so
+[ 95% 67981/70835] target Prebuilt: libandroid_runtime (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid_runtime_intermediates/libandroid_runtime.so)
+[ 95% 67982/70835] Install: out/target/product/eros-p1/system/lib/libandroid_runtime.so
+[ 95% 67983/70835] //frameworks/base/core/jni:libandroid_runtime generate toc libandroid_runtime.so
+[ 95% 67984/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid_runtime_intermediates/libandroid_runtime.so.toc
+[ 95% 67985/70835] //frameworks/rs:libRSCacheDir link libRSCacheDir.so
+[ 95% 67986/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libRSCacheDir.so
+[ 95% 67987/70835] //frameworks/rs:libRSCacheDir strip libRSCacheDir.so
+[ 95% 67988/70835] target Prebuilt: libRSCacheDir (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libRSCacheDir_intermediates/libRSCacheDir.so)
+[ 95% 67989/70835] Install: out/target/product/eros-p1/system/lib/libRSCacheDir.so
+[ 95% 67990/70835] Install: out/target/product/eros-p1/system/lib/libRS.so
+[ 95% 67991/70835] //frameworks/base/media/native/midi:libamidi link libamidi.so
+[ 95% 67992/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libamidi.so
+[ 95% 67993/70835] //frameworks/base/media/native/midi:libamidi strip libamidi.so
+[ 95% 67994/70835] target Prebuilt: libamidi (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libamidi_intermediates/libamidi.so)
+[ 95% 67995/70835] Install: out/target/product/eros-p1/system/lib/libamidi.so
+[ 95% 67996/70835] //frameworks/base/native/android:libandroid link libandroid.so
+[ 95% 67997/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libandroid.so
+[ 95% 67998/70835] //frameworks/base/native/android:libandroid strip libandroid.so
+[ 95% 67999/70835] target Prebuilt: libandroid (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid_intermediates/libandroid.so)
+[ 95% 68000/70835] Install: out/target/product/eros-p1/system/lib/libandroid.so
+[ 95% 68001/70835] //frameworks/base/native/android:libandroid generate toc libandroid.so
+[ 96% 68002/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid_intermediates/libandroid.so.toc
+[ 96% 68003/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni link libaudioeffect_jni.so
+[ 96% 68004/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudioeffect_jni.so
+[ 96% 68005/70835] //frameworks/base/media/jni/audioeffect:libaudioeffect_jni strip libaudioeffect_jni.so
+[ 96% 68006/70835] target Prebuilt: libaudioeffect_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudioeffect_jni_intermediates/libaudioeffect_jni.so)
+[ 96% 68007/70835] Install: out/target/product/eros-p1/system/lib/libaudioeffect_jni.so
+[ 96% 68008/70835] //frameworks/av/camera/ndk:libcamera2ndk link libcamera2ndk.so
+[ 96% 68009/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libcamera2ndk.so
+[ 96% 68010/70835] //frameworks/av/camera/ndk:libcamera2ndk strip libcamera2ndk.so
+[ 96% 68011/70835] target Prebuilt: libcamera2ndk (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libcamera2ndk_intermediates/libcamera2ndk.so)
+[ 96% 68012/70835] Install: out/target/product/eros-p1/system/lib/libcamera2ndk.so
+[ 96% 68013/70835] //frameworks/base/drm/jni:libdrmframework_jni link libdrmframework_jni.so
+[ 96% 68014/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libdrmframework_jni.so
+[ 96% 68015/70835] //frameworks/base/drm/jni:libdrmframework_jni strip libdrmframework_jni.so
+[ 96% 68016/70835] target Prebuilt: libdrmframework_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdrmframework_jni_intermediates/libdrmframework_jni.so)
+[ 96% 68017/70835] Install: out/target/product/eros-p1/system/lib/libdrmframework_jni.so
+[ 96% 68018/70835] //frameworks/base/cmds/hid/jni:libhidcommand_jni link libhidcommand_jni.so
+[ 96% 68019/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libhidcommand_jni.so
+[ 96% 68020/70835] //frameworks/base/cmds/hid/jni:libhidcommand_jni strip libhidcommand_jni.so
+[ 96% 68021/70835] target Prebuilt: libhidcommand_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libhidcommand_jni_intermediates/libhidcommand_jni.so)
+[ 96% 68022/70835] Install: out/target/product/eros-p1/system/lib/libhidcommand_jni.so
+[ 96% 68023/70835] //frameworks/base/libs/input:libinputservice link libinputservice.so
+[ 96% 68024/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libinputservice.so
+[ 96% 68025/70835] //frameworks/base/libs/input:libinputservice strip libinputservice.so
+[ 96% 68026/70835] target Prebuilt: libinputservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libinputservice_intermediates/libinputservice.so)
+[ 96% 68027/70835] Install: out/target/product/eros-p1/system/lib/libinputservice.so
+[ 96% 68028/70835] //frameworks/base/libs/input:libinputservice generate toc libinputservice.so
+[ 96% 68029/70835] //frameworks/base/services:libandroid_servers link libandroid_servers.so
+[ 96% 68030/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libandroid_servers.so
+[ 96% 68031/70835] //frameworks/base/services:libandroid_servers strip libandroid_servers.so
+[ 96% 68032/70835] target Prebuilt: libandroid_servers (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libandroid_servers_intermediates/libandroid_servers.so)
+[ 96% 68033/70835] Install: out/target/product/eros-p1/system/lib/libandroid_servers.so
+[ 96% 68034/70835] //frameworks/base/native/graphics/jni:libjnigraphics link libjnigraphics.so
+[ 96% 68035/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libjnigraphics.so
+[ 96% 68036/70835] //frameworks/base/native/graphics/jni:libjnigraphics strip libjnigraphics.so
+[ 96% 68037/70835] target Prebuilt: libjnigraphics (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libjnigraphics_intermediates/libjnigraphics.so)
+[ 96% 68038/70835] Install: out/target/product/eros-p1/system/lib/libjnigraphics.so
+[ 96% 68039/70835] //frameworks/base/native/graphics/jni:libjnigraphics generate toc libjnigraphics.so
+[ 96% 68040/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libjnigraphics_intermediates/libjnigraphics.so.toc
+[ 96% 68041/70835] target SharedLib: librs_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/librs_jni_intermediates/LINKED/librs_jni.so)
+[ 96% 68042/70835] target Symbolic: librs_jni (out/target/product/eros-p1/symbols/system/lib/librs_jni.so)
+[ 96% 68043/70835] target Strip: librs_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/librs_jni_intermediates/librs_jni.so)
+[ 96% 68044/70835] Install: out/target/product/eros-p1/system/lib/librs_jni.so
+[ 96% 68045/70835] //frameworks/base/cmds/bootanimation:libbootanimation link libbootanimation.so
+[ 96% 68046/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libbootanimation.so
+[ 96% 68047/70835] //frameworks/base/cmds/bootanimation:libbootanimation strip libbootanimation.so
+[ 96% 68048/70835] target Prebuilt: libbootanimation (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libbootanimation_intermediates/libbootanimation.so)
+[ 96% 68049/70835] Install: out/target/product/eros-p1/system/lib/libbootanimation.so
+[ 96% 68050/70835] //frameworks/base/cmds/bootanimation:libbootanimation generate toc libbootanimation.so
+[ 96% 68051/70835] //frameworks/base/media/mca/filterfw:libfilterfw link libfilterfw.so
+[ 96% 68052/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libfilterfw.so
+[ 96% 68053/70835] //frameworks/base/media/mca/filterfw:libfilterfw strip libfilterfw.so
+[ 96% 68054/70835] target Prebuilt: libfilterfw (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfilterfw_intermediates/libfilterfw.so)
+[ 96% 68055/70835] Install: out/target/product/eros-p1/system/lib/libfilterfw.so
+[ 96% 68056/70835] //frameworks/base/media/mca/filterfw:libfilterfw generate toc libfilterfw.so
+[ 96% 68057/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc link libfilterpack_imageproc.so
+[ 96% 68058/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libfilterpack_imageproc.so
+[ 96% 68059/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc strip libfilterpack_imageproc.so
+[ 96% 68060/70835] target Prebuilt: libfilterpack_imageproc (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libfilterpack_imageproc_intermediates/libfilterpack_imageproc.so)
+[ 96% 68061/70835] Install: out/target/product/eros-p1/system/lib/libfilterpack_imageproc.so
+[ 96% 68062/70835] //frameworks/base/media/jni:libmedia_jni link libmedia_jni.so
+[ 96% 68063/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmedia_jni.so
+[ 96% 68064/70835] //frameworks/base/media/jni:libmedia_jni strip libmedia_jni.so
+[ 96% 68065/70835] target Prebuilt: libmedia_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmedia_jni_intermediates/libmedia_jni.so)
+[ 96% 68066/70835] Install: out/target/product/eros-p1/system/lib/libmedia_jni.so
+[ 96% 68067/70835] //frameworks/base/packages/PrintSpooler/jni:libprintspooler_jni link libprintspooler_jni.so
+[ 96% 68068/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libprintspooler_jni.so
+[ 96% 68069/70835] //frameworks/base/packages/PrintSpooler/jni:libprintspooler_jni strip libprintspooler_jni.so
+[ 96% 68070/70835] target Prebuilt: libprintspooler_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libprintspooler_jni_intermediates/libprintspooler_jni.so)
+[ 96% 68071/70835] Install: out/target/product/eros-p1/system/lib/libprintspooler_jni.so
+[ 96% 68072/70835] Symlink: out/target/product/eros-p1/system/app/PrintSpooler/lib/arm/libprintspooler_jni.so ->  /system/lib/libprintspooler_jni.so
+[ 96% 68073/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni link librtp_jni.so
+[ 96% 68074/70835] Copy: out/target/product/eros-p1/symbols/system/lib/librtp_jni.so
+[ 96% 68075/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni strip librtp_jni.so
+[ 96% 68076/70835] target Prebuilt: librtp_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/librtp_jni_intermediates/librtp_jni.so)
+[ 96% 68077/70835] Install: out/target/product/eros-p1/system/lib/librtp_jni.so
+[ 96% 68078/70835] //frameworks/base/media/jni/soundpool:libsoundpool link libsoundpool.so
+[ 96% 68079/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libsoundpool.so
+[ 96% 68080/70835] //frameworks/base/media/jni/soundpool:libsoundpool strip libsoundpool.so
+[ 96% 68081/70835] target Prebuilt: libsoundpool (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libsoundpool_intermediates/libsoundpool.so)
+[ 96% 68082/70835] Install: out/target/product/eros-p1/system/lib/libsoundpool.so
+[ 96% 68083/70835] //frameworks/av/media/libstagefright/http:libstagefright_http_support link libstagefright_http_support.so
+[ 96% 68084/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libstagefright_http_support.so
+[ 96% 68085/70835] //frameworks/av/media/libstagefright/http:libstagefright_http_support strip libstagefright_http_support.so
+[ 96% 68086/70835] target Prebuilt: libstagefright_http_support (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_http_support_intermediates/libstagefright_http_support.so)
+[ 96% 68087/70835] Install: out/target/product/eros-p1/system/lib/libstagefright_http_support.so
+[ 96% 68088/70835] //frameworks/av/media/libstagefright/http:libstagefright_http_support generate toc libstagefright_http_support.so
+[ 96% 68089/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni link libuinputcommand_jni.so
+[ 96% 68090/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libuinputcommand_jni.so
+[ 96% 68091/70835] //frameworks/base/cmds/uinput/jni:libuinputcommand_jni strip libuinputcommand_jni.so
+[ 96% 68092/70835] target Prebuilt: libuinputcommand_jni (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libuinputcommand_jni_intermediates/libuinputcommand_jni.so)
+[ 96% 68093/70835] Install: out/target/product/eros-p1/system/lib/libuinputcommand_jni.so
+[ 96% 68094/70835] //frameworks/wilhelm/src:libwilhelm link libwilhelm.so
+[ 96% 68095/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libwilhelm.so
+[ 96% 68096/70835] //frameworks/wilhelm/src:libwilhelm strip libwilhelm.so
+[ 96% 68097/70835] target Prebuilt: libwilhelm (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libwilhelm_intermediates/libwilhelm.so)
+[ 96% 68098/70835] Install: out/target/product/eros-p1/system/lib/libwilhelm.so
+[ 96% 68099/70835] //frameworks/wilhelm/src:libwilhelm generate toc libwilhelm.so
+[ 96% 68100/70835] //frameworks/base/cmds/app_process:app_process link app_process32
+[ 96% 68101/70835] Copy: out/target/product/eros-p1/symbols/system/bin/app_process32
+[ 96% 68102/70835] //frameworks/base/cmds/app_process:app_process strip app_process32
+[ 96% 68103/70835] target Prebuilt: app_process (out/target/product/eros-p1/obj/EXECUTABLES/app_process_intermediates/app_process32)
+[ 96% 68104/70835] Install: out/target/product/eros-p1/system/bin/app_process32
+[ 96% 68105/70835] Symlink: out/target/product/eros-p1/system/bin/app_process -> app_process32
+[ 96% 68106/70835] //frameworks/wilhelm/src:libOpenMAXAL link libOpenMAXAL.so
+[ 96% 68107/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libOpenMAXAL.so
+[ 96% 68108/70835] //frameworks/wilhelm/src:libOpenMAXAL strip libOpenMAXAL.so
+[ 96% 68109/70835] target Prebuilt: libOpenMAXAL (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenMAXAL_intermediates/libOpenMAXAL.so)
+[ 96% 68110/70835] Install: out/target/product/eros-p1/system/lib/libOpenMAXAL.so
+[ 96% 68111/70835] //frameworks/wilhelm/src:libOpenSLES link libOpenSLES.so
+[ 96% 68112/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libOpenSLES.so
+[ 96% 68113/70835] //frameworks/wilhelm/src:libOpenSLES strip libOpenSLES.so
+[ 96% 68114/70835] target Prebuilt: libOpenSLES (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libOpenSLES_intermediates/libOpenSLES.so)
+[ 96% 68115/70835] Install: out/target/product/eros-p1/system/lib/libOpenSLES.so
+[ 96% 68116/70835] //frameworks/wilhelm/src:libOpenSLES generate toc libOpenSLES.so
+[ 96% 68117/70835] //frameworks/base/cmds/bootanimation:bootanimation link bootanimation
+[ 96% 68118/70835] Copy: out/target/product/eros-p1/symbols/system/bin/bootanimation
+[ 96% 68119/70835] //frameworks/base/cmds/bootanimation:bootanimation strip bootanimation
+[ 96% 68120/70835] target Prebuilt: bootanimation (out/target/product/eros-p1/obj/EXECUTABLES/bootanimation_intermediates/bootanimation)
+[ 96% 68121/70835] Install: out/target/product/eros-p1/system/bin/bootanimation
+[ 96% 68122/70835] //frameworks/base/cmds/screencap:screencap link screencap
+[ 96% 68123/70835] Copy: out/target/product/eros-p1/symbols/system/bin/screencap
+[ 96% 68124/70835] //frameworks/base/cmds/screencap:screencap strip screencap
+[ 96% 68125/70835] target Prebuilt: screencap (out/target/product/eros-p1/obj/EXECUTABLES/screencap_intermediates/screencap)
+[ 96% 68126/70835] Install: out/target/product/eros-p1/system/bin/screencap
+[ 96% 68127/70835] //external/perfetto:traced_probes link traced_probes
+[ 96% 68128/70835] Copy: out/target/product/eros-p1/symbols/system/bin/traced_probes
+[ 96% 68129/70835] //external/perfetto:traced_probes strip traced_probes
+[ 96% 68130/70835] target Prebuilt: traced_probes (out/target/product/eros-p1/obj/EXECUTABLES/traced_probes_intermediates/traced_probes)
+[ 96% 68131/70835] //external/perfetto:traced_perf link traced_perf
+[ 96% 68132/70835] Copy: out/target/product/eros-p1/symbols/system/bin/traced_perf
+[ 96% 68133/70835] //external/perfetto:traced_perf strip traced_perf
+[ 96% 68134/70835] target Prebuilt: traced_perf (out/target/product/eros-p1/obj/EXECUTABLES/traced_perf_intermediates/traced_perf)
+[ 96% 68135/70835] Install: out/target/product/eros-p1/system/bin/traced_perf
+[ 96% 68136/70835] //external/e2fsprogs/misc:tune2fs link tune2fs
+[ 96% 68137/70835] Copy: out/target/product/eros-p1/symbols/system/bin/tune2fs
+[ 96% 68138/70835] //external/e2fsprogs/misc:tune2fs strip tune2fs
+[ 96% 68139/70835] target Prebuilt: tune2fs (out/target/product/eros-p1/obj/EXECUTABLES/tune2fs_intermediates/tune2fs)
+[ 96% 68140/70835] Install: out/target/product/eros-p1/system/bin/tune2fs
+[ 96% 68141/70835] //hardware/libhardware/modules/tv_input:tv_input.default link tv_input.default.so
+[ 96% 68142/70835] Copy: out/target/product/eros-p1/symbols/vendor/lib/hw/tv_input.default.so
+[ 96% 68143/70835] //hardware/libhardware/modules/tv_input:tv_input.default strip tv_input.default.so
+[ 96% 68144/70835] target Prebuilt: tv_input.default (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_input.default_intermediates/tv_input.default.so)
+[ 96% 68145/70835] Install: out/target/product/eros-p1/vendor/lib/hw/tv_input.default.so
+[ 96% 68146/70835] //frameworks/av/services/tuner:tv_tuner_aidl_interface-ndk_platform link tv_tuner_aidl_interface-ndk_platform.so
+[ 96% 68147/70835] Copy: out/target/product/eros-p1/symbols/system/lib/tv_tuner_aidl_interface-ndk_platform.so
+[ 96% 68148/70835] //frameworks/av/services/tuner:tv_tuner_aidl_interface-ndk_platform strip tv_tuner_aidl_interface-ndk_platform.so
+[ 96% 68149/70835] target Prebuilt: tv_tuner_aidl_interface-ndk_platform (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_tuner_aidl_interface-ndk_platform_intermediates/tv_tuner_aidl_interface-ndk_platform.so)
+[ 96% 68150/70835] Install: out/target/product/eros-p1/system/lib/tv_tuner_aidl_interface-ndk_platform.so
+[ 96% 68151/70835] //frameworks/av/services/tuner:tv_tuner_aidl_interface-ndk_platform generate toc tv_tuner_aidl_interface-ndk_platform.so
+[ 96% 68152/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-cpp link tv_tuner_frontend_info_aidl_interface-cpp.so
+[ 96% 68153/70835] Copy: out/target/product/eros-p1/symbols/system/lib/tv_tuner_frontend_info_aidl_interface-cpp.so
+[ 96% 68154/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-cpp strip tv_tuner_frontend_info_aidl_interface-cpp.so
+[ 96% 68155/70835] target Prebuilt: tv_tuner_frontend_info_aidl_interface-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_tuner_frontend_info_aidl_interface-cpp_intermediates/tv_tuner_frontend_info_aidl_interface-cpp.so)
+[ 96% 68156/70835] Install: out/target/product/eros-p1/system/lib/tv_tuner_frontend_info_aidl_interface-cpp.so
+[ 96% 68157/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-cpp generate toc tv_tuner_frontend_info_aidl_interface-cpp.so
+[ 96% 68158/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-ndk_platform link tv_tuner_frontend_info_aidl_interface-ndk_platform.so
+[ 96% 68159/70835] Copy: out/target/product/eros-p1/symbols/system/lib/tv_tuner_frontend_info_aidl_interface-ndk_platform.so
+[ 96% 68160/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-ndk_platform strip tv_tuner_frontend_info_aidl_interface-ndk_platform.so
+[ 96% 68161/70835] target Prebuilt: tv_tuner_frontend_info_aidl_interface-ndk_platform (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_tuner_frontend_info_aidl_interface-ndk_platform_intermediates/tv_tuner_frontend_info_aidl_interface-ndk_platform.so)
+[ 96% 68162/70835] Install: out/target/product/eros-p1/system/lib/tv_tuner_frontend_info_aidl_interface-ndk_platform.so
+[ 96% 68163/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-ndk_platform generate toc tv_tuner_frontend_info_aidl_interface-ndk_platform.so
+[ 96% 68164/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp link tv_tuner_resource_manager_aidl_interface-cpp.so
+[ 96% 68165/70835] Copy: out/target/product/eros-p1/symbols/system/lib/tv_tuner_resource_manager_aidl_interface-cpp.so
+[ 96% 68166/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp strip tv_tuner_resource_manager_aidl_interface-cpp.so
+[ 96% 68167/70835] target Prebuilt: tv_tuner_resource_manager_aidl_interface-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_tuner_resource_manager_aidl_interface-cpp_intermediates/tv_tuner_resource_manager_aidl_interface-cpp.so)
+[ 96% 68168/70835] Install: out/target/product/eros-p1/system/lib/tv_tuner_resource_manager_aidl_interface-cpp.so
+[ 96% 68169/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-cpp generate toc tv_tuner_resource_manager_aidl_interface-cpp.so
+[ 96% 68170/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform link tv_tuner_resource_manager_aidl_interface-ndk_platform.so
+[ 96% 68171/70835] Copy: out/target/product/eros-p1/symbols/system/lib/tv_tuner_resource_manager_aidl_interface-ndk_platform.so
+[ 96% 68172/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform strip tv_tuner_resource_manager_aidl_interface-ndk_platform.so
+[ 96% 68173/70835] target Prebuilt: tv_tuner_resource_manager_aidl_interface-ndk_platform (out/target/product/eros-p1/obj/SHARED_LIBRARIES/tv_tuner_resource_manager_aidl_interface-ndk_platform_intermediates/tv_tuner_resource_manager_aidl_interface-ndk_platform.so)
+[ 96% 68174/70835] Install: out/target/product/eros-p1/system/lib/tv_tuner_resource_manager_aidl_interface-ndk_platform.so
+[ 96% 68175/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-ndk_platform generate toc tv_tuner_resource_manager_aidl_interface-ndk_platform.so
+[ 96% 68176/70835] //frameworks/base/media/jni:libmedia_tv_tuner link libmedia_tv_tuner.so
+[ 96% 68177/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmedia_tv_tuner.so
+[ 96% 68178/70835] //frameworks/base/media/jni:libmedia_tv_tuner strip libmedia_tv_tuner.so
+[ 96% 68179/70835] target Prebuilt: libmedia_tv_tuner (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmedia_tv_tuner_intermediates/libmedia_tv_tuner.so)
+[ 96% 68180/70835] //frameworks/av/services/tuner:libtunerservice link libtunerservice.so
+[ 96% 68181/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libtunerservice.so
+[ 96% 68182/70835] //frameworks/av/services/tuner:libtunerservice strip libtunerservice.so
+[ 96% 68183/70835] target Prebuilt: libtunerservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libtunerservice_intermediates/libtunerservice.so)
+[ 96% 68184/70835] Install: out/target/product/eros-p1/system/lib/libtunerservice.so
+[ 96% 68185/70835] //frameworks/av/services/tuner:libtunerservice generate toc libtunerservice.so
+[ 96% 68186/70835] //frameworks/av/services/tuner:mediatuner link mediatuner
+[ 96% 68187/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mediatuner
+[ 96% 68188/70835] //frameworks/av/services/tuner:mediatuner strip mediatuner
+[ 96% 68189/70835] target Prebuilt: mediatuner (out/target/product/eros-p1/obj/EXECUTABLES/mediatuner_intermediates/mediatuner)
+[ 96% 68190/70835] Install: out/target/product/eros-p1/system/bin/mediatuner
+[ 96% 68191/70835] Install: out/target/product/eros-p1/system/lib/libmedia_tv_tuner.so
+[ 96% 68192/70835] //system/timezone/tzdatacheck:tzdatacheck link tzdatacheck
+[ 96% 68193/70835] Copy: out/target/product/eros-p1/symbols/system/bin/tzdatacheck
+[ 96% 68194/70835] //system/timezone/tzdatacheck:tzdatacheck strip tzdatacheck
+[ 96% 68195/70835] target Prebuilt: tzdatacheck (out/target/product/eros-p1/obj/EXECUTABLES/tzdatacheck_intermediates/tzdatacheck)
+[ 96% 68196/70835] Install: out/target/product/eros-p1/system/bin/tzdatacheck
+[ 96% 68197/70835] //bootable/recovery/uncrypt:uncrypt link uncrypt
+[ 96% 68198/70835] Copy: out/target/product/eros-p1/symbols/system/bin/uncrypt
+[ 96% 68199/70835] //bootable/recovery/uncrypt:uncrypt strip uncrypt
+[ 96% 68200/70835] target Prebuilt: uncrypt (out/target/product/eros-p1/obj/EXECUTABLES/uncrypt_intermediates/uncrypt)
+[ 96% 68201/70835] Install: out/target/product/eros-p1/system/bin/uncrypt
+[ 96% 68202/70835] //system/unwinding/libunwindstack:unwind_info link unwind_info
+[ 96% 68203/70835] Copy: out/target/product/eros-p1/symbols/system/bin/unwind_info
+[ 96% 68204/70835] //system/unwinding/libunwindstack:unwind_info strip unwind_info
+[ 96% 68205/70835] target Prebuilt: unwind_info (out/target/product/eros-p1/obj/EXECUTABLES/unwind_info_intermediates/unwind_info)
+[ 96% 68206/70835] Install: out/target/product/eros-p1/system/bin/unwind_info
+[ 96% 68207/70835] //system/unwinding/libunwindstack:unwind_reg_info link unwind_reg_info
+[ 96% 68208/70835] Copy: out/target/product/eros-p1/symbols/system/bin/unwind_reg_info
+[ 96% 68209/70835] //system/unwinding/libunwindstack:unwind_reg_info strip unwind_reg_info
+[ 96% 68210/70835] target Prebuilt: unwind_reg_info (out/target/product/eros-p1/obj/EXECUTABLES/unwind_reg_info_intermediates/unwind_reg_info)
+[ 96% 68211/70835] Install: out/target/product/eros-p1/system/bin/unwind_reg_info
+[ 96% 68212/70835] //system/unwinding/libunwindstack:unwind_symbols link unwind_symbols
+[ 96% 68213/70835] Copy: out/target/product/eros-p1/symbols/system/bin/unwind_symbols
+[ 96% 68214/70835] //system/unwinding/libunwindstack:unwind_symbols strip unwind_symbols
+[ 96% 68215/70835] target Prebuilt: unwind_symbols (out/target/product/eros-p1/obj/EXECUTABLES/unwind_symbols_intermediates/unwind_symbols)
+[ 96% 68216/70835] Install: out/target/product/eros-p1/system/bin/unwind_symbols
+[ 96% 68217/70835] //system/core/usbd:usbd link usbd
+[ 96% 68218/70835] Copy: out/target/product/eros-p1/symbols/system/bin/usbd
+[ 96% 68219/70835] //external/perfetto:trigger_perfetto link trigger_perfetto
+[ 96% 68220/70835] Copy: out/target/product/eros-p1/symbols/system/bin/trigger_perfetto
+[ 96% 68221/70835] //system/core/usbd:usbd strip usbd
+[ 96% 68222/70835] target Prebuilt: usbd (out/target/product/eros-p1/obj/EXECUTABLES/usbd_intermediates/usbd)
+[ 96% 68223/70835] Install: out/target/product/eros-p1/system/bin/usbd
+[ 96% 68224/70835] //system/vold:vdc link vdc
+[ 96% 68225/70835] //external/perfetto:trigger_perfetto strip trigger_perfetto
+[ 96% 68226/70835] target Prebuilt: trigger_perfetto (out/target/product/eros-p1/obj/EXECUTABLES/trigger_perfetto_intermediates/trigger_perfetto)
+[ 96% 68227/70835] Copy: out/target/product/eros-p1/symbols/system/bin/vdc
+[ 96% 68228/70835] Install: out/target/product/eros-p1/system/bin/trigger_perfetto
+[ 96% 68229/70835] Install: out/target/product/eros-p1/system/bin/traced_probes
+[ 96% 68230/70835] //system/vold:vdc strip vdc
+[ 96% 68231/70835] target Prebuilt: vdc (out/target/product/eros-p1/obj/EXECUTABLES/vdc_intermediates/vdc)
+[ 96% 68232/70835] Install: out/target/product/eros-p1/system/bin/vdc
+[ 96% 68233/70835] //frameworks/base/startop/view_compiler:viewcompiler link viewcompiler
+[ 96% 68234/70835] Install: out/target/product/eros-p1/system/bin/dumpstate
+[ 96% 68235/70835] Copy: out/target/product/eros-p1/symbols/system/bin/viewcompiler
+[ 96% 68236/70835] //frameworks/base/startop/view_compiler:viewcompiler strip viewcompiler
+[ 96% 68237/70835] Copy init script: out/target/product/eros-p1/system/etc/init/dumpstate.rc
+[ 96% 68238/70835] target Prebuilt: viewcompiler (out/target/product/eros-p1/obj/EXECUTABLES/viewcompiler_intermediates/viewcompiler)
+[ 96% 68239/70835] Install: out/target/product/eros-p1/system/bin/viewcompiler
+[ 96% 68240/70835] //frameworks/native/cmds/service:vndservice link vndservice
+[ 96% 68241/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/vndservice
+[ 96% 68242/70835] //frameworks/native/cmds/servicemanager:vndservicemanager link vndservicemanager
+[ 96% 68243/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/vndservicemanager
+[ 96% 68244/70835] //frameworks/native/cmds/service:vndservice strip vndservice
+[ 96% 68245/70835] target Prebuilt: vndservice (out/target/product/eros-p1/obj/EXECUTABLES/vndservice_intermediates/vndservice)
+[ 96% 68246/70835] Install: out/target/product/eros-p1/vendor/bin/vndservice
+[ 96% 68247/70835] //frameworks/native/cmds/servicemanager:vndservicemanager strip vndservicemanager
+[ 96% 68248/70835] target Prebuilt: vndservicemanager (out/target/product/eros-p1/obj/EXECUTABLES/vndservicemanager_intermediates/vndservicemanager)
+[ 96% 68249/70835] Install: out/target/product/eros-p1/vendor/bin/vndservicemanager
+[ 96% 68250/70835] Copy init script: out/target/product/eros-p1/vendor/etc/init/vndservicemanager.rc
+[ 96% 68251/70835] //system/vold:vold_prepare_subdirs link vold_prepare_subdirs
+[ 96% 68252/70835] Copy: out/target/product/eros-p1/symbols/system/bin/vold_prepare_subdirs
+[ 96% 68253/70835] //system/vold:vold_prepare_subdirs strip vold_prepare_subdirs
+[ 96% 68254/70835] target Prebuilt: vold_prepare_subdirs (out/target/product/eros-p1/obj/EXECUTABLES/vold_prepare_subdirs_intermediates/vold_prepare_subdirs)
+[ 96% 68255/70835] Install: out/target/product/eros-p1/system/bin/vold_prepare_subdirs
+[ 96% 68256/70835] //system/vold:vold link vold
+[ 96% 68257/70835] //system/vold:wait_for_keymaster link wait_for_keymaster
+[ 96% 68258/70835] Copy: out/target/product/eros-p1/symbols/system/bin/wait_for_keymaster
+[ 96% 68259/70835] Copy: out/target/product/eros-p1/symbols/system/bin/vold
+[ 96% 68260/70835] //system/vold:wait_for_keymaster strip wait_for_keymaster
+[ 96% 68261/70835] target Prebuilt: wait_for_keymaster (out/target/product/eros-p1/obj/EXECUTABLES/wait_for_keymaster_intermediates/wait_for_keymaster)
+[ 96% 68262/70835] Install: out/target/product/eros-p1/system/bin/wait_for_keymaster
+[ 96% 68263/70835] //system/vold:vold strip vold
+[ 96% 68264/70835] target Prebuilt: vold (out/target/product/eros-p1/obj/EXECUTABLES/vold_intermediates/vold)
+[ 96% 68265/70835] Install: out/target/product/eros-p1/system/bin/vold
+[ 96% 68266/70835] Copy init script: out/target/product/eros-p1/system/etc/init/vold.rc
+[ 96% 68267/70835] Copy init script: out/target/product/eros-p1/system/etc/init/wait_for_keymaster.rc
+[ 96% 68268/70835] //system/core/watchdogd:watchdogd link watchdogd
+[ 96% 68269/70835] //system/core/watchdogd:watchdogd link watchdogd
+[ 96% 68270/70835] Copy: out/target/product/eros-p1/symbols/system/bin/watchdogd
+[ 96% 68271/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/watchdogd
+[ 96% 68272/70835] //system/core/watchdogd:watchdogd strip watchdogd
+[ 96% 68273/70835] //system/core/watchdogd:watchdogd strip watchdogd
+[ 96% 68274/70835] target Prebuilt: watchdogd.recovery (out/target/product/eros-p1/obj/EXECUTABLES/watchdogd.recovery_intermediates/watchdogd)
+[ 96% 68275/70835] target Prebuilt: watchdogd (out/target/product/eros-p1/obj/EXECUTABLES/watchdogd_intermediates/watchdogd)
+[ 96% 68276/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/watchdogd
+[ 96% 68277/70835] Install: out/target/product/eros-p1/system/bin/watchdogd
+[ 96% 68278/70835] //system/connectivity/wificond:wificond link wificond
+[ 96% 68279/70835] Copy: out/target/product/eros-p1/symbols/system/bin/wificond
+[ 96% 68280/70835] //system/connectivity/wificond:wificond strip wificond
+[ 96% 68281/70835] target Prebuilt: wificond (out/target/product/eros-p1/obj/EXECUTABLES/wificond_intermediates/wificond)
+[ 96% 68282/70835] Install: out/target/product/eros-p1/system/bin/wificond
+[ 96% 68283/70835] //system/libziparchive:ziptool link ziptool
+[ 96% 68284/70835] Copy: out/target/product/eros-p1/symbols/system/bin/ziptool
+[ 96% 68285/70835] //system/libziparchive:ziptool strip ziptool
+[ 96% 68286/70835] target Prebuilt: ziptool (out/target/product/eros-p1/obj/EXECUTABLES/ziptool_intermediates/ziptool)
+[ 96% 68287/70835] Install: out/target/product/eros-p1/system/bin/ziptool
+[ 96% 68288/70835] Symlink: out/target/product/eros-p1/system/bin/unzip -> ziptool
+[ 96% 68289/70835] Symlink: out/target/product/eros-p1/system/bin/zipinfo -> ziptool
+[ 96% 68290/70835] //system/libziparchive:ziptool link ziptool
+[ 96% 68291/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/ziptool
+[ 96% 68292/70835] //system/libziparchive:ziptool strip ziptool
+[ 96% 68293/70835] Install: out/target/product/eros-p1/recovery/root/relink_binaries-timestamp
+[ 96% 68294/70835] target Prebuilt: ziptool.recovery (out/target/product/eros-p1/obj/EXECUTABLES/ziptool.recovery_intermediates/ziptool)
+[ 96% 68295/70835] combine licenses
+[ 96% 68296/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/ziptool
+[ 96% 68297/70835] touch out/soong/ndk_base.timestamp
+[ 96% 68298/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/zipinfo -> ziptool
+[ 96% 68299/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/unzip -> ziptool
+[ 96% 68300/70835] Install: out/target/product/eros-p1/system/lib/libaosprecovery.so
+[ 96% 68301/70835] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c
+[ 96% 68302/70835] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [apex30]
+[ 96% 68303/70835] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [apex30]
+[ 96% 68304/70835] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S
+[ 96% 68305/70835] //bionic/libc:crtbegin_so link crtbegin_so.o
+[ 96% 68306/70835] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S [apex30]
+[ 96% 68307/70835] //bionic/libc:crtbegin_so link crtbegin_so.o [apex30]
+[ 96% 68308/70835] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S [apex30]
+[ 96% 68309/70835] //bionic/libc:crtbegin_so link crtbegin_so.o [apex30]
+[ 96% 68310/70835] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S
+[ 96% 68311/70835] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S [apex30]
+[ 96% 68312/70835] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S [apex30]
+[ 96% 68313/70835] Install: out/target/product/eros-p1/recovery/root/relink_libraries-timestamp
+[ 96% 68314/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/recovery
+[ 96% 68315/70835] //system/libbase:libbase_ndk clang++ abi_compatibility.cpp [apex30]
+[ 96% 68316/70835] //system/libbase:libbase_ndk clang++ chrono_utils.cpp [apex30]
+[ 96% 68317/70835] //system/libbase:libbase_ndk clang++ cmsg.cpp [apex30]
+[ 96% 68318/70835] //system/libbase:libbase_ndk clang++ file.cpp [apex30]
+[ 96% 68319/70835] //system/libbase:libbase_ndk clang++ logging.cpp [apex30]
+[ 96% 68320/70835] //system/libbase:libbase_ndk clang++ mapped_file.cpp [apex30]
+[ 96% 68321/70835] //external/fmtlib:fmtlib_ndk clang++ src/format.cc [apex30]
+[ 96% 68322/70835] //system/libbase:libbase_ndk clang++ parsebool.cpp [apex30]
+[ 96% 68323/70835] //system/libbase:libbase_ndk clang++ process.cpp [apex30]
+[ 96% 68324/70835] //system/libbase:libbase_ndk clang++ parsenetaddress.cpp [apex30]
+[ 96% 68325/70835] //system/libbase:libbase_ndk clang++ stringprintf.cpp [apex30]
+[ 96% 68326/70835] //system/libbase:libbase_ndk clang++ properties.cpp [apex30]
+[ 96% 68327/70835] //system/libbase:libbase_ndk clang++ threads.cpp [apex30]
+[ 96% 68328/70835] //system/libbase:libbase_ndk clang++ test_utils.cpp [apex30]
+[ 96% 68329/70835] //system/libbase:libbase_ndk clang++ strings.cpp [apex30]
+[ 96% 68330/70835] //external/libfuse:libfuse clang lib/buffer.c [apex30]
+[ 96% 68331/70835] //external/libfuse:libfuse clang lib/cuse_lowlevel.c [apex30]
+[ 96% 68332/70835] //system/libbase:libbase_ndk clang++ errors_unix.cpp [apex30]
+[ 96% 68333/70835] //system/libbase:libbase_ndk static link libbase_ndk.a [apex30]
+[ 96% 68334/70835] //external/libfuse:libfuse clang lib/fuse_log.c [apex30]
+[ 96% 68335/70835] //external/libfuse:libfuse clang lib/fuse_loop.c [apex30]
+[ 96% 68336/70835] //external/libfuse:libfuse clang lib/fuse_loop_mt.c [apex30]
+[ 96% 68337/70835] //external/libfuse:libfuse clang lib/fuse_lowlevel.c [apex30]
+[ 96% 68338/70835] //external/libfuse:libfuse clang lib/fuse_opt.c [apex30]
+[ 96% 68339/70835] //external/libfuse:libfuse clang lib/fuse_signals.c [apex30]
+[ 96% 68340/70835] //external/libfuse:libfuse clang lib/helper.c [apex30]
+[ 96% 68341/70835] //external/libfuse:libfuse clang lib/modules/subdir.c [apex30]
+[ 96% 68342/70835] //external/libfuse:libfuse clang lib/modules/iconv.c [apex30]
+[ 96% 68343/70835] //external/libfuse:libfuse clang lib/mount.c [apex30]
+[ 96% 68344/70835] //external/libfuse:libfuse clang lib/mount_util.c [apex30]
+[ 96% 68345/70835] //external/libfuse:libfuse clang lib/fuse.c [apex30]
+[ 96% 68346/70835] //external/libfuse:libfuse link libfuse.so [apex30]
+[ 96% 68347/70835] Copy: out/target/product/eros-p1/symbols/system/apex/com.android.mediaprovider/priv-app/MediaProvider/lib/armeabi-v7a/libfuse.so
+[ 96% 68348/70835] //external/libfuse:libfuse strip libfuse.so [apex30]
+[ 96% 68349/70835] //external/libfuse:libfuse generate toc libfuse.so [apex30]
+[ 96% 68350/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ jni_init.cpp [apex30]
+[ 96% 68351/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ com_android_providers_media_FuseDaemon.cpp [apex30]
+[ 96% 68352/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy jni_init.cpp [apex30]
+[ 96% 68353/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy com_android_providers_media_FuseDaemon.cpp [apex30]
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:44:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:59:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    const fuse::FuseDaemon* daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:65:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:73:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:90:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:106:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/com_android_providers_media_FuseDaemon.cpp:114:38: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    fuse::FuseDaemon* const daemon = reinterpret_cast<fuse::FuseDaemon*>(java_daemon);
+                                     ^
+[ 96% 68354/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ FuseUtils.cpp [apex30]
+[ 96% 68355/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy FuseUtils.cpp [apex30]
+[ 96% 68356/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ FuseDaemon.cpp [apex30]
+[ 96% 68357/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ MediaProviderWrapper.cpp [apex30]
+[ 96% 68358/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy MediaProviderWrapper.cpp [apex30]
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/MediaProviderWrapper.cpp:34:22: warning: using decl 'GetBoolProperty' is unused [misc-unused-using-decls]
+using android::base::GetBoolProperty;
+                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/MediaProviderWrapper.cpp:34:22: note: remove the using
+using android::base::GetBoolProperty;
+~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+[ 96% 68359/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ ReaddirHelper.cpp [apex30]
+[ 96% 68360/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy FuseDaemon.cpp [apex30]
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:75:12: warning: using decl 'list' is unused [misc-unused-using-decls]
+using std::list;
+           ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:75:12: note: remove the using
+using std::list;
+~~~~~~~~~~~^~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:775:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:827:21: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+        handle* h = reinterpret_cast<handle*>(fi->fh);
+                    ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1316:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1352:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1390:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1428:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1486:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1509:17: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    handle* h = reinterpret_cast<handle*>(fi->fh);
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1519:20: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    dirhandle* h = reinterpret_cast<dirhandle*>(fi->fh);
+                   ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1572:20: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    dirhandle* h = reinterpret_cast<dirhandle*>(fi->fh);
+                   ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:1683:20: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    dirhandle* h = reinterpret_cast<dirhandle*>(fi->fh);
+                   ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/packages/providers/MediaProvider/jni/FuseDaemon.cpp:2074:35: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+    if (fuse_default.zero_addr == MAP_FAILED) {
+                                  ^
+out/soong/ndk/sysroot/usr/include/sys/mman.h:43:34: note: expanded from macro 'MAP_FAILED'
+#define MAP_FAILED __BIONIC_CAST(reinterpret_cast, void*, -1)
+                                 ^
+packages/providers/MediaProvider/jni/node-inl.h:95:32: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+            const node* node = reinterpret_cast<const class node*>(ino);
+                               ^
+packages/providers/MediaProvider/jni/node-inl.h:159:16: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+        return reinterpret_cast<node*>(static_cast<uintptr_t>(ino));
+               ^
+[ 96% 68361/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ RedactionInfo.cpp [apex30]
+[ 96% 68362/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy ReaddirHelper.cpp [apex30]
+[ 96% 68363/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang++ node.cpp [apex30]
+[ 96% 68364/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy RedactionInfo.cpp [apex30]
+[ 96% 68365/70835] //libnativehelper:libnativehelper_compat_libc++ clang ExpandableString.c
+[ 96% 68366/70835] //libnativehelper:libnativehelper_compat_libc++ clang JNIHelp.c
+[ 96% 68367/70835] //libnativehelper:libnativehelper_compat_libc++ link libnativehelper_compat_libc++.so
+[ 96% 68368/70835] Copy: out/target/product/eros-p1/symbols/system/priv-app/NetworkStack/NetworkStack.apk/lib/armeabi-v7a/libnativehelper_compat_libc++.so
+[ 96% 68369/70835] //libnativehelper:libnativehelper_compat_libc++ strip libnativehelper_compat_libc++.so
+[ 96% 68370/70835] //libnativehelper:libnativehelper_compat_libc++ generate toc libnativehelper_compat_libc++.so
+[ 96% 68371/70835] //libnativehelper:libnativehelper_compat_libc++ clang ExpandableString.c [apex30]
+[ 96% 68372/70835] //libnativehelper:libnativehelper_compat_libc++ clang JNIHelp.c [apex30]
+[ 96% 68373/70835] //libnativehelper:libnativehelper_compat_libc++ link libnativehelper_compat_libc++.so [apex30]
+[ 96% 68374/70835] Copy: out/target/product/eros-p1/symbols/system/apex/com.android.tethering/priv-app/Tethering/lib/armeabi-v7a/libnativehelper_compat_libc++.so
+[ 96% 68375/70835] //libnativehelper:libnativehelper_compat_libc++ strip libnativehelper_compat_libc++.so [apex30]
+[ 96% 68376/70835] //libnativehelper:libnativehelper_compat_libc++ generate toc libnativehelper_compat_libc++.so [apex30]
+[ 96% 68377/70835] //frameworks/libs/net/common/native/netjniutils:libnetjniutils clang++ netjniutils.cpp
+[ 96% 68378/70835] //frameworks/libs/net/common/native/netjniutils:libnetjniutils static link libnetjniutils.a
+[ 96% 68379/70835] //frameworks/libs/net/common/native/netjniutils:libnetjniutils clang++ netjniutils.cpp [apex30]
+[ 96% 68380/70835] //frameworks/libs/net/common/native/netjniutils:libnetjniutils static link libnetjniutils.a [apex30]
+[ 96% 68381/70835] //packages/modules/NetworkStack:libnetworkstackutilsjni clang++ jni/network_stack_utils_jni.cpp
+[ 96% 68382/70835] //packages/modules/NetworkStack:libnetworkstackutilsjni link libnetworkstackutilsjni.so
+[ 96% 68383/70835] Copy: out/target/product/eros-p1/symbols/system/priv-app/NetworkStack/NetworkStack.apk/lib/armeabi-v7a/libnetworkstackutilsjni.so
+[ 96% 68384/70835] //packages/modules/NetworkStack:libnetworkstackutilsjni strip libnetworkstackutilsjni.so
+[ 96% 68385/70835] //packages/modules/NetworkStack:NetworkStack zip jni libs
+[ 96% 68386/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni clang++ jni/android_net_util_TetheringUtils.cpp [apex30]
+[ 96% 68387/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni clang++ jni/com_android_networkstack_tethering_BpfCoordinator.cpp [apex30]
+[ 96% 68388/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni clang++ jni/com_android_networkstack_tethering_BpfMap.cpp [apex30]
+[ 96% 68389/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni clang++ jni/com_android_networkstack_tethering_BpfUtils.cpp [apex30]
+[ 96% 68390/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni clang++ jni/onload.cpp [apex30]
+[ 96% 68391/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni link libtetherutilsjni.so [apex30]
+[ 96% 68392/70835] Copy: out/target/product/eros-p1/symbols/system/apex/com.android.tethering/priv-app/Tethering/lib/armeabi-v7a/libtetherutilsjni.so
+[ 96% 68393/70835] //packages/providers/MediaProvider/jni:libfuse_jni clang-tidy node.cpp [apex30]
+packages/providers/MediaProvider/jni/node-inl.h:95:32: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+            const node* node = reinterpret_cast<const class node*>(ino);
+                               ^
+packages/providers/MediaProvider/jni/node-inl.h:159:16: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+        return reinterpret_cast<node*>(static_cast<uintptr_t>(ino));
+               ^
+[ 96% 68394/70835] //packages/modules/Connectivity/Tethering:libtetherutilsjni strip libtetherutilsjni.so [apex30]
+[ 96% 68395/70835] //packages/modules/Connectivity/Tethering:Tethering zip jni libs [apex30]
+[ 96% 68396/70835] write dexpreopt_soong.config
+[ 96% 68397/70835] write dexpreopt.config
+[ 96% 68398/70835] vendor_am dexpreopt gen
+[ 96% 68399/70835] //packages/providers/MediaProvider/jni:libfuse_jni link libfuse_jni.so [apex30]
+[ 96% 68400/70835] Copy: out/target/product/eros-p1/symbols/system/apex/com.android.mediaprovider/priv-app/MediaProvider/lib/armeabi-v7a/libfuse_jni.so
+[ 96% 68401/70835] //packages/providers/MediaProvider/jni:libfuse_jni strip libfuse_jni.so [apex30]
+[ 96% 68402/70835] //packages/providers/MediaProvider:MediaProvider zip jni libs [apex30]
+[ 96% 68403/70835] generate api_fingerprint.txt
+[ 96% 68404/70835] build out/target/product/eros-p1/obj/PACKAGING/system_build_prop_intermediates/buildinfo.prop
+[ 96% 68405/70835] generate framework_non_updatable.aidl
+[ 96% 68406/70835] Building out/target/product/eros-p1/system/build.prop
+[ 96% 68407/70835] Building out/target/product/eros-p1/system/system_ext/etc/build.prop
+[ 96% 68408/70835] Building out/target/product/eros-p1/vendor/odm/etc/build.prop
+[ 96% 68409/70835] Building out/target/product/eros-p1/vendor/build.prop
+[ 96% 68410/70835] Building out/target/product/eros-p1/vendor/vendor_dlkm/etc/build.prop
+[ 96% 68411/70835] Building out/target/product/eros-p1/vendor/odm_dlkm/etc/build.prop
+[ 96% 68412/70835] build out/target/product/eros-p1/obj/NOTICE_ODM.txt
+[ 96% 68413/70835] build out/target/product/eros-p1/obj/NOTICE_ODM.xml.gz
+[ 96% 68414/70835] build out/target/product/eros-p1/vendor/odm/etc/NOTICE.xml.gz
+[ 96% 68415/70835] build out/target/product/eros-p1/obj/NOTICE_VENDOR_DLKM.txt
+[ 96% 68416/70835] build out/target/product/eros-p1/obj/NOTICE_VENDOR_DLKM.xml.gz
+[ 96% 68417/70835] build out/target/product/eros-p1/vendor/vendor_dlkm/etc/NOTICE.xml.gz
+[ 96% 68418/70835] Building out/target/product/eros-p1/ramdisk/system/etc/ramdisk/build.prop
+[ 96% 68419/70835] build out/target/product/eros-p1/obj/NOTICE_ODM_DLKM.txt
+[ 96% 68420/70835] build out/target/product/eros-p1/obj/NOTICE_ODM_DLKM.xml.gz
+[ 96% 68421/70835] build out/target/product/eros-p1/vendor/odm_dlkm/etc/NOTICE.xml.gz
+[ 96% 68422/70835] Installed file list: out/target/product/eros-p1/installed-files-ramdisk.txt
+[ 96% 68423/70835] Target ramdisk: out/target/product/eros-p1/ramdisk.img
+[ 96% 68424/70835] Building out/target/product/eros-p1/product/etc/build.prop
+[ 96% 68425/70835] Target recovery buildinfo: out/target/product/eros-p1/recovery/root/prop.default
+[ 96% 68426/70835] Target boot image: out/target/product/eros-p1/boot.img
+[ 96% 68427/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch aidl [apex10000]
+[ 96% 68428/70835] build out/target/product/eros-p1/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp
+out/target/product/eros-p1/recovery/root/twres/languages/id.xml
+out/target/product/eros-p1/recovery/root/twres/languages/ru.xml
+out/target/product/eros-p1/recovery/root/twres/languages/de.xml
+out/target/product/eros-p1/recovery/root/twres/languages/nl.xml
+out/target/product/eros-p1/recovery/root/twres/languages/tr.xml
+out/target/product/eros-p1/recovery/root/twres/languages/sl.xml
+out/target/product/eros-p1/recovery/root/twres/languages/it.xml
+out/target/product/eros-p1/recovery/root/twres/languages/pt_BR.xml
+out/target/product/eros-p1/recovery/root/twres/languages/es.xml
+out/target/product/eros-p1/recovery/root/twres/languages/cz.xml
+out/target/product/eros-p1/recovery/root/twres/languages/sv.xml
+out/target/product/eros-p1/recovery/root/twres/languages/pt_PT.xml
+out/target/product/eros-p1/recovery/root/twres/languages/el.xml
+out/target/product/eros-p1/recovery/root/twres/languages/sk.xml
+out/target/product/eros-p1/recovery/root/twres/languages/fr.xml
+out/target/product/eros-p1/recovery/root/twres/languages/pl.xml
+out/target/product/eros-p1/recovery/root/twres/languages/hu.xml
+out/target/product/eros-p1/recovery/root/twres/languages/uk.xml
+[ 96% 68429/70835] ----- Making uncompressed recovery ramdisk ------
+[ 96% 68430/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch turbine [apex10000]
+[ 96% 68431/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch for turbine [apex10000]
+[ 96% 68432/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [apex10000]
+[ 96% 68433/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes-header.jar
+[ 96% 68434/70835] ----- Making compressed recovery ramdisk ------
+[ 96% 68435/70835] build out/target/product/eros-p1/recovery.img
+[ 96% 68436/70835] build out/target/product/eros-p1/vendor/etc/recovery-resource.dat
+[ 96% 68437/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch javac [apex10000]
+[ 96% 68438/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch for javac [apex10000]
+[ 96% 68439/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch jarjar [apex10000]
+[ 96% 68440/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-appsearch.com.android.appsearch_intermediates/classes.jar
+[ 96% 68441/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch d8 [apex10000]
+[ 96% 68442/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch align [apex10000]
+[ 96% 68443/70835] //frameworks/base/apex/appsearch/framework:framework-appsearch.impl aidl
+== STATS 18:59:20Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  100G   46G  69% /
+/dev/root       146G  101G   45G  70% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5024        3726          52        7237       10585
+Mem:           15988        7370         520          52        8098        8241
 Swap:              0           0           0
