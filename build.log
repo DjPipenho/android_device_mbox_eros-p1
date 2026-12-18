@@ -73124,9 +73124,418 @@ warning: macro replacement list should be enclosed in parentheses [bugprone-macr
 [ 94% 66829/70835] //system/security/keystore2:libkeystore2 rustc src/lib.rs
 [ 94% 66830/70835] //system/security/keystore2/legacykeystore:liblegacykeystore-rust clippy lib.rs
 [ 94% 66831/70835] //system/extras/profcollectd/libprofcollectd:libprofcollectd clippy lib.rs
-== STATS 18:53:14Z
+[ 94% 66832/70835] //system/security/keystore2/legacykeystore:liblegacykeystore-rust rustc lib.rs
+[ 94% 66833/70835] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs
+[ 94% 66834/70835] //system/extras/profcollectd/libprofcollectd:libprofcollectd rustc lib.rs
+[ 94% 66835/70835] Copy: out/target/product/eros-p1/symbols/system/lib/liblibprofcollectd.dylib.so
+[ 94% 66836/70835] //system/extras/profcollectd/libprofcollectd:libprofcollectd strip liblibprofcollectd.dylib.so
+[ 94% 66837/70835] target Prebuilt: libprofcollectd (out/target/product/eros-p1/obj/DYLIB_LIBRARIES/libprofcollectd_intermediates/liblibprofcollectd.dylib.so)
+[ 94% 66838/70835] Install: out/target/product/eros-p1/system/lib/liblibprofcollectd.dylib.so
+[ 94% 66839/70835] //system/extras/profcollectd:profcollectctl clippy profcollectctl.rs
+[ 94% 66840/70835] //system/extras/profcollectd:profcollectctl rustc profcollectctl.rs
+[ 94% 66841/70835] Copy: out/target/product/eros-p1/symbols/system/bin/profcollectctl
+[ 94% 66842/70835] //system/extras/profcollectd:profcollectctl strip profcollectctl
+[ 94% 66843/70835] target Prebuilt: profcollectctl (out/target/product/eros-p1/obj/EXECUTABLES/profcollectctl_intermediates/profcollectctl)
+[ 94% 66844/70835] Install: out/target/product/eros-p1/system/bin/profcollectctl
+[ 94% 66845/70835] //system/extras/profcollectd:profcollectd clippy profcollectd.rs
+[ 94% 66846/70835] //system/extras/profcollectd:profcollectd rustc profcollectd.rs
+[ 94% 66847/70835] Copy: out/target/product/eros-p1/symbols/system/bin/profcollectd
+[ 94% 66848/70835] //system/extras/profcollectd:profcollectd strip profcollectd
+[ 94% 66849/70835] target Prebuilt: profcollectd (out/target/product/eros-p1/obj/EXECUTABLES/profcollectd_intermediates/profcollectd)
+[ 94% 66850/70835] Install: out/target/product/eros-p1/system/bin/profcollectd
+[ 94% 66851/70835] //frameworks/native/cmds/service:service link service
+[ 94% 66852/70835] Copy: out/target/product/eros-p1/symbols/system/bin/service
+[ 94% 66853/70835] //frameworks/native/cmds/service:service strip service
+[ 94% 66854/70835] target Prebuilt: service (out/target/product/eros-p1/obj/EXECUTABLES/service_intermediates/service)
+[ 94% 66855/70835] Install: out/target/product/eros-p1/system/bin/service
+[ 94% 66856/70835] //frameworks/base/services/incremental:service.incremental link service.incremental.so
+[ 94% 66857/70835] Copy: out/target/product/eros-p1/symbols/system/lib/service.incremental.so
+[ 94% 66858/70835] //frameworks/base/services/incremental:service.incremental strip service.incremental.so
+[ 94% 66859/70835] target Prebuilt: service.incremental (out/target/product/eros-p1/obj/SHARED_LIBRARIES/service.incremental_intermediates/service.incremental.so)
+[ 94% 66860/70835] Install: out/target/product/eros-p1/system/lib/service.incremental.so
+[ 94% 66861/70835] //frameworks/base/services/incremental:service.incremental generate toc service.incremental.so
+[ 94% 66862/70835] //frameworks/native/cmds/servicemanager:servicemanager link servicemanager
+[ 94% 66863/70835] Copy: out/target/product/eros-p1/symbols/system/bin/servicemanager
+[ 94% 66864/70835] //frameworks/native/cmds/servicemanager:servicemanager strip servicemanager
+[ 94% 66865/70835] target Prebuilt: servicemanager (out/target/product/eros-p1/obj/EXECUTABLES/servicemanager_intermediates/servicemanager)
+[ 94% 66866/70835] Install: out/target/product/eros-p1/system/bin/servicemanager
+[ 94% 66867/70835] //system/core/set-verity-state:set-verity-state link set-verity-state
+[ 94% 66868/70835] Copy: out/target/product/eros-p1/symbols/system/bin/set-verity-state
+[ 94% 66869/70835] //system/core/set-verity-state:set-verity-state strip set-verity-state
+[ 94% 66870/70835] target Prebuilt: set-verity-state (out/target/product/eros-p1/obj/EXECUTABLES/set-verity-state_intermediates/set-verity-state)
+[ 94% 66871/70835] Install: out/target/product/eros-p1/system/bin/set-verity-state
+[ 94% 66872/70835] Symlink: out/target/product/eros-p1/system/bin/disable-verity -> set-verity-state
+[ 94% 66873/70835] Symlink: out/target/product/eros-p1/system/bin/enable-verity -> set-verity-state
+[ 94% 66874/70835] //external/gptfdisk:sgdisk link sgdisk
+[ 94% 66875/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sgdisk
+[ 94% 66876/70835] //external/gptfdisk:sgdisk strip sgdisk
+[ 94% 66877/70835] target Prebuilt: sgdisk (out/target/product/eros-p1/obj/EXECUTABLES/sgdisk_intermediates/sgdisk)
+[ 94% 66878/70835] Install: out/target/product/eros-p1/system/bin/sgdisk
+[ 94% 66879/70835] //external/mksh:sh link sh
+[ 94% 66880/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sh
+[ 94% 66881/70835] //external/mksh:sh strip sh
+[ 94% 66882/70835] target Prebuilt: sh (out/target/product/eros-p1/obj/EXECUTABLES/sh_intermediates/sh)
+[ 94% 66883/70835] Install: out/target/product/eros-p1/system/bin/sh
+[ 94% 66884/70835] //external/mksh:sh link sh
+[ 94% 66885/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/bin/sh
+[ 94% 66886/70835] //external/mksh:sh strip sh
+[ 94% 66887/70835] target Prebuilt: sh.recovery (out/target/product/eros-p1/obj/EXECUTABLES/sh.recovery_intermediates/sh)
+[ 94% 66888/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/sh
+[ 94% 66889/70835] //external/mksh:sh_vendor link sh
+[ 94% 66890/70835] Copy: out/target/product/eros-p1/symbols/vendor/bin/sh
+[ 94% 66891/70835] //external/mksh:sh_vendor strip sh
+[ 94% 66892/70835] target Prebuilt: sh_vendor (out/target/product/eros-p1/obj/EXECUTABLES/sh_vendor_intermediates/sh)
+[ 94% 66893/70835] Install: out/target/product/eros-p1/vendor/bin/sh
+[ 94% 66894/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp link shared-file-region-aidl-cpp.so
+[ 94% 66895/70835] Copy: out/target/product/eros-p1/symbols/system/lib/shared-file-region-aidl-cpp.so
+[ 94% 66896/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp strip shared-file-region-aidl-cpp.so
+[ 94% 66897/70835] target Prebuilt: shared-file-region-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/shared-file-region-aidl-cpp_intermediates/shared-file-region-aidl-cpp.so)
+[ 94% 66898/70835] Install: out/target/product/eros-p1/system/lib/shared-file-region-aidl-cpp.so
+[ 94% 66899/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp generate toc shared-file-region-aidl-cpp.so
+[ 94% 66900/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp link aaudio-aidl-cpp.so
+[ 94% 66901/70835] Copy: out/target/product/eros-p1/symbols/system/lib/aaudio-aidl-cpp.so
+[ 94% 66902/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp strip aaudio-aidl-cpp.so
+[ 94% 66903/70835] target Prebuilt: aaudio-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/aaudio-aidl-cpp_intermediates/aaudio-aidl-cpp.so)
+[ 94% 66904/70835] Install: out/target/product/eros-p1/system/lib/aaudio-aidl-cpp.so
+[ 94% 66905/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp generate toc aaudio-aidl-cpp.so
+[ 94% 66906/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp link effect-aidl-cpp.so
+[ 94% 66907/70835] Copy: out/target/product/eros-p1/symbols/system/lib/effect-aidl-cpp.so
+[ 94% 66908/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp strip effect-aidl-cpp.so
+[ 94% 66909/70835] target Prebuilt: effect-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/effect-aidl-cpp_intermediates/effect-aidl-cpp.so)
+[ 94% 66910/70835] Install: out/target/product/eros-p1/system/lib/effect-aidl-cpp.so
+[ 94% 66911/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp generate toc effect-aidl-cpp.so
+[ 94% 66912/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp link audioflinger-aidl-cpp.so
+[ 94% 66913/70835] Copy: out/target/product/eros-p1/symbols/system/lib/audioflinger-aidl-cpp.so
+[ 94% 66914/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp strip audioflinger-aidl-cpp.so
+[ 94% 66915/70835] target Prebuilt: audioflinger-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/audioflinger-aidl-cpp_intermediates/audioflinger-aidl-cpp.so)
+[ 94% 66916/70835] Install: out/target/product/eros-p1/system/lib/audioflinger-aidl-cpp.so
+[ 94% 66917/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp generate toc audioflinger-aidl-cpp.so
+[ 94% 66918/70835] //frameworks/av/media/libshmem:libshmemutil link libshmemutil.so
+[ 94% 66919/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libshmemutil.so
+[ 94% 66920/70835] //frameworks/av/media/libshmem:libshmemutil strip libshmemutil.so
+[ 94% 66921/70835] target Prebuilt: libshmemutil (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libshmemutil_intermediates/libshmemutil.so)
+[ 94% 66922/70835] Install: out/target/product/eros-p1/system/lib/libshmemutil.so
+[ 94% 66923/70835] //frameworks/av/media/libshmem:libshmemutil generate toc libshmemutil.so
+[ 94% 66924/70835] //frameworks/av/media/libshmem:libshmemcompat link libshmemcompat.so
+[ 94% 66925/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libshmemcompat.so
+[ 94% 66926/70835] //frameworks/av/media/libshmem:libshmemcompat strip libshmemcompat.so
+[ 94% 66927/70835] target Prebuilt: libshmemcompat (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libshmemcompat_intermediates/libshmemcompat.so)
+[ 94% 66928/70835] Install: out/target/product/eros-p1/system/lib/libshmemcompat.so
+[ 94% 66929/70835] //frameworks/av/media/libshmem:libshmemcompat generate toc libshmemcompat.so
+[ 94% 66930/70835] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion link libaudioclient_aidl_conversion.so
+[ 94% 66931/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudioclient_aidl_conversion.so
+[ 94% 66932/70835] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion strip libaudioclient_aidl_conversion.so
+[ 94% 66933/70835] target Prebuilt: libaudioclient_aidl_conversion (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudioclient_aidl_conversion_intermediates/libaudioclient_aidl_conversion.so)
+[ 94% 66934/70835] Install: out/target/product/eros-p1/system/lib/libaudioclient_aidl_conversion.so
+[ 94% 66935/70835] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion generate toc libaudioclient_aidl_conversion.so
+[ 94% 66936/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation link libaudiofoundation.so
+[ 94% 66937/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiofoundation.so
+[ 94% 66938/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation strip libaudiofoundation.so
+[ 94% 66939/70835] target Prebuilt: libaudiofoundation (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiofoundation_intermediates/libaudiofoundation.so)
+[ 94% 66940/70835] Install: out/target/product/eros-p1/system/lib/libaudiofoundation.so
+[ 94% 66941/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation generate toc libaudiofoundation.so
+[ 94% 66942/70835] //frameworks/av/media/utils:libmediautils link libmediautils.so
+[ 94% 66943/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediautils.so
+[ 94% 66944/70835] //frameworks/av/media/utils:libmediautils strip libmediautils.so
+[ 94% 66945/70835] target Prebuilt: libmediautils (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediautils_intermediates/libmediautils.so)
+[ 94% 66946/70835] Install: out/target/product/eros-p1/system/lib/libmediautils.so
+[ 94% 66947/70835] //frameworks/av/media/utils:libmediautils generate toc libmediautils.so
+[ 94% 66948/70835] //frameworks/av/drm/drmserver:drmserver link drmserver
+[ 94% 66949/70835] Copy: out/target/product/eros-p1/symbols/system/bin/drmserver
+[ 94% 66950/70835] //frameworks/av/drm/drmserver:drmserver strip drmserver
+[ 94% 66951/70835] target Prebuilt: drmserver (out/target/product/eros-p1/obj/EXECUTABLES/drmserver_intermediates/drmserver)
+[ 94% 66952/70835] Install: out/target/product/eros-p1/system/bin/drmserver
+[ 94% 66953/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 link libaudiohal@4.0.so
+[ 94% 66954/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiohal@4.0.so
+[ 94% 66955/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@4.0 strip libaudiohal@4.0.so
+[ 94% 66956/70835] target Prebuilt: libaudiohal@4.0 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiohal@4.0_intermediates/libaudiohal@4.0.so)
+[ 94% 66957/70835] Install: out/target/product/eros-p1/system/lib/libaudiohal@4.0.so
+[ 94% 66958/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 link libaudiohal@5.0.so
+[ 94% 66959/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiohal@5.0.so
+[ 94% 66960/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@5.0 strip libaudiohal@5.0.so
+[ 94% 66961/70835] target Prebuilt: libaudiohal@5.0 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiohal@5.0_intermediates/libaudiohal@5.0.so)
+[ 94% 66962/70835] Install: out/target/product/eros-p1/system/lib/libaudiohal@5.0.so
+[ 94% 66963/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 link libaudiohal@6.0.so
+[ 94% 66964/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiohal@6.0.so
+[ 94% 66965/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 strip libaudiohal@6.0.so
+[ 94% 66966/70835] target Prebuilt: libaudiohal@6.0 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiohal@6.0_intermediates/libaudiohal@6.0.so)
+[ 94% 66967/70835] Install: out/target/product/eros-p1/system/lib/libaudiohal@6.0.so
+[ 94% 66968/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 link libaudiohal@7.0.so
+[ 94% 66969/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiohal@7.0.so
+[ 94% 66970/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 strip libaudiohal@7.0.so
+[ 94% 66971/70835] target Prebuilt: libaudiohal@7.0 (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiohal@7.0_intermediates/libaudiohal@7.0.so)
+[ 94% 66972/70835] Install: out/target/product/eros-p1/system/lib/libaudiohal@7.0.so
+[ 94% 66973/70835] Install: out/target/product/eros-p1/system/lib/libaudiohal.so
+[ 94% 66974/70835] Install: out/target/product/eros-p1/system/lib/libaudioprocessing.so
+[ 94% 66975/70835] //frameworks/av/services/medialog:libmedialogservice link libmedialogservice.so
+[ 94% 66976/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmedialogservice.so
+[ 94% 66977/70835] //frameworks/av/services/medialog:libmedialogservice strip libmedialogservice.so
+[ 94% 66978/70835] target Prebuilt: libmedialogservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmedialogservice_intermediates/libmedialogservice.so)
+[ 94% 66979/70835] Install: out/target/product/eros-p1/system/lib/libmedialogservice.so
+[ 94% 66980/70835] //frameworks/av/services/medialog:libmedialogservice generate toc libmedialogservice.so
+[ 94% 66981/70835] //frameworks/av/services/mediametrics:libmediametricsservice link libmediametricsservice.so
+[ 94% 66982/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediametricsservice.so
+[ 94% 66983/70835] //frameworks/av/services/mediametrics:libmediametricsservice strip libmediametricsservice.so
+[ 94% 66984/70835] target Prebuilt: libmediametricsservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediametricsservice_intermediates/libmediametricsservice.so)
+[ 94% 66985/70835] Install: out/target/product/eros-p1/system/lib/libmediametricsservice.so
+[ 94% 66986/70835] //frameworks/av/services/mediametrics:libmediametricsservice generate toc libmediametricsservice.so
+[ 94% 66987/70835] //frameworks/native/services/schedulerservice:libschedulerservicehidl link libschedulerservicehidl.so
+[ 94% 66988/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libschedulerservicehidl.so
+[ 94% 66989/70835] //frameworks/native/services/schedulerservice:libschedulerservicehidl strip libschedulerservicehidl.so
+[ 94% 66990/70835] target Prebuilt: libschedulerservicehidl (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libschedulerservicehidl_intermediates/libschedulerservicehidl.so)
+[ 94% 66991/70835] Install: out/target/product/eros-p1/system/lib/libschedulerservicehidl.so
+[ 94% 66992/70835] //frameworks/native/services/schedulerservice:libschedulerservicehidl generate toc libschedulerservicehidl.so
+[ 94% 66993/70835] //frameworks/av/services/mediametrics:mediametrics link mediametrics
+[ 94% 66994/70835] Copy: out/target/product/eros-p1/symbols/system/bin/mediametrics
+[ 94% 66995/70835] //frameworks/av/services/mediametrics:mediametrics strip mediametrics
+[ 94% 66996/70835] target Prebuilt: mediametrics (out/target/product/eros-p1/obj/EXECUTABLES/mediametrics_intermediates/mediametrics)
+[ 94% 66997/70835] Install: out/target/product/eros-p1/system/bin/mediametrics
+[ 94% 66998/70835] //system/memory/libmeminfo/tools:showmap link showmap
+[ 94% 66999/70835] Copy: out/target/product/eros-p1/symbols/system/bin/showmap
+[ 94% 67000/70835] //system/memory/libmeminfo/tools:showmap strip showmap
+[ 94% 67001/70835] target Prebuilt: showmap (out/target/product/eros-p1/obj/EXECUTABLES/showmap_intermediates/showmap)
+[ 94% 67002/70835] Install: out/target/product/eros-p1/system/bin/showmap
+[ 94% 67003/70835] //system/extras/simpleperf:simpleperf link simpleperf
+[ 94% 67004/70835] Copy: out/target/product/eros-p1/symbols/system/bin/simpleperf
+[ 94% 67005/70835] //system/extras/simpleperf:simpleperf strip simpleperf
+[ 94% 67006/70835] target Prebuilt: simpleperf (out/target/product/eros-p1/obj/EXECUTABLES/simpleperf_intermediates/simpleperf)
+[ 94% 67007/70835] Install: out/target/product/eros-p1/system/bin/simpleperf
+[ 94% 67008/70835] //system/extras/simpleperf/simpleperf_app_runner:simpleperf_app_runner link simpleperf_app_runner
+[ 94% 67009/70835] Copy: out/target/product/eros-p1/symbols/system/bin/simpleperf_app_runner
+[ 94% 67010/70835] //system/extras/simpleperf/simpleperf_app_runner:simpleperf_app_runner strip simpleperf_app_runner
+[ 94% 67011/70835] target Prebuilt: simpleperf_app_runner (out/target/product/eros-p1/obj/EXECUTABLES/simpleperf_app_runner_intermediates/simpleperf_app_runner)
+[ 94% 67012/70835] Install: out/target/product/eros-p1/system/bin/simpleperf_app_runner
+[ 94% 67013/70835] //tools/dexter/slicer:slicer link slicer.so
+[ 94% 67014/70835] Copy: out/target/product/eros-p1/symbols/system/lib/slicer.so
+[ 94% 67015/70835] //tools/dexter/slicer:slicer strip slicer.so
+[ 94% 67016/70835] target Prebuilt: slicer (out/target/product/eros-p1/obj/SHARED_LIBRARIES/slicer_intermediates/slicer.so)
+[ 94% 67017/70835] Install: out/target/product/eros-p1/system/lib/slicer.so
+[ 94% 67018/70835] //tools/dexter/slicer:slicer generate toc slicer.so
+[ 94% 67019/70835] //external/f2fs-tools:sload_f2fs link sload_f2fs
+[ 94% 67020/70835] Copy: out/target/product/eros-p1/symbols/system/bin/sload_f2fs
+[ 94% 67021/70835] //external/f2fs-tools:sload_f2fs strip sload_f2fs
+[ 94% 67022/70835] target Prebuilt: sload_f2fs (out/target/product/eros-p1/obj/EXECUTABLES/sload_f2fs_intermediates/sload_f2fs)
+[ 94% 67023/70835] Install: out/target/product/eros-p1/system/bin/sload_f2fs
+[ 94% 67024/70835] Install: out/target/product/eros-p1/system/bin/init
+[ 94% 67025/70835] Symlink: out/target/product/eros-p1/system/bin/ueventd -> init
+[ 94% 67026/70835] Install: out/target/product/eros-p1/recovery/root/system/bin/init
+[ 94% 67027/70835] Symlink: out/target/product/eros-p1/recovery/root/system/bin/ueventd -> init
+[ 94% 67028/70835] Install: out/target/product/eros-p1/recovery/root/twrp_ramdisk-timestamp
+[ 94% 67029/70835] //system/core/fs_mgr/libsnapshot:snapshotctl link snapshotctl
+[ 94% 67030/70835] Copy: out/target/product/eros-p1/symbols/system/bin/snapshotctl
+[ 94% 67031/70835] //system/core/fs_mgr/libsnapshot:snapshotctl strip snapshotctl
+[ 94% 67032/70835] target Prebuilt: snapshotctl (out/target/product/eros-p1/obj/EXECUTABLES/snapshotctl_intermediates/snapshotctl)
+[ 94% 67033/70835] Install: out/target/product/eros-p1/system/bin/snapshotctl
+[ 94% 67034/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp link spatializer-aidl-cpp.so
+[ 94% 67035/70835] Copy: out/target/product/eros-p1/symbols/system/lib/spatializer-aidl-cpp.so
+[ 94% 67036/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp strip spatializer-aidl-cpp.so
+[ 94% 67037/70835] target Prebuilt: spatializer-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/spatializer-aidl-cpp_intermediates/spatializer-aidl-cpp.so)
+[ 94% 67038/70835] Install: out/target/product/eros-p1/system/lib/spatializer-aidl-cpp.so
+[ 94% 67039/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp generate toc spatializer-aidl-cpp.so
+[ 94% 67040/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp link audiopolicy-aidl-cpp.so
+[ 94% 67041/70835] Copy: out/target/product/eros-p1/symbols/system/lib/audiopolicy-aidl-cpp.so
+[ 94% 67042/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp strip audiopolicy-aidl-cpp.so
+[ 94% 67043/70835] target Prebuilt: audiopolicy-aidl-cpp (out/target/product/eros-p1/obj/SHARED_LIBRARIES/audiopolicy-aidl-cpp_intermediates/audiopolicy-aidl-cpp.so)
+[ 94% 67044/70835] Install: out/target/product/eros-p1/system/lib/audiopolicy-aidl-cpp.so
+[ 94% 67045/70835] //frameworks/av/media/libaudioclient:audiopolicy-aidl-cpp generate toc audiopolicy-aidl-cpp.so
+[ 94% 67046/70835] //frameworks/av/media/libaudioclient:libaudiopolicy link libaudiopolicy.so
+[ 94% 67047/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiopolicy.so
+[ 94% 67048/70835] //frameworks/av/media/libaudioclient:libaudiopolicy strip libaudiopolicy.so
+[ 94% 67049/70835] target Prebuilt: libaudiopolicy (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiopolicy_intermediates/libaudiopolicy.so)
+[ 94% 67050/70835] Install: out/target/product/eros-p1/system/lib/libaudiopolicy.so
+[ 94% 67051/70835] //frameworks/av/media/libaudioclient:libaudiopolicy generate toc libaudiopolicy.so
+[ 94% 67052/70835] //frameworks/av/media/libaudioclient:libaudioclient link libaudioclient.so
+[ 94% 67053/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudioclient.so
+[ 94% 67054/70835] //frameworks/av/media/libaudioclient:libaudioclient strip libaudioclient.so
+[ 94% 67055/70835] target Prebuilt: libaudioclient (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudioclient_intermediates/libaudioclient.so)
+[ 94% 67056/70835] Install: out/target/product/eros-p1/system/lib/libaudioclient.so
+[ 94% 67057/70835] //frameworks/av/media/libaudioclient:libaudioclient generate toc libaudioclient.so
+[ 94% 67058/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal link libaaudio_internal.so
+[ 94% 67059/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaaudio_internal.so
+[ 94% 67060/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal strip libaaudio_internal.so
+[ 94% 67061/70835] target Prebuilt: libaaudio_internal (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio_internal_intermediates/libaaudio_internal.so)
+[ 94% 67062/70835] Install: out/target/product/eros-p1/system/lib/libaaudio_internal.so
+[ 94% 67063/70835] //frameworks/av/media/libaaudio/src:libaaudio_internal generate toc libaaudio_internal.so
+[ 94% 67064/70835] //frameworks/av/media/libaaudio/src:libaaudio link libaaudio.so
+[ 94% 67065/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaaudio.so
+[ 94% 67066/70835] //frameworks/av/media/libaaudio/src:libaaudio strip libaaudio.so
+[ 94% 67067/70835] target Prebuilt: libaaudio (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudio_intermediates/libaaudio.so)
+[ 94% 67068/70835] Install: out/target/product/eros-p1/system/lib/libaaudio.so
+[ 94% 67069/70835] //frameworks/av/services/audioflinger:libaudioflinger link libaudioflinger.so
+[ 94% 67070/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudioflinger.so
+[ 94% 67071/70835] //frameworks/av/services/audioflinger:libaudioflinger strip libaudioflinger.so
+[ 94% 67072/70835] target Prebuilt: libaudioflinger (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudioflinger_intermediates/libaudioflinger.so)
+[ 94% 67073/70835] Install: out/target/product/eros-p1/system/lib/libaudioflinger.so
+[ 94% 67074/70835] //frameworks/av/services/audioflinger:libaudioflinger generate toc libaudioflinger.so
+[ 94% 67075/70835] //frameworks/av/services/oboeservice:libaaudioservice link libaaudioservice.so
+[ 94% 67076/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaaudioservice.so
+[ 94% 67077/70835] //frameworks/av/services/oboeservice:libaaudioservice strip libaaudioservice.so
+[ 94% 67078/70835] target Prebuilt: libaaudioservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaaudioservice_intermediates/libaaudioservice.so)
+[ 94% 67079/70835] Install: out/target/product/eros-p1/system/lib/libaaudioservice.so
+[ 94% 67080/70835] //frameworks/av/services/oboeservice:libaaudioservice generate toc libaaudioservice.so
+[ 94% 67081/70835] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault link libaudiopolicyenginedefault.so
+[ 94% 67082/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiopolicyenginedefault.so
+[ 94% 67083/70835] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault strip libaudiopolicyenginedefault.so
+[ 94% 67084/70835] target Prebuilt: libaudiopolicyenginedefault (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiopolicyenginedefault_intermediates/libaudiopolicyenginedefault.so)
+[ 94% 67085/70835] Install: out/target/product/eros-p1/system/lib/libaudiopolicyenginedefault.so
+[ 94% 67086/70835] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault generate toc libaudiopolicyenginedefault.so
+[ 94% 67087/70835] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault link libaudiopolicymanagerdefault.so
+[ 94% 67088/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiopolicymanagerdefault.so
+[ 94% 67089/70835] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault strip libaudiopolicymanagerdefault.so
+[ 94% 67090/70835] target Prebuilt: libaudiopolicymanagerdefault (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiopolicymanagerdefault_intermediates/libaudiopolicymanagerdefault.so)
+[ 94% 67091/70835] Install: out/target/product/eros-p1/system/lib/libaudiopolicymanagerdefault.so
+[ 94% 67092/70835] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault generate toc libaudiopolicymanagerdefault.so
+[ 94% 67093/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice link libaudiopolicyservice.so
+[ 94% 67094/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libaudiopolicyservice.so
+[ 94% 67095/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice strip libaudiopolicyservice.so
+[ 94% 67096/70835] target Prebuilt: libaudiopolicyservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libaudiopolicyservice_intermediates/libaudiopolicyservice.so)
+[ 94% 67097/70835] Install: out/target/product/eros-p1/system/lib/libaudiopolicyservice.so
+[ 94% 67098/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice generate toc libaudiopolicyservice.so
+[ 94% 67099/70835] //frameworks/av/media/libmedia:libmedia link libmedia.so
+[ 94% 67100/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmedia.so
+[ 94% 67101/70835] //frameworks/av/media/libmedia:libmedia strip libmedia.so
+[ 94% 67102/70835] target Prebuilt: libmedia (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmedia_intermediates/libmedia.so)
+[ 94% 67103/70835] Install: out/target/product/eros-p1/system/lib/libmedia.so
+[ 94% 67104/70835] //frameworks/av/media/libmedia:libmedia generate toc libmedia.so
+[ 94% 67105/70835] //frameworks/av/media/audioserver:audioserver link audioserver
+[ 94% 67106/70835] Copy: out/target/product/eros-p1/symbols/system/bin/audioserver
+[ 94% 67107/70835] //frameworks/av/media/audioserver:audioserver strip audioserver
+[ 94% 67108/70835] target Prebuilt: audioserver (out/target/product/eros-p1/obj/EXECUTABLES/audioserver_intermediates/audioserver)
+[ 94% 67109/70835] Install: out/target/product/eros-p1/system/bin/audioserver
+[ 94% 67110/70835] //frameworks/av/media/libheif:libheif link libheif.so
+[ 94% 67111/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libheif.so
+[ 94% 67112/70835] //frameworks/av/media/libheif:libheif strip libheif.so
+[ 94% 67113/70835] target Prebuilt: libheif (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libheif_intermediates/libheif.so)
+[ 94% 67114/70835] Install: out/target/product/eros-p1/system/lib/libheif.so
+[ 94% 67115/70835] //frameworks/av/media/libheif:libheif generate toc libheif.so
+[ 94% 67116/70835] //frameworks/av/drm/libmediadrm:libmediadrm link libmediadrm.so
+[ 94% 67117/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediadrm.so
+[ 94% 67118/70835] //frameworks/av/drm/libmediadrm:libmediadrm strip libmediadrm.so
+[ 94% 67119/70835] target Prebuilt: libmediadrm (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediadrm_intermediates/libmediadrm.so)
+[ 94% 67120/70835] Install: out/target/product/eros-p1/system/lib/libmediadrm.so
+[ 94% 67121/70835] //frameworks/av/drm/libmediadrm:libmediadrm generate toc libmediadrm.so
+[ 94% 67122/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer link libmediadrmmetrics_consumer.so
+[ 94% 67123/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediadrmmetrics_consumer.so
+[ 94% 67124/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer strip libmediadrmmetrics_consumer.so
+[ 94% 67125/70835] target Prebuilt: libmediadrmmetrics_consumer (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediadrmmetrics_consumer_intermediates/libmediadrmmetrics_consumer.so)
+[ 94% 67126/70835] Install: out/target/product/eros-p1/system/lib/libmediadrmmetrics_consumer.so
+[ 94% 67127/70835] //frameworks/av/drm/libmediadrm:libmediadrmmetrics_consumer generate toc libmediadrmmetrics_consumer.so
+[ 94% 67128/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice link libresourcemanagerservice.so
+[ 94% 67129/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libresourcemanagerservice.so
+[ 94% 67130/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice strip libresourcemanagerservice.so
+[ 94% 67131/70835] target Prebuilt: libresourcemanagerservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libresourcemanagerservice_intermediates/libresourcemanagerservice.so)
+[ 94% 67132/70835] Install: out/target/product/eros-p1/system/lib/libresourcemanagerservice.so
+[ 94% 67133/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice generate toc libresourcemanagerservice.so
+[ 94% 67134/70835] //frameworks/av/media/libstagefright:libstagefright link libstagefright.so
+[ 94% 67135/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libstagefright.so
+[ 94% 67136/70835] //frameworks/av/media/libstagefright:libstagefright strip libstagefright.so
+[ 94% 67137/70835] target Prebuilt: libstagefright (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_intermediates/libstagefright.so)
+[ 94% 67138/70835] Install: out/target/product/eros-p1/system/lib/libstagefright.so
+[ 94% 67139/70835] //frameworks/av/media/libstagefright:libstagefright generate toc libstagefright.so
+[ 94% 67140/70835] //frameworks/av/services/mediaextractor:libmediaextractorservice link libmediaextractorservice.so
+[ 94% 67141/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediaextractorservice.so
+[ 94% 67142/70835] //frameworks/av/services/mediaextractor:libmediaextractorservice strip libmediaextractorservice.so
+[ 94% 67143/70835] target Prebuilt: libmediaextractorservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediaextractorservice_intermediates/libmediaextractorservice.so)
+[ 94% 67144/70835] Install: out/target/product/eros-p1/system/lib/libmediaextractorservice.so
+[ 94% 67145/70835] //frameworks/av/services/mediaextractor:libmediaextractorservice generate toc libmediaextractorservice.so
+[ 94% 67146/70835] //frameworks/av/media/ndk:libmediandk link libmediandk.so
+[ 94% 67147/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediandk.so
+[ 94% 67148/70835] //frameworks/av/media/ndk:libmediandk strip libmediandk.so
+[ 94% 67149/70835] target Prebuilt: libmediandk (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediandk_intermediates/libmediandk.so)
+[ 94% 67150/70835] Install: out/target/product/eros-p1/system/lib/libmediandk.so
+[ 94% 67151/70835] //frameworks/av/media/ndk:libmediandk generate toc libmediandk.so
+[ 94% 67152/70835] //frameworks/rs:libRS_internal link libRS_internal.so
+[ 94% 67153/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libRS_internal.so
+[ 94% 67154/70835] //frameworks/rs:libRS_internal strip libRS_internal.so
+[ 94% 67155/70835] target Prebuilt: libRS_internal (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libRS_internal_intermediates/libRS_internal.so)
+[ 94% 67156/70835] Install: out/target/product/eros-p1/system/lib/libRS_internal.so
+[ 94% 67157/70835] //frameworks/rs:libRS_internal generate toc libRS_internal.so
+[ 94% 67158/70835] //frameworks/rs/cpu_ref:libRSCpuRef link libRSCpuRef.so
+[ 94% 67159/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libRSCpuRef.so
+[ 94% 67160/70835] //frameworks/rs/cpu_ref:libRSCpuRef strip libRSCpuRef.so
+[ 94% 67161/70835] target Prebuilt: libRSCpuRef (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libRSCpuRef_intermediates/libRSCpuRef.so)
+[ 94% 67162/70835] Install: out/target/product/eros-p1/system/lib/libRSCpuRef.so
+[ 94% 67163/70835] //frameworks/rs/cpu_ref:libRSCpuRef generate toc libRSCpuRef.so
+[ 94% 67164/70835] //frameworks/rs:libRSDriver link libRSDriver.so
+[ 94% 67165/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libRSDriver.so
+[ 94% 67166/70835] //frameworks/rs:libRSDriver strip libRSDriver.so
+[ 94% 67167/70835] target Prebuilt: libRSDriver (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libRSDriver_intermediates/libRSDriver.so)
+[ 94% 67168/70835] Install: out/target/product/eros-p1/system/lib/libRSDriver.so
+[ 94% 67169/70835] //system/security/keystore2:keystore2 rustc src/keystore2_main.rs
+[ 94% 67170/70835] Copy: out/target/product/eros-p1/symbols/system/bin/keystore2
+[ 94% 67171/70835] //system/security/keystore2:keystore2 strip keystore2
+[ 94% 67172/70835] target Prebuilt: keystore2 (out/target/product/eros-p1/obj/EXECUTABLES/keystore2_intermediates/keystore2)
+[ 94% 67173/70835] Install: out/target/product/eros-p1/system/bin/keystore2
+[ 94% 67174/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive link libstagefright_httplive.so
+[ 94% 67175/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libstagefright_httplive.so
+[ 94% 67176/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive strip libstagefright_httplive.so
+[ 94% 67177/70835] target Prebuilt: libstagefright_httplive (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libstagefright_httplive_intermediates/libstagefright_httplive.so)
+[ 94% 67178/70835] Install: out/target/product/eros-p1/system/lib/libstagefright_httplive.so
+[ 94% 67179/70835] //frameworks/av/media/libstagefright/httplive:libstagefright_httplive generate toc libstagefright_httplive.so
+[ 94% 67180/70835] //art/runtime:libart link libart.so [apex31]
+[ 94% 67181/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libart.so
+[ 94% 67182/70835] //art/runtime:libart strip libart.so [apex31]
+[ 94% 67183/70835] target Prebuilt: libart.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libart.com.android.art_intermediates/libart.so)
+[ 94% 67184/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libart.so
+[ 94% 67185/70835] //art/runtime:libart generate toc libart.so [apex31]
+[ 94% 67186/70835] //art/dexoptanalyzer:dexoptanalyzer link dexoptanalyzer [apex31]
+[ 94% 67187/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/bin/dexoptanalyzer
+[ 94% 67188/70835] //art/dexoptanalyzer:dexoptanalyzer strip dexoptanalyzer [apex31]
+[ 94% 67189/70835] target Prebuilt: dexoptanalyzer.com.android.art (out/target/product/eros-p1/obj/EXECUTABLES/dexoptanalyzer.com.android.art_intermediates/dexoptanalyzer)
+[ 94% 67190/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/bin/dexoptanalyzer
+[ 94% 67191/70835] //art/adbconnection:libadbconnection link libadbconnection.so [apex31]
+[ 94% 67192/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libadbconnection.so
+[ 94% 67193/70835] //art/adbconnection:libadbconnection strip libadbconnection.so [apex31]
+[ 94% 67194/70835] target Prebuilt: libadbconnection.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libadbconnection.com.android.art_intermediates/libadbconnection.so)
+[ 94% 67195/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libadbconnection.so
+[ 94% 67196/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice link libmediaplayerservice.so
+[ 94% 67197/70835] Copy: out/target/product/eros-p1/symbols/system/lib/libmediaplayerservice.so
+[ 94% 67198/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice strip libmediaplayerservice.so
+[ 94% 67199/70835] target Prebuilt: libmediaplayerservice (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libmediaplayerservice_intermediates/libmediaplayerservice.so)
+[ 94% 67200/70835] Install: out/target/product/eros-p1/system/lib/libmediaplayerservice.so
+[ 94% 67201/70835] //frameworks/av/media/libmediaplayerservice:libmediaplayerservice generate toc libmediaplayerservice.so
+[ 94% 67202/70835] //art/openjdkjvm:libopenjdkjvm link libopenjdkjvm.so [apex31]
+[ 94% 67203/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libopenjdkjvm.so
+[ 94% 67204/70835] //art/openjdkjvm:libopenjdkjvm strip libopenjdkjvm.so [apex31]
+[ 94% 67205/70835] target Prebuilt: libopenjdkjvm.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libopenjdkjvm.com.android.art_intermediates/libopenjdkjvm.so)
+[ 94% 67206/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libopenjdkjvm.so
+[ 94% 67207/70835] //art/openjdkjvm:libopenjdkjvm generate toc libopenjdkjvm.so [apex31]
+[ 94% 67208/70835] //libcore:libopenjdk link libopenjdk.so [apex31]
+[ 94% 67209/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libopenjdk.so
+[ 94% 67210/70835] //libcore:libopenjdk strip libopenjdk.so [apex31]
+[ 94% 67211/70835] target Prebuilt: libopenjdk.com.android.art (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libopenjdk.com.android.art_intermediates/libopenjdk.so)
+[ 94% 67212/70835] Install: out/target/product/eros-p1/system/apex/com.android.art/lib/libopenjdk.so
+[ 94% 67213/70835] //frameworks/base:module-lib-api-stubs-docs-non-updatable metalava merged
+[ 94% 67214/70835] //frameworks/base:android-non-updatable.stubs.module_lib turbine
+[ 94% 67215/70835] //art/perfetto_hprof:libperfetto_hprof link libperfetto_hprof.so [apex31]
+[ 94% 67216/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.art/lib/libperfetto_hprof.so
+[ 94% 67217/70835] //frameworks/base:android-non-updatable.stubs.module_lib for turbine
+[ 94% 67218/70835] //frameworks/base:android_module_lib_stubs_current for turbine
+[ 94% 67219/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-java turbine
+[ 94% 67220/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-java for turbine
+[ 94% 67221/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-java javac
+[ 94% 67222/70835] //hardware/interfaces/light/aidl:android.hardware.light-V1-java turbine
+[ 94% 67223/70835] //hardware/interfaces/light/aidl:android.hardware.light-V1-java for turbine
+[ 94% 67224/70835] //hardware/interfaces/light/aidl:android.hardware.light-V1-java javac
+[ 94% 67225/70835] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-java turbine
+[ 94% 67226/70835] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-java for turbine
+[ 94% 67227/70835] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-java javac
+[ 94% 67228/70835] //frameworks/base/libs/hwui:framework-graphics turbine
+[ 94% 67229/70835] //frameworks/base/libs/hwui:framework-graphics for turbine
+[ 94% 67230/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-graphics_intermediates/classes-header.jar
+[ 94% 67231/70835] //frameworks/base/libs/hwui:framework-graphics javac
+[ 94% 67232/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-graphics_intermediates/classes.jar
+[ 94% 67233/70835] //frameworks/base/libs/hwui:framework-graphics d8
+[ 94% 67234/70835] //frameworks/base/libs/hwui:framework-graphics align
+[ 94% 67235/70835] //frameworks/base:android-non-updatable.stubs.module_lib javac
+[ 94% 67236/70835] //frameworks/base:framework-internal-utils for turbine
+[ 94% 67237/70835] //frameworks/base:framework-internal-utils for javac
+[ 94% 67238/70835] //frameworks/base:android-non-updatable.stubs.module_lib for javac
+[ 94% 67239/70835] //packages/modules/Permission/framework:framework-permission turbine [apex30]
+[ 94% 67240/70835] //frameworks/base:android_module_lib_stubs_current for javac
+== STATS 18:56:17Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   99G   47G  68% /
+/dev/root       146G  100G   46G  69% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        8035         773          52        7179        7575
+Mem:           15988        5024        3726          52        7237       10585
 Swap:              0           0           0
