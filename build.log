@@ -75451,9 +75451,265 @@ WARNING: All illegal access operations will be denied in a future release
 [ 97% 68999/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for turbine [apex30]
 [ 97% 69000/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference turbine
 [ 97% 69001/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference for turbine
-== STATS 19:08:28Z
+[ 97% 69002/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 turbine
+[ 97% 69003/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout javac [apex30]
+[ 97% 69004/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for turbine
+[ 97% 69005/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for javac [apex30]
+[ 97% 69006/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference javac
+[ 97% 69007/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference for javac
+[ 97% 69008/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 turbine [apex30]
+[ 97% 69009/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for turbine [apex30]
+[ 97% 69010/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 javac
+[ 97% 69011/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui turbine
+[ 97% 69012/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for javac
+[ 97% 69013/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for turbine
+[ 97% 69014/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 javac [apex30]
+[ 97% 69015/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-preference-v14 for javac [apex30]
+[ 97% 69016/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui turbine [apex30]
+[ 97% 69017/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for turbine [apex30]
+[ 97% 69018/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui javac
+[ 97% 69019/70835] //frameworks/base:android_system_stubs_current d8
+[ 97% 69020/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for javac
+[ 97% 69021/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui javac [apex30]
+[ 97% 69022/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui for javac [apex30]
+[ 97% 69023/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 turbine
+[ 97% 69024/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for turbine
+[ 97% 69025/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 turbine [apex30]
+[ 97% 69026/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for turbine [apex30]
+[ 97% 69027/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine
+[ 97% 69028/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine
+[ 97% 69029/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac
+[ 97% 69030/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac
+[ 97% 69031/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 javac [apex30]
+[ 97% 69032/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-v4 for javac [apex30]
+[ 97% 69033/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions turbine [apex30]
+[ 97% 69034/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for turbine [apex30]
+[ 97% 69035/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac
+[ 97% 69036/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac
+[ 97% 69037/70835] //packages/modules/Wifi/OsuLogin:OsuLogin javac [apex30]
+[ 97% 69038/70835] //frameworks/base/media:audio_common-aidl-java turbine
+[ 97% 69039/70835] //packages/modules/Wifi/OsuLogin:OsuLogin for javac [apex30]
+[ 97% 69040/70835] //frameworks/base/media:audio_common-aidl-java for turbine
+[ 97% 69041/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions javac [apex30]
+[ 97% 69042/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions for javac [apex30]
+[ 97% 69043/70835] //frameworks/base/media:audio_common-aidl-java javac
+[ 97% 69044/70835] //frameworks/av:av-types-aidl-java turbine
+[ 97% 69045/70835] //frameworks/av:av-types-aidl-java for turbine
+[ 97% 69046/70835] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib turbine
+[ 97% 69047/70835] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib for turbine
+[ 97% 69048/70835] //frameworks/av:av-types-aidl-java javac
+[ 97% 69049/70835] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java turbine
+[ 97% 69050/70835] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java for turbine
+[ 97% 69051/70835] //packages/modules/NetworkStack/common/captiveportal:captiveportal-lib javac
+[ 97% 69052/70835] //frameworks/av/media/libaudioclient:capture_state_listener-aidl-java javac
+[ 97% 69053/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources turbine [apex30]
+[ 97% 69054/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for turbine [apex30]
+[ 97% 69055/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources javac [apex30]
+[ 97% 69056/70835] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis turbine
+[ 97% 69057/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib-resources for javac [apex30]
+[ 97% 69058/70835] //packages/apps/Car/libs/car-ui-lib/oem-apis:car-ui-lib-oem-apis for turbine
+[ 97% 69059/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib turbine [apex30]
+[ 97% 69060/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for turbine [apex30]
+[ 97% 69061/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine
+[ 97% 69062/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine
+[ 97% 69063/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources turbine [apex30]
+[ 97% 69064/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib javac [apex30]
+[ 97% 69065/70835] //packages/apps/Car/libs/car-ui-lib/car-rotary-lib:car-rotary-lib for javac [apex30]
+[ 97% 69066/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for turbine [apex30]
+[ 97% 69067/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources javac [apex30]
+[ 97% 69068/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition turbine
+[ 97% 69069/70835] //packages/apps/Car/libs/car-ui-lib:car-ui-lib-resources for javac [apex30]
+[ 97% 69070/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for turbine
+[ 97% 69071/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition javac
+[ 97% 69072/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material turbine [apex30]
+[ 97% 69073/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for turbine [apex30]
+[ 97% 69074/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac
+[ 97% 69075/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity turbine
+[ 97% 69076/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for turbine
+[ 97% 69077/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition turbine [apex30]
+[ 97% 69078/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for turbine [apex30]
+[ 97% 69079/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui turbine [apex30]
+[ 97% 69080/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity javac
+[ 97% 69081/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for turbine [apex30]
+[ 97% 69082/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition javac [apex30]
+[ 97% 69083/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity turbine [apex30]
+[ 97% 69084/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for turbine [apex30]
+[ 97% 69085/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx turbine [apex30]
+[ 97% 69086/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx for turbine [apex30]
+[ 97% 69087/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac
+[ 97% 69088/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity javac [apex30]
+[ 97% 69089/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for javac
+[ 97% 69090/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for javac
+[ 97% 69091/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui javac [apex30]
+[ 97% 69092/70835] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano turbine
+[ 97% 69093/70835] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano for turbine
+[ 97% 69094/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite turbine
+[ 97% 69095/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite for turbine
+[ 97% 69096/70835] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano javac
+[ 97% 69097/70835] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano for javac
+[ 97% 69098/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite jarjar
+[ 97% 69099/70835] //frameworks/native/libs/permission:framework-permission-aidl-java turbine
+[ 97% 69100/70835] //frameworks/native/libs/permission:framework-permission-aidl-java for turbine
+[ 97% 69101/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx javac [apex30]
+[ 97% 69102/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite javac
+[ 97% 69103/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite for javac
+[ 97% 69104/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite jarjar
+[ 97% 69105/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material javac [apex30]
+[ 97% 69106/70835] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java turbine
+[ 97% 69107/70835] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java for turbine
+[ 97% 69108/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material for javac [apex30]
+[ 97% 69109/70835] //frameworks/base/packages/SettingsLib/SettingsTransition:SettingsLibSettingsTransition for javac [apex30]
+[ 97% 69110/70835] //frameworks/base/packages/SettingsLib/CollapsingToolbarBaseActivity:SettingsLibCollapsingToolbarBaseActivity for javac [apex30]
+[ 97% 69111/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui for javac [apex30]
+[ 97% 69112/70835] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java turbine
+[ 97% 69113/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx for javac [apex30]
+[ 97% 69114/70835] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java for turbine
+[ 97% 69115/70835] //frameworks/native/libs/permission:framework-permission-aidl-java javac
+[ 97% 69116/70835] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java javac
+[ 97% 69117/70835] //frameworks/av/media/libaudioclient:audioclient-types-aidl-java for javac
+[ 97% 69118/70835] //frameworks/base/api:frameworks-base-api-removed.txt generate removed.txt
+[ 97% 69119/70835] //frameworks/base/api:frameworks-base-api-system-removed.txt generate system-removed.txt
+[ 97% 69120/70835] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java javac
+[ 97% 69121/70835] //frameworks/av/media/libaudioclient:audiopolicy-types-aidl-java for javac
+[ 97% 69122/70835] //packages/modules/Wifi/framework:framework-wifi.stubs.system d8
+[ 97% 69123/70835] //frameworks/libs/systemui/iconloaderlib:iconloader turbine
+[ 97% 69124/70835] //frameworks/libs/systemui/iconloaderlib:iconloader for turbine
+[ 97% 69125/70835] //frameworks/libs/systemui/iconloaderlib:iconloader turbine [apex30]
+[ 97% 69126/70835] //frameworks/libs/systemui/iconloaderlib:iconloader for turbine [apex30]
+[ 97% 69127/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base turbine
+[ 97% 69128/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base for turbine
+[ 97% 69129/70835] //frameworks/libs/systemui/iconloaderlib:iconloader javac
+[ 97% 69130/70835] //frameworks/libs/systemui/iconloaderlib:iconloader for javac
+[ 97% 69131/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java turbine
+[ 97% 69132/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java for turbine
+[ 97% 69133/70835] //frameworks/libs/systemui/iconloaderlib:iconloader javac [apex30]
+[ 97% 69134/70835] //frameworks/libs/systemui/iconloaderlib:iconloader for javac [apex30]
+[ 97% 69135/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base javac
+[ 97% 69136/70835] //frameworks/libs/systemui/iconloaderlib:iconloader_base for javac
+[ 97% 69137/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java turbine [apex30]
+[ 97% 69138/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java for turbine [apex30]
+[ 97% 69139/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java javac
+[ 97% 69140/70835] //external/ksoap2:ksoap2 turbine [apex30]
+[ 97% 69141/70835] //external/ksoap2:ksoap2 for turbine [apex30]
+[ 97% 69142/70835] //external/icing/java:libicing-java turbine [apex10000]
+[ 97% 69143/70835] //external/icing/java:libicing-java for turbine [apex10000]
+[ 97% 69144/70835] //packages/modules/NetworkStack/common/networkstackclient:ipmemorystore-aidl-interfaces-V10-java javac [apex30]
+[ 97% 69145/70835] //external/nanohttpd:libnanohttpd turbine [apex30]
+[ 97% 69146/70835] //external/nanohttpd:libnanohttpd for turbine [apex30]
+[ 97% 69147/70835] //external/ksoap2:ksoap2 javac [apex30]
+[ 97% 69148/70835] //external/icing/java:libicing-java javac [apex10000]
+[ 97% 69149/70835] //external/icing/java:libicing-java for javac [apex10000]
+[ 97% 69150/70835] //frameworks/base/media:media_permission-aidl-java turbine
+[ 97% 69151/70835] //frameworks/base/media:media_permission-aidl-java for turbine
+[ 97% 69152/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java turbine [apex29]
+[ 97% 69153/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java for turbine [apex29]
+[ 97% 69154/70835] //external/nanohttpd:libnanohttpd javac [apex30]
+[ 97% 69155/70835] //frameworks/base/media:media_permission-aidl-java javac
+[ 97% 69156/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine
+[ 97% 69157/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine
+[ 97% 69158/70835] //frameworks/av/media/libmediatranscoding:mediatranscoding_aidl_interface-java javac [apex29]
+[ 97% 69159/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system turbine [apex30]
+[ 97% 69160/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system for turbine [apex30]
+[ 97% 69161/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac
+[ 97% 69162/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils/build:modules-utils-build_system javac [apex30]
+[ 97% 69163/70835] //frameworks/libs/net/common:net-utils-framework-common turbine
+[ 97% 69164/70835] //frameworks/libs/net/common:net-utils-framework-common for turbine
+[ 97% 69165/70835] //frameworks/libs/modules-utils/java/com/android/modules/utils:modules-utils-os javac [apex30]
+[ 97% 69166/70835] //frameworks/libs/net/common:net-utils-framework-common jarjar
+[ 97% 69167/70835] //packages/modules/Wifi/framework:framework-wifi for javac [apex30]
+[ 97% 69168/70835] //frameworks/libs/net/common:net-utils-framework-common turbine [apex30]
+[ 97% 69169/70835] //frameworks/libs/net/common:net-utils-device-common turbine
+[ 97% 69170/70835] //frameworks/libs/net/common:net-utils-device-common for turbine
+[ 97% 69171/70835] //frameworks/libs/net/common:net-utils-framework-common javac
+[ 97% 69172/70835] //frameworks/libs/net/common:net-utils-framework-common jarjar
+[ 97% 69173/70835] //frameworks/libs/net/common:net-utils-framework-common for turbine [apex30]
+[ 97% 69174/70835] //frameworks/libs/net/common:net-utils-framework-common jarjar [apex30]
+[ 97% 69175/70835] //packages/modules/Connectivity/framework:framework-connectivity.impl turbine
+[ 97% 69176/70835] //packages/modules/Connectivity/framework:framework-connectivity.impl for turbine
+[ 97% 69177/70835] //frameworks/libs/net/common:net-utils-device-common javac
+[ 97% 69178/70835] //frameworks/libs/net/common:net-utils-device-common for javac
+[ 97% 69179/70835] //packages/modules/Wifi/framework:framework-wifi jarjar [apex30]
+[ 97% 69180/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-wifi.com.android.wifi_intermediates/classes.jar
+[ 97% 69181/70835] //packages/modules/Connectivity/framework:framework-connectivity.impl jarjar
+[ 97% 69182/70835] //frameworks/libs/net/common:net-utils-device-common turbine [apex30]
+[ 97% 69183/70835] //frameworks/libs/net/common:net-utils-device-common for turbine [apex30]
+[ 97% 69184/70835] //packages/modules/Connectivity/framework:framework-connectivity turbine [apex30]
+[ 97% 69185/70835] //packages/modules/Connectivity/framework:framework-connectivity for turbine [apex30]
+[ 97% 69186/70835] //frameworks/libs/net/common:net-utils-device-common javac [apex30]
+[ 97% 69187/70835] //packages/modules/Connectivity/framework:framework-connectivity jarjar [apex30]
+[ 97% 69188/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/classes-header.jar
+[ 97% 69189/70835] //frameworks/libs/net/common:net-utils-framework-common javac [apex30]
+[ 97% 69190/70835] //frameworks/libs/net/common:net-utils-framework-common jarjar [apex30]
+[ 97% 69191/70835] //frameworks/libs/net/common:net-utils-device-common for javac [apex30]
+[ 97% 69192/70835] //frameworks/libs/net/common:net-utils-services-common turbine
+[ 97% 69193/70835] //frameworks/libs/net/common:net-utils-services-common for turbine
+[ 97% 69194/70835] //system/netd/server:netd_aidl_interface-V3-java turbine [apex30]
+[ 97% 69195/70835] //system/netd/server:netd_aidl_interface-V3-java for turbine [apex30]
+[ 97% 69196/70835] //packages/modules/Wifi/framework:framework-wifi d8 [apex30]
+[ 97% 69197/70835] //packages/modules/Wifi/framework:framework-wifi align [apex30]
+[ 97% 69198/70835] //frameworks/libs/net/common:net-utils-services-common javac
+[ 97% 69199/70835] //frameworks/libs/net/common:net-utils-services-common for javac
+[ 97% 69200/70835] //system/netd/server:netd_aidl_interface-V7-java turbine
+[ 97% 69201/70835] //system/netd/server:netd_aidl_interface-V7-java for turbine
+[ 97% 69202/70835] //system/netd/server:netd_aidl_interface-V3-java javac [apex30]
+[ 97% 69203/70835] //packages/modules/Connectivity/framework:framework-connectivity javac [apex30]
+[ 97% 69204/70835] //system/netd/server:netd_aidl_interface-V7-java turbine [apex30]
+[ 97% 69205/70835] //system/netd/server:netd_aidl_interface-V7-java for turbine [apex30]
+[ 97% 69206/70835] //system/netd/server:netd_aidl_interface-lateststable-java for turbine
+[ 97% 69207/70835] //system/netd/server:netd_aidl_interface-lateststable-java for turbine [apex30]
+[ 97% 69208/70835] //system/netd/server:netd_aidl_interface-V7-java javac
+[ 97% 69209/70835] //packages/modules/Connectivity/framework:framework-connectivity jarjar [apex30]
+[ 97% 69210/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-connectivity.com.android.tethering_intermediates/classes.jar
+[ 97% 69211/70835] //system/netd/server:netd_event_listener_interface-V1-java turbine
+[ 97% 69212/70835] //system/netd/server:netd_event_listener_interface-V1-java for turbine
+[ 97% 69213/70835] //system/netd/server:netd_event_listener_interface-V1-java javac
+[ 97% 69214/70835] //system/netd/server:netd_aidl_interface-V7-java javac [apex30]
+[ 97% 69215/70835] //system/netd/server:netd_event_listener_interface-V1-java turbine [apex30]
+[ 97% 69216/70835] //system/netd/server:netd_event_listener_interface-lateststable-java for turbine
+[ 97% 69217/70835] //system/netd/server:netd_event_listener_interface-V1-java for turbine [apex30]
+[ 97% 69218/70835] //frameworks/libs/net/client-libs:netd-client turbine
+[ 97% 69219/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V9-java turbine [apex30]
+[ 97% 69220/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V9-java for turbine [apex30]
+[ 97% 69221/70835] //frameworks/libs/net/client-libs:netd-client for turbine
+[ 97% 69222/70835] //system/netd/server:netd_event_listener_interface-V1-java javac [apex30]
+[ 97% 69223/70835] //system/netd/server:netd_event_listener_interface-lateststable-java for turbine [apex30]
+[ 97% 69224/70835] //frameworks/libs/net/client-libs:netd-client turbine [apex30]
+[ 97% 69225/70835] //frameworks/libs/net/client-libs:netd-client for turbine [apex30]
+[ 97% 69226/70835] //frameworks/libs/net/client-libs:netd-client javac
+[ 97% 69227/70835] //frameworks/libs/net/client-libs:netd-client for javac
+[ 97% 69228/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V9-java javac [apex30]
+[ 97% 69229/70835] //packages/modules/DnsResolver:dnsresolver_aidl_interface-V9-java for javac [apex30]
+[ 97% 69230/70835] //packages/modules/Connectivity/framework:framework-connectivity d8 [apex30]
+[ 97% 69231/70835] //packages/modules/Connectivity/framework:framework-connectivity align [apex30]
+[ 97% 69232/70835] //frameworks/libs/net/client-libs:netd-client javac [apex30]
+[ 97% 69233/70835] //frameworks/libs/net/client-libs:netd-client for javac [apex30]
+[ 97% 69234/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client turbine
+[ 97% 69235/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client for turbine
+[ 97% 69236/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client turbine [apex30]
+[ 97% 69237/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client for turbine [apex30]
+[ 97% 69238/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java turbine
+[ 97% 69239/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java for turbine
+[ 97% 69240/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client javac
+[ 97% 69241/70835] //packages/modules/NetworkStack/common/netlinkclient:netlink-client javac [apex30]
+[ 97% 69242/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java turbine [apex30]
+[ 97% 69243/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java for turbine [apex30]
+[ 97% 69244/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java javac
+[ 97% 69245/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java for javac
+[ 97% 69246/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client turbine
+[ 97% 69247/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client for turbine
+[ 97% 69248/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java javac [apex30]
+[ 97% 69249/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client turbine [apex30]
+[ 97% 69250/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-aidl-interfaces-V10-java for javac [apex30]
+[ 97% 69251/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon turbine
+[ 97% 69252/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client for turbine [apex30]
+[ 97% 69253/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon for turbine
+[ 97% 69254/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims turbine
+[ 97% 69255/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims for turbine
+[ 97% 69256/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client javac
+[ 97% 69257/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon turbine [apex30]
+== STATS 19:11:30Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  103G   44G  71% /
+/dev/root       146G  103G   43G  71% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4926        3095          52        7967       10683
+Mem:           15988        3693        3661          52        8634       11916
 Swap:              0           0           0
