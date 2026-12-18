@@ -75202,9 +75202,258 @@ WARNING: All illegal access operations will be denied in a future release
 [ 97% 68750/70835] //frameworks/base/packages/InputDevices:InputDevices javac
 [ 97% 68751/70835] Copy: out/target/common/obj/APPS/InputDevices_intermediates/classes.jar
 [ 97% 68752/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/InputDevices_intermediates/classes.jar
-== STATS 19:05:25Z
+[ 97% 68753/70835] //frameworks/base/packages/SystemUI/plugin_core:PluginCoreLib turbine
+[ 97% 68754/70835] //frameworks/base/packages/SystemUI/plugin_core:PluginCoreLib for turbine
+[ 97% 68755/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime turbine
+[ 97% 68756/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime for turbine
+[ 97% 68757/70835] //frameworks/base/packages/SystemUI/plugin_core:PluginCoreLib javac
+[ 97% 68758/70835] //frameworks/base:android-non-updatable.stubs.system turbine
+[ 97% 68759/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime javac
+[ 97% 68760/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime for javac
+[ 97% 68761/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core turbine
+[ 97% 68762/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core for turbine
+[ 97% 68763/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime turbine
+[ 97% 68764/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime for turbine
+[ 97% 68765/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core javac
+[ 97% 68766/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core for javac
+[ 97% 68767/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime javac
+[ 97% 68768/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime for javac
+[ 97% 68769/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel turbine
+[ 97% 68770/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel for turbine
+[ 97% 68771/70835] //frameworks/base:android-non-updatable.stubs.system for turbine
+[ 97% 68772/70835] //frameworks/base:android-non-updatable.stubs javac
+[ 97% 68773/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel javac
+[ 97% 68774/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel for javac
+[ 97% 68775/70835] //prebuilts/sdk/current/support:android-support-cursoradapter turbine
+[ 97% 68776/70835] //prebuilts/sdk/current/support:android-support-cursoradapter for turbine
+[ 97% 68777/70835] //frameworks/base:android-non-updatable.stubs for javac
+[ 97% 68778/70835] //prebuilts/sdk/current/support:android-support-documentfile turbine
+[ 97% 68779/70835] //prebuilts/sdk/current/support:android-support-documentfile for turbine
+[ 97% 68780/70835] //prebuilts/sdk/current/support:android-support-cursoradapter javac
+[ 97% 68781/70835] //prebuilts/sdk/current/support:android-support-cursoradapter for javac
+[ 97% 68782/70835] //prebuilts/sdk/current/support:android-support-interpolator turbine
+[ 97% 68783/70835] //prebuilts/sdk/current/support:android-support-interpolator for turbine
+[ 97% 68784/70835] //prebuilts/sdk/current/support:android-support-documentfile javac
+[ 97% 68785/70835] //prebuilts/sdk/current/support:android-support-documentfile for javac
+[ 97% 68786/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager turbine
+[ 97% 68787/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager for turbine
+[ 97% 68788/70835] //prebuilts/sdk/current/support:android-support-interpolator javac
+[ 97% 68789/70835] //prebuilts/sdk/current/support:android-support-interpolator for javac
+[ 97% 68790/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager javac
+[ 97% 68791/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager for javac
+[ 97% 68792/70835] //prebuilts/sdk/current/support:android-support-print turbine
+[ 97% 68793/70835] //prebuilts/sdk/current/support:android-support-print for turbine
+[ 97% 68794/70835] //prebuilts/sdk/current/support:android-versionedparcelable turbine
+[ 97% 68795/70835] //prebuilts/sdk/current/support:android-versionedparcelable for turbine
+[ 97% 68796/70835] //prebuilts/sdk/current/support:android-support-print javac
+[ 97% 68797/70835] //prebuilts/sdk/current/support:android-support-compat turbine
+[ 97% 68798/70835] //prebuilts/sdk/current/support:android-support-compat for turbine
+[ 97% 68799/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater turbine
+[ 97% 68800/70835] //prebuilts/sdk/current/support:android-support-compat javac
+[ 97% 68801/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater for turbine
+[ 97% 68802/70835] //prebuilts/sdk/current/support:android-support-customview turbine
+[ 97% 68803/70835] //prebuilts/sdk/current/support:android-support-customview for turbine
+[ 97% 68804/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater javac
+[ 97% 68805/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout turbine
+[ 97% 68806/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout for turbine
+[ 97% 68807/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout javac
+[ 97% 68808/70835] //prebuilts/sdk/current/support:android-support-customview javac
+[ 97% 68809/70835] //prebuilts/sdk/current/support:android-support-drawerlayout turbine
+[ 97% 68810/70835] //prebuilts/sdk/current/support:android-support-drawerlayout for turbine
+[ 97% 68811/70835] //frameworks/base:android-non-updatable.stubs d8
+[ 97% 68812/70835] //prebuilts/sdk/current/support:android-support-loader turbine
+[ 97% 68813/70835] //prebuilts/sdk/current/support:android-support-drawerlayout javac
+[ 97% 68814/70835] //prebuilts/sdk/current/support:android-support-loader for turbine
+[ 97% 68815/70835] //prebuilts/sdk/current/support:android-support-media-compat turbine
+[ 97% 68816/70835] //prebuilts/sdk/current/support:android-support-loader javac
+[ 97% 68817/70835] //prebuilts/sdk/current/support:android-support-core-utils turbine
+[ 97% 68818/70835] //prebuilts/sdk/current/support:android-support-media-compat for turbine
+[ 97% 68819/70835] //prebuilts/sdk/current/support:android-support-core-utils for turbine
+[ 97% 68820/70835] //prebuilts/sdk/current/support:android-support-print for javac
+[ 97% 68821/70835] //frameworks/base:android-non-updatable.stubs.system javac
+[ 97% 68822/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout turbine
+[ 97% 68823/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout for turbine
+[ 97% 68824/70835] //prebuilts/sdk/current/support:android-support-core-utils javac
+[ 97% 68825/70835] //prebuilts/sdk/current/support:android-support-media-compat javac
+[ 97% 68826/70835] //frameworks/base:android-non-updatable.stubs.system for javac
+[ 97% 68827/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout turbine
+[ 97% 68828/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout for turbine
+[ 97% 68829/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout javac
+[ 97% 68830/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout javac
+[ 97% 68831/70835] //prebuilts/sdk/current/support:android-support-viewpager turbine
+[ 97% 68832/70835] //prebuilts/sdk/current/support:android-support-viewpager for turbine
+[ 97% 68833/70835] //prebuilts/sdk/current/support:android-versionedparcelable javac
+[ 97% 68834/70835] //prebuilts/sdk/current/support:android-support-viewpager javac
+[ 97% 68835/70835] //prebuilts/sdk/current/support:android-versionedparcelable for javac
+[ 97% 68836/70835] //prebuilts/sdk/current/support:android-support-compat for javac
+[ 97% 68837/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater for javac
+[ 97% 68838/70835] //prebuilts/sdk/current/support:android-support-customview for javac
+[ 97% 68839/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout for javac
+[ 97% 68840/70835] //prebuilts/sdk/current/support:android-support-drawerlayout for javac
+[ 97% 68841/70835] //prebuilts/sdk/current/support:android-support-loader for javac
+[ 97% 68842/70835] //prebuilts/sdk/current/support:android-support-core-utils for javac
+[ 97% 68843/70835] //prebuilts/sdk/current/support:android-support-media-compat for javac
+[ 97% 68844/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout for javac
+[ 97% 68845/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout for javac
+[ 97% 68846/70835] //prebuilts/sdk/current/support:android-support-viewpager for javac
+[ 97% 68847/70835] //prebuilts/sdk/current/support:android-support-core-ui turbine
+[ 97% 68848/70835] //prebuilts/sdk/current/support:android-support-core-ui for turbine
+[ 97% 68849/70835] //frameworks/base:android_stubs_current for javac
+[ 97% 68850/70835] //prebuilts/sdk/current/support:android-support-core-ui javac
+[ 97% 68851/70835] //prebuilts/sdk/current/support:android-support-core-ui for javac
+[ 97% 68852/70835] //prebuilts/sdk/current/support:android-support-fragment turbine
+[ 97% 68853/70835] //prebuilts/sdk/current/support:android-support-fragment for turbine
+[ 97% 68854/70835] //prebuilts/sdk/current/support:android-support-fragment javac
+[ 97% 68855/70835] //prebuilts/sdk/current/support:android-support-fragment for javac
+[ 97% 68856/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview turbine
+[ 97% 68857/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview for turbine
+[ 97% 68858/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview javac
+[ 97% 68859/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview for javac
+[ 97% 68860/70835] //frameworks/base:android_system_stubs_current for turbine
+[ 97% 68861/70835] //frameworks/base:android_system_stubs_current for javac
+[ 97% 68862/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources turbine [apex30]
+[ 97% 68863/70835] //packages/modules/Wifi/service/ServiceWifiResources:ServiceWifiResources for turbine [apex30]
+[ 97% 68864/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow turbine
+[ 97% 68865/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow for turbine
+[ 97% 68866/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow javac
+[ 97% 68867/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow turbine [apex30]
+[ 97% 68868/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow for javac
+[ 97% 68869/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow for turbine [apex30]
+[ 97% 68870/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow javac [apex30]
+[ 97% 68871/70835] //frameworks/base/packages/SettingsLib/ActionBarShadow:SettingsLibActionBarShadow for javac [apex30]
+[ 97% 68872/70835] //frameworks/base:android-non-updatable.stubs.system d8
+[ 97% 68873/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference turbine
+[ 97% 68874/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference for turbine
+[ 97% 68875/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference turbine [apex30]
+[ 97% 68876/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference for turbine [apex30]
+[ 97% 68877/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber turbine
+[ 97% 68878/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber for turbine
+[ 97% 68879/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference javac
+[ 97% 68880/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference for javac
+[ 97% 68881/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference javac [apex30]
+[ 97% 68882/70835] //frameworks/base/packages/SettingsLib/BarChartPreference:SettingsLibBarChartPreference for javac [apex30]
+[ 97% 68883/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils turbine
+[ 97% 68884/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils for turbine
+[ 97% 68885/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber javac
+[ 97% 68886/70835] //frameworks/base/packages/SettingsLib/EmergencyNumber:SettingsLibEmergencyNumber for javac
+[ 97% 68887/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils turbine [apex30]
+[ 97% 68888/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils for turbine [apex30]
+[ 97% 68889/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils javac
+[ 97% 68890/70835] //frameworks/base/packages/SettingsLib/HelpUtils:SettingsLibHelpUtils javac [apex30]
+[ 97% 68891/70835] //frameworks/base:android_stubs_current d8
+[ 97% 68892/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference turbine
+[ 97% 68893/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference for turbine
+[ 97% 68894/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar turbine
+[ 97% 68895/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar for turbine
+[ 97% 68896/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference turbine [apex30]
+[ 97% 68897/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference for turbine [apex30]
+[ 97% 68898/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference javac
+[ 97% 68899/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference for javac
+[ 97% 68900/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar turbine [apex30]
+[ 97% 68901/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar for turbine [apex30]
+[ 97% 68902/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar javac
+[ 97% 68903/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference javac [apex30]
+[ 97% 68904/70835] //frameworks/base/packages/SettingsLib/ProgressBar:SettingsLibProgressBar javac [apex30]
+[ 97% 68905/70835] //frameworks/base/packages/SettingsLib/LayoutPreference:SettingsLibLayoutPreference for javac [apex30]
+[ 97% 68906/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils turbine
+[ 97% 68907/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils for turbine
+[ 97% 68908/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils javac
+[ 97% 68909/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget turbine
+[ 97% 68910/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils turbine [apex30]
+[ 97% 68911/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils for turbine [apex30]
+[ 97% 68912/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget for turbine
+[ 97% 68913/70835] //frameworks/base/packages/SettingsLib/RestrictedLockUtils:SettingsLibRestrictedLockUtils javac [apex30]
+[ 97% 68914/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget turbine [apex30]
+[ 97% 68915/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget for turbine [apex30]
+[ 97% 68916/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget javac
+[ 97% 68917/70835] //frameworks/base/packages/SettingsLib/SearchWidget:SettingsLibSearchWidget javac [apex30]
+[ 97% 68918/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner turbine
+[ 97% 68919/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner for turbine
+[ 97% 68920/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme turbine
+[ 97% 68921/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme for turbine
+[ 97% 68922/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner javac
+[ 97% 68923/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme javac
+[ 97% 68924/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme turbine [apex30]
+[ 97% 68925/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference turbine
+[ 97% 68926/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference for turbine
+[ 97% 68927/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets turbine
+[ 97% 68928/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets for turbine
+[ 97% 68929/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference javac
+[ 97% 68930/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference turbine
+[ 97% 68931/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference for turbine
+[ 97% 68932/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets javac
+[ 97% 68933/70835] //frameworks/base/packages/SettingsLib/SettingsSpinner:SettingsLibSettingsSpinner for javac
+[ 97% 68934/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme for javac
+[ 97% 68935/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference for javac
+[ 97% 68936/70835] //frameworks/base/packages/SettingsLib/EntityHeaderWidgets:SettingsLibEntityHeaderWidgets for javac
+[ 97% 68937/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme for turbine [apex30]
+[ 97% 68938/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference turbine
+[ 97% 68939/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference javac
+[ 97% 68940/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference for javac
+[ 97% 68941/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference turbine [apex30]
+[ 97% 68942/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference for turbine [apex30]
+[ 97% 68943/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference javac
+[ 97% 68944/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference for turbine
+[ 97% 68945/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference for javac
+[ 97% 68946/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference turbine [apex30]
+[ 97% 68947/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference for turbine [apex30]
+[ 97% 68948/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference javac [apex30]
+[ 97% 68949/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference turbine [apex30]
+[ 97% 68950/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference for turbine [apex30]
+[ 97% 68951/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference javac [apex30]
+[ 97% 68952/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference javac [apex30]
+[ 97% 68953/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference turbine
+[ 97% 68954/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme javac [apex30]
+[ 97% 68955/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference for turbine
+[ 97% 68956/70835] //frameworks/base/packages/SettingsLib/SettingsTheme:SettingsLibSettingsTheme for javac [apex30]
+[ 97% 68957/70835] //frameworks/base/packages/SettingsLib/AppPreference:SettingsLibAppPreference for javac [apex30]
+[ 97% 68958/70835] //frameworks/base/packages/SettingsLib/FooterPreference:SettingsLibFooterPreference for javac [apex30]
+[ 97% 68959/70835] //frameworks/base/packages/SettingsLib/RadioButtonPreference:SettingsLibRadioButtonPreference for javac [apex30]
+[ 97% 68960/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference turbine
+[ 97% 68961/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference for turbine
+[ 97% 68962/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference javac
+[ 97% 68963/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference turbine [apex30]
+[ 97% 68964/70835] //frameworks/base/packages/SettingsLib/TopIntroPreference:SettingsLibTopIntroPreference for javac
+[ 97% 68965/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference for turbine [apex30]
+[ 97% 68966/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference javac
+[ 97% 68967/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference for javac
+[ 97% 68968/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils turbine
+[ 97% 68969/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils for turbine
+[ 97% 68970/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils javac
+[ 97% 68971/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils turbine [apex30]
+[ 97% 68972/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding turbine
+[ 97% 68973/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding for turbine
+[ 97% 68974/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference javac [apex30]
+[ 97% 68975/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference turbine
+[ 97% 68976/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference for turbine
+[ 97% 68977/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding javac
+[ 97% 68978/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference turbine
+[ 97% 68979/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference for turbine
+[ 97% 68980/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference javac
+[ 97% 68981/70835] //frameworks/base/packages/SettingsLib/TwoTargetPreference:SettingsLibTwoTargetPreference for javac [apex30]
+[ 97% 68982/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils for javac
+[ 97% 68983/70835] //frameworks/base/packages/SettingsLib/ActionButtonsPreference:SettingsLibActionButtonsPreference for javac
+[ 97% 68984/70835] //frameworks/base/packages/SettingsLib/ActivityEmbedding:SettingsLibActivityEmbedding for javac
+[ 97% 68985/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils for turbine [apex30]
+[ 97% 68986/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference turbine
+[ 97% 68987/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference for turbine
+[ 97% 68988/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference javac
+[ 97% 68989/70835] //frameworks/base/packages/SettingsLib/BannerMessagePreference:SettingsLibBannerMessagePreference for javac
+[ 97% 68990/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils javac [apex30]
+[ 97% 68991/70835] //frameworks/base/packages/SettingsLib/Utils:SettingsLibUtils for javac [apex30]
+[ 97% 68992/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference javac
+[ 97% 68993/70835] //frameworks/base/packages/SettingsLib/MainSwitchPreference:SettingsLibMainSwitchPreference for javac
+[ 97% 68994/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout turbine
+[ 97% 68995/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for turbine
+[ 97% 68996/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout javac
+[ 97% 68997/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout turbine [apex30]
+[ 97% 68998/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for javac
+[ 97% 68999/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout for turbine [apex30]
+[ 97% 69000/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference turbine
+[ 97% 69001/70835] //frameworks/base/packages/SettingsLib/UsageProgressBarPreference:SettingsLibUsageProgressBarPreference for turbine
+== STATS 19:08:28Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  102G   45G  70% /
+/dev/root       146G  103G   44G  71% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4419        4630          52        6939       11190
+Mem:           15988        4926        3095          52        7967       10683
 Swap:              0           0           0
