@@ -76757,9 +76757,119 @@ WARNING: All illegal access operations will be denied in a future release
 [ 98% 69943/70835] //frameworks/base/cmds/content:content turbine
 [ 98% 69944/70835] //frameworks/base/cmds/content:content for turbine
 [ 98% 69945/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes-header.jar
-== STATS 19:23:41Z
+[ 98% 69946/70835] //frameworks/base/cmds/content:content javac
+[ 98% 69947/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/classes.jar
+[ 98% 69948/70835] //frameworks/base/cmds/content:content d8
+[ 98% 69949/70835] //frameworks/base/cmds/content:content align
+[ 98% 69950/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 69951/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/content_intermediates/javalib.jar
+[ 98% 69952/70835] Install: out/target/product/eros-p1/system/framework/content.jar
+[ 98% 69953/70835] Install: out/target/product/eros-p1/system/bin/content
+[ 98% 69954/70835] //frameworks/base:framework-minus-apex javac3
+[ 98% 69955/70835] //frameworks/base:framework-minus-apex javac4
+[ 98% 69956/70835] //frameworks/base:framework-minus-apex javac5
+[ 98% 69957/70835] //frameworks/base:framework-minus-apex javac6
+[ 98% 69958/70835] //frameworks/base:framework-minus-apex javac7
+[ 98% 69959/70835] //frameworks/base:framework-minus-apex javac8
+[ 98% 69960/70835] //frameworks/base:framework-minus-apex javac9
+[ 98% 69961/70835] //frameworks/base:framework-minus-apex javac11
+[ 98% 69962/70835] //frameworks/base:framework-minus-apex javac10
+[ 98% 69963/70835] //frameworks/base:framework-minus-apex javac13
+[ 98% 69964/70835] //frameworks/base:framework-minus-apex javac14
+[ 98% 69965/70835] //frameworks/base:framework-minus-apex javac12
+[ 98% 69966/70835] //frameworks/base:framework-minus-apex javac16
+[ 98% 69967/70835] //frameworks/base:framework-minus-apex javac15
+[ 98% 69968/70835] //frameworks/base:framework-minus-apex javac17
+[ 98% 69969/70835] //frameworks/base:framework-minus-apex javac18
+[ 98% 69970/70835] //frameworks/base:framework-minus-apex javac19
+[ 98% 69971/70835] //packages/modules/Permission/PermissionController:PermissionController kotlinc [apex30]
+WARN: The registry key 'java.correct.class.type.by.place.resolve.scope' accessed, but not loaded yet
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/data/BroadcastReceiverLiveData.kt:80:50: warning: unnecessary safe call on a non-null receiver of type ResolveInfo!
+                    val packageName = resolveInfo?.activityInfo?.packageName
+                                                 ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/data/LightPermInfoLiveData.kt:50:34: warning: the corresponding parameter in the supertype 'PackageBroadcastListener' is named 'packageName'. This may cause problems when calling this function with named arguments.
+    override fun onPackageUpdate(ignored: String) {
+                                 ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/data/ServiceLiveData.kt:170:50: warning: unnecessary safe call on a non-null receiver of type ResolveInfo!
+                    val packageName = resolveInfo?.serviceInfo?.packageName
+                                                 ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/service/AutoRevokePermissions.kt:86:27: warning: there is more than one label with such a name in this scope
+                    return@forEachInParallel
+                          ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/service/AutoRevokePermissions.kt:92:34: warning: there is more than one label with such a name in this scope
+                        ?: return@forEachInParallel
+                                 ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/service/AutoRevokePermissions.kt:108:31: warning: there is more than one label with such a name in this scope
+                        return@forEachInParallel
+                              ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/service/RuntimePermissionsUpgradeController.kt:73:34: warning: unnecessary non-null assertion (!!) on a non-null receiver of type PermissionManager
+                permissionManager!!.runtimePermissionsVersion = LATEST_VERSION
+                                 ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/service/RuntimePermissionsUpgradeController.kt:327:9: warning: parameter 'bgMicApps' is never used
+        bgMicApps: List<LightAppPermGroup>
+        ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/UnusedAppsFragment.kt:129:15: warning: unnecessary non-null assertion (!!) on a non-null receiver of type ActionBar
+            ab!!.setElevation(ELEVATION_HIGH)
+              ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/UnusedAppsFragment.kt:134:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/UnusedAppsFragment.kt:144:40: warning: unchecked cast: Fragment to PF
+        return requireParentFragment() as PF
+                                       ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/UnusedAppsFragment.kt:176:54: warning: unchecked cast: Preference! to UnusedAppPref
+                val pref = category.getPreference(i) as UnusedAppPref
+                                                     ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/auto/AutoUnusedAppsFragment.kt:53:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/handheld/HandheldUnusedAppsFragment.kt:56:15: warning: 'onActivityCreated(Bundle?): Unit' is deprecated. Deprecated in Java
+        super.onActivityCreated(savedInstanceState)
+              ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/AppPermissionGroupsViewModel.kt:201:88: warning: unnecessary safe call on a non-null receiver of type LightPackageInfo
+            val uid = LightPackageInfoLiveData[packageName, user].getInitializedValue()?.uid
+                                                                                       ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/AppPermissionGroupsViewModel.kt:203:17: warning: condition 'uid != null' is always 'true'
+            if (uid != null) {
+                ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/AppPermissionViewModel.kt:544:22: warning: 'getHeldRolesFromController(String): (Mutable)List<String!>' is deprecated. Deprecated in Java
+                    .getHeldRolesFromController(packageName)
+                     ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/GrantPermissionsViewModel.kt:1170:35: warning: parameter 'request' is never used
+        enum class RequestMessage(request: Int) {
+                                  ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/ReviewOngoingUsageViewModel.kt:143:17: warning: variable 'requiredUiInfos' is never used
+            val requiredUiInfos = permGroupUsages.value!!.flatMap {
+                ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/ui/model/UnusedAppsViewModel.kt:182:45: warning: 'ACTION_UNINSTALL_PACKAGE: String' is deprecated. Deprecated in Java
+        val uninstallIntent = Intent(Intent.ACTION_UNINSTALL_PACKAGE, packageUri)
+                                            ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/AndroidUtils.kt:71:33: warning: name shadowed: mask
+    val value = flags.fold(0, { mask, (flag, flagValue) -> if (flagValue) mask or flag else mask })
+                                ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/AndroidUtils.kt:78:16: warning: extension is shadowed by a member: public open fun getUid(appId: Int): Int
+fun UserHandle.getUid(appId: Int): Int {
+               ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/KotlinUtils.kt:299:5: warning: '@JvmOverloads' annotation has no effect for methods without default arguments
+    @JvmOverloads
+    ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/KotlinUtils.kt:501:13: warning: variable 'wasOneTime' is never used
+        val wasOneTime = group.isOneTime
+            ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/KotlinUtils.kt:993:13: warning: condition 'resolveInfos == null' is always 'false'
+        if (resolveInfos == null || resolveInfos.size <= 0) {
+            ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/KotlinUtils.kt:1000:16: warning: condition 'resolveInfos != null' is always 'true'
+        return resolveInfos != null && resolveInfos.size > 0
+               ^
+packages/modules/Permission/PermissionController/src/com/android/permissioncontroller/permission/utils/KotlinUtils.kt:1041:15: warning: unchecked cast: T? to T
+        value as T
+              ^
+[ 98% 69972/70835] //frameworks/base:framework-minus-apex javac20
+[ 98% 69973/70835] //frameworks/base:framework-minus-apex javac21
+== STATS 19:26:43Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  104G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3614        6422          52        5951       11995
+Mem:           15988        5140        4752          52        6096       10469
 Swap:              0           0           0
