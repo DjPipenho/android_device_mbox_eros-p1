@@ -56036,9 +56036,270 @@ WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
 [ 71% 50838/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectBufferHalHidl.cpp
 [ 71% 50839/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@6.0 clang++ StreamHalHidl.cpp
 [ 71% 50840/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DevicesFactoryHalHidl.cpp
-== STATS 17:49:24Z
+[ 71% 50841/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ DeviceHalHidl.cpp
+[ 71% 50842/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectsFactoryHalHidl.cpp
+[ 71% 50843/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ EffectHalHidl.cpp
+[ 71% 50844/70835] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioPolicy.cpp
+[ 71% 50845/70835] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioAttributes.cpp
+[ 71% 50846/70835] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioProductStrategy.cpp
+[ 71% 50847/70835] //frameworks/av/media/libaudiohal/impl:libaudiohal@7.0 clang++ StreamHalHidl.cpp
+[ 71% 50848/70835] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ AudioVolumeGroup.cpp
+[ 71% 50849/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioCollections.cpp
+[ 71% 50850/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioPatch.cpp
+[ 71% 50851/70835] //frameworks/av/media/libaudioclient:libaudiopolicy clang++ PolicyAidlConversion.cpp
+[ 71% 50852/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioInputDescriptor.cpp
+[ 71% 50853/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioPolicyMix.cpp
+[ 71% 50854/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioOutputDescriptor.cpp
+[ 71% 50855/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioProfileVectorHelper.cpp
+[ 71% 50856/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/AudioRoute.cpp
+[ 71% 50857/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/EffectDescriptor.cpp
+[ 71% 50858/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/ClientDescriptor.cpp
+[ 71% 50859/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/DeviceDescriptor.cpp
+[ 71% 50860/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/IOProfile.cpp
+[ 71% 50861/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/HwModule.cpp
+[ 71% 50862/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/PolicyAudioPort.cpp
+[ 71% 50863/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/SoundTriggerSession.cpp
+[ 71% 50864/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/TypeConverter.cpp
+[ 71% 50865/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/ProductStrategy.cpp
+[ 71% 50866/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/VolumeCurve.cpp
+[ 71% 50867/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/VolumeGroup.cpp
+[ 71% 50868/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents clang++ src/Serializer.cpp
+[ 71% 50869/70835] //frameworks/av/services/audiopolicy/common/managerdefinitions:libaudiopolicycomponents static link libaudiopolicycomponents.a
+[ 71% 50870/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/LastRemovableMediaDevices.cpp
+[ 71% 50871/70835] //frameworks/av/services/audiopolicy/engine/config:libaudiopolicyengine_config clang++ src/EngineConfig.cpp
+[ 71% 50872/70835] //frameworks/av/services/audiopolicy/engine/config:libaudiopolicyengine_config static link libaudiopolicyengine_config.a
+[ 71% 50873/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common clang++ src/EngineBase.cpp
+[ 71% 50874/70835] //frameworks/av/services/audiopolicy/engine/common:libaudiopolicyengine_common static link libaudiopolicyengine_common.a
+[ 71% 50875/70835] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault clang++ src/EngineInstance.cpp
+[ 71% 50876/70835] //frameworks/av/services/audiopolicy/enginedefault:libaudiopolicyenginedefault clang++ src/Engine.cpp
+[ 71% 50877/70835] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault clang++ EngineLibrary.cpp
+[ 71% 50878/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyEffects.cpp
+[ 71% 50879/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyClientImpl.cpp
+[ 71% 50880/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ CaptureStateNotifier.cpp
+[ 71% 50881/70835] //frameworks/av/services/audiopolicy/managerdefault:libaudiopolicymanagerdefault clang++ AudioPolicyManager.cpp
+[ 71% 50882/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ Spatializer.cpp
+[ 71% 50883/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyInterfaceImpl.cpp
+[ 71% 50884/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ SpatializerPoseController.cpp
+[ 71% 50885/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ AudioMixer.cpp
+[ 71% 50886/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ BufferProviders.cpp
+[ 71% 50887/70835] //frameworks/av/services/audiopolicy/service:libaudiopolicyservice clang++ AudioPolicyService.cpp
+[ 71% 50888/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing clang++ RecordBufferConverter.cpp
+[ 71% 50889/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResampler.cpp
+[ 71% 50890/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerCubic.cpp
+[ 71% 50891/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerSinc.cpp
+[ 71% 50892/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmPluginPath.cpp
+[ 71% 50893/70835] //frameworks/av/media/libheif:libheif clang++ HeifDecoderImpl.cpp
+[ 71% 50894/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ SharedLibrary.cpp
+[ 71% 50895/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmSessionManager.cpp
+[ 71% 50896/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ CryptoHal.cpp
+[ 71% 50897/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioResamplerDyn.cpp
+[ 71% 50898/70835] //frameworks/av/media/libnbaio:libnbaio clang++ MonoPipe.cpp
+[ 71% 50899/70835] //frameworks/av/media/libnbaio:libnbaio clang++ MonoPipeReader.cpp
+[ 71% 50900/70835] //frameworks/av/media/libnbaio:libnbaio clang++ NBAIO.cpp
+[ 71% 50901/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmHal.cpp
+[ 71% 50902/70835] //frameworks/av/drm/libmediadrm:libmediadrm clang++ DrmUtils.cpp
+[ 71% 50903/70835] //frameworks/av/media/libnbaio:libnbaio clang++ AudioBufferProviderSource.cpp
+[ 71% 50904/70835] //frameworks/av/media/libnbaio:libnbaio clang++ Pipe.cpp
+[ 71% 50905/70835] //frameworks/av/media/libnbaio:libnbaio clang++ AudioStreamInSource.cpp
+[ 71% 50906/70835] //frameworks/av/media/libnbaio:libnbaio clang++ AudioStreamOutSink.cpp
+[ 71% 50907/70835] //frameworks/av/media/libnbaio:libnbaio clang++ PipeReader.cpp
+[ 71% 50908/70835] //frameworks/av/media/libnbaio:libnbaio clang++ SourceAudioBufferProvider.cpp
+[ 71% 50909/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ServiceLog.cpp
+[ 71% 50910/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base clang++ AudioMixerBase.cpp
+[ 71% 50911/70835] //frameworks/av/media/libaudioprocessing:libaudioprocessing_base static link libaudioprocessing_base.a
+[ 71% 50912/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ IMediaResourceMonitor.cpp
+[ 71% 50913/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioCodec.cpp
+[ 71% 50914/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ EchoSuppressor.cpp
+[ 71% 50915/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ RtpStream.cpp
+[ 71% 50916/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ util.cpp
+[ 71% 50917/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ rtp_jni.cpp
+[ 71% 50918/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ResourceManagerService.cpp
+[ 71% 50919/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AmrCodec.cpp
+[ 71% 50920/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ G711Codec.cpp
+[ 71% 50921/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ GsmCodec.cpp
+[ 71% 50922/70835] //frameworks/av/services/mediaresourcemanager:libresourcemanagerservice clang++ ResourceObserverService.cpp
+[ 71% 50923/70835] //frameworks/av/media/libstagefright/http:libstagefright_http_support clang++ HTTPHelper.cpp
+[ 71% 50924/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp
+[ 71% 50925/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a
+[ 71% 50926/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp
+[ 71% 50927/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a
+[ 71% 50928/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils clang++ MetaDataUtils.cpp [com.android.media]
+[ 71% 50929/70835] //frameworks/av/media/libstagefright:libstagefright_metadatautils static link libstagefright_metadatautils.a [com.android.media]
+[ 71% 50930/70835] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ MediaSource.cpp [com.android.media]
+[ 71% 50931/70835] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ HevcUtils.cpp [com.android.media]
+[ 71% 50932/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ AnotherPacketSource.cpp
+[ 71% 50933/70835] //frameworks/opt/net/voip/src/jni/rtp:librtp_jni clang++ AudioGroup.cpp
+[ 71% 50934/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ ESQueue.cpp
+[ 71% 50935/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ CasManager.cpp
+[ 71% 50936/70835] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor clang++ Utils.cpp [com.android.media]
+[ 71% 50937/70835] //frameworks/av/media/libstagefright:libstagefright_mpeg2extractor static link libstagefright_mpeg2extractor.a [com.android.media]
+[ 71% 50938/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ ATSParser.cpp
+[ 71% 50939/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support clang++ HlsSampleDecryptor.cpp
+[ 71% 50940/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support static link libstagefright_mpeg2support.a
+[ 71% 50941/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ AnotherPacketSource.cpp [com.android.media]
+[ 71% 50942/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ CasManager.cpp [com.android.media]
+[ 71% 50943/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ ESQueue.cpp [com.android.media]
+[ 71% 50944/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto clang++ ATSParser.cpp [com.android.media]
+[ 71% 50945/70835] //frameworks/av/media/libstagefright/mpeg2ts:libstagefright_mpeg2support_nocrypto static link libstagefright_mpeg2support_nocrypto.a [com.android.media]
+[ 71% 50946/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AAVCAssembler.cpp
+[ 71% 50947/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AH263Assembler.cpp
+[ 71% 50948/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG2TSAssembler.cpp
+[ 71% 50949/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AHEVCAssembler.cpp
+[ 71% 50950/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AAMRAssembler.cpp
+[ 71% 50951/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG4AudioAssembler.cpp
+[ 71% 50952/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ AMPEG4ElementaryAssembler.cpp
+[ 71% 50953/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ APacketSource.cpp
+[ 71% 50954/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPAssembler.cpp
+[ 71% 50955/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPConnection.cpp
+[ 71% 50956/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPSource.cpp
+[ 71% 50957/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARawAudioAssembler.cpp
+[ 71% 50958/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ASessionDescription.cpp
+[ 71% 50959/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ JitterCalculator.cpp
+[ 71% 50960/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ NetworkUtils.cpp
+[ 71% 50961/70835] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext clang++ TextDescriptions.cpp
+[ 71% 50962/70835] //frameworks/av/media/libstagefright/timedtext:libstagefright_timedtext static link libstagefright_timedtext.a
+[ 71% 50963/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTPWriter.cpp
+[ 71% 50964/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ ARTSPConnection.cpp
+[ 71% 50965/70835] test android/soong/dexpreopt
+[ 71% 50966/70835] cp out/soong/host/linux-x86/bin/dexpreopt_gen
+[ 71% 50967/70835] //frameworks/av/services/mediaextractor:mediaextractor clang++ main_extractorservice.cpp
+[ 71% 50968/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp clang++ SDPLoader.cpp
+[ 71% 50969/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/INativeSpatializerCallback.cpp
+[ 71% 50970/70835] //frameworks/av/media/libstagefright/rtsp:libstagefright_rtsp static link libstagefright_rtsp.a
+[ 71% 50971/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializerHeadTrackingCallback.cpp
+[ 71% 50972/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang++ android/media/ISpatializer.cpp
+[ 71% 50973/70835] //frameworks/av/media/mediaserver:mediaserver clang++ main_mediaserver.cpp
+[ 71% 50974/70835] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/INativeSpatializerCallback.aidl
+[ 71% 50975/70835] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.45-51: value is 'inout'. Avoid inout parameters. This is somewhat confusing for clients because although the parameters are 'in', they look out 'out' parameters. [-Winout-parameter]
+WARNING: frameworks/av/media/libaudioclient/aidl/android/media/ISpatializer.aidl:132.10-23: The method 'getParameter' an array output parameter 'value'. Instead prefer APIs like 'byte[] getParameter(...). [-Wout-array]
+[ 71% 50976/70835] AIDL Java frameworks/av/media/libaudioclient/aidl/android/media/ISpatializerHeadTrackingCallback.aidl
+[ 71% 50977/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/INativeSpatializerCallback.cpp
+[ 71% 50978/70835] //external/rust/crates/libsqlite3-sys/android:sqlite3_bindgen_build clippy build.rs [linux_glibc]
+[ 71% 50979/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializerHeadTrackingCallback.cpp
+[ 71% 50980/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source write metalava.sbox..textproto.0
+[ 71% 50981/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source write metalava.sbox..textproto.1
+[ 71% 50982/70835] //external/icu/android_icu4j:stable.i18n.module.platform.api.stubs.source Merging to metalava.sbox.textproto
+[ 71% 50983/70835] //frameworks/base/tools/processors/staledataclass:staledataclass-annotation-processor jar [linux_glibc common]
+[ 71% 50984/70835] cp out/soong/.intermediates/frameworks/base/tools/lock_agent/start_with_lockagent/android_arm_armv8-a_cortex-a53/start_with_lockagent
+[ 71% 50985/70835] target Prebuilt: start_with_lockagent (out/target/product/eros-p1/obj/EXECUTABLES/start_with_lockagent_intermediates/start_with_lockagent)
+[ 71% 50986/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-cpp clang-tidy android/media/ISpatializer.cpp
+[ 71% 50987/70835] //external/sqlite/dist:sqlite3 clang shell.c
+[ 71% 50988/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ java_writer.cpp [linux_glibc]
+[ 71% 50989/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ java_writer_q.cpp [linux_glibc]
+[ 71% 50990/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ native_writer.cpp [linux_glibc]
+[ 71% 50991/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ Collation.cpp [linux_glibc]
+[ 71% 50992/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ main.cpp [linux_glibc]
+[ 71% 50993/70835] //packages/modules/DnsResolver:stats_proto protoc stats.proto [apex29]
+[ 71% 50994/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ rust_writer.cpp [linux_glibc]
+[ 71% 50995/70835] //packages/modules/StatsD/statsd:statsd protoc src/active_config_list.proto [com.android.os.statsd]
+[ 71% 50996/70835] //packages/modules/StatsD/statsd:statsd protoc src/experiment_ids.proto [com.android.os.statsd]
+[ 71% 50997/70835] //packages/modules/StatsD/statsd:statsd protoc src/shell/shell_config.proto [com.android.os.statsd]
+[ 71% 50998/70835] //packages/modules/StatsD/statsd:statsd protoc src/statsd_config.proto [com.android.os.statsd]
+[ 71% 50999/70835] //packages/modules/StatsD/statsd:statsd protoc src/statsd_metadata.proto [com.android.os.statsd]
+[ 71% 51000/70835] //packages/modules/StatsD/statsd:statsd protoc src/uid_data.proto [com.android.os.statsd]
+[ 71% 51001/70835] create out/soong/.intermediates/packages/modules/StatsD/aidl/statsd-aidl-ndk_platform-source/gen/timestamp
+[ 72% 51002/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/IPendingIntentRef.aidl
+[ 72% 51003/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/IPullAtomCallback.aidl
+[ 72% 51004/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/IPullAtomResultReceiver.aidl
+[ 72% 51005/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/IStatsCompanionService.aidl
+WARNING: packages/modules/StatsD/aidl/android/os/IStatsCompanionService.aidl:23.1-10: The interface 'IStatsCompanionService' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 72% 51006/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/IStatsd.aidl
+WARNING: packages/modules/StatsD/aidl/android/os/IStatsd.aidl:27.1-10: The interface 'IStatsd' has both one-way and two-way methods. This makes it hard to reason about threading of client code. [-Wmixed-oneway]
+[ 72% 51007/70835] AIDL ndk packages/modules/StatsD/aidl/android/os/StatsDimensionsValueParcel.aidl
+[ 72% 51008/70835] AIDL ndk packages/modules/StatsD/aidl/android/util/StatsEventParcel.aidl
+[ 72% 51009/70835] //packages/modules/DnsResolver:stats_proto clang++ proto/packages/modules/DnsResolver/stats.pb.cc [apex29]
+[ 72% 51010/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen clang++ utils.cpp [linux_glibc]
+[ 72% 51011/70835] //frameworks/proto_logging/stats/stats_log_api_gen:stats-log-api-gen link stats-log-api-gen [linux_glibc]
+[ 72% 51012/70835] //packages/modules/StatsD/lib/libstatspull:libstatspull clang++ stats_pull_atom_callback.cpp
+[ 72% 51013/70835] //packages/modules/StatsD/lib/libstatspull:libstatspull clang++ stats_pull_atom_callback.cpp [com.android.os.statsd]
+[ 72% 51014/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPendingIntentRef.cpp
+[ 72% 51015/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPullAtomCallback.cpp
+[ 72% 51016/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPendingIntentRef.cpp
+[ 72% 51017/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPullAtomCallback.cpp
+[ 72% 51018/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPullAtomResultReceiver.cpp
+[ 72% 51019/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IStatsCompanionService.cpp
+[ 72% 51020/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IStatsCompanionService.cpp
+[ 72% 51021/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPullAtomResultReceiver.cpp
+[ 72% 51022/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/StatsDimensionsValueParcel.cpp
+[ 72% 51023/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IStatsd.cpp
+[ 72% 51024/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/StatsDimensionsValueParcel.cpp
+[ 72% 51025/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IStatsd.cpp
+[ 72% 51026/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/util/StatsEventParcel.cpp
+[ 72% 51027/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPendingIntentRef.cpp [com.android.os.statsd]
+[ 72% 51028/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/util/StatsEventParcel.cpp
+[ 72% 51029/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform static link statsd-aidl-ndk_platform.a
+[ 72% 51030/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPullAtomCallback.cpp [com.android.os.statsd]
+[ 72% 51031/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPendingIntentRef.cpp [com.android.os.statsd]
+[ 72% 51032/70835] //packages/modules/DnsResolver:stats_proto clang-tidy proto/packages/modules/DnsResolver/stats.pb.cc [apex29]
+[ 72% 51033/70835] //packages/modules/DnsResolver:stats_proto static link stats_proto.a [apex29]
+[ 72% 51034/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IStatsCompanionService.cpp [com.android.os.statsd]
+[ 72% 51035/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IPullAtomResultReceiver.cpp [com.android.os.statsd]
+[ 72% 51036/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPullAtomCallback.cpp [com.android.os.statsd]
+[ 72% 51037/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IStatsCompanionService.cpp [com.android.os.statsd]
+[ 72% 51038/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/IStatsd.cpp [com.android.os.statsd]
+[ 72% 51039/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IPullAtomResultReceiver.cpp [com.android.os.statsd]
+[ 72% 51040/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/os/StatsDimensionsValueParcel.cpp [com.android.os.statsd]
+[ 72% 51041/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang++ android/util/StatsEventParcel.cpp [com.android.os.statsd]
+[ 72% 51042/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/IStatsd.cpp [com.android.os.statsd]
+[ 72% 51043/70835] //frameworks/base/packages/SystemUI/shared:statslog-SystemUI-java-gen write genrule.sbox.textproto
+[ 72% 51044/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/os/StatsDimensionsValueParcel.cpp [com.android.os.statsd]
+[ 72% 51045/70835] //frameworks/base/apex/appsearch/service:statslog-appsearch-java-gen write genrule.sbox.textproto
+[ 72% 51046/70835] //frameworks/base/packages/SystemUI/shared:statslog-SystemUI-java-gen generate SysUiStatsLog.java
+[ 72% 51047/70835] //frameworks/base/services/core:statslog-art-java-gen write genrule.sbox.textproto
+[ 72% 51048/70835] //frameworks/base/apex/appsearch/service:statslog-appsearch-java-gen generate AppSearchStatsLog.java
+[ 72% 51049/70835] //packages/modules/CellBroadcastService:statslog-cellbroadcast-java-gen write genrule.sbox.textproto
+[ 72% 51050/70835] //frameworks/base/services/core:statslog-art-java-gen generate ArtStatsLog.java
+[ 72% 51051/70835] //frameworks/base/core/java:statslog-framework-java-gen write genrule.sbox.textproto
+[ 72% 51052/70835] //packages/modules/CellBroadcastService:statslog-cellbroadcast-java-gen generate CellBroadcastStatsLog.java
+[ 72% 51053/70835] //packages/providers/MediaProvider:statslog-mediaprovider-java-gen write genrule.sbox.textproto
+[ 72% 51054/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform clang-tidy android/util/StatsEventParcel.cpp [com.android.os.statsd]
+[ 72% 51055/70835] //packages/modules/StatsD/aidl:statsd-aidl-ndk_platform static link statsd-aidl-ndk_platform.a [com.android.os.statsd]
+[ 72% 51056/70835] //packages/modules/NetworkStack:statslog-networkstack-java-gen-stable write genrule.sbox.textproto
+[ 72% 51057/70835] //frameworks/base/core/java:statslog-framework-java-gen generate FrameworkStatsLog.java
+[ 72% 51058/70835] //packages/modules/Permission/PermissionController:statslog-permissioncontroller-java-gen write genrule.sbox.textproto
+[ 72% 51059/70835] //packages/providers/MediaProvider:statslog-mediaprovider-java-gen generate MediaProviderStatsLog.java
+[ 72% 51060/70835] //packages/modules/Scheduling/service:statslog-scheduling-java-gen write genrule.sbox.textproto
+[ 72% 51061/70835] //packages/modules/NetworkStack:statslog-networkstack-java-gen-stable generate NetworkStackStatsLog.java
+[ 72% 51062/70835] //packages/modules/StatsD/framework:statslog-statsd-java-gen write genrule.sbox.textproto
+[ 72% 51063/70835] //packages/modules/Permission/PermissionController:statslog-permissioncontroller-java-gen generate PermissionControllerStatsLog.java
+[ 72% 51064/70835] //frameworks/base/telephony/common:statslog-telephony-common-java-gen write genrule.sbox.textproto
+[ 72% 51065/70835] //packages/modules/Scheduling/service:statslog-scheduling-java-gen generate SchedulingStatsLog.java
+[ 72% 51066/70835] //frameworks/opt/telephony:statslog-telephony-java-gen write genrule.sbox.textproto
+[ 72% 51067/70835] //packages/modules/StatsD/framework:statslog-statsd-java-gen generate StatsdStatsLog.java
+[ 72% 51068/70835] //packages/modules/Wifi/service:statslog-wifi-java-gen write genrule.sbox.textproto
+[ 72% 51069/70835] //frameworks/base/telephony/common:statslog-telephony-common-java-gen generate TelephonyCommonStatsLog.java
+[ 72% 51070/70835] //frameworks/proto_logging/stats/stats_log_api_gen:statslog.cpp write genrule.sbox.textproto
+[ 72% 51071/70835] //frameworks/opt/telephony:statslog-telephony-java-gen generate TelephonyStatsLog.java
+[ 72% 51072/70835] //frameworks/proto_logging/stats/stats_log_api_gen:statslog.h write genrule.sbox.textproto
+[ 72% 51073/70835] //packages/modules/Wifi/service:statslog-wifi-java-gen generate WifiStatsLog.java
+[ 72% 51074/70835] //art/runtime:statslog_art.cpp write genrule.sbox.textproto
+[ 72% 51075/70835] //frameworks/proto_logging/stats/stats_log_api_gen:statslog.cpp generate statslog.cpp
+[ 72% 51076/70835] //art/runtime:statslog_art.h write genrule.sbox.textproto
+[ 72% 51077/70835] //frameworks/proto_logging/stats/stats_log_api_gen:statslog.h generate statslog.h
+[ 72% 51078/70835] //art/runtime:statslog_art.cpp generate statslog_art.cpp
+[ 72% 51079/70835] //art/runtime:statslog_art.h generate statslog_art.h
+[ 72% 51080/70835] //frameworks/native/services/gpuservice/gpustats:libgfxstats clang++ GpuStats.cpp
+[ 72% 51081/70835] //system/core/bootstat:bootstat clang++ bootstat.cpp
+[ 72% 51082/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ AudioPowerUsage.cpp
+[ 72% 51083/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ AudioTypes.cpp
+[ 72% 51084/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ AudioAnalytics.cpp
+[ 72% 51085/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy AudioTypes.cpp
+[ 72% 51086/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ cleaner.cpp
+[ 72% 51087/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy cleaner.cpp
+[ 72% 51088/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ iface_statsd.cpp
+[ 72% 51089/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy iface_statsd.cpp
+[ 72% 51090/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy AudioPowerUsage.cpp
+[ 72% 51091/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ MediaMetricsService.cpp
+[ 72% 51092/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiopolicy.cpp
+[ 72% 51093/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_audiopolicy.cpp
+[ 72% 51094/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy MediaMetricsService.cpp
+[ 72% 51095/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiorecord.cpp
+[ 72% 51096/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiothread.cpp
+[ 72% 51097/70835] //external/rust/crates/libsqlite3-sys/android:sqlite3_bindgen_build rustc build.rs [linux_glibc]
+== STATS 17:52:26Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   85G   61G  59% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3541         870          51       11576       12115
+Mem:           15988        4348        1364          51       10275       11292
 Swap:              0           0           0
