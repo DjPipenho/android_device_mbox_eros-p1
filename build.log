@@ -78020,9 +78020,51 @@ inline fun <T> Optional<T>.getOrNull(): T? = orElse(null)
 ^
 [ 99% 70804/70835] //frameworks/base/packages/SystemUI:SystemUI-core javac
 [ 99% 70805/70835] //frameworks/base/packages/SystemUI:SystemUI-core for javac
-== STATS 19:44:58Z
+[ 99% 70806/70835] //frameworks/base/packages/SystemUI:SystemUI javac
+[ 99% 70807/70835] //frameworks/base/packages/SystemUI:SystemUI for javac
+[ 99% 70808/70835] //frameworks/base/packages/SystemUI:SystemUI for resources
+[ 99% 70809/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SystemUI_intermediates/classes.jar
+[ 99% 70810/70835] Copy: out/target/common/obj/APPS/SystemUI_intermediates/classes.jar
+[ 99% 70811/70835] //frameworks/base/packages/SystemUI:SystemUI r8
+Warning: Missing class android.compat.annotation.UnsupportedAppUsage (referenced from: void com.android.systemui.people.widget.PeopleBackupHelper.writeNewStateDescription(android.os.ParcelFileDescriptor))
+Missing class android.support.annotation.Keep (referenced from: kotlinx.coroutines.android.AndroidExceptionPreHandler)
+Missing class org.jetbrains.annotations.NotNull (referenced from: java.util.List com.android.keyguard.FontInterpolator$VarFontKey.sortedAxes and 4935 other contexts)
+Missing class org.jetbrains.annotations.Nullable (referenced from: android.graphics.fonts.Font com.android.keyguard.FontInterpolator$InterpKey.l and 1143 other contexts)
+[ 99% 70812/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/SystemUI_intermediates/proguard_usage.zip
+[ 99% 70813/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SystemUI_intermediates/proguard_dictionary
+[ 99% 70814/70835] Copy: out/target/common/obj/APPS/SystemUI_intermediates/proguard_dictionary
+[ 99% 70815/70835] //frameworks/base/packages/SystemUI:SystemUI align
+[ 99% 70816/70835] //frameworks/base/packages/SystemUI:SystemUI for dex resources
+[ 99% 70817/70835] //frameworks/base/packages/SystemUI:SystemUI align
+[ 99% 70818/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/SystemUI-unsigned.apk out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/dex-withres-aligned/SystemUI.jar out/soong/.intermediates/frameworks/base/packages/SystemUI/SystemUI/android_common/package-res.apk
+[ 99% 70819/70835] //frameworks/base/packages/SystemUI:SystemUI signapk
+[ 99% 70820/70835] //frameworks/base/packages/SystemUI:SystemUI dexpreopt
+[ 99% 70821/70835] Copy: out/target/product/eros-p1/system/system_ext/priv-app/SystemUI/oat/arm/SystemUI.odex
+[ 99% 70822/70835] Copy: out/target/product/eros-p1/system/system_ext/priv-app/SystemUI/oat/arm/SystemUI.vdex
+[ 99% 70823/70835] Copy: out/target/product/eros-p1/obj/APPS/SystemUI_intermediates/package.apk
+[ 99% 70824/70835] Install: out/target/product/eros-p1/system/system_ext/priv-app/SystemUI/SystemUI.apk
+[ 99% 70825/70835] build out/target/product/eros-p1/obj/NOTICE_SYSTEM_EXT.txt
+[ 99% 70826/70835] build out/target/product/eros-p1/obj/NOTICE_SYSTEM_EXT.xml.gz
+[ 99% 70827/70835] build out/target/product/eros-p1/system/system_ext/etc/NOTICE.xml.gz
+[ 99% 70828/70835] build out/target/product/eros-p1/obj/NOTICE.txt
+[ 99% 70829/70835] build out/target/product/eros-p1/obj/NOTICE.xml.gz
+[ 99% 70830/70835] build out/target/product/eros-p1/system/etc/NOTICE.xml.gz
+[ 99% 70831/70835] build out/target/product/eros-p1/system/etc/linker.config.pb
+[ 99% 70832/70835] Installed file list: out/target/product/eros-p1/installed-files.txt
+[ 99% 70833/70835] Target system fs image: out/target/product/eros-p1/obj/PACKAGING/systemimage_intermediates/system.img
+[ 99% 70834/70835] Install system fs image: out/target/product/eros-p1/system.img
+[100% 70835/70835] Target super fs image for debug: out/target/product/eros-p1/super.img
+2026-12-18 19:46:48 - build_super_image.py - INFO    : Building super image from info dict...
+2026-12-18 19:46:48 - sparse_img.py - INFO    : Total of 135972 4096-byte output blocks in 12 input chunks.
+2026-12-18 19:46:48 - sparse_img.py - INFO    : Total of 19160 4096-byte output blocks in 3 input chunks.
+2026-12-18 19:46:48 - sparse_img.py - INFO    : Total of 1210 4096-byte output blocks in 2 input chunks.
+2026-12-18 19:46:51 - build_super_image.py - INFO    : Done writing image out/target/product/eros-p1/super.img
+
+#### build completed successfully (04:01:45 (hh:mm:ss)) ####
+
+== STATS FINAL 19:46:51Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  106G   40G  73% /
+/dev/root       146G  108G   38G  74% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3577        4499          52        7911       12031
+Mem:           15988         741        4932          52       10315       14848
 Swap:              0           0           0
