@@ -75707,9 +75707,354 @@ WARNING: All illegal access operations will be denied in a future release
 [ 97% 69255/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims for turbine
 [ 97% 69256/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client javac
 [ 97% 69257/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon turbine [apex30]
-== STATS 19:11:30Z
+[ 97% 69258/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon javac
+[ 97% 69259/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon for javac
+[ 97% 69260/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon for turbine [apex30]
+[ 97% 69261/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims turbine [apex30]
+[ 97% 69262/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims for turbine [apex30]
+[ 97% 69263/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims turbine
+[ 97% 69264/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims for turbine
+[ 97% 69265/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims javac
+[ 97% 69266/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims for javac
+[ 97% 69267/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims javac
+[ 97% 69268/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims for javac
+[ 97% 69269/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims turbine [apex30]
+[ 97% 69270/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims for turbine [apex30]
+[ 97% 69271/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims javac [apex30]
+[ 97% 69272/70835] //packages/modules/NetworkStack:NetworkStackApi29Shims for javac [apex30]
+[ 97% 69273/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims turbine
+[ 97% 69274/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims for turbine
+[ 97% 69275/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims javac [apex30]
+[ 97% 69276/70835] //packages/modules/NetworkStack:NetworkStackApi30Shims for javac [apex30]
+[ 97% 69277/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims for turbine
+[ 97% 69278/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims turbine [apex30]
+[ 97% 69279/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims for turbine [apex30]
+[ 97% 69280/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims jarjar
+[ 97% 69281/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims javac
+[ 97% 69282/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims for javac
+[ 97% 69283/70835] //packages/modules/NetworkStack:NetworkStackApi32Shims turbine [apex30]
+[ 97% 69284/70835] //packages/modules/NetworkStack:NetworkStackApi32Shims for turbine [apex30]
+[ 97% 69285/70835] //packages/modules/NetworkStack:NetworkStackApiCurrentShims for turbine [apex30]
+[ 97% 69286/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims javac [apex30]
+[ 97% 69287/70835] //packages/modules/NetworkStack:NetworkStackApi31Shims for javac [apex30]
+[ 97% 69288/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims for javac
+[ 97% 69289/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims jarjar
+[ 97% 69290/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims for turbine [apex30]
+[ 97% 69291/70835] //packages/modules/NetworkStack:NetworkStackApi32Shims javac [apex30]
+[ 97% 69292/70835] //packages/modules/NetworkStack:NetworkStackApi32Shims for javac [apex30]
+[ 97% 69293/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims jarjar [apex30]
+[ 97% 69294/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib turbine
+[ 97% 69295/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib for turbine
+[ 97% 69296/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon javac [apex30]
+[ 97% 69297/70835] //packages/modules/NetworkStack:NetworkStackShimsCommon for javac [apex30]
+[ 97% 69298/70835] //packages/modules/NetworkStack:NetworkStackApiCurrentShims for javac [apex30]
+[ 97% 69299/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims for javac [apex30]
+[ 97% 69300/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib turbine [apex30]
+[ 97% 69301/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib for turbine [apex30]
+[ 97% 69302/70835] //packages/modules/NetworkStack:NetworkStack javac
+[ 97% 69303/70835] //packages/modules/NetworkStack:NetworkStackApiStableShims jarjar [apex30]
+[ 97% 69304/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client for javac
+[ 97% 69305/70835] //packages/modules/Connectivity/Tethering:Tethering javac [apex30]
+[ 97% 69306/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client javac [apex30]
+[ 97% 69307/70835] //packages/modules/NetworkStack/common/networkstackclient:networkstack-client for javac [apex30]
+[ 97% 69308/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib javac
+[ 97% 69309/70835] //packages/modules/NetworkStack:NetworkStackApiStableLib for javac
+[ 97% 69310/70835] //packages/modules/NetworkStack:NetworkStack for javac
+[ 97% 69311/70835] //frameworks/base/cmds/idmap2:overlayable_policy_aidl-java turbine
+[ 97% 69312/70835] //frameworks/base/cmds/idmap2:overlayable_policy_aidl-java for turbine
+[ 97% 69313/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib javac [apex30]
+[ 97% 69314/70835] //packages/modules/Connectivity/Tethering:TetheringApiCurrentLib for javac [apex30]
+[ 97% 69315/70835] //packages/modules/Connectivity/Tethering:Tethering for javac [apex30]
+[ 97% 69316/70835] //frameworks/base/cmds/idmap2:overlayable_policy_aidl-java javac
+[ 97% 69317/70835] //packages/modules/Permission/PermissionController:permissioncontroller-statsd turbine [apex30]
+[ 97% 69318/70835] //packages/modules/Permission/PermissionController:permissioncontroller-statsd for turbine [apex30]
+[ 97% 69319/70835] //packages/modules/NetworkStack:NetworkStack jarjar
+[ 97% 69320/70835] Copy: out/target/common/obj/APPS/NetworkStack_intermediates/classes.jar
+[ 97% 69321/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/NetworkStack_intermediates/classes.jar
+[ 97% 69322/70835] //packages/modules/Connectivity/Tethering:Tethering jarjar [apex30]
+[ 97% 69323/70835] //packages/modules/Scheduling/service:scheduling-statsd turbine [apex10000]
+[ 97% 69324/70835] //packages/modules/Scheduling/service:scheduling-statsd for turbine [apex10000]
+[ 97% 69325/70835] //packages/modules/Permission/PermissionController:permissioncontroller-statsd javac [apex30]
+[ 97% 69326/70835] //packages/modules/Scheduling/service:scheduling-statsd javac [apex10000]
+[ 97% 69327/70835] //packages/modules/Connectivity/service:service-connectivity-protos turbine [apex30]
+[ 97% 69328/70835] //packages/modules/Connectivity/service:service-connectivity-protos for turbine [apex30]
+[ 97% 69329/70835] //frameworks/base/services/net:services.net-module-wifi turbine [apex30]
+[ 97% 69330/70835] //frameworks/base/services/net:services.net-module-wifi for turbine [apex30]
+[ 97% 69331/70835] //packages/modules/Connectivity/service:service-connectivity-protos javac [apex30]
+[ 97% 69332/70835] //frameworks/base/media:soundtrigger_middleware-aidl-java turbine
+[ 97% 69333/70835] //frameworks/base/media:soundtrigger_middleware-aidl-java for turbine
+[ 97% 69334/70835] //frameworks/base/services/net:services.net-module-wifi javac [apex30]
+[ 97% 69335/70835] //frameworks/base/services/net:services.net-module-wifi for javac [apex30]
+[ 97% 69336/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-java turbine
+[ 97% 69337/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-java for turbine
+[ 97% 69338/70835] //frameworks/base/media:soundtrigger_middleware-aidl-java javac
+[ 97% 69339/70835] //frameworks/base/media:soundtrigger_middleware-aidl-java for javac
+[ 97% 69340/70835] //frameworks/native/services/surfaceflinger:surfaceflinger strip surfaceflinger
+[ 97% 69341/70835] target Prebuilt: surfaceflinger (out/target/product/eros-p1/obj/EXECUTABLES/surfaceflinger_intermediates/surfaceflinger)
+[ 97% 69342/70835] Install: out/target/product/eros-p1/system/bin/surfaceflinger
+[ 97% 69343/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-java javac
+[ 97% 69344/70835] //frameworks/av/media/libaudioclient:spatializer-aidl-java for javac
+[ 97% 69345/70835] //frameworks/opt/telephony/proto:telephony-protos turbine
+[ 97% 69346/70835] //frameworks/opt/telephony/proto:telephony-protos for turbine
+[ 97% 69347/70835] //frameworks/opt/telephony/proto:telephony-protos jarjar
+[ 97% 69348/70835] //frameworks/opt/telephony/proto:telephony-protos javac
+[ 97% 69349/70835] //frameworks/opt/telephony/proto:telephony-protos for javac
+[ 97% 69350/70835] //frameworks/opt/telephony/proto:telephony-protos jarjar
+[ 97% 69351/70835] //packages/modules/NetworkStack:NetworkStack r8
+Warning: Missing class android.icu.text.Transliterator (referenced from: android.icu.text.Transliterator android.net.util.HostnameTransliterator.mTransliterator and 3 other contexts)
+Missing class android.icu.util.ULocale (referenced from: boolean android.os.LocaleList.isPseudoLocale(android.icu.util.ULocale) and 2 other contexts)
+[ 97% 69352/70835] Copy: out/target/common/obj/APPS/NetworkStack_intermediates/proguard_dictionary
+[ 97% 69353/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/NetworkStack_intermediates/proguard_dictionary
+[ 97% 69354/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/NetworkStack_intermediates/proguard_usage.zip
+[ 97% 69355/70835] //packages/modules/NetworkStack:NetworkStack align
+[ 97% 69356/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/NetworkStack/NetworkStack/android_common/NetworkStack-unsigned.apk out/soong/.intermediates/packages/modules/NetworkStack/NetworkStack/android_common/aligned/NetworkStack.jar out/soong/.intermediates/packages/modules/NetworkStack/NetworkStack/android_common/package-res.apk out/soong/.intermediates/packages/modules/NetworkStack/NetworkStack/android_common/jnilibs.zip
+[ 97% 69357/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java turbine
+[ 97% 69358/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java for turbine
+[ 97% 69359/70835] //packages/modules/NetworkStack:NetworkStack signapk
+[ 97% 69360/70835] Copy: out/target/product/eros-p1/obj/APPS/NetworkStack_intermediates/package.apk
+[ 97% 69361/70835] Install: out/target/product/eros-p1/system/priv-app/NetworkStack/NetworkStack.apk
+[ 97% 69362/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java turbine
+[ 97% 69363/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java for turbine
+[ 97% 69364/70835] //frameworks/av/services/tuner:tv_tuner_frontend_info_aidl_interface-java javac
+[ 97% 69365/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java javac
+[ 97% 69366/70835] //frameworks/base/media/java/android/media/tv/tunerresourcemanager:tv_tuner_resource_manager_aidl_interface-java for javac
+[ 97% 69367/70835] //frameworks/base/apex/media/framework:updatable-media aidl [apex29]
+[ 97% 69368/70835] //frameworks/base/apex/media/framework:updatable-media turbine [apex29]
+[ 97% 69369/70835] //frameworks/base/apex/media/framework:updatable-media for turbine [apex29]
+[ 97% 69370/70835] //frameworks/base/apex/media/framework:updatable-media jarjar [apex29]
+[ 97% 69371/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/classes-header.jar
+[ 97% 69372/70835] //frameworks/base/apex/media/framework:updatable-media javac [apex29]
+[ 97% 69373/70835] //frameworks/base/apex/media/framework:updatable-media for javac [apex29]
+[ 97% 69374/70835] //frameworks/base/apex/media/framework:updatable-media jarjar [apex29]
+[ 97% 69375/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/updatable-media.com.android.media_intermediates/classes.jar
+[ 97% 69376/70835] //packages/modules/Wifi/service/proto:wifi-lite-protos turbine [apex30]
+[ 97% 69377/70835] //packages/modules/Wifi/service/proto:wifi-lite-protos for turbine [apex30]
+[ 97% 69378/70835] //external/okio:okio-lib kotlinc
+external/okio/okio/src/commonMain/kotlin/okio/-Util.kt:59:10: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of functional types
+internal inline infix fun Int.leftRotate(bitCount: Int): Int {
+         ^
+external/okio/okio/src/commonMain/kotlin/okio/-Util.kt:63:10: warning: expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of functional types
+internal inline infix fun Long.rightRotate(bitCount: Int): Long {
+         ^
+external/okio/okio/src/commonMain/kotlin/okio/ExperimentalFileSystem.kt:18:15: warning: this class can only be used with the compiler argument '-Xopt-in=kotlin.RequiresOptIn'
+import kotlin.RequiresOptIn.Level.ERROR
+              ^
+external/okio/okio/src/commonMain/kotlin/okio/ExperimentalFileSystem.kt:24:2: warning: this class can only be used with the compiler argument '-Xopt-in=kotlin.RequiresOptIn'
+@RequiresOptIn(level = ERROR, message = "okio's FileSystem is unstable and subject to change")
+ ^
+external/okio/okio/src/commonMain/kotlin/okio/Options.kt:121:11: warning: name shadowed: fromIndex
+      var fromIndex = fromIndex
+          ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:57:7: warning: name shadowed: segment
+  var segment = segment
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:58:7: warning: name shadowed: segmentPos
+  var segmentPos = segmentPos
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:239:7: warning: name shadowed: offset
+  var offset = offset
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:240:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:418:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:444:7: warning: name shadowed: v
+  var v = v
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:510:7: warning: name shadowed: v
+  var v = v
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:577:7: warning: name shadowed: offset
+  var offset = offset
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1086:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1144:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1237:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1246:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1247:7: warning: name shadowed: toIndex
+  var toIndex = toIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1254:9: warning: name shadowed: s
+    var s = s ?: return -1L
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1255:9: warning: name shadowed: offset
+    var offset = offset
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1280:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1285:9: warning: name shadowed: s
+    var s = s ?: return -1L
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1286:9: warning: name shadowed: offset
+    var offset = offset
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1315:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1319:9: warning: name shadowed: s
+    var s = s ?: return -1L
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/Buffer.kt:1320:9: warning: name shadowed: offset
+    var offset = offset
+        ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSink.kt:102:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:298:7: warning: name shadowed: byteCount
+  var byteCount = byteCount
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:311:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:331:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/RealBufferedSource.kt:347:7: warning: name shadowed: fromIndex
+  var fromIndex = fromIndex
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:153:54: warning: name shadowed: offset
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                     ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:153:62: warning: name shadowed: byteCount
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                             ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:174:7: warning: name shadowed: otherOffset
+  var otherOffset = otherOffset
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:54: warning: name shadowed: offset
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                     ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:175:62: warning: name shadowed: byteCount
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                             ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:194:7: warning: name shadowed: otherOffset
+  var otherOffset = otherOffset
+      ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:54: warning: name shadowed: offset
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                     ^
+external/okio/okio/src/commonMain/kotlin/okio/internal/SegmentedByteString.kt:195:62: warning: name shadowed: byteCount
+  forEachSegment(offset, offset + byteCount) { data, offset, byteCount ->
+                                                             ^
+external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:19:12: warning: '`-DeprecatedOkio`' is deprecated. changed in Okio 2.x
+val Okio = `-DeprecatedOkio`
+           ^
+external/okio/okio/src/jvmMain/kotlin/okio/-DeprecatedUpgrade.kt:20:12: warning: '`-DeprecatedUtf8`' is deprecated. changed in Okio 2.x
+val Utf8 = `-DeprecatedUtf8`
+           ^
+external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:256:44: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+              (AsyncTimeout::class.java as Object).notify()
+                                           ^
+external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:302:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (AsyncTimeout::class.java as Object).wait(IDLE_TIMEOUT_MILLIS)
+                                     ^
+external/okio/okio/src/jvmMain/kotlin/okio/AsyncTimeout.kt:318:38: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (AsyncTimeout::class.java as Object).wait(waitMillis, waitNanos.toInt())
+                                     ^
+external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:152:9: warning: name shadowed: offset
+    var offset = offset
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:153:9: warning: name shadowed: byteCount
+    var byteCount = byteCount
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:192:9: warning: name shadowed: byteCount
+    var byteCount = byteCount
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/Buffer.kt:232:9: warning: name shadowed: byteCount
+    var byteCount = byteCount
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:175:9: warning: name shadowed: offset
+    var offset = offset
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/GzipSource.kt:176:9: warning: name shadowed: byteCount
+    var byteCount = byteCount
+        ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:52:11: warning: name shadowed: byteCount
+      var byteCount = byteCount
+          ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:76:22: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+          (buffer as Object).notifyAll() // Notify the source that it can resume reading.
+                     ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:114:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (buffer as Object).notifyAll() // Notify the source that no more bytes are coming.
+                   ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:139:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
+                   ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:147:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (buffer as Object).notifyAll() // Notify the sink that no more bytes are desired.
+                   ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:186:20: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
+                   ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:202:24: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+            (buffer as Object).notifyAll() // Notify the sink that it can resume writing.
+                       ^
+external/okio/okio/src/jvmMain/kotlin/okio/Pipe.kt:246:18: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+      (buffer as Object).notifyAll() // Notify the source and sink that they're canceled.
+                 ^
+external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:66:16: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+      (this as Object).notifyAll()
+               ^
+external/okio/okio/src/jvmMain/kotlin/okio/Throttler.kt:131:14: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+    (this as Object).wait(millisToWait, remainderNanos.toInt())
+             ^
+external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:148:21: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (monitor as Object).wait() // There is no timeout: wait forever.
+                    ^
+external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:167:21: warning: this class shouldn't be used in Kotlin. Use kotlin.Any instead.
+        (monitor as Object).wait(waitMillis, (waitNanos - waitMillis * 1000000L).toInt())
+                    ^
+[ 97% 69379/70835] //external/okio:okio-lib for turbine
+[ 97% 69380/70835] //packages/modules/Wifi/service/proto:wifi-lite-protos javac [apex30]
+[ 97% 69381/70835] //frameworks/base:framework-minus-apex turbine
+[ 97% 69382/70835] //external/lottie:lottie turbine
+[ 97% 69383/70835] //frameworks/base:framework-minus-apex for turbine
+[ 97% 69384/70835] //external/lottie:lottie for turbine
+[ 97% 69385/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference turbine
+[ 97% 69386/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference for turbine
+[ 97% 69387/70835] //external/lottie:lottie javac
+[ 97% 69388/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference javac
+[ 97% 69389/70835] //frameworks/base:framework-minus-apex javac0
+[ 97% 69390/70835] //frameworks/base:framework-minus-apex jarjar
+[ 97% 69391/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/framework-minus-apex_intermediates/classes-header.jar
+[ 97% 69392/70835] //frameworks/base:framework for turbine
+[ 97% 69393/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation javac
+[ 97% 69394/70835] Copy: out/target/common/obj/APPS/BackupRestoreConfirmation_intermediates/classes.jar
+[ 97% 69395/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BackupRestoreConfirmation_intermediates/classes.jar
+[ 97% 69396/70835] //frameworks/base:framework-minus-apex javac2
+[ 97% 69397/70835] //frameworks/base:framework-minus-apex javac1
+[ 97% 69398/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager javac
+[ 97% 69399/70835] Copy: out/target/common/obj/APPS/CompanionDeviceManager_intermediates/classes.jar
+[ 97% 69400/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CompanionDeviceManager_intermediates/classes.jar
+[ 97% 69401/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService javac
+[ 97% 69402/70835] Copy: out/target/common/obj/APPS/DynamicSystemInstallationService_intermediates/classes.jar
+[ 97% 69403/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService d8
+[ 97% 69404/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService align
+[ 97% 69405/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/DynamicSystemInstallationService-unsigned.apk out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/aligned/DynamicSystemInstallationService.jar out/soong/.intermediates/frameworks/base/packages/DynamicSystemInstallationService/DynamicSystemInstallationService/android_common/package-res.apk
+[ 97% 69406/70835] //frameworks/base/packages/DynamicSystemInstallationService:DynamicSystemInstallationService signapk
+[ 97% 69407/70835] Copy: out/target/product/eros-p1/obj/APPS/DynamicSystemInstallationService_intermediates/package.apk
+[ 97% 69408/70835] Install: out/target/product/eros-p1/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
+[ 97% 69409/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation r8
+[ 97% 69410/70835] Copy: out/target/common/obj/APPS/BackupRestoreConfirmation_intermediates/proguard_dictionary
+[ 97% 69411/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/BackupRestoreConfirmation_intermediates/proguard_dictionary
+[ 97% 69412/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/BackupRestoreConfirmation_intermediates/proguard_usage.zip
+[ 97% 69413/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation align
+[ 97% 69414/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/BackupRestoreConfirmation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/aligned/BackupRestoreConfirmation.jar out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/package-res.apk
+== STATS 19:14:33Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  103G   43G  71% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3693        3661          52        8634       11916
+Mem:           15988        7119         901          52        7968        8494
 Swap:              0           0           0
