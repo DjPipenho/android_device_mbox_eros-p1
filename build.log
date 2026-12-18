@@ -63062,9 +63062,918 @@ Round 2:
 [ 81% 57411/70835] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc
 [ 81% 57412/70835] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc
 [ 81% 57413/70835] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc
-== STATS 18:16:46Z
+[ 81% 57414/70835] //external/libchrome:libchrome clang++ base/files/file_path.cc
+[ 81% 57415/70835] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc
+[ 81% 57416/70835] //external/libchrome:libchrome clang++ base/files/file_posix.cc
+[ 81% 57417/70835] //external/libchrome:libchrome clang++ base/files/file_tracing.cc
+[ 81% 57418/70835] //external/auto/factory:auto_factory_plugin javac [linux_glibc common]
+[ 81% 57419/70835] //external/auto/factory:auto_factory_plugin for javac [linux_glibc common]
+[ 81% 57420/70835] //external/libchrome:libchrome clang++ base/files/file_util.cc
+[ 81% 57421/70835] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc
+[ 81% 57422/70835] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc
+[ 81% 57423/70835] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc
+[ 81% 57424/70835] //external/libchrome:libchrome clang++ base/files/scoped_file.cc
+[ 81% 57425/70835] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc
+[ 81% 57426/70835] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc
+[ 81% 57427/70835] //external/libchrome:libchrome clang++ base/guid.cc
+[ 81% 57428/70835] //external/libchrome:libchrome clang++ base/hash.cc
+[ 81% 57429/70835] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc
+[ 81% 57430/70835] //external/libchrome:libchrome clang++ base/json/json_reader.cc
+[ 81% 57431/70835] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc
+[ 81% 57432/70835] //external/libchrome:libchrome clang++ base/json/json_parser.cc
+[ 81% 57433/70835] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc
+[ 81% 57434/70835] //external/libchrome:libchrome clang++ base/json/json_writer.cc
+[ 81% 57435/70835] //external/libchrome:libchrome clang++ base/json/string_escape.cc
+[ 81% 57436/70835] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc
+[ 81% 57437/70835] //external/libchrome:libchrome clang++ base/location.cc
+[ 81% 57438/70835] //external/libchrome:libchrome clang++ base/md5.cc
+[ 81% 57439/70835] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc
+[ 81% 57440/70835] //external/libchrome:libchrome clang++ base/logging.cc
+[ 81% 57441/70835] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc
+[ 81% 57442/70835] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc
+[ 81% 57443/70835] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc
+[ 81% 57444/70835] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc
+[ 81% 57445/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc
+[ 81% 57446/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc
+[ 81% 57447/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc
+[ 81% 57448/70835] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc
+[ 81% 57449/70835] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc
+[ 81% 57450/70835] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc
+[ 81% 57451/70835] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc
+[ 81% 57452/70835] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc
+[ 81% 57453/70835] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc
+[ 81% 57454/70835] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc
+[ 81% 57455/70835] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc
+[ 81% 57456/70835] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc
+[ 81% 57457/70835] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc
+[ 81% 57458/70835] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc
+[ 81% 57459/70835] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc
+[ 81% 57460/70835] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc
+[ 81% 57461/70835] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc
+[ 81% 57462/70835] //external/libchrome:libchrome clang++ base/metrics/histogram.cc
+[ 81% 57463/70835] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc
+[ 81% 57464/70835] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc
+[ 81% 57465/70835] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc
+[ 81% 57466/70835] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc
+[ 81% 57467/70835] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc
+[ 81% 57468/70835] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc
+[ 81% 57469/70835] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc
+[ 81% 57470/70835] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc
+[ 81% 57471/70835] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc
+[ 81% 57472/70835] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc
+[ 81% 57473/70835] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc
+[ 81% 57474/70835] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc
+[ 81% 57475/70835] //external/libchrome:libchrome clang++ base/native_library.cc
+[ 81% 57476/70835] //external/libchrome:libchrome clang++ base/native_library_posix.cc
+[ 81% 57477/70835] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc
+[ 81% 57478/70835] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc
+[ 81% 57479/70835] //external/libchrome:libchrome clang++ base/pending_task.cc
+[ 81% 57480/70835] //external/libchrome:libchrome clang++ base/path_service.cc
+[ 81% 57481/70835] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc
+[ 81% 57482/70835] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc
+[ 81% 57483/70835] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc
+[ 81% 57484/70835] //external/libchrome:libchrome clang++ base/pickle.cc
+[ 81% 57485/70835] //external/libchrome:libchrome clang++ base/process/kill.cc
+[ 81% 57486/70835] //external/libchrome:libchrome clang++ base/process/kill_posix.cc
+[ 81% 57487/70835] //external/libchrome:libchrome clang++ base/process/launch.cc
+[ 81% 57488/70835] //external/libchrome:libchrome clang++ base/process/memory.cc
+[ 81% 57489/70835] //external/libchrome:libchrome clang++ base/process/process_handle.cc
+[ 81% 57490/70835] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc
+[ 81% 57491/70835] //external/libchrome:libchrome clang++ base/process/launch_posix.cc
+[ 81% 57492/70835] //external/libchrome:libchrome clang++ base/process/process_iterator.cc
+[ 81% 57493/70835] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc
+[ 81% 57494/70835] //external/libchrome:libchrome clang++ base/process/process_metrics.cc
+[ 81% 57495/70835] //external/libchrome:libchrome clang++ base/process/process_posix.cc
+[ 81% 57496/70835] //external/libchrome:libchrome clang++ base/rand_util.cc
+[ 81% 57497/70835] //external/libchrome:libchrome clang++ base/rand_util_posix.cc
+[ 81% 57498/70835] //external/libchrome:libchrome clang++ base/scoped_native_library.cc
+[ 81% 57499/70835] //external/libchrome:libchrome clang++ base/sequence_checker_impl.cc
+[ 81% 57500/70835] //external/guice:guice_munged_srcs generate guice_munged_srcs.srcjar
+[ 81% 57501/70835] //external/libchrome:libchrome clang++ base/run_loop.cc
+[ 81% 57502/70835] //external/libchrome:libchrome clang++ base/sequence_token.cc
+[ 81% 57503/70835] //external/libchrome:libchrome clang++ base/sequenced_task_runner.cc
+[ 81% 57504/70835] //external/libchrome:libchrome clang++ base/sha1.cc
+[ 81% 57505/70835] //external/libchrome:libchrome clang++ base/strings/safe_sprintf.cc
+[ 81% 57506/70835] //external/libchrome:libchrome clang++ base/strings/nullable_string16.cc
+[ 81% 57507/70835] //external/libchrome:libchrome clang++ base/strings/pattern.cc
+[ 81% 57508/70835] //external/libchrome:libchrome clang++ base/strings/string16.cc
+[ 81% 57509/70835] //external/libchrome:libchrome clang++ base/strings/string_number_conversions.cc
+[ 81% 57510/70835] //external/libchrome:libchrome clang++ base/strings/string_piece.cc
+[ 81% 57511/70835] //external/libchrome:libchrome clang++ base/strings/string_split.cc
+[ 81% 57512/70835] //external/libchrome:libchrome clang++ base/strings/string_util_constants.cc
+[ 81% 57513/70835] //external/libchrome:libchrome clang++ base/strings/stringprintf.cc
+[ 81% 57514/70835] //external/libchrome:libchrome clang++ base/strings/string_util.cc
+[ 81% 57515/70835] //external/libchrome:libchrome clang++ base/strings/utf_string_conversion_utils.cc
+[ 81% 57516/70835] //external/libchrome:libchrome clang++ base/strings/utf_string_conversions.cc
+[ 81% 57517/70835] //external/libchrome:libchrome clang++ base/synchronization/atomic_flag.cc
+[ 81% 57518/70835] //external/libchrome:libchrome clang++ base/sync_socket_posix.cc
+[ 81% 57519/70835] //external/libchrome:libchrome clang++ base/synchronization/lock.cc
+[ 81% 57520/70835] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc
+[ 81% 57521/70835] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc
+[ 81% 57522/70835] //external/libchrome:libchrome clang++ base/sys_info.cc
+[ 81% 57523/70835] //external/libchrome:libchrome clang++ base/sys_info_posix.cc
+[ 81% 57524/70835] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc
+[ 81% 57525/70835] //external/libchrome:libchrome clang++ base/task_runner.cc
+[ 81% 57526/70835] //external/guice:guice javac [linux_glibc common]
+[ 81% 57527/70835] //external/guice:guice for javac [linux_glibc common]
+[ 81% 57528/70835] //external/libchrome:libchrome clang++ base/task_scheduler/scoped_set_task_priority_for_current_thread.cc
+[ 81% 57529/70835] //external/libchrome:libchrome clang++ base/task_scheduler/scheduler_lock_impl.cc
+[ 81% 57530/70835] //external/libchrome:libchrome clang++ base/task/cancelable_task_tracker.cc
+[ 81% 57531/70835] //external/libchrome:libchrome clang++ base/task_scheduler/sequence.cc
+[ 81% 57532/70835] //external/libchrome:libchrome clang base/third_party/dynamic_annotations/dynamic_annotations.c
+[ 81% 57533/70835] //external/libchrome:libchrome clang++ base/third_party/icu/icu_utf.cc
+[ 81% 57534/70835] //external/libchrome:libchrome clang++ base/task_scheduler/sequence_sort_key.cc
+[ 81% 57535/70835] //external/libchrome:libchrome clang++ base/task_scheduler/task_traits.cc
+[ 81% 57536/70835] //external/libchrome:libchrome clang++ base/task_scheduler/task.cc
+[ 81% 57537/70835] //external/libchrome:libchrome clang++ base/third_party/nspr/prtime.cc
+[ 81% 57538/70835] //external/libchrome:libchrome clang++ base/threading/scoped_blocking_call.cc
+[ 81% 57539/70835] //external/libchrome:libchrome clang++ base/threading/post_task_and_reply_impl.cc
+[ 81% 57540/70835] //external/libchrome:libchrome clang++ base/threading/platform_thread_posix.cc
+[ 81% 57541/70835] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_slot.cc
+[ 81% 57542/70835] //external/libchrome:libchrome clang++ base/threading/sequenced_task_runner_handle.cc
+[ 81% 57543/70835] //external/libchrome:libchrome clang++ base/threading/sequence_local_storage_map.cc
+[ 81% 57544/70835] //external/libchrome:libchrome clang++ base/threading/simple_thread.cc
+[ 81% 57545/70835] //external/libchrome:libchrome clang++ base/threading/thread_collision_warner.cc
+[ 81% 57546/70835] //external/libchrome:libchrome clang++ base/threading/thread_checker_impl.cc
+[ 81% 57547/70835] //external/libchrome:libchrome clang++ base/threading/thread.cc
+[ 81% 57548/70835] //external/libchrome:libchrome clang++ base/threading/thread_local_storage_posix.cc
+[ 81% 57549/70835] //external/libchrome:libchrome clang++ base/threading/thread_local_storage.cc
+[ 81% 57550/70835] //external/libchrome:libchrome clang++ base/threading/thread_restrictions.cc
+[ 81% 57551/70835] //external/libchrome:libchrome clang++ base/threading/thread_id_name_manager.cc
+[ 81% 57552/70835] //external/libchrome:libchrome clang++ base/time/clock.cc
+[ 81% 57553/70835] //external/libchrome:libchrome clang++ base/time/default_clock.cc
+[ 81% 57554/70835] //external/libchrome:libchrome clang++ base/threading/thread_task_runner_handle.cc
+[ 81% 57555/70835] //external/libchrome:libchrome clang++ base/time/default_tick_clock.cc
+[ 81% 57556/70835] //external/libchrome:libchrome clang++ base/time/tick_clock.cc
+[ 81% 57557/70835] //external/libchrome:libchrome clang++ base/time/time_conversion_posix.cc
+[ 81% 57558/70835] //external/libchrome:libchrome clang++ base/time/time.cc
+[ 81% 57559/70835] //external/libchrome:libchrome clang++ base/time/time_exploded_posix.cc
+[ 81% 57560/70835] //external/libchrome:libchrome clang++ base/time/time_now_posix.cc
+[ 81% 57561/70835] //external/libchrome:libchrome clang++ base/time/time_override.cc
+[ 81% 57562/70835] //external/libchrome:libchrome clang++ base/timer/elapsed_timer.cc
+[ 81% 57563/70835] //external/libchrome:libchrome clang++ base/timer/timer.cc
+[ 81% 57564/70835] //external/libchrome:libchrome clang++ base/unguessable_token.cc
+[ 81% 57565/70835] //external/libchrome:libchrome clang++ base/value_iterators.cc
+[ 81% 57566/70835] //external/libchrome:libchrome clang++ base/version.cc
+[ 81% 57567/70835] //external/libchrome:libchrome clang++ base/vlog.cc
+[ 81% 57568/70835] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_advertisement.cc
+[ 81% 57569/70835] //external/libchrome:libchrome clang++ device/bluetooth/bluetooth_uuid.cc
+[ 81% 57570/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets.cc
+[ 81% 57571/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/insets_f.cc
+[ 81% 57572/70835] //external/libchrome:libchrome clang++ device/bluetooth/bluez/bluetooth_service_attribute_value_bluez.cc
+[ 81% 57573/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/point.cc
+[ 81% 57574/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_conversions.cc
+[ 81% 57575/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/point_f.cc
+[ 81% 57576/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect.cc
+[ 81% 57577/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/size.cc
+[ 81% 57578/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/rect_f.cc
+[ 81% 57579/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_conversions.cc
+[ 81% 57580/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/size_f.cc
+[ 81% 57581/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d.cc
+[ 81% 57582/70835] //external/libchrome:libchrome clang++ ui/gfx/geometry/vector2d_f.cc
+[ 81% 57583/70835] //external/libchrome:libchrome clang++ ui/gfx/range/range.cc
+[ 81% 57584/70835] //external/libchrome:libchrome clang++ base/values.cc
+[ 81% 57585/70835] //external/libchrome:libchrome clang++ ui/gfx/range/range_f.cc
+[ 81% 57586/70835] //external/libchrome:libchrome clang++ base/files/file_util_linux.cc
+[ 81% 57587/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_posix.cc
+[ 81% 57588/70835] //external/libchrome:libchrome clang++ base/posix/unix_domain_socket.cc
+[ 81% 57589/70835] //external/libchrome:libchrome clang++ base/process/memory_linux.cc
+[ 81% 57590/70835] //external/libchrome:libchrome clang++ base/process/internal_linux.cc
+[ 81% 57591/70835] //external/libchrome:libchrome clang++ base/files/file_path_watcher_linux.cc
+[ 81% 57592/70835] //external/libchrome:libchrome clang++ base/process/process_handle_linux.cc
+[ 81% 57593/70835] //external/libchrome:libchrome clang++ base/process/process_info_linux.cc
+[ 81% 57594/70835] //external/libchrome:libchrome clang++ base/strings/sys_string_conversions_posix.cc
+[ 81% 57595/70835] //external/libchrome:libchrome clang++ base/process/process_iterator_linux.cc
+[ 81% 57596/70835] //external/libchrome:libchrome clang++ base/threading/platform_thread_internal_posix.cc
+[ 81% 57597/70835] //external/libchrome:libchrome clang++ base/process/process_metrics_linux.cc
+[ 81% 57598/70835] //external/libchrome:libchrome clang++ base/sys_info_linux.cc
+[ 81% 57599/70835] //external/libchrome:libchrome clang++ base/threading/platform_thread_linux.cc
+[ 81% 57600/70835] //external/libchrome:libchrome clang++ base/android/android_hardware_buffer_compat.cc
+[ 81% 57601/70835] //external/libchrome:libchrome clang++ base/android/content_uri_utils.cc
+[ 81% 57602/70835] //external/libchrome:libchrome clang++ base/android/build_info.cc
+[ 81% 57603/70835] //external/libchrome:libchrome clang++ base/android/java_exception_reporter.cc
+[ 81% 57604/70835] //external/libchrome:libchrome clang++ base/android/jni_android.cc
+[ 81% 57605/70835] //external/libchrome:libchrome clang++ base/android/jni_string.cc
+[ 81% 57606/70835] //external/libchrome:libchrome clang++ base/android/path_utils.cc
+[ 81% 57607/70835] //external/libchrome:libchrome clang++ base/android/scoped_java_ref.cc
+[ 81% 57608/70835] //external/libchrome:libchrome clang++ base/android/scoped_hardware_buffer_handle.cc
+[ 81% 57609/70835] //external/libchrome:libchrome clang++ base/android/jni_array.cc
+[ 81% 57610/70835] //external/libchrome:libchrome clang++ base/android/sys_utils.cc
+[ 81% 57611/70835] //external/libchrome:libchrome clang++ base/debug/stack_trace_android.cc
+[ 81% 57612/70835] //external/libchrome:libchrome clang++ base/base_paths_android.cc
+[ 81% 57613/70835] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region_android.cc
+[ 81% 57614/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_android.cc
+[ 81% 57615/70835] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle_android.cc
+[ 81% 57616/70835] //external/libchrome:libchrome clang++ base/os_compat_android.cc
+[ 81% 57617/70835] //external/oj-libjdwp:libdt_socket clang src/share/transport/socket/socketTransport.c [apex31]
+[ 81% 57618/70835] //external/oj-libjdwp:libdt_socket clang src/solaris/transport/socket/socket_md.c [apex31]
+[ 81% 57619/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayTypeImpl.c [apex31]
+[ 81% 57620/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ClassLoaderReferenceImpl.c [apex31]
+[ 81% 57621/70835] //external/libchrome:libchrome clang++ base/sys_info_android.cc
+[ 81% 57622/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ArrayReferenceImpl.c [apex31]
+[ 81% 57623/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ClassObjectReferenceImpl.c [apex31]
+[ 81% 57624/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ClassTypeImpl.c [apex31]
+[ 81% 57625/70835] //external/oj-libjdwp:libjdwp clang src/share/back/FieldImpl.c [apex31]
+[ 81% 57626/70835] //external/oj-libjdwp:libjdwp clang src/share/back/DDMImpl.c [apex31]
+[ 81% 57627/70835] //external/oj-libjdwp:libjdwp clang src/share/back/EventRequestImpl.c [apex31]
+[ 81% 57628/70835] //external/libchrome:libchrome clang++ base/time/time_android.cc
+[ 81% 57629/70835] //external/oj-libjdwp:libjdwp clang src/share/back/FrameID.c [apex31]
+[ 81% 57630/70835] //external/oj-libjdwp:libjdwp clang src/share/back/InterfaceTypeImpl.c [apex31]
+[ 81% 57631/70835] //external/oj-libjdwp:libjdwp clang src/share/back/MethodImpl.c [apex31]
+[ 81% 57632/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ObjectReferenceImpl.c [apex31]
+[ 81% 57633/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ReferenceTypeImpl.c [apex31]
+[ 81% 57634/70835] //external/oj-libjdwp:libjdwp clang src/share/back/StringReferenceImpl.c [apex31]
+[ 81% 57635/70835] //external/oj-libjdwp:libjdwp clang src/share/back/StackFrameImpl.c [apex31]
+[ 81% 57636/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadGroupReferenceImpl.c [apex31]
+[ 81% 57637/70835] //external/oj-libjdwp:libjdwp clang src/share/back/bag.c [apex31]
+[ 81% 57638/70835] //external/oj-libjdwp:libjdwp clang src/share/back/ThreadReferenceImpl.c [apex31]
+[ 81% 57639/70835] //external/oj-libjdwp:libjdwp clang src/share/back/SDE.c [apex31]
+[ 81% 57640/70835] //external/oj-libjdwp:libjdwp clang src/share/back/VirtualMachineImpl.c [apex31]
+[ 81% 57641/70835] //external/oj-libjdwp:libjdwp clang src/share/back/classTrack.c [apex31]
+[ 81% 57642/70835] //external/oj-libjdwp:libjdwp clang src/share/back/debugDispatch.c [apex31]
+[ 81% 57643/70835] //external/oj-libjdwp:libjdwp clang src/share/back/commonRef.c [apex31]
+[ 81% 57644/70835] //external/oj-libjdwp:libjdwp clang src/share/back/debugLoop.c [apex31]
+[ 81% 57645/70835] //external/oj-libjdwp:libjdwp clang src/share/back/error_messages.c [apex31]
+[ 81% 57646/70835] //external/oj-libjdwp:libjdwp clang src/share/back/eventFilter.c [apex31]
+[ 81% 57647/70835] //external/oj-libjdwp:libjdwp clang src/share/back/debugInit.c [apex31]
+[ 81% 57648/70835] //external/oj-libjdwp:libjdwp clang src/share/back/eventHelper.c [apex31]
+[ 81% 57649/70835] //external/oj-libjdwp:libjdwp clang src/share/back/log_messages.c [apex31]
+[ 81% 57650/70835] //external/oj-libjdwp:libjdwp clang src/share/back/inStream.c [apex31]
+[ 81% 57651/70835] //external/oj-libjdwp:libjdwp clang src/share/back/eventHandler.c [apex31]
+[ 81% 57652/70835] //external/oj-libjdwp:libjdwp clang src/share/back/standardHandlers.c [apex31]
+[ 81% 57653/70835] //external/oj-libjdwp:libjdwp clang src/share/back/outStream.c [apex31]
+[ 81% 57654/70835] //external/oj-libjdwp:libjdwp clang src/share/back/invoker.c [apex31]
+[ 81% 57655/70835] //external/oj-libjdwp:libjdwp clang src/share/back/stream.c [apex31]
+[ 81% 57656/70835] //external/oj-libjdwp:libjdwp clang src/share/back/stepControl.c [apex31]
+[ 81% 57657/70835] //external/oj-libjdwp:libjdwp clang src/share/back/transport.c [apex31]
+[ 81% 57658/70835] //external/oj-libjdwp:libjdwp clang src/share/back/vmDebug.c [apex31]
+[ 81% 57659/70835] //external/oj-libjdwp:libjdwp clang src/solaris/back/linker_md.c [apex31]
+[ 81% 57660/70835] //external/oj-libjdwp:libjdwp clang src/solaris/back/exec_md.c [apex31]
+[ 81% 57661/70835] //external/oj-libjdwp:libjdwp clang src/share/back/threadControl.c [apex31]
+[ 81% 57662/70835] //external/oj-libjdwp:libjdwp clang src/share/back/util.c [apex31]
+[ 81% 57663/70835] //external/protobuf:libprotobuf-java-nano javac
+[ 81% 57664/70835] //external/protobuf:libprotobuf-java-nano javac [apex30]
+[ 81% 57665/70835] //external/libphonenumber:libphonenumber-nogeocoder javac
+[ 81% 57666/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ BatteryService.cpp
+[ 81% 57667/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ Fusion.cpp
+[ 81% 57668/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ CorrectedGyroSensor.cpp
+[ 81% 57669/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ GravitySensor.cpp
+[ 81% 57670/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ LinearAccelerationSensor.cpp
+[ 81% 57671/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ OrientationSensor.cpp
+[ 81% 57672/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ RecentEventLogger.cpp
+[ 81% 57673/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDeviceUtils.cpp
+[ 81% 57674/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ RotationVectorSensor.cpp
+[ 81% 57675/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDirectConnection.cpp
+[ 81% 57676/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorEventConnection.cpp
+[ 81% 57677/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorFusion.cpp
+[ 81% 57678/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorDevice.cpp
+[ 81% 57679/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorInterface.cpp
+[ 81% 57680/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorList.cpp
+[ 81% 57681/70835] //external/protobuf:libprotobuf-java-full javac [linux_glibc common]
+[ 81% 57682/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorRecord.cpp
+[ 81% 57683/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorServiceUtils.cpp
+[ 81% 57684/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ device_info.cpp
+[ 81% 57685/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ proto/android/snapshot/snapshot.pb.cc
+[ 81% 57686/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot_reader.cpp
+[ 81% 57687/70835] //frameworks/native/services/sensorservice:libsensorservice clang++ SensorService.cpp
+[ 81% 57688/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot_stats.cpp
+[ 81% 57689/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot_stub.cpp
+[ 81% 57690/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot_metadata_updater.cpp
+[ 81% 57691/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot_writer.cpp
+[ 81% 57692/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ return.cpp
+[ 81% 57693/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot.cpp
+[ 81% 57694/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ partition_cow_creator.cpp
+[ 81% 57695/70835] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ utility.cpp
+[ 81% 57696/70835] //system/core/fs_mgr/libsnapshot:libsnapshot static link libsnapshot.a
+[ 81% 57697/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc
+[ 81% 57698/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ device_info.cpp
+[ 81% 57699/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_reader.cpp
+[ 81% 57700/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stats.cpp
+[ 81% 57701/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stub.cpp
+[ 81% 57702/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_writer.cpp
+[ 81% 57703/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_metadata_updater.cpp
+[ 81% 57704/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ return.cpp
+[ 81% 57705/70835] //external/dagger2:dagger2-compiler-lib javac [linux_glibc common]
+[ 81% 57706/70835] //external/dagger2:dagger2-compiler-lib for javac [linux_glibc common]
+[ 81% 57707/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ partition_cow_creator.cpp
+[ 81% 57708/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc
+[ 81% 57709/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ utility.cpp
+[ 81% 57710/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot.cpp
+[ 81% 57711/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init static link libsnapshot_init.a
+[ 81% 57712/70835] target Prebuilt: libsnapshot_init (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libsnapshot_init_intermediates/libsnapshot_init.a)
+[ 81% 57713/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ device_info.cpp
+[ 81% 57714/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_reader.cpp
+[ 81% 57715/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stats.cpp
+[ 81% 57716/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stub.cpp
+[ 81% 57717/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_writer.cpp
+[ 81% 57718/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_metadata_updater.cpp
+[ 81% 57719/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ return.cpp
+[ 81% 57720/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ partition_cow_creator.cpp
+[ 81% 57721/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot.cpp
+[ 81% 57722/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ utility.cpp
+[ 81% 57723/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init static link libsnapshot_init.a
+[ 81% 57724/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ proto/android/snapshot/snapshot.pb.cc
+[ 81% 57725/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ device_info.cpp
+[ 81% 57726/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_reader.cpp
+[ 81% 57727/70835] //external/dagger2:dagger2-compiler jarjar [linux_glibc common]
+[ 81% 57728/70835] //external/dagger2:dagger2-compiler for resources [linux_glibc common]
+[ 81% 57729/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stats.cpp
+[ 81% 57730/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stub.cpp
+[ 81% 57731/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_writer.cpp
+[ 81% 57732/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ return.cpp
+[ 81% 57733/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_metadata_updater.cpp
+[ 81% 57734/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ partition_cow_creator.cpp
+[ 81% 57735/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ utility.cpp
+[ 81% 57736/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ proto/android/snapshot/snapshot.pb.cc
+[ 81% 57737/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ device_info.cpp
+[ 81% 57738/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_reader.cpp
+[ 81% 57739/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot.cpp
+[ 81% 57740/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder static link libsnapshot_nobinder.a
+[ 81% 57741/70835] target Prebuilt: libsnapshot_nobinder (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libsnapshot_nobinder_intermediates/libsnapshot_nobinder.a)
+[ 81% 57742/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stats.cpp
+[ 81% 57743/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_stub.cpp
+[ 81% 57744/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_writer.cpp
+[ 81% 57745/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ return.cpp
+[ 81% 57746/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot_metadata_updater.cpp
+[ 81% 57747/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ partition_cow_creator.cpp
+[ 81% 57748/70835] //system/vold:libvold clang++ AppFuseUtil.cpp
+[ 81% 57749/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ utility.cpp
+[ 81% 57750/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder clang++ snapshot.cpp
+[ 81% 57751/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder static link libsnapshot_nobinder.a
+[ 81% 57752/70835] //system/vold:libvold clang-tidy AppFuseUtil.cpp
+[ 81% 57753/70835] //system/vold:libvold clang++ Checkpoint.cpp
+[ 81% 57754/70835] //system/vold:libvold clang++ CryptoType.cpp
+[ 81% 57755/70835] //system/vold:libvold clang++ cryptfs.cpp
+[ 81% 57756/70835] //system/vold:libvold clang-tidy CryptoType.cpp
+[ 81% 57757/70835] //system/vold:libvold clang++ Benchmark.cpp
+[ 81% 57758/70835] //system/vold:libvold clang++ Decrypt.cpp
+[ 81% 57759/70835] //system/vold:libvold clang-tidy Checkpoint.cpp
+[ 81% 57760/70835] //system/vold:libvold clang++ Devmapper.cpp
+[ 81% 57761/70835] //system/vold:libvold clang-tidy cryptfs.cpp
+[ 81% 57762/70835] //system/vold:libvold clang-tidy Devmapper.cpp
+[ 81% 57763/70835] //system/vold:libvold clang++ EncryptInplace.cpp
+[ 81% 57764/70835] //system/vold:libvold clang++ FileDeviceUtils.cpp
+[ 81% 57765/70835] //system/vold:libvold clang-tidy Benchmark.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:44:69: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3433f17 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                    ^
+                                                                     | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:55:69: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3433f18 = TEMP_FAILURE_RETRY(open("file1", O_RDONLY|O_LARGEFILE));
+                                                                    ^
+                                                                     | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:63:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:73:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file2", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:81:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:91:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:101:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:111:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:121:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:131:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:141:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:151:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3433f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:216:86: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3450f18 = TEMP_FAILURE_RETRY(open("file11", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                     ^
+                                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:217:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3450f22 = TEMP_FAILURE_RETRY(open("file12", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:224:82: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3450f22 = TEMP_FAILURE_RETRY(open("file15", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                 ^
+                                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:241:69: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3455f17 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                    ^
+                                                                     | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:252:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3454f29 = TEMP_FAILURE_RETRY(open("file16", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:255:69: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3455f18 = TEMP_FAILURE_RETRY(open("file1", O_RDONLY|O_LARGEFILE));
+                                                                    ^
+                                                                     | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:263:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:273:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file2", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:281:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:292:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:302:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:312:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:322:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:332:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:342:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:352:65: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file0", O_RDONLY|O_LARGEFILE));
+                                                                ^
+                                                                 | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:396:82: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f18 = TEMP_FAILURE_RETRY(open("file11", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                 ^
+                                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:403:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3455f19 = TEMP_FAILURE_RETRY(open("file12", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:410:82: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3455f19 = TEMP_FAILURE_RETRY(open("file15", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                 ^
+                                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:548:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3498f30 = TEMP_FAILURE_RETRY(open("file21", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:638:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3502f30 = TEMP_FAILURE_RETRY(open("file29", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:883:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3492f33 = TEMP_FAILURE_RETRY(open("file32", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1043:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3509f41 = TEMP_FAILURE_RETRY(open("file33", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1283:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3508f40 = TEMP_FAILURE_RETRY(open("file16", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1346:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f33 = TEMP_FAILURE_RETRY(open("file34", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1446:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3523f49 = TEMP_FAILURE_RETRY(open("file33", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1605:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f50 = TEMP_FAILURE_RETRY(open("file39", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1630:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f50 = TEMP_FAILURE_RETRY(open("file41", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1658:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f50 = TEMP_FAILURE_RETRY(open("file43", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1669:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f50 = TEMP_FAILURE_RETRY(open("file45", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1672:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f52 = TEMP_FAILURE_RETRY(open("file46", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1677:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f53 = TEMP_FAILURE_RETRY(open("file47", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1679:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f47 = TEMP_FAILURE_RETRY(open("file48", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1685:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f43 = TEMP_FAILURE_RETRY(open("file49", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1689:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f43 = TEMP_FAILURE_RETRY(open("file50", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1693:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f43 = TEMP_FAILURE_RETRY(open("file51", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1697:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f43 = TEMP_FAILURE_RETRY(open("file52", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1698:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3532f53 = TEMP_FAILURE_RETRY(open("file53", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1706:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3492f57 = TEMP_FAILURE_RETRY(open("file54", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1710:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3492f61 = TEMP_FAILURE_RETRY(open("file55", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1714:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3492f61 = TEMP_FAILURE_RETRY(open("file56", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1835:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f55 = TEMP_FAILURE_RETRY(open("file57", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1839:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f55 = TEMP_FAILURE_RETRY(open("file58", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1847:86: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3505f56 = TEMP_FAILURE_RETRY(open("file59", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                     ^
+                                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:1868:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f55 = TEMP_FAILURE_RETRY(open("file60", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2082:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f56 = TEMP_FAILURE_RETRY(open("file61", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2086:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f56 = TEMP_FAILURE_RETRY(open("file62", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2090:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3532f56 = TEMP_FAILURE_RETRY(open("file63", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2155:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f68 = TEMP_FAILURE_RETRY(open("file64", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2194:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3532f61 = TEMP_FAILURE_RETRY(open("file65", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2198:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f61 = TEMP_FAILURE_RETRY(open("file66", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2202:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3532f61 = TEMP_FAILURE_RETRY(open("file67", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2209:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f61 = TEMP_FAILURE_RETRY(open("file68", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2233:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3532f61 = TEMP_FAILURE_RETRY(open("file69", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2238:66: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f61 = TEMP_FAILURE_RETRY(open("file70", O_RDONLY|O_LARGEFILE));
+                                                                 ^
+                                                                  | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2242:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f61 = TEMP_FAILURE_RETRY(open("file71", O_RDONLY|O_LARGEFILE));
+                                                                     ^
+                                                                      | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2418:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f70 = TEMP_FAILURE_RETRY(open("file128", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2420:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f70 = TEMP_FAILURE_RETRY(open("file129", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2421:87: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f75 = TEMP_FAILURE_RETRY(open("file128", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                      ^
+                                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2423:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file129", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2428:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f67 = TEMP_FAILURE_RETRY(open("file130", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2456:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file131", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2458:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file131", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2461:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f72 = TEMP_FAILURE_RETRY(open("file132", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2463:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f72 = TEMP_FAILURE_RETRY(open("file132", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2467:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file133", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2469:87: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f75 = TEMP_FAILURE_RETRY(open("file133", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                      ^
+                                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2496:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f93 = TEMP_FAILURE_RETRY(open("file134", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2498:87: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f88 = TEMP_FAILURE_RETRY(open("file134", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                      ^
+                                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2558:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f64 = TEMP_FAILURE_RETRY(open("file135", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2560:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f64 = TEMP_FAILURE_RETRY(open("file135", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2564:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f90 = TEMP_FAILURE_RETRY(open("file136", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2566:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file136", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2762:71: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f66 = TEMP_FAILURE_RETRY(open("file137", O_RDONLY|O_LARGEFILE));
+                                                                      ^
+                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2769:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3505f66 = TEMP_FAILURE_RETRY(open("file138", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2770:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file139", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2802:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f70 = TEMP_FAILURE_RETRY(open("file140", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2804:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f70 = TEMP_FAILURE_RETRY(open("file140", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2809:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f70 = TEMP_FAILURE_RETRY(open("file141", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2811:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file142", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2812:87: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f72 = TEMP_FAILURE_RETRY(open("file141", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                      ^
+                                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2814:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f70 = TEMP_FAILURE_RETRY(open("file142", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2940:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f91 = TEMP_FAILURE_RETRY(open("file143", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2942:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f91 = TEMP_FAILURE_RETRY(open("file143", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2997:85: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f102 = TEMP_FAILURE_RETRY(open("file144", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                    ^
+                                                                                     | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:2999:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f72 = TEMP_FAILURE_RETRY(open("file144", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3002:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f84 = TEMP_FAILURE_RETRY(open("file145", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3004:88: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f101 = TEMP_FAILURE_RETRY(open("file145", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                       ^
+                                                                                        | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3007:80: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file146", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                               ^
+                                                                                | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3009:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file146", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3011:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f96 = TEMP_FAILURE_RETRY(open("file147", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3013:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f96 = TEMP_FAILURE_RETRY(open("file147", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3017:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3519f90 = TEMP_FAILURE_RETRY(open("file148", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3019:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3519f90 = TEMP_FAILURE_RETRY(open("file148", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3021:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3526f96 = TEMP_FAILURE_RETRY(open("file149", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3024:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file149", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3028:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f90 = TEMP_FAILURE_RETRY(open("file150", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3030:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f90 = TEMP_FAILURE_RETRY(open("file150", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3053:84: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3533f99 = TEMP_FAILURE_RETRY(open("file153", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0600));
+                                                                                   ^
+                                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3057:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f90 = TEMP_FAILURE_RETRY(open("file153", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3407:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3545f97 = TEMP_FAILURE_RETRY(open("file156", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3479:83: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3575f29 = TEMP_FAILURE_RETRY(open("file16", O_RDWR|O_CREAT|O_EXCL|O_LARGEFILE, 0));
+                                                                                  ^
+                                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3685:71: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3584f95 = TEMP_FAILURE_RETRY(open("file159", O_RDONLY|O_LARGEFILE));
+                                                                      ^
+                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3757:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f90 = TEMP_FAILURE_RETRY(open("file160", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3773:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f90 = TEMP_FAILURE_RETRY(open("file161", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3777:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file162", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3782:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file163", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3786:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3533f90 = TEMP_FAILURE_RETRY(open("file164", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3790:67: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3526f90 = TEMP_FAILURE_RETRY(open("file165", O_RDONLY|O_LARGEFILE));
+                                                                  ^
+                                                                   | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3796:71: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3586f97 = TEMP_FAILURE_RETRY(open("file167", O_RDONLY|O_LARGEFILE));
+                                                                      ^
+                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3800:71: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3587f95 = TEMP_FAILURE_RETRY(open("file168", O_RDONLY|O_LARGEFILE));
+                                                                      ^
+                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3806:87: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3496f28 = TEMP_FAILURE_RETRY(open("file169", O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE, 0600));
+                                                                                      ^
+                                                                                       | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3881:68: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3541f105 = TEMP_FAILURE_RETRY(open("file172", O_RDONLY|O_LARGEFILE));
+                                                                   ^
+                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:3966:68: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+t3540f105 = TEMP_FAILURE_RETRY(open("file175", O_RDONLY|O_LARGEFILE));
+                                                                   ^
+                                                                    | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:4008:72: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+int t3540f109 = TEMP_FAILURE_RETRY(open("file179", O_RDONLY|O_LARGEFILE));
+                                                                       ^
+                                                                        | O_CLOEXEC
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/vold/BenchmarkGen.h:4057:70: warning: 'open' should use O_CLOEXEC where possible [android-cloexec-open]
+    if ((out = TEMP_FAILURE_RETRY(open(name, O_WRONLY|O_CREAT|O_TRUNC, 0644))) < 0) {
+                                                                     ^
+                                                                      | O_CLOEXEC
+[ 81% 57766/70835] //system/vold:libvold clang-tidy Decrypt.cpp
+[ 81% 57767/70835] //system/vold:libvold clang++ fscrypt_policy.cpp
+[ 81% 57768/70835] //system/vold:libvold clang-tidy FileDeviceUtils.cpp
+[ 81% 57769/70835] //system/vold:libvold clang++ HashPassword.cpp
+[ 81% 57770/70835] //system/vold:libvold clang-tidy fscrypt_policy.cpp
+[ 81% 57771/70835] //system/vold:libvold clang-tidy HashPassword.cpp
+[ 81% 57772/70835] //system/vold:libvold clang++ FsCrypt.cpp
+[ 81% 57773/70835] //system/vold:libvold clang++ KeyBuffer.cpp
+[ 81% 57774/70835] //system/vold:libvold clang-tidy KeyBuffer.cpp
+[ 81% 57775/70835] //system/vold:libvold clang++ IdleMaint.cpp
+[ 81% 57776/70835] //system/vold:libvold clang-tidy EncryptInplace.cpp
+[ 81% 57777/70835] //system/vold:libvold clang++ KeyUtil.cpp
+[ 81% 57778/70835] //system/vold:libvold clang++ KeyStorage.cpp
+[ 81% 57779/70835] //system/vold:libvold clang-tidy IdleMaint.cpp
+[ 81% 57780/70835] //system/vold:libvold clang-tidy KeyUtil.cpp
+[ 81% 57781/70835] //system/vold:libvold clang++ Keymaster.cpp
+[ 81% 57782/70835] //system/vold:libvold clang-tidy KeyStorage.cpp
+[ 81% 57783/70835] //system/vold:libvold clang++ Loop.cpp
+[ 81% 57784/70835] //system/vold:libvold clang++ MetadataCrypt.cpp
+[ 81% 57785/70835] //system/vold:libvold clang-tidy Loop.cpp
+[ 81% 57786/70835] //system/vold:libvold clang++ MoveStorage.cpp
+[ 81% 57787/70835] //system/vold:libvold clang-tidy Keymaster.cpp
+[ 81% 57788/70835] //system/vold:libvold clang-tidy FsCrypt.cpp
+[ 81% 57789/70835] //system/vold:libvold clang++ NetlinkHandler.cpp
+[ 81% 57790/70835] //system/vold:libvold clang++ NetlinkManager.cpp
+[ 81% 57791/70835] //system/vold:libvold clang-tidy NetlinkHandler.cpp
+[ 81% 57792/70835] //system/vold:libvold clang-tidy NetlinkManager.cpp
+[ 81% 57793/70835] //system/vold:libvold clang++ ScryptParameters.cpp
+[ 81% 57794/70835] //system/vold:libvold clang-tidy ScryptParameters.cpp
+[ 81% 57795/70835] //system/vold:libvold clang++ Process.cpp
+[ 81% 57796/70835] //system/vold:libvold clang-tidy MoveStorage.cpp
+[ 81% 57797/70835] //system/vold:libvold clang++ Utils.cpp
+[ 81% 57798/70835] //system/vold:libvold clang-tidy MetadataCrypt.cpp
+[ 81% 57799/70835] //system/vold:libvold clang++ VoldNativeServiceValidation.cpp
+[ 81% 57800/70835] //system/vold:libvold clang++ VoldNativeService.cpp
+[ 81% 57801/70835] //system/vold:libvold clang-tidy VoldNativeServiceValidation.cpp
+[ 81% 57802/70835] //system/vold:libvold clang++ VoldUtil.cpp
+[ 81% 57803/70835] //system/vold:libvold clang-tidy VoldUtil.cpp
+[ 81% 57804/70835] //system/vold:libvold clang-tidy Process.cpp
+[ 81% 57805/70835] //system/vold:libvold clang++ VolumeManager.cpp
+[ 81% 57806/70835] //system/vold:libvold clang++ Weaver1.cpp
+[ 81% 57807/70835] //system/vold:libvold clang-tidy Weaver1.cpp
+[ 81% 57808/70835] //system/vold:libvold clang++ fs/Exfat.cpp
+[ 81% 57809/70835] //system/vold:libvold clang-tidy fs/Exfat.cpp
+[ 81% 57810/70835] //system/vold:libvold clang++ fs/Ext4.cpp
+== STATS 18:19:48Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   90G   56G  62% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3618        1177          52       11192       11913
+Mem:           15988        3993         565          52       11430       11538
 Swap:              0           0           0
