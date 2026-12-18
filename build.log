@@ -22999,9 +22999,1987 @@ external/compiler-rt/lib/builtins/arm/comparesf2.S:142:5: warning: applying IT i
 [ 32% 22743/70835] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a
 [ 32% 22744/70835] //system/incremental_delivery/libdataloader:libdataloader clang-tidy dataloader_ndk.c
 [ 32% 22745/70835] //frameworks/base/core/java:libdataloader_aidl-cpp write aidl.sbox.textproto
-== STATS 16:00:07Z
+[ 32% 22746/70835] //system/incremental_delivery/libdataloader:libdataloader clang++ ManagedDataLoader.cpp
+[ 32% 22747/70835] //system/core/debuggerd:libdebuggerd_client clang++ client/debuggerd_client.cpp
+[ 32% 22748/70835] //external/rust/cxx:libcxxbridge05 clang++ src/cxx.cc
+[ 32% 22749/70835] //external/rust/cxx:libcxxbridge05 static link libcxxbridge05.a
+[ 32% 22750/70835] //system/core/debuggerd:libdebuggerd_client clang++ util.cpp
+[ 32% 22751/70835] //art/libdexfile:libdexfile_support clang++ external/dex_file_supp.cc
+[ 32% 22752/70835] //art/libdexfile:libdexfile_support static link libdexfile_support.a
+[ 32% 22753/70835] //art/libdexfile:libdexfile_support clang++ external/dex_file_supp.cc [apex10000]
+[ 32% 22754/70835] //art/libdexfile:libdexfile_support static link libdexfile_support.a [apex10000]
+[ 32% 22755/70835] //system/incremental_delivery/libdataloader:libdataloader clang++ DataLoaderConnector.cpp
+[ 32% 22756/70835] //art/libdexfile:libdexfile_support clang++ external/dex_file_supp.cc [apex31]
+[ 32% 22757/70835] //art/libdexfile:libdexfile_support static link libdexfile_support.a [apex31]
+[ 32% 22758/70835] //art/libdexfile:libdexfile_support_static clang++ external/dex_file_supp.cc [linux_glibc]
+[ 32% 22759/70835] //system/core/diagnose_usb:libdiagnose_usb clang++ diagnose_usb.cpp [apex10000]
+[ 32% 22760/70835] //system/core/diagnose_usb:libdiagnose_usb static link libdiagnose_usb.a [apex10000]
+[ 32% 22761/70835] //system/core/diagnose_usb:libdiagnose_usb clang++ diagnose_usb.cpp
+[ 32% 22762/70835] //system/core/diagnose_usb:libdiagnose_usb static link libdiagnose_usb.a
+[ 32% 22763/70835] //system/core/libdiskconfig:libdiskconfig clang diskconfig.c
+[ 32% 22764/70835] //system/core/libdiskconfig:libdiskconfig clang diskutils.c
+[ 32% 22765/70835] //system/core/libdiskconfig:libdiskconfig clang write_lst.c
+[ 32% 22766/70835] //system/core/diagnose_usb:libdiagnose_usb clang++ diagnose_usb.cpp
+[ 32% 22767/70835] //system/core/diagnose_usb:libdiagnose_usb static link libdiagnose_usb.a
+[ 32% 22768/70835] //frameworks/native/libs/diskusage:libdiskusage clang dirsize.c
+[ 32% 22769/70835] //frameworks/native/libs/diskusage:libdiskusage static link libdiskusage.a
+[ 32% 22770/70835] //system/core/libdiskconfig:libdiskconfig clang config_mbr.c
+[ 32% 22771/70835] //external/libdivsufsort:libdivsufsort clang lib/divsufsort.c [linux_glibc]
+[ 32% 22772/70835] //external/libdivsufsort:libdivsufsort clang lib/trsort.c [linux_glibc]
+[ 32% 22773/70835] //external/libdivsufsort:libdivsufsort clang lib/sssort.c [linux_glibc]
+[ 32% 22774/70835] //external/libdivsufsort:libdivsufsort clang lib/utils.c [linux_glibc]
+[ 32% 22775/70835] //external/libdivsufsort:libdivsufsort static link libdivsufsort.a [linux_glibc]
+[ 32% 22776/70835] //external/libdivsufsort:libdivsufsort64 clang lib/divsufsort.c [linux_glibc]
+[ 32% 22777/70835] //external/libdivsufsort:libdivsufsort64 clang lib/trsort.c [linux_glibc]
+[ 32% 22778/70835] //external/libdivsufsort:libdivsufsort64 clang lib/sssort.c [linux_glibc]
+[ 32% 22779/70835] //bionic/libdl:libdl clang++ libdl_static.cpp
+[ 32% 22780/70835] //bionic/libdl:libdl static link libdl.a
+[ 32% 22781/70835] target Prebuilt: libdl (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libdl_intermediates/libdl.a)
+[ 32% 22782/70835] //bionic/libdl:libdl.arm.map write genrule.sbox.textproto
+[ 32% 22783/70835] //bionic/libdl:libdl_android clang++ libdl_android.cpp
+[ 32% 22784/70835] //external/libdivsufsort:libdivsufsort64 clang lib/utils.c [linux_glibc]
+[ 32% 22785/70835] //bionic/libdl:libdl_android link libdl_android.so
+[ 32% 22786/70835] //external/libdivsufsort:libdivsufsort64 static link libdivsufsort64.a [linux_glibc]
+[ 32% 22787/70835] Copy: out/target/product/eros-p1/symbols/system/lib/bootstrap/libdl_android.so
+[ 32% 22788/70835] //external/bsdiff:bsdiff link bsdiff [linux_glibc]
+[ 32% 22789/70835] //bionic/libdl:libdl_android strip libdl_android.so
+[ 32% 22790/70835] //external/bsdiff:bsdiff install bsdiff [linux_glibc]
+[ 32% 22791/70835] target Prebuilt: libdl_android.bootstrap (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_android.bootstrap_intermediates/libdl_android.bootstrap.so)
+[ 32% 22792/70835] host Prebuilt: bsdiff (out/host/linux-x86/obj/EXECUTABLES/bsdiff_intermediates/bsdiff)
+[ 32% 22793/70835] Install: out/target/product/eros-p1/system/lib/bootstrap/libdl_android.so
+[ 32% 22794/70835] Install: out/host/linux-x86/bin/bsdiff
+[ 32% 22795/70835] //bionic/libdl:libdl_android static link libdl_android.a
+[ 32% 22796/70835] //bionic/libdl:libdl_android generate toc libdl_android.so
+[ 32% 22797/70835] Copy: out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_android.bootstrap_intermediates/libdl_android.bootstrap.so.toc
+[ 32% 22798/70835] //bionic/libdl:libdl_android clang++ libdl_android.cpp [apex10000]
+[ 32% 22799/70835] //bionic/libdl:libdl_android clang++ libdl_android.cpp
+[ 32% 22800/70835] //bionic/libdl:libdl_android link libdl_android.so [apex10000]
+[ 32% 22801/70835] //bionic/libdl:libdl_android static link libdl_android.a [apex10000]
+[ 32% 22802/70835] Copy: out/target/product/eros-p1/symbols/apex/com.android.runtime/lib/bionic/libdl_android.so
+[ 32% 22803/70835] //bionic/libdl:libdl_android link libdl_android.so
+[ 32% 22804/70835] Copy: out/target/product/eros-p1/symbols/recovery/root/system/lib/libdl_android.so
+[ 32% 22805/70835] //bionic/libdl:libdl_android strip libdl_android.so [apex10000]
+[ 32% 22806/70835] target Prebuilt: libdl_android.com.android.runtime (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_android.com.android.runtime_intermediates/libdl_android.so)
+[ 32% 22807/70835] Install: out/target/product/eros-p1/system/apex/com.android.runtime/lib/bionic/libdl_android.so
+[ 32% 22808/70835] //bionic/libdl:libdl_android static link libdl_android.a
+[ 32% 22809/70835] //bionic/libdl:libdl_android strip libdl_android.so
+[ 32% 22810/70835] target Prebuilt: libdl_android.recovery (out/target/product/eros-p1/obj/SHARED_LIBRARIES/libdl_android.recovery_intermediates/libdl_android.recovery.so)
+[ 32% 22811/70835] Install: out/target/product/eros-p1/recovery/root/system/lib/libdl_android.so
+[ 32% 22812/70835] //bionic/libdl:libdl_static clang++ libdl.cpp
+[ 32% 22813/70835] //bionic/libdl:libdl_static clang++ libdl_cfi.cpp
+[ 32% 22814/70835] //bionic/libdl:libdl_static static link libdl_static.a
+[ 32% 22815/70835] //bionic/libdl:libdl_static clang++ libdl.cpp [apex10000]
+[ 32% 22816/70835] //bionic/libdl:libdl_static clang++ libdl_cfi.cpp [apex10000]
+[ 32% 22817/70835] //bionic/libdl:libdl_static static link libdl_static.a [apex10000]
+[ 32% 22818/70835] //bionic/libdl:libdl_static clang++ libdl.cpp
+[ 32% 22819/70835] //bionic/libdl:libdl_static clang++ libdl_cfi.cpp
+[ 32% 22820/70835] //bionic/libdl:libdl_static static link libdl_static.a
+[ 32% 22821/70835] //system/incremental_delivery/libdataloader:libdataloader clang-tidy ManagedDataLoader.cpp
+[ 32% 22822/70835] //system/core/fs_mgr/libdm:libdm clang++ dm_table.cpp
+[ 32% 22823/70835] //system/core/fs_mgr/libdm:libdm clang++ dm_target.cpp
+[ 32% 22824/70835] //system/core/fs_mgr/libdm:libdm clang++ loop_control.cpp
+[ 32% 22825/70835] //system/core/fs_mgr/libdm:libdm clang++ utility.cpp
+[ 32% 22826/70835] //system/core/fs_mgr/libdm:libdm clang++ dm_table.cpp
+[ 32% 22827/70835] //system/core/fs_mgr/libdm:libdm clang++ dm.cpp
+[ 32% 22828/70835] //system/core/fs_mgr/libdm:libdm static link libdm.a
+[ 32% 22829/70835] //system/core/fs_mgr/libdm:libdm clang++ loop_control.cpp
+[ 32% 22830/70835] //system/core/fs_mgr/libdm:libdm clang++ dm.cpp
+[ 32% 22831/70835] //system/core/fs_mgr/libdm:libdm clang++ dm_target.cpp
+[ 32% 22832/70835] //system/core/fs_mgr/libdm:libdm clang++ utility.cpp
+[ 32% 22833/70835] //system/core/fs_mgr/libdm:libdm static link libdm.a
+[ 32% 22834/70835] //system/memory/libdmabufheap:libdmabufheap clang++ BufferAllocatorWrapper.cpp
+[ 32% 22835/70835] //system/memory/libdmabufheap:libdmabufheap clang++ BufferAllocatorWrapper.cpp [apex29]
+[ 32% 22836/70835] //system/memory/libdmabufheap:libdmabufheap clang++ BufferAllocator.cpp
+[ 32% 22837/70835] //system/memory/libdmabufheap:libdmabufheap clang++ BufferAllocator.cpp [apex29]
+[ 32% 22838/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_1d_function.cpp
+[ 32% 22839/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_1d_table.cpp
+[ 32% 22840/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_abort_sniffer.cpp
+[ 32% 22841/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_area_task.cpp
+[ 32% 22842/70835] //system/memory/libmeminfo/libdmabufinfo:libdmabufinfo clang++ dmabuf_sysfs_stats.cpp
+[ 32% 22843/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_bottlenecks.cpp
+[ 32% 22844/70835] //system/memory/libmeminfo/libdmabufinfo:libdmabufinfo clang++ dmabufinfo.cpp
+[ 32% 22845/70835] //system/memory/libmeminfo/libdmabufinfo:libdmabufinfo static link libdmabufinfo.a
+[ 32% 22846/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_camera_profile.cpp
+[ 32% 22847/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_color_space.cpp
+[ 32% 22848/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_bad_pixels.cpp
+[ 32% 22849/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_exceptions.cpp
+[ 32% 22850/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_color_spec.cpp
+[ 32% 22851/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_date_time.cpp
+[ 32% 22852/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_file_stream.cpp
+[ 32% 22853/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_filter_task.cpp
+[ 32% 22854/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_exif.cpp
+[ 32% 22855/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_globals.cpp
+[ 32% 22856/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_fingerprint.cpp
+[ 32% 22857/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_gain_map.cpp
+[ 32% 22858/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_hue_sat_map.cpp
+[ 32% 22859/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_host.cpp
+[ 32% 22860/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_ifd.cpp
+[ 32% 22861/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_image.cpp
+[ 32% 22862/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_iptc.cpp
+[ 32% 22863/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_info.cpp
+[ 32% 22864/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_jpeg_memory_source.cpp
+[ 32% 22865/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_jpeg_image.cpp
+[ 32% 22866/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_linearization_info.cpp
+[ 32% 22867/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_lens_correction.cpp
+[ 32% 22868/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_matrix.cpp
+[ 32% 22869/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_lossless_jpeg.cpp
+[ 32% 22870/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_memory.cpp
+[ 32% 22871/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_memory_stream.cpp
+[ 32% 22872/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_image_writer.cpp
+[ 32% 22873/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_mutex.cpp
+[ 32% 22874/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_misc_opcodes.cpp
+[ 32% 22875/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_opcode_list.cpp
+[ 32% 22876/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_mosaic_info.cpp
+[ 32% 22877/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_orientation.cpp
+[ 32% 22878/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_opcodes.cpp
+[ 32% 22879/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_parse_utils.cpp
+[ 32% 22880/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_point.cpp
+[ 32% 22881/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_negative.cpp
+[ 32% 22882/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_pixel_buffer.cpp
+[ 32% 22883/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_pthread.cpp
+[ 32% 22884/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_rational.cpp
+[ 32% 22885/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_preview.cpp
+[ 32% 22886/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_ref_counted_block.cpp
+[ 32% 22887/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_rect.cpp
+[ 32% 22888/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_read_image.cpp
+[ 32% 22889/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_render.cpp
+[ 32% 22890/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_reference.cpp
+[ 32% 22891/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_safe_arithmetic.cpp
+[ 32% 22892/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_resample.cpp
+[ 32% 22893/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_simple_image.cpp
+[ 32% 22894/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_shared.cpp
+[ 32% 22895/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_spline.cpp
+[ 32% 22896/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_stream.cpp
+[ 32% 22897/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_tag_types.cpp
+[ 32% 22898/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_string_list.cpp
+[ 32% 22899/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_temperature.cpp
+[ 32% 22900/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_string.cpp
+[ 32% 22901/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_tile_iterator.cpp
+[ 32% 22902/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_tone_curve.cpp
+[ 32% 22903/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_xmp.cpp
+[ 32% 22904/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_xy_coord.cpp
+[ 32% 22905/70835] //external/dng_sdk:libdng_sdk clang++ source/dng_utils.cpp
+[ 32% 22906/70835] //external/libdrm:libdrm clang xf86drmHash.c
+[ 32% 22907/70835] //external/libdrm:libdrm clang xf86drmRandom.c
+[ 32% 22908/70835] //external/libdrm:libdrm clang xf86drmSL.c
+[ 32% 22909/70835] //external/libdrm:libdrm clang xf86drmMode.c
+[ 32% 22910/70835] //frameworks/av/media/libeffects/downmix:libdownmix clang++ EffectDownmix.cpp
+[ 32% 22911/70835] //external/libdrm:libdrm clang xf86drm.c
+[ 32% 22912/70835] //external/libdrm:libdrm static link libdrm.a
+[ 32% 22913/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ AesCtrDecryptor.cpp
+[ 32% 22914/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ CreatePluginFactories.cpp
+[ 32% 22915/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ CryptoFactory.cpp
+[ 32% 22916/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ CryptoPlugin.cpp
+[ 32% 22917/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ DrmFactory.cpp
+[ 32% 22918/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ DrmPlugin.cpp
+[ 32% 22919/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ InitDataParser.cpp
+[ 32% 22920/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ JsonWebKey.cpp
+[ 32% 22921/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ Session.cpp
+[ 32% 22922/70835] //frameworks/native/cmds/dumpstate:libdumpstateaidl write aidl.sbox.textproto
+[ 32% 22923/70835] //frameworks/av/drm/mediadrm/plugins/clearkey/default:libdrmclearkeyplugin clang++ SessionLibrary.cpp
+[ 32% 22924/70835] //frameworks/native/cmds/dumpstate:libdumpstateutil clang++ DumpstateInternal.cpp
+[ 32% 22925/70835] //art/dt_fd_forward:libdt_fd_forward clang++ dt_fd_forward.cc [apex31]
+[ 32% 22926/70835] //frameworks/native/cmds/dumpstate:libdumpstateutil clang++ DumpstateUtil.cpp
+[ 32% 22927/70835] //system/incremental_delivery/libdataloader:libdataloader clang-tidy DataLoaderConnector.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/libdataloader/DataLoaderConnector.cpp:557:19: warning: 'mService' declared with a const-qualified typedef; results in the type being '_jobject *const' instead of 'const _jobject *' [misc-misplaced-const]
+    jobject const mService;
+                  ^
+libnativehelper/include_jni/jni.h:61:25: note: typedef declared here
+typedef _jobject*       jobject;
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/libdataloader/DataLoaderConnector.cpp:558:19: warning: 'mServiceConnector' declared with a const-qualified typedef; results in the type being '_jobject *const' instead of 'const _jobject *' [misc-misplaced-const]
+    jobject const mServiceConnector;
+                  ^
+libnativehelper/include_jni/jni.h:61:25: note: typedef declared here
+typedef _jobject*       jobject;
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/libdataloader/DataLoaderConnector.cpp:559:19: warning: 'mCallbackControl' declared with a const-qualified typedef; results in the type being '_jobject *const' instead of 'const _jobject *' [misc-misplaced-const]
+    jobject const mCallbackControl;
+                  ^
+libnativehelper/include_jni/jni.h:61:25: note: typedef declared here
+typedef _jobject*       jobject;
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/libdataloader/DataLoaderConnector.cpp:560:19: warning: 'mListener' declared with a const-qualified typedef; results in the type being '_jobject *const' instead of 'const _jobject *' [misc-misplaced-const]
+    jobject const mListener;
+                  ^
+libnativehelper/include_jni/jni.h:61:25: note: typedef declared here
+typedef _jobject*       jobject;
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/system/incremental_delivery/libdataloader/DataLoaderConnector.cpp:764:9: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+        using namespace android::incfs;
+        ^
+[ 32% 22928/70835] //bootable/recovery/edify:libedify lex lexer.ll
+[ 32% 22929/70835] //bootable/recovery/edify:libedify write yacc.sbox.textproto
+[ 32% 22930/70835] //frameworks/av/media/libeffects/dynamicsproc:libdynproc clang++ dsp/DPBase.cpp
+[ 32% 22931/70835] //frameworks/av/media/libeffects/factory:libeffects clang EffectsFactory.c
+[ 32% 22932/70835] //frameworks/av/media/libeffects/factory:libeffects clang EffectsConfigLoader.c
+[ 32% 22933/70835] //frameworks/av/media/libeffects/proxy:libeffectproxy clang++ EffectProxy.cpp
+[ 32% 22934/70835] //frameworks/av/media/libeffects/factory:libeffects clang EffectsFactoryState.c
+[ 32% 22935/70835] //frameworks/av/media/libeffects/dynamicsproc:libdynproc clang++ EffectDynamicsProcessing.cpp
+[ 32% 22936/70835] //frameworks/av/media/libeffects/factory:libeffects clang++ EffectsXmlConfigLoader.cpp
+[ 32% 22937/70835] //external/rust/crates/either:libeither rustc src/lib.rs [linux_glibc]
+[ 32% 22938/70835] //frameworks/av/media/libeffects/dynamicsproc:libdynproc clang++ dsp/DPFrequency.cpp
+[ 32% 22939/70835] //art/libelffile:libelffile clang++ stream/buffered_output_stream.cc [apex31]
+[ 32% 22940/70835] //frameworks/av/media/libeffects/config:libeffectsconfig clang++ src/EffectsConfig.cpp
+[ 32% 22941/70835] //frameworks/av/media/libeffects/config:libeffectsconfig clang++ src/EffectsConfig.cpp
+[ 32% 22942/70835] //art/libelffile:libelffile clang++ elf/xz_utils.cc [apex31]
+[ 32% 22943/70835] //art/libelffile:libelffile clang++ stream/file_output_stream.cc [apex31]
+[ 32% 22944/70835] //art/libelffile:libelffile clang++ stream/output_stream.cc [apex31]
+[ 32% 22945/70835] //art/libelffile:libelffile clang++ stream/vector_output_stream.cc [apex31]
+[ 32% 22946/70835] //art/libelffile:libelffile static link libelffile.a [apex31]
+[ 32% 22947/70835] //art/libelffile:libelffiled clang++ stream/buffered_output_stream.cc [linux_glibc]
+[ 32% 22948/70835] //art/libelffile:libelffiled clang++ stream/file_output_stream.cc [linux_glibc]
+[ 32% 22949/70835] //art/libelffile:libelffiled clang++ elf/xz_utils.cc [linux_glibc]
+[ 32% 22950/70835] //art/libelffile:libelffiled clang++ stream/output_stream.cc [linux_glibc]
+[ 32% 22951/70835] //external/libevent:libevent clang bufferevent.c
+[ 32% 22952/70835] //external/libevent:libevent clang bufferevent_filter.c
+[ 32% 22953/70835] //external/libevent:libevent clang bufferevent_pair.c
+[ 32% 22954/70835] //external/libevent:libevent clang bufferevent_sock.c
+[ 32% 22955/70835] //art/libelffile:libelffiled clang++ stream/vector_output_stream.cc [linux_glibc]
+[ 32% 22956/70835] //external/libevent:libevent clang buffer.c
+[ 32% 22957/70835] //external/libevent:libevent clang bufferevent_ratelim.c
+[ 32% 22958/70835] //external/libevent:libevent clang evmap.c
+[ 32% 22959/70835] //external/libevent:libevent clang evthread_pthread.c
+[ 32% 22960/70835] //external/libevent:libevent clang evthread.c
+[ 32% 22961/70835] //external/libevent:libevent clang evutil_rand.c
+[ 32% 22962/70835] //external/libevent:libevent clang evutil_time.c
+[ 32% 22963/70835] //external/libevent:libevent clang listener.c
+[ 32% 22964/70835] //external/libevent:libevent clang log.c
+[ 32% 22965/70835] //external/libevent:libevent clang strlcpy.c
+[ 32% 22966/70835] //external/libevent:libevent clang signal.c
+[ 32% 22967/70835] //external/libevent:libevent clang evutil.c
+[ 32% 22968/70835] //external/libevent:libevent clang event_tagging.c
+[ 32% 22969/70835] //external/libevent:libevent clang evrpc.c
+[ 32% 22970/70835] //external/libevent:libevent clang poll.c
+[ 32% 22971/70835] //external/libevent:libevent clang select.c
+[ 32% 22972/70835] //external/libevent:libevent clang event.c
+[ 32% 22973/70835] //external/libevent:libevent clang epoll.c
+[ 32% 22974/70835] //external/expat:libexpat clang lib/xmlrole.c
+[ 32% 22975/70835] //external/libevent:libevent clang evdns.c
+[ 32% 22976/70835] //external/libevent:libevent clang http.c
+[ 32% 22977/70835] //external/libevent:libevent static link libevent.a
+[ 32% 22978/70835] //external/expat:libexpat clang lib/xmlrole.c [apex31]
+[ 32% 22979/70835] //external/expat:libexpat clang lib/xmlparse.c
+[ 32% 22980/70835] //external/expat:libexpat clang lib/xmltok.c
+[ 32% 22981/70835] //external/expat:libexpat clang lib/xmlrole.c
+[ 32% 22982/70835] //external/expat:libexpat clang lib/xmlparse.c [apex31]
+[ 32% 22983/70835] //external/expat:libexpat clang lib/xmltok.c [apex31]
+[ 32% 22984/70835] //external/expat:libexpat clang lib/xmlrole.c [linux_glibc]
+[ 32% 22985/70835] //external/expat:libexpat clang lib/xmlparse.c
+[ 32% 22986/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang cache.c
+[ 32% 22987/70835] //external/expat:libexpat clang lib/xmltok.c
+[ 32% 22988/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang dev.c
+[ 32% 22989/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang devno.c
+[ 32% 22990/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang devname.c
+[ 32% 22991/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang getsize.c
+[ 32% 22992/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang llseek.c
+[ 32% 22993/70835] //external/expat:libexpat clang lib/xmlparse.c [linux_glibc]
+[ 32% 22994/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang read.c
+[ 32% 22995/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang resolve.c
+[ 32% 22996/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang save.c
+[ 32% 22997/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang version.c
+[ 32% 22998/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang tag.c
+[ 32% 22999/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang cache.c [linux_glibc]
+[ 32% 23000/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang dev.c [linux_glibc]
+[ 32% 23001/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang probe.c
+[ 32% 23002/70835] //external/expat:libexpat clang lib/xmltok.c [linux_glibc]
+[ 32% 23003/70835] //external/expat:libexpat static link libexpat.a [linux_glibc]
+[ 32% 23004/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang devno.c [linux_glibc]
+[ 32% 23005/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang getsize.c [linux_glibc]
+[ 32% 23006/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang llseek.c [linux_glibc]
+[ 32% 23007/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang resolve.c [linux_glibc]
+[ 32% 23008/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang devname.c [linux_glibc]
+[ 32% 23009/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang save.c [linux_glibc]
+[ 32% 23010/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang read.c [linux_glibc]
+[ 32% 23011/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang tag.c [linux_glibc]
+[ 32% 23012/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang version.c [linux_glibc]
+[ 32% 23013/70835] //external/e2fsprogs/lib/et:libext2_com_err clang et_name.c
+[ 32% 23014/70835] //external/e2fsprogs/lib/et:libext2_com_err clang init_et.c
+[ 32% 23015/70835] //external/e2fsprogs/lib/et:libext2_com_err clang error_message.c
+[ 32% 23016/70835] //external/e2fsprogs/lib/et:libext2_com_err clang com_err.c
+[ 32% 23017/70835] //external/e2fsprogs/lib/et:libext2_com_err clang com_right.c
+[ 32% 23018/70835] //external/e2fsprogs/lib/et:libext2_com_err clang et_name.c [linux_glibc]
+[ 32% 23019/70835] //external/e2fsprogs/lib/et:libext2_com_err clang init_et.c [linux_glibc]
+[ 32% 23020/70835] //external/e2fsprogs/lib/et:libext2_com_err clang error_message.c [linux_glibc]
+[ 32% 23021/70835] //external/e2fsprogs/lib/et:libext2_com_err clang com_err.c [linux_glibc]
+[ 32% 23022/70835] //external/e2fsprogs/lib/blkid:libext2_blkid clang probe.c [linux_glibc]
+[ 32% 23023/70835] //external/e2fsprogs/lib/blkid:libext2_blkid static link libext2_blkid.a [linux_glibc]
+[ 32% 23024/70835] //external/e2fsprogs/lib/et:libext2_com_err clang com_right.c [linux_glibc]
+[ 32% 23025/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang encoding.c
+[ 32% 23026/70835] //external/e2fsprogs/lib/et:libext2_com_err static link libext2_com_err.a [linux_glibc]
+[ 32% 23027/70835] //external/e2fsprogs/lib/et:libext2_com_err link libext2_com_err-host.so [linux_glibc]
+[ 32% 23028/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetflags.c
+[ 32% 23029/70835] //external/e2fsprogs/lib/et:libext2_com_err install libext2_com_err-host.so [linux_glibc]
+[ 32% 23030/70835] host Prebuilt: libext2_com_err (out/host/linux-x86/obj/SHARED_LIBRARIES/libext2_com_err_intermediates/libext2_com_err.so)
+[ 32% 23031/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetflags.c
+[ 32% 23032/70835] //external/e2fsprogs/lib/et:libext2_com_err generate toc libext2_com_err-host.so [linux_glibc]
+[ 32% 23033/70835] Install: out/host/linux-x86/lib64/libext2_com_err-host.so
+[ 32% 23034/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang feature.c
+[ 32% 23035/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetproject.c
+[ 32% 23036/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetproject.c
+[ 32% 23037/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetversion.c
+[ 32% 23038/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetversion.c
+[ 32% 23039/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang getversion.c
+[ 32% 23040/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang getflags.c
+[ 32% 23041/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang hashstr.c
+[ 32% 23042/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang iod.c
+[ 32% 23043/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang parse_num.c
+[ 32% 23044/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ljs.c
+[ 32% 23045/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang mntopts.c
+[ 32% 23046/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang pe.c
+[ 32% 23047/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ps.c
+[ 32% 23048/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang pf.c
+[ 32% 23049/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang setflags.c
+[ 32% 23050/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ls.c
+[ 32% 23051/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang setversion.c
+[ 32% 23052/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang uuid.c
+[ 32% 23053/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ostype.c
+[ 32% 23054/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang percent.c
+[ 32% 23055/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang encoding.c [linux_glibc]
+[ 32% 23056/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetflags.c [linux_glibc]
+[ 32% 23057/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetflags.c [linux_glibc]
+[ 32% 23058/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetproject.c [linux_glibc]
+[ 32% 23059/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetversion.c [linux_glibc]
+[ 32% 23060/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetproject.c [linux_glibc]
+[ 32% 23061/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang feature.c [linux_glibc]
+[ 32% 23062/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetversion.c [linux_glibc]
+[ 32% 23063/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang getversion.c [linux_glibc]
+[ 32% 23064/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang getflags.c [linux_glibc]
+[ 32% 23065/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang hashstr.c [linux_glibc]
+[ 32% 23066/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang iod.c [linux_glibc]
+[ 32% 23067/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ljs.c [linux_glibc]
+[ 32% 23068/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang parse_num.c [linux_glibc]
+[ 32% 23069/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang mntopts.c [linux_glibc]
+[ 32% 23070/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang pe.c [linux_glibc]
+[ 32% 23071/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ps.c [linux_glibc]
+[ 32% 23072/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang pf.c [linux_glibc]
+[ 32% 23073/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ls.c [linux_glibc]
+[ 32% 23074/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang setflags.c [linux_glibc]
+[ 32% 23075/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang setversion.c [linux_glibc]
+[ 32% 23076/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang ostype.c [linux_glibc]
+[ 32% 23077/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang uuid.c [linux_glibc]
+[ 32% 23078/70835] //external/e2fsprogs/lib/e2p:libext2_e2p clang percent.c [linux_glibc]
+[ 32% 23079/70835] //external/e2fsprogs/lib/e2p:libext2_e2p link libext2_e2p-host.so [linux_glibc]
+[ 32% 23080/70835] //external/e2fsprogs/lib/support:libext2_profile clang prof_err.c
+[ 32% 23081/70835] //external/e2fsprogs/lib/e2p:libext2_e2p install libext2_e2p-host.so [linux_glibc]
+[ 32% 23082/70835] host Prebuilt: libext2_e2p (out/host/linux-x86/obj/SHARED_LIBRARIES/libext2_e2p_intermediates/libext2_e2p.so)
+[ 32% 23083/70835] //external/e2fsprogs/lib/e2p:libext2_e2p generate toc libext2_e2p-host.so [linux_glibc]
+[ 32% 23084/70835] Install: out/host/linux-x86/lib64/libext2_e2p-host.so
+[ 32% 23085/70835] //external/e2fsprogs/lib/e2p:libext2_e2p static link libext2_e2p.a [linux_glibc]
+[ 32% 23086/70835] //external/e2fsprogs/misc:libext2_misc clang create_inode.c
+[ 32% 23087/70835] //external/e2fsprogs/lib/support:libext2_quota clang dict.c
+[ 32% 23088/70835] //external/e2fsprogs/misc:libext2_misc clang create_inode.c [linux_glibc]
+[ 32% 23089/70835] //external/e2fsprogs/misc:libext2_misc static link libext2_misc.a [linux_glibc]
+[ 32% 23090/70835] //external/e2fsprogs/lib/support:libext2_quota clang parse_qtype.c
+[ 32% 23091/70835] //external/e2fsprogs/lib/support:libext2_quota clang plausible.c
+[ 32% 23092/70835] //external/e2fsprogs/lib/support:libext2_profile clang profile.c
+[ 32% 23093/70835] //external/e2fsprogs/lib/support:libext2_quota clang mkquota.c
+[ 32% 23094/70835] //external/e2fsprogs/lib/support:libext2_quota clang profile_helpers.c
+[ 32% 23095/70835] //external/e2fsprogs/lib/support:libext2_quota clang prof_err.c
+[ 32% 23096/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_v2.c
+[ 32% 23097/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio.c
+[ 32% 23098/70835] //external/e2fsprogs/lib/support:libext2_quota clang profile.c
+[ 32% 23099/70835] //external/e2fsprogs/lib/support:libext2_quota clang dict.c [linux_glibc]
+[ 32% 23100/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_tree.c
+[ 32% 23101/70835] //external/e2fsprogs/lib/support:libext2_quota clang parse_qtype.c [linux_glibc]
+[ 32% 23102/70835] //external/e2fsprogs/lib/support:libext2_quota clang plausible.c [linux_glibc]
+[ 32% 23103/70835] //external/e2fsprogs/lib/support:libext2_quota clang mkquota.c [linux_glibc]
+[ 32% 23104/70835] //external/e2fsprogs/lib/support:libext2_quota clang prof_err.c [linux_glibc]
+[ 32% 23105/70835] //external/e2fsprogs/lib/support:libext2_quota clang profile_helpers.c [linux_glibc]
+[ 32% 23106/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio.c [linux_glibc]
+[ 32% 23107/70835] //external/e2fsprogs/lib/ss:libext2_ss clang ss_err.c [linux_glibc]
+[ 32% 23108/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_v2.c [linux_glibc]
+[ 32% 23109/70835] //external/e2fsprogs/lib/ss:libext2_ss clang std_rqs.c [linux_glibc]
+[ 32% 23110/70835] //external/e2fsprogs/lib/ss:libext2_ss clang invocation.c [linux_glibc]
+[ 32% 23111/70835] //external/e2fsprogs/lib/support:libext2_quota clang profile.c [linux_glibc]
+[ 32% 23112/70835] //external/e2fsprogs/lib/support:libext2_quota clang quotaio_tree.c [linux_glibc]
+[ 32% 23113/70835] //external/e2fsprogs/lib/ss:libext2_ss clang help.c [linux_glibc]
+[ 32% 23114/70835] //external/e2fsprogs/lib/support:libext2_quota static link libext2_quota.a [linux_glibc]
+[ 32% 23115/70835] //external/e2fsprogs/lib/ss:libext2_ss clang listen.c [linux_glibc]
+[ 32% 23116/70835] //external/e2fsprogs/lib/ss:libext2_ss clang execute_cmd.c [linux_glibc]
+[ 32% 23117/70835] //external/e2fsprogs/lib/ss:libext2_ss clang error.c [linux_glibc]
+[ 32% 23118/70835] //external/e2fsprogs/lib/ss:libext2_ss clang parse.c [linux_glibc]
+[ 32% 23119/70835] //external/e2fsprogs/lib/ss:libext2_ss clang prompt.c [linux_glibc]
+[ 32% 23120/70835] //external/e2fsprogs/lib/ss:libext2_ss clang request_tbl.c [linux_glibc]
+[ 32% 23121/70835] //external/e2fsprogs/lib/ss:libext2_ss clang requests.c [linux_glibc]
+[ 32% 23122/70835] //external/e2fsprogs/lib/ss:libext2_ss clang list_rqs.c [linux_glibc]
+[ 32% 23123/70835] //external/e2fsprogs/lib/ss:libext2_ss clang data.c [linux_glibc]
+[ 32% 23124/70835] //external/e2fsprogs/lib/ss:libext2_ss clang pager.c [linux_glibc]
+[ 32% 23125/70835] //external/e2fsprogs/lib/ss:libext2_ss clang get_readline.c [linux_glibc]
+[ 32% 23126/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c
+[ 32% 23127/70835] //external/e2fsprogs/lib/ss:libext2_ss static link libext2_ss.a [linux_glibc]
+[ 32% 23128/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c
+[ 32% 23129/70835] //external/e2fsprogs/lib/support:libext2_support clang cstring.c [linux_glibc]
+[ 32% 23130/70835] //external/e2fsprogs/lib/support:libext2_support static link libext2_support.a [linux_glibc]
+[ 32% 23131/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c
+[ 32% 23132/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c
+[ 32% 23133/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c
+[ 32% 23134/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c
+[ 32% 23135/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c
+[ 32% 23136/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c
+[ 32% 23137/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c
+[ 32% 23138/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c
+[ 32% 23139/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c
+[ 32% 23140/70835] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a
+[ 32% 23141/70835] target Prebuilt: libext2_uuid (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libext2_uuid_intermediates/libext2_uuid.a)
+[ 32% 23142/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c
+[ 32% 23143/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c
+[ 32% 23144/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c
+[ 32% 23145/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c
+[ 32% 23146/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c
+[ 32% 23147/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c
+[ 32% 23148/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c
+[ 32% 23149/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c
+[ 32% 23150/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c
+[ 32% 23151/70835] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a
+[ 32% 23152/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c [linux_glibc]
+[ 32% 23153/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c [linux_glibc]
+[ 32% 23154/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c [linux_glibc]
+[ 32% 23155/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c [linux_glibc]
+[ 32% 23156/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c [linux_glibc]
+[ 32% 23157/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c [linux_glibc]
+[ 32% 23158/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c [linux_glibc]
+[ 32% 23159/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c [linux_glibc]
+[ 32% 23160/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext2_err.c
+[ 32% 23161/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c [linux_glibc]
+[ 32% 23162/70835] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c [linux_glibc]
+[ 32% 23163/70835] //external/e2fsprogs/lib/uuid:libext2_uuid link libext2_uuid-host.so [linux_glibc]
+[ 32% 23164/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_sb.c
+[ 32% 23165/70835] //external/e2fsprogs/lib/uuid:libext2_uuid install libext2_uuid-host.so [linux_glibc]
+[ 32% 23166/70835] //external/e2fsprogs/lib/uuid:libext2_uuid generate toc libext2_uuid-host.so [linux_glibc]
+[ 32% 23167/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_stats.c
+[ 32% 23168/70835] host Prebuilt: libext2_uuid (out/host/linux-x86/obj/SHARED_LIBRARIES/libext2_uuid_intermediates/libext2_uuid.so)
+[ 32% 23169/70835] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a [linux_glibc]
+[ 32% 23170/70835] Install: out/host/linux-x86/lib64/libext2_uuid-host.so
+[ 32% 23171/70835] //external/e2fsprogs/lib/blkid:libext2_blkid link libext2_blkid-host.so [linux_glibc]
+[ 32% 23172/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc.c
+[ 32% 23173/70835] //external/e2fsprogs/lib/blkid:libext2_blkid install libext2_blkid-host.so [linux_glibc]
+[ 32% 23174/70835] //external/e2fsprogs/lib/blkid:libext2_blkid generate toc libext2_blkid-host.so [linux_glibc]
+[ 32% 23175/70835] host Prebuilt: libext2_blkid (out/host/linux-x86/obj/SHARED_LIBRARIES/libext2_blkid_intermediates/libext2_blkid.so)
+[ 32% 23176/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang atexit.c
+[ 32% 23177/70835] Install: out/host/linux-x86/lib64/libext2_blkid-host.so
+[ 32% 23178/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_tables.c
+[ 32% 23179/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bb_inode.c
+[ 32% 23180/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitmaps.c
+[ 32% 23181/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitops.c
+[ 32% 23182/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang badblocks.c
+[ 32% 23183/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_ba.c
+[ 32% 23184/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blknum.c
+[ 32% 23185/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang block.c
+[ 32% 23186/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_rb.c
+[ 32% 23187/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc16.c
+[ 32% 23188/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang check_desc.c
+[ 32% 23189/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bmap.c
+[ 32% 23190/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc32c.c
+[ 32% 23191/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang closefs.c
+[ 32% 23192/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang csum.c
+[ 32% 23193/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist_dir.c
+[ 32% 23194/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang digest_encode.c
+[ 32% 23195/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist.c
+[ 32% 23196/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirblock.c
+[ 32% 23197/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dir_iterate.c
+[ 32% 23198/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dupfs.c
+[ 32% 23199/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirhash.c
+[ 32% 23200/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang expanddir.c
+[ 32% 23201/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang fileio.c
+[ 32% 23202/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang fallocate.c
+[ 32% 23203/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang finddev.c
+[ 32% 23204/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang extent.c
+[ 32% 23205/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang flushb.c
+[ 32% 23206/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang freefs.c
+[ 32% 23207/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext_attr.c
+[ 32% 23208/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_num_dirs.c
+[ 32% 23209/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap.c
+[ 32% 23210/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap64.c
+[ 32% 23211/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_pathname.c
+[ 32% 23212/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsize.c
+[ 32% 23213/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsectsize.c
+[ 32% 23214/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang hashmap.c
+[ 32% 23215/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang i_block.c
+[ 32% 23216/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ind_block.c
+[ 32% 23217/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang icount.c
+[ 32% 23218/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang imager.c
+[ 32% 23219/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline.c
+[ 32% 23220/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang initialize.c
+[ 32% 23221/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline_data.c
+[ 32% 23222/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang io_manager.c
+[ 32% 23223/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ismounted.c
+[ 32% 23224/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang llseek.c
+[ 32% 23225/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang link.c
+[ 32% 23226/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang lookup.c
+[ 32% 23227/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inode.c
+[ 32% 23228/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mmp.c
+[ 32% 23229/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang native.c
+[ 32% 23230/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkdir.c
+[ 32% 23231/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang namei.c
+[ 32% 23232/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang newdir.c
+[ 32% 23233/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkjournal.c
+[ 32% 23234/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang progress.c
+[ 32% 23235/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang openfs.c
+[ 32% 23236/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang nls_utf8.c
+[ 32% 23237/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang punch.c
+[ 32% 23238/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang qcow2.c
+[ 32% 23239/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb.c
+[ 32% 23240/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang rbtree.c
+[ 32% 23241/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb_file.c
+[ 32% 23242/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang res_gdt.c
+[ 32% 23243/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha256.c
+[ 32% 23244/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang swapfs.c
+[ 32% 23245/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang rw_bitmaps.c
+[ 32% 23246/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang symlink.c
+[ 32% 23247/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha512.c
+[ 32% 23248/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang unlink.c
+[ 32% 23249/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang undo_io.c
+[ 32% 23250/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sparse_io.c
+[ 32% 23251/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang valid_blk.c
+[ 32% 23252/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext2_err.c [linux_glibc]
+[ 32% 23253/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang version.c
+[ 32% 23254/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang unix_io.c
+[ 32% 23255/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_sb.c [linux_glibc]
+[ 32% 23256/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang test_io.c
+[ 32% 23257/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_stats.c [linux_glibc]
+[ 32% 23258/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc.c [linux_glibc]
+[ 32% 23259/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_tables.c [linux_glibc]
+[ 32% 23260/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang atexit.c [linux_glibc]
+[ 32% 23261/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bb_inode.c [linux_glibc]
+[ 32% 23262/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitmaps.c [linux_glibc]
+[ 32% 23263/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang badblocks.c [linux_glibc]
+[ 32% 23264/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitops.c [linux_glibc]
+[ 32% 23265/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_ba.c [linux_glibc]
+[ 32% 23266/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blknum.c [linux_glibc]
+[ 32% 23267/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_rb.c [linux_glibc]
+[ 32% 23268/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang block.c [linux_glibc]
+[ 32% 23269/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc16.c [linux_glibc]
+[ 32% 23270/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang check_desc.c [linux_glibc]
+[ 32% 23271/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang bmap.c [linux_glibc]
+[ 32% 23272/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang closefs.c [linux_glibc]
+[ 32% 23273/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc32c.c [linux_glibc]
+[ 32% 23274/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang csum.c [linux_glibc]
+[ 32% 23275/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist_dir.c [linux_glibc]
+[ 32% 23276/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist.c [linux_glibc]
+[ 32% 23277/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang digest_encode.c [linux_glibc]
+[ 32% 23278/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirblock.c [linux_glibc]
+[ 32% 23279/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dupfs.c [linux_glibc]
+[ 32% 23280/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dir_iterate.c [linux_glibc]
+[ 32% 23281/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang expanddir.c [linux_glibc]
+[ 32% 23282/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirhash.c [linux_glibc]
+[ 32% 23283/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang fallocate.c [linux_glibc]
+[ 32% 23284/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang fileio.c [linux_glibc]
+[ 32% 23285/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang extent.c [linux_glibc]
+[ 32% 23286/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang finddev.c [linux_glibc]
+[ 32% 23287/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang flushb.c [linux_glibc]
+[ 32% 23288/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang freefs.c [linux_glibc]
+[ 32% 23289/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext_attr.c [linux_glibc]
+[ 32% 23290/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_num_dirs.c [linux_glibc]
+[ 32% 23291/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap64.c [linux_glibc]
+[ 32% 23292/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap.c [linux_glibc]
+[ 32% 23293/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_pathname.c [linux_glibc]
+[ 32% 23294/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsize.c [linux_glibc]
+[ 32% 23295/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsectsize.c [linux_glibc]
+[ 32% 23296/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang hashmap.c [linux_glibc]
+[ 32% 23297/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang i_block.c [linux_glibc]
+[ 32% 23298/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ind_block.c [linux_glibc]
+[ 32% 23299/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang icount.c [linux_glibc]
+[ 32% 23300/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang imager.c [linux_glibc]
+[ 32% 23301/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline.c [linux_glibc]
+[ 32% 23302/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang initialize.c [linux_glibc]
+[ 32% 23303/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline_data.c [linux_glibc]
+[ 32% 23304/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang io_manager.c [linux_glibc]
+[ 32% 23305/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang ismounted.c [linux_glibc]
+[ 32% 23306/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang llseek.c [linux_glibc]
+[ 32% 23307/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang link.c [linux_glibc]
+[ 32% 23308/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang lookup.c [linux_glibc]
+[ 32% 23309/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang inode.c [linux_glibc]
+[ 32% 23310/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mmp.c [linux_glibc]
+[ 32% 23311/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkdir.c [linux_glibc]
+[ 32% 23312/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang native.c [linux_glibc]
+[ 32% 23313/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang namei.c [linux_glibc]
+[ 32% 23314/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkjournal.c [linux_glibc]
+[ 32% 23315/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang newdir.c [linux_glibc]
+[ 32% 23316/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang progress.c [linux_glibc]
+[ 32% 23317/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang openfs.c [linux_glibc]
+[ 32% 23318/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang nls_utf8.c [linux_glibc]
+[ 32% 23319/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang punch.c [linux_glibc]
+[ 32% 23320/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang qcow2.c [linux_glibc]
+[ 32% 23321/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang rbtree.c [linux_glibc]
+[ 32% 23322/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb.c [linux_glibc]
+[ 32% 23323/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb_file.c [linux_glibc]
+[ 32% 23324/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang res_gdt.c [linux_glibc]
+[ 32% 23325/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang swapfs.c [linux_glibc]
+[ 32% 23326/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha256.c [linux_glibc]
+[ 32% 23327/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang rw_bitmaps.c [linux_glibc]
+[ 32% 23328/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha512.c [linux_glibc]
+[ 32% 23329/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang symlink.c [linux_glibc]
+[ 32% 23330/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang unlink.c [linux_glibc]
+[ 32% 23331/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang sparse_io.c [linux_glibc]
+[ 32% 23332/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang undo_io.c [linux_glibc]
+[ 32% 23333/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang valid_blk.c [linux_glibc]
+[ 32% 23334/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang version.c [linux_glibc]
+[ 32% 23335/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang unix_io.c [linux_glibc]
+[ 32% 23336/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp
+[ 32% 23337/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp
+[ 32% 23338/70835] //external/e2fsprogs/lib/ext2fs:libext2fs clang test_io.c [linux_glibc]
+[ 32% 23339/70835] //external/e2fsprogs/lib/ext2fs:libext2fs static link libext2fs.a [linux_glibc]
+[ 32% 23340/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp
+[ 32% 23341/70835] //external/e2fsprogs/debugfs:debugfs_static link debugfs_static [linux_glibc]
+[ 32% 23342/70835] //external/e2fsprogs/debugfs:debugfs_static install debugfs_static [linux_glibc]
+[ 32% 23343/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp
+[ 32% 23344/70835] host Prebuilt: debugfs_static (out/host/linux-x86/obj/EXECUTABLES/debugfs_static_intermediates/debugfs_static)
+[ 32% 23345/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp
+[ 32% 23346/70835] Install: out/host/linux-x86/bin/debugfs_static
+[ 32% 23347/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp
+[ 32% 23348/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp
+[ 32% 23349/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp
+[ 32% 23350/70835] //system/extras/ext4_utils:libext4_utils static link libext4_utils.a
+[ 32% 23351/70835] target Prebuilt: libext4_utils (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libext4_utils_intermediates/libext4_utils.a)
+[ 32% 23352/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp
+[ 32% 23353/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp
+[ 32% 23354/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp [linux_glibc]
+[ 32% 23355/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp
+[ 32% 23356/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp [linux_glibc]
+[ 32% 23357/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp
+[ 32% 23358/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp [linux_glibc x86]
+[ 32% 23359/70835] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp [linux_glibc x86]
+[ 32% 23360/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp [linux_glibc]
+[ 32% 23361/70835] //system/extras/ext4_utils:libext4_utils static link libext4_utils.a [linux_glibc]
+[ 32% 23362/70835] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format_utils.c
+[ 32% 23363/70835] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs_zoned.c
+[ 32% 23364/70835] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp [linux_glibc x86]
+[ 32% 23365/70835] //system/extras/ext4_utils:libext4_utils static link libext4_utils.a [linux_glibc x86]
+[ 32% 23366/70835] //external/f2fs-tools:libf2fs_fmt clang lib/libf2fs.c
+[ 32% 23367/70835] //external/f2fs-tools:libf2fs_fmt clang lib/nls_utf8.c
+[ 32% 23368/70835] //external/f2fs-tools:libf2fs_fmt_host clang mkfs/f2fs_format_utils.c [linux_glibc]
+[ 32% 23369/70835] //external/f2fs-tools:libf2fs_fmt_host clang lib/libf2fs_zoned.c [linux_glibc]
+[ 32% 23370/70835] //external/f2fs-tools:libf2fs_fmt_host clang lib/libf2fs.c [linux_glibc]
+[ 32% 23371/70835] //external/f2fs-tools:libf2fs_fmt clang mkfs/f2fs_format.c
+[ 32% 23372/70835] //external/f2fs-tools:libf2fs_fmt static link libf2fs_fmt.a
+[ 32% 23373/70835] //external/fdlibm:libfdlibm clang k_standard.c [apex31]
+[ 32% 23374/70835] //system/extras/f2fs_utils:libf2fs_sparseblock clang f2fs_sparseblock.c
+[ 32% 23375/70835] //external/fdlibm:libfdlibm clang k_cos.c [apex31]
+[ 33% 23376/70835] //external/fdlibm:libfdlibm clang k_sin.c [apex31]
+[ 33% 23377/70835] //external/f2fs-tools:libf2fs_fmt_host clang lib/nls_utf8.c [linux_glibc]
+[ 33% 23378/70835] //external/fdlibm:libfdlibm clang k_rem_pio2.c [apex31]
+[ 33% 23379/70835] //external/fdlibm:libfdlibm clang k_tan.c [apex31]
+[ 33% 23380/70835] //external/fdlibm:libfdlibm clang e_acosh.c [apex31]
+[ 33% 23381/70835] //external/fdlibm:libfdlibm clang e_acos.c [apex31]
+[ 33% 23382/70835] //external/f2fs-tools:libf2fs_fmt_host clang mkfs/f2fs_format.c [linux_glibc]
+[ 33% 23383/70835] //external/fdlibm:libfdlibm clang e_asin.c [apex31]
+[ 33% 23384/70835] //external/f2fs-tools:libf2fs_fmt_host static link libf2fs_fmt_host.a [linux_glibc]
+[ 33% 23385/70835] //external/fdlibm:libfdlibm clang e_atanh.c [apex31]
+[ 33% 23386/70835] //external/fdlibm:libfdlibm clang e_atan2.c [apex31]
+[ 33% 23387/70835] //external/fdlibm:libfdlibm clang e_cosh.c [apex31]
+[ 33% 23388/70835] //external/fdlibm:libfdlibm clang e_gamma.c [apex31]
+[ 33% 23389/70835] //external/fdlibm:libfdlibm clang e_exp.c [apex31]
+[ 33% 23390/70835] //external/fdlibm:libfdlibm clang e_fmod.c [apex31]
+[ 33% 23391/70835] //external/fdlibm:libfdlibm clang e_gamma_r.c [apex31]
+[ 33% 23392/70835] //external/fdlibm:libfdlibm clang e_hypot.c [apex31]
+[ 33% 23393/70835] //external/fdlibm:libfdlibm clang e_j0.c [apex31]
+[ 33% 23394/70835] //external/fdlibm:libfdlibm clang e_lgamma.c [apex31]
+[ 33% 23395/70835] //external/fdlibm:libfdlibm clang e_j1.c [apex31]
+[ 33% 23396/70835] //external/fdlibm:libfdlibm clang e_jn.c [apex31]
+[ 33% 23397/70835] //external/fdlibm:libfdlibm clang e_log.c [apex31]
+[ 33% 23398/70835] //external/fdlibm:libfdlibm clang e_log10.c [apex31]
+[ 33% 23399/70835] //external/fdlibm:libfdlibm clang e_lgamma_r.c [apex31]
+[ 33% 23400/70835] //external/fdlibm:libfdlibm clang e_remainder.c [apex31]
+[ 33% 23401/70835] //external/fdlibm:libfdlibm clang e_scalb.c [apex31]
+[ 33% 23402/70835] //external/fdlibm:libfdlibm clang e_pow.c [apex31]
+[ 33% 23403/70835] //external/fdlibm:libfdlibm clang e_rem_pio2.c [apex31]
+[ 33% 23404/70835] //external/fdlibm:libfdlibm clang e_sinh.c [apex31]
+[ 33% 23405/70835] //external/fdlibm:libfdlibm clang w_acos.c [apex31]
+[ 33% 23406/70835] //external/fdlibm:libfdlibm clang w_acosh.c [apex31]
+[ 33% 23407/70835] //external/fdlibm:libfdlibm clang e_sqrt.c [apex31]
+[ 33% 23408/70835] //external/fdlibm:libfdlibm clang w_asin.c [apex31]
+[ 33% 23409/70835] //external/fdlibm:libfdlibm clang w_atan2.c [apex31]
+[ 33% 23410/70835] //external/fdlibm:libfdlibm clang w_atanh.c [apex31]
+[ 33% 23411/70835] //external/fdlibm:libfdlibm clang w_cosh.c [apex31]
+[ 33% 23412/70835] //external/fdlibm:libfdlibm clang w_fmod.c [apex31]
+[ 33% 23413/70835] //external/fdlibm:libfdlibm clang w_exp.c [apex31]
+[ 33% 23414/70835] //external/fdlibm:libfdlibm clang w_gamma.c [apex31]
+[ 33% 23415/70835] //external/fdlibm:libfdlibm clang w_gamma_r.c [apex31]
+[ 33% 23416/70835] //external/fdlibm:libfdlibm clang w_hypot.c [apex31]
+[ 33% 23417/70835] //external/fdlibm:libfdlibm clang w_j0.c [apex31]
+[ 33% 23418/70835] //external/fdlibm:libfdlibm clang w_j1.c [apex31]
+[ 33% 23419/70835] //external/fdlibm:libfdlibm clang w_jn.c [apex31]
+[ 33% 23420/70835] //external/fdlibm:libfdlibm clang w_lgamma.c [apex31]
+[ 33% 23421/70835] //external/fdlibm:libfdlibm clang w_lgamma_r.c [apex31]
+[ 33% 23422/70835] //external/fdlibm:libfdlibm clang w_log.c [apex31]
+[ 33% 23423/70835] //external/fdlibm:libfdlibm clang w_log10.c [apex31]
+[ 33% 23424/70835] //external/fdlibm:libfdlibm clang w_pow.c [apex31]
+[ 33% 23425/70835] //external/fdlibm:libfdlibm clang w_remainder.c [apex31]
+[ 33% 23426/70835] //external/fdlibm:libfdlibm clang w_scalb.c [apex31]
+[ 33% 23427/70835] //external/fdlibm:libfdlibm clang w_sinh.c [apex31]
+[ 33% 23428/70835] //external/fdlibm:libfdlibm clang w_sqrt.c [apex31]
+[ 33% 23429/70835] //external/fdlibm:libfdlibm clang s_asinh.c [apex31]
+[ 33% 23430/70835] //external/fdlibm:libfdlibm clang s_atan.c [apex31]
+[ 33% 23431/70835] //external/fdlibm:libfdlibm clang s_cbrt.c [apex31]
+[ 33% 23432/70835] //external/fdlibm:libfdlibm clang s_ceil.c [apex31]
+[ 33% 23433/70835] //external/fdlibm:libfdlibm clang s_copysign.c [apex31]
+[ 33% 23434/70835] //external/fdlibm:libfdlibm clang s_cos.c [apex31]
+[ 33% 23435/70835] //external/fdlibm:libfdlibm clang s_fabs.c [apex31]
+[ 33% 23436/70835] //external/fdlibm:libfdlibm clang s_erf.c [apex31]
+[ 33% 23437/70835] //external/fdlibm:libfdlibm clang s_expm1.c [apex31]
+[ 33% 23438/70835] //external/fdlibm:libfdlibm clang s_finite.c [apex31]
+[ 33% 23439/70835] //external/fdlibm:libfdlibm clang s_frexp.c [apex31]
+[ 33% 23440/70835] //external/fdlibm:libfdlibm clang s_ilogb.c [apex31]
+[ 33% 23441/70835] //external/fdlibm:libfdlibm clang s_floor.c [apex31]
+[ 33% 23442/70835] //external/fdlibm:libfdlibm clang s_isnan.c [apex31]
+[ 33% 23443/70835] //external/fdlibm:libfdlibm clang s_lib_version.c [apex31]
+[ 33% 23444/70835] //external/fdlibm:libfdlibm clang s_ldexp.c [apex31]
+[ 33% 23445/70835] //external/fdlibm:libfdlibm clang s_logb.c [apex31]
+[ 33% 23446/70835] //external/fdlibm:libfdlibm clang s_log1p.c [apex31]
+[ 33% 23447/70835] //external/fdlibm:libfdlibm clang s_matherr.c [apex31]
+[ 33% 23448/70835] //external/fdlibm:libfdlibm clang s_modf.c [apex31]
+[ 33% 23449/70835] //external/fdlibm:libfdlibm clang s_nextafter.c [apex31]
+[ 33% 23450/70835] //external/fdlibm:libfdlibm clang s_rint.c [apex31]
+[ 33% 23451/70835] //external/fdlibm:libfdlibm clang s_signgam.c [apex31]
+[ 33% 23452/70835] //external/fdlibm:libfdlibm clang s_scalbn.c [apex31]
+[ 33% 23453/70835] //external/fdlibm:libfdlibm clang s_significand.c [apex31]
+[ 33% 23454/70835] //external/fdlibm:libfdlibm clang s_sin.c [apex31]
+[ 33% 23455/70835] //external/fdlibm:libfdlibm clang s_tan.c [apex31]
+[ 33% 23456/70835] //external/fdlibm:libfdlibm clang s_tanh.c [apex31]
+[ 33% 23457/70835] //external/fdlibm:libfdlibm static link libfdlibm.a [apex31]
+[ 33% 23458/70835] //system/extras/libfec:libfec clang++ fec_open.cpp
+[ 33% 23459/70835] //system/extras/libfec:libfec clang++ fec_read.cpp
+[ 33% 23460/70835] //system/extras/libfec:libfec clang++ fec_verity.cpp
+[ 33% 23461/70835] //bionic/libfdtrack:libfdtrack clang++ fdtrack.cpp
+[ 33% 23462/70835] //system/extras/libfec:libfec clang++ fec_process.cpp
+[ 33% 23463/70835] //system/extras/libfec:libfec clang++ avb_utils.cpp
+[ 33% 23464/70835] //system/extras/libfec:libfec static link libfec.a
+[ 33% 23465/70835] target Prebuilt: libfec (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libfec_intermediates/libfec.a)
+[ 33% 23466/70835] //system/extras/libfec:libfec clang++ fec_open.cpp
+[ 33% 23467/70835] //system/extras/libfec:libfec clang++ fec_read.cpp
+[ 33% 23468/70835] //system/extras/libfec:libfec clang++ fec_process.cpp
+[ 33% 23469/70835] //system/extras/libfec:libfec clang++ fec_verity.cpp
+[ 33% 23470/70835] //system/extras/libfec:libfec clang++ avb_utils.cpp
+[ 33% 23471/70835] //system/extras/libfec:libfec clang++ fec_open.cpp [linux_glibc]
+[ 33% 23472/70835] //system/extras/libfec:libfec clang++ fec_read.cpp [linux_glibc]
+[ 33% 23473/70835] //system/extras/libfec:libfec clang++ fec_process.cpp [linux_glibc]
+[ 33% 23474/70835] //system/extras/libfec:libfec clang++ fec_verity.cpp [linux_glibc]
+[ 33% 23475/70835] //system/extras/libfec:libfec clang++ avb_utils.cpp [linux_glibc]
+[ 33% 23476/70835] //system/extras/libfec:libfec static link libfec.a [linux_glibc]
+[ 33% 23477/70835] //system/extras/libfec:libfec clang++ fec_open.cpp [linux_glibc x86]
+[ 33% 23478/70835] //system/extras/libfec:libfec clang++ fec_read.cpp [linux_glibc x86]
+[ 33% 23479/70835] //external/fec:libfec_rs clang encode_rs_char.c
+[ 33% 23480/70835] //system/extras/libfec:libfec clang++ fec_process.cpp [linux_glibc x86]
+[ 33% 23481/70835] //external/fec:libfec_rs clang decode_rs_char.c
+[ 33% 23482/70835] //external/fec:libfec_rs clang init_rs_char.c
+[ 33% 23483/70835] //external/fec:libfec_rs static link libfec_rs.a
+[ 33% 23484/70835] target Prebuilt: libfec_rs (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libfec_rs_intermediates/libfec_rs.a)
+[ 33% 23485/70835] //external/fec:libfec_rs clang encode_rs_char.c
+[ 33% 23486/70835] //external/fec:libfec_rs clang init_rs_char.c
+[ 33% 23487/70835] //external/fec:libfec_rs clang encode_rs_char.c [linux_glibc]
+[ 33% 23488/70835] //external/fec:libfec_rs clang decode_rs_char.c
+[ 33% 23489/70835] //external/fec:libfec_rs static link libfec_rs.a
+[ 33% 23490/70835] //external/fec:libfec_rs clang init_rs_char.c [linux_glibc]
+[ 33% 23491/70835] //system/extras/libfec:libfec clang++ avb_utils.cpp [linux_glibc x86]
+[ 33% 23492/70835] //external/fec:libfec_rs clang encode_rs_char.c [linux_glibc x86]
+[ 33% 23493/70835] //external/fec:libfec_rs clang decode_rs_char.c [linux_glibc]
+[ 33% 23494/70835] //external/fec:libfec_rs static link libfec_rs.a [linux_glibc]
+[ 33% 23495/70835] //external/fec:libfec_rs clang init_rs_char.c [linux_glibc x86]
+[ 33% 23496/70835] //system/extras/libfec:libfec clang++ fec_verity.cpp [linux_glibc x86]
+[ 33% 23497/70835] //system/extras/libfec:libfec static link libfec.a [linux_glibc x86]
+[ 33% 23498/70835] //external/fec:libfec_rs clang decode_rs_char.c [linux_glibc x86]
+[ 33% 23499/70835] //external/fec:libfec_rs static link libfec_rs.a [linux_glibc x86]
+[ 33% 23500/70835] //system/media/audio_utils:libfifo clang++ fifo_index.cpp [apex29]
+[ 33% 23501/70835] //system/media/audio_utils:libfifo clang roundup.c [apex29]
+[ 33% 23502/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc clang native/imageproc/brightness.c
+[ 33% 23503/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc clang native/imageproc/contrast.c
+[ 33% 23504/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc clang native/imageproc/invert.c
+[ 33% 23505/70835] //frameworks/base/media/mca/filterpacks:libfilterpack_imageproc clang native/imageproc/to_rgba.c
+[ 33% 23506/70835] //system/media/audio_utils:libfifo clang primitives.c [apex29]
+[ 33% 23507/70835] //system/libfmq:libfmq clang++ EventFlag.cpp
+[ 33% 23508/70835] //system/libfmq:libfmq clang++ EventFlag.cpp [apex29]
+[ 33% 23509/70835] //system/libfmq:libfmq clang++ FmqInternal.cpp
+[ 33% 23510/70835] //packages/modules/Connectivity/framework:libframework-connectivity-jni clang++ jni/android_net_NetworkUtils.cpp [apex30]
+[ 33% 23511/70835] //packages/modules/Connectivity/framework:libframework-connectivity-jni clang++ jni/onload.cpp [apex30]
+[ 33% 23512/70835] //system/media/audio_utils:libfifo clang++ fifo.cpp [apex29]
+[ 33% 23513/70835] //system/media/audio_utils:libfifo static link libfifo.a [apex29]
+[ 33% 23514/70835] //system/libfmq:libfmq clang++ FmqInternal.cpp [apex29]
+[ 33% 23515/70835] //external/google-fruit:libfruit clang++ src/demangle_type_name.cpp
+[ 33% 23516/70835] //external/google-fruit:libfruit clang++ src/fixed_size_allocator.cpp
+[ 33% 23517/70835] //external/google-fruit:libfruit clang++ src/component.cpp
+[ 33% 23518/70835] //external/google-fruit:libfruit clang++ src/memory_pool.cpp
+[ 33% 23519/70835] //external/google-fruit:libfruit clang++ src/normalized_component_storage_holder.cpp
+[ 33% 23520/70835] //external/google-fruit:libfruit clang++ src/injector_storage.cpp
+[ 33% 23521/70835] //external/google-fruit:libfruit clang++ src/semistatic_graph.cpp
+[ 33% 23522/70835] //external/google-fruit:libfruit clang++ src/semistatic_map.cpp
+[ 33% 23523/70835] //external/google-fruit:libfruit clang++ src/normalized_component_storage.cpp
+[ 33% 23524/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp
+[ 33% 23525/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb_util.cpp
+[ 33% 23526/70835] //external/google-fruit:libfruit clang++ src/binding_normalization.cpp
+[ 33% 23527/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_util.cpp
+[ 33% 23528/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ types.cpp
+[ 33% 23529/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb.cpp
+[ 33% 23530/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ util.cpp
+[ 33% 23531/70835] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a
+[ 33% 23532/70835] target Prebuilt: libfs_avb (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libfs_avb_intermediates/libfs_avb.a)
+[ 33% 23533/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp
+[ 33% 23534/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ types.cpp
+[ 33% 23535/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb_util.cpp
+[ 33% 23536/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_util.cpp
+[ 33% 23537/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ fs_avb.cpp
+[ 33% 23538/70835] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp
+[ 33% 23539/70835] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ util.cpp
+[ 33% 23540/70835] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a
+[ 33% 23541/70835] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp
+[ 33% 23542/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp
+[ 33% 23543/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_verity.cpp
+[ 33% 23544/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp
+[ 33% 23545/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp
+[ 33% 23546/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp
+[ 33% 23547/70835] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp
+[ 33% 23548/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp
+[ 33% 23549/70835] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp
+[ 33% 23550/70835] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp
+[ 33% 23551/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs.cpp
+[ 33% 23552/70835] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp
+[ 33% 23553/70835] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp
+[ 33% 23554/70835] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp
+[ 33% 23555/70835] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp
+[ 33% 23556/70835] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp
+[ 33% 23557/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp
+[ 33% 23558/70835] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp
+[ 33% 23559/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_verity.cpp
+[ 33% 23560/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp
+[ 33% 23561/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp
+[ 33% 23562/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp
+[ 33% 23563/70835] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp
+[ 33% 23564/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp
+[ 33% 23565/70835] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp
+[ 33% 23566/70835] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp
+[ 33% 23567/70835] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs.cpp
+[ 33% 23568/70835] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp
+[ 33% 23569/70835] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp
+[ 33% 23570/70835] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp
+[ 33% 23571/70835] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp
+[ 33% 23572/70835] //system/extras/libfscrypt:libfscrypt clang++ fscrypt.cpp
+[ 33% 23573/70835] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a
+[ 33% 23574/70835] //system/extras/libfscrypt:libfscrypt clang++ fscrypt.cpp
+[ 33% 23575/70835] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a
+[ 33% 23576/70835] //vendor/twrp/libfscrypt:libfscrypttwrp clang++ fscrypt.cpp
+[ 33% 23577/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_slotselect.cpp
+[ 33% 23578/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_boot_config.cpp
+[ 33% 23579/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_slotselect.cpp
+[ 33% 23580/70835] //external/fsverity-utils:libfsverity clang lib/compute_digest.c
+[ 33% 23581/70835] //external/fsverity-utils:libfsverity clang lib/enable.c
+[ 33% 23582/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_boot_config.cpp
+[ 33% 23583/70835] //external/fsverity-utils:libfsverity clang lib/hash_algs.c
+[ 33% 23584/70835] //external/fsverity-utils:libfsverity clang lib/utils.c
+[ 33% 23585/70835] //external/fsverity-utils:libfsverity clang lib/sign_digest.c
+[ 33% 23586/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_fstab.cpp
+[ 33% 23587/70835] //system/core/fs_mgr:libfstab static link libfstab.a
+[ 33% 23588/70835] //external/freetype:libft2 clang src/base/ftbbox.c
+[ 33% 23589/70835] //external/freetype:libft2 clang src/base/ftbitmap.c
+[ 33% 23590/70835] //external/freetype:libft2 clang src/base/ftdebug.c
+[ 33% 23591/70835] //external/freetype:libft2 clang src/base/ftfstype.c
+[ 33% 23592/70835] //external/freetype:libft2 clang src/base/ftgasp.c
+[ 33% 23593/70835] //external/freetype:libft2 clang src/base/ftglyph.c
+[ 33% 23594/70835] //external/freetype:libft2 clang src/base/ftinit.c
+[ 33% 23595/70835] //external/freetype:libft2 clang src/autofit/autofit.c
+[ 33% 23596/70835] //external/freetype:libft2 clang src/base/ftmm.c
+[ 33% 23597/70835] //external/freetype:libft2 clang src/base/fttype1.c
+[ 33% 23598/70835] //external/freetype:libft2 clang src/base/ftsystem.c
+[ 33% 23599/70835] //system/core/fs_mgr:libfstab clang++ fs_mgr_fstab.cpp
+[ 33% 23600/70835] //system/core/fs_mgr:libfstab static link libfstab.a
+[ 33% 23601/70835] //external/freetype:libft2 clang src/base/ftbase.c
+[ 33% 23602/70835] //external/freetype:libft2 clang src/base/ftstroke.c
+[ 33% 23603/70835] //external/freetype:libft2 clang src/cid/type1cid.c
+[ 33% 23604/70835] //external/freetype:libft2 clang src/gzip/ftgzip.c
+[ 33% 23605/70835] //external/freetype:libft2 clang src/pshinter/pshinter.c
+[ 33% 23606/70835] //external/freetype:libft2 clang src/cff/cff.c
+[ 33% 23607/70835] //external/freetype:libft2 clang src/psnames/psnames.c
+[ 33% 23608/70835] //external/freetype:libft2 clang src/smooth/smooth.c
+[ 33% 23609/70835] //external/freetype:libft2 clang src/raster/raster.c
+[ 33% 23610/70835] //external/freetype:libft2 clang src/type1/type1.c
+[ 33% 23611/70835] //external/freetype:libft2 clang src/psaux/psaux.c
+[ 33% 23612/70835] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_sideload.cpp
+[ 33% 23613/70835] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_provider.cpp
+[ 33% 23614/70835] //external/freetype:libft2 clang src/sfnt/sfnt.c
+[ 33% 23615/70835] //external/freetype:libft2 clang src/truetype/truetype.c
+[ 33% 23616/70835] //system/gatekeeper:libgatekeeper clang++ gatekeeper_messages.cpp
+[ 33% 23617/70835] //system/core/gatekeeperd:libgatekeeper_aidl write aidl.sbox.textproto
+[ 33% 23618/70835] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp
+[ 33% 23619/70835] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_sideload.cpp
+[ 33% 23620/70835] //bootable/recovery/fuse_sideload:libfusesideload clang++ fuse_provider.cpp
+[ 33% 23621/70835] //bootable/recovery/fuse_sideload:libfusesideload static link libfusesideload.a
+[ 33% 23622/70835] //external/libgav1:libgav1 clang++ libgav1/src/decoder_settings.cc
+[ 33% 23623/70835] //external/libgav1:libgav1 clang++ libgav1/src/buffer_pool.cc
+[ 33% 23624/70835] //external/libgav1:libgav1 clang++ libgav1/src/decoder.cc
+[ 33% 23625/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/average_blend_neon.cc
+[ 33% 23626/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/cdef_neon.cc
+[ 33% 23627/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/distance_weighted_blend_neon.cc
+[ 33% 23628/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intra_edge_neon.cc
+[ 33% 23629/70835] //external/libgav1:libgav1 clang++ libgav1/src/decoder_impl.cc
+[ 33% 23630/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/film_grain_neon.cc
+[ 33% 23631/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intrapred_directional_neon.cc
+[ 33% 23632/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intrapred_filter_neon.cc
+[ 33% 23633/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intrapred_cfl_neon.cc
+[ 33% 23634/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/convolve_neon.cc
+[ 33% 23635/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intrapred_smooth_neon.cc
+[ 33% 23636/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/intrapred_neon.cc
+[ 33% 23637/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/loop_filter_neon.cc
+[ 33% 23638/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/inverse_transform_10bit_neon.cc
+[ 33% 23639/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/mask_blend_neon.cc
+[ 33% 23640/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/inverse_transform_neon.cc
+[ 33% 23641/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/motion_field_projection_neon.cc
+[ 33% 23642/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/motion_vector_search_neon.cc
+[ 33% 23643/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/obmc_neon.cc
+[ 33% 23644/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/super_res_neon.cc
+[ 33% 23645/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/warp_neon.cc
+[ 33% 23646/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/average_blend.cc
+[ 33% 23647/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/constants.cc
+[ 33% 23648/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/cdef.cc
+[ 33% 23649/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/loop_restoration_neon.cc
+[ 33% 23650/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/convolve.cc
+[ 33% 23651/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/arm/weight_mask_neon.cc
+[ 33% 23652/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/distance_weighted_blend.cc
+[ 33% 23653/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intra_edge.cc
+[ 33% 23654/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/dsp.cc
+[ 33% 23655/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/film_grain.cc
+[ 33% 23656/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intrapred_directional.cc
+[ 33% 23657/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intrapred_filter.cc
+[ 33% 23658/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intrapred.cc
+[ 33% 23659/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intrapred_cfl.cc
+[ 33% 23660/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/inverse_transform.cc
+[ 33% 23661/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/loop_filter.cc
+[ 33% 23662/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/intrapred_smooth.cc
+[ 33% 23663/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/mask_blend.cc
+[ 33% 23664/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/motion_field_projection.cc
+[ 33% 23665/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/motion_vector_search.cc
+[ 33% 23666/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/obmc.cc
+[ 33% 23667/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/loop_restoration.cc
+[ 33% 23668/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/super_res.cc
+[ 33% 23669/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/average_blend_sse4.cc
+[ 33% 23670/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/warp.cc
+[ 33% 23671/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/cdef_avx2.cc
+[ 33% 23672/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/weight_mask.cc
+[ 33% 23673/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/cdef_sse4.cc
+[ 33% 23674/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/convolve_avx2.cc
+[ 33% 23675/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/distance_weighted_blend_sse4.cc
+[ 33% 23676/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/convolve_sse4.cc
+[ 33% 23677/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/film_grain_sse4.cc
+[ 33% 23678/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intra_edge_sse4.cc
+[ 33% 23679/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intrapred_cfl_sse4.cc
+[ 33% 23680/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intrapred_directional_sse4.cc
+[ 33% 23681/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intrapred_filter_sse4.cc
+[ 33% 23682/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intrapred_smooth_sse4.cc
+[ 33% 23683/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/intrapred_sse4.cc
+[ 33% 23684/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/inverse_transform_sse4.cc
+[ 33% 23685/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/loop_filter_sse4.cc
+[ 33% 23686/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/loop_restoration_10bit_avx2.cc
+[ 33% 23687/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/loop_restoration_avx2.cc
+[ 33% 23688/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/loop_restoration_10bit_sse4.cc
+[ 33% 23689/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/loop_restoration_sse4.cc
+[ 33% 23690/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/mask_blend_sse4.cc
+[ 33% 23691/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/motion_vector_search_sse4.cc
+[ 33% 23692/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/motion_field_projection_sse4.cc
+[ 33% 23693/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/obmc_sse4.cc
+[ 33% 23694/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/super_res_sse4.cc
+[ 33% 23695/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/warp_sse4.cc
+[ 33% 23696/70835] //external/libgav1:libgav1 clang++ libgav1/src/dsp/x86/weight_mask_sse4.cc
+[ 33% 23697/70835] //external/libgav1:libgav1 clang++ libgav1/src/frame_buffer.cc
+[ 33% 23698/70835] //external/libgav1:libgav1 clang++ libgav1/src/internal_frame_buffer_list.cc
+[ 33% 23699/70835] //external/libgav1:libgav1 clang++ libgav1/src/loop_restoration_info.cc
+[ 33% 23700/70835] //external/libgav1:libgav1 clang++ libgav1/src/film_grain.cc
+[ 33% 23701/70835] //external/libgav1:libgav1 clang++ libgav1/src/motion_vector.cc
+[ 33% 23702/70835] //external/libgav1:libgav1 clang++ libgav1/src/post_filter/cdef.cc
+[ 33% 23703/70835] //external/libgav1:libgav1 clang++ libgav1/src/obu_parser.cc
+[ 33% 23704/70835] //external/libgav1:libgav1 clang++ libgav1/src/post_filter/deblock.cc
+[ 33% 23705/70835] //external/libgav1:libgav1 clang++ libgav1/src/post_filter/loop_restoration.cc
+[ 33% 23706/70835] //external/libgav1:libgav1 clang++ libgav1/src/prediction_mask.cc
+[ 33% 23707/70835] //external/libgav1:libgav1 clang++ libgav1/src/post_filter/post_filter.cc
+[ 33% 23708/70835] //external/libgav1:libgav1 clang++ libgav1/src/reconstruction.cc
+[ 33% 23709/70835] //external/libgav1:libgav1 clang++ libgav1/src/status_code.cc
+[ 33% 23710/70835] //external/libgav1:libgav1 clang++ libgav1/src/quantizer.cc
+[ 33% 23711/70835] //external/libgav1:libgav1 clang++ libgav1/src/post_filter/super_res.cc
+[ 33% 23712/70835] //external/libgav1:libgav1 clang++ libgav1/src/residual_buffer_pool.cc
+[ 33% 23713/70835] //external/libgav1:libgav1 clang++ libgav1/src/symbol_decoder_context.cc
+[ 33% 23714/70835] //external/libgav1:libgav1 clang++ libgav1/src/threading_strategy.cc
+[ 33% 23715/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/bitstream/mode_info.cc
+[ 33% 23716/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/bitstream/palette.cc
+[ 33% 23717/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/bitstream/partition.cc
+[ 33% 23718/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/bitstream/transform_size.cc
+[ 33% 23719/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile_scratch_buffer.cc
+[ 33% 23720/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/bit_reader.cc
+[ 33% 23721/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/constants.cc
+[ 33% 23722/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/cpu.cc
+[ 33% 23723/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/prediction.cc
+[ 33% 23724/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/block_parameters_holder.cc
+[ 33% 23725/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/executor.cc
+[ 33% 23726/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/entropy_decoder.cc
+[ 33% 23727/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/raw_bit_reader.cc
+[ 33% 23728/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/segmentation.cc
+[ 33% 23729/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/logging.cc
+[ 33% 23730/70835] //external/libgav1:libgav1 clang++ libgav1/src/version.cc
+[ 33% 23731/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/segmentation_map.cc
+[ 33% 23732/70835] //external/libgav1:libgav1 clang++ libgav1/src/yuv_buffer.cc
+[ 33% 23733/70835] //external/libgav1:libgav1 clang++ libgav1/src/tile/tile.cc
+[ 33% 23734/70835] //external/libgav1:libgav1 clang++ libgav1/src/utils/threadpool.cc
+[ 33% 23735/70835] //external/libgav1:libgav1 clang++ libgav1/src/warp_prediction.cc
+[ 33% 23736/70835] //external/libgav1:libgav1 static link libgav1.a
+[ 33% 23737/70835] //external/giflib:libgif clang dgif_lib.c
+[ 33% 23738/70835] //external/giflib:libgif clang egif_lib.c
+[ 33% 23739/70835] //external/giflib:libgif clang gifalloc.c
+[ 33% 23740/70835] //external/gflags:libgflags clang++ src/gflags_reporting.cc
+[ 33% 23741/70835] //external/giflib:libgif clang gif_err.c
+[ 33% 23742/70835] //external/giflib:libgif clang gif_hash.c
+[ 33% 23743/70835] //external/giflib:libgif clang openbsd-reallocarray.c
+[ 33% 23744/70835] //external/giflib:libgif clang quantize.c
+[ 33% 23745/70835] //external/giflib:libgif static link libgif.a
+[ 33% 23746/70835] //external/giflib:libgif clang dgif_lib.c
+[ 33% 23747/70835] //external/giflib:libgif clang gifalloc.c
+[ 33% 23748/70835] //external/giflib:libgif clang egif_lib.c
+[ 33% 23749/70835] //external/giflib:libgif clang gif_err.c
+[ 33% 23750/70835] //external/giflib:libgif clang gif_hash.c
+[ 33% 23751/70835] //external/giflib:libgif clang openbsd-reallocarray.c
+[ 33% 23752/70835] //external/giflib:libgif clang quantize.c
+[ 33% 23753/70835] //external/giflib:libgif static link libgif.a
+[ 33% 23754/70835] //external/gflags:libgflags clang++ src/gflags_completions.cc
+[ 33% 23755/70835] //external/gptfdisk:libgptf clang++ crc32.cc
+[ 33% 23756/70835] //external/gflags:libgflags clang++ src/gflags.cc
+[ 33% 23757/70835] //external/gflags:libgflags static link libgflags.a
+[ 33% 23758/70835] //external/gptfdisk:libgptf clang++ support.cc
+[ 33% 23759/70835] //external/gptfdisk:libgptf clang++ gptcl.cc
+[ 33% 23760/70835] //external/gptfdisk:libgptf clang++ guid.cc
+[ 33% 23761/70835] //external/gptfdisk:libgptf clang++ gptpart.cc
+[ 33% 23762/70835] //external/gptfdisk:libgptf clang++ mbrpart.cc
+[ 33% 23763/70835] //external/gptfdisk:libgptf clang++ mbr.cc
+[ 33% 23764/70835] //external/gptfdisk:libgptf clang++ basicmbr.cc
+[ 33% 23765/70835] //external/gptfdisk:libgptf clang++ bsd.cc
+[ 33% 23766/70835] //external/rust/crates/glob:libglob rustc src/lib.rs [linux_glibc]
+[ 33% 23767/70835] //external/gptfdisk:libgptf clang++ gpt.cc
+[ 33% 23768/70835] //external/gptfdisk:libgptf clang++ android_popt.cc
+[ 33% 23769/70835] //external/gptfdisk:libgptf clang++ attributes.cc
+[ 33% 23770/70835] //external/gptfdisk:libgptf clang++ diskio.cc
+[ 33% 23771/70835] //system/gsid:libgsi clang++ libgsi.cpp
+[ 33% 23772/70835] //system/gsid:libgsi static link libgsi.a
+[ 33% 23773/70835] target Prebuilt: libgsi (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libgsi_intermediates/libgsi.a)
+[ 33% 23774/70835] //external/gptfdisk:libgptf clang++ parttypes.cc
+[ 33% 23775/70835] //external/gptfdisk:libgptf clang++ diskio-unix.cc
+[ 33% 23776/70835] //external/libgsm:libgsm clang src/add.c
+[ 33% 23777/70835] //external/gptfdisk:libgptf static link libgptf.a
+[ 33% 23778/70835] //external/libgsm:libgsm clang src/decode.c
+[ 33% 23779/70835] //external/libgsm:libgsm clang src/code.c
+[ 33% 23780/70835] //external/libgsm:libgsm clang src/gsm_create.c
+[ 33% 23781/70835] //external/libgsm:libgsm clang src/gsm_destroy.c
+[ 33% 23782/70835] //external/libgsm:libgsm clang src/gsm_decode.c
+[ 33% 23783/70835] //external/libgsm:libgsm clang src/gsm_option.c
+[ 33% 23784/70835] //external/libgsm:libgsm clang src/gsm_encode.c
+[ 33% 23785/70835] //external/libgsm:libgsm clang src/lpc.c
+[ 33% 23786/70835] //external/libgsm:libgsm clang src/long_term.c
+[ 33% 23787/70835] //external/libgsm:libgsm clang src/preprocess.c
+[ 33% 23788/70835] //external/libgsm:libgsm clang src/rpe.c
+[ 33% 23789/70835] //external/libgsm:libgsm clang src/table.c
+[ 33% 23790/70835] //external/libgsm:libgsm clang src/short_term.c
+[ 33% 23791/70835] //external/libgsm:libgsm static link libgsm.a
+[ 33% 23792/70835] //external/libgsm:libgsm clang src/add.c
+[ 33% 23793/70835] //external/libgsm:libgsm clang src/code.c
+[ 33% 23794/70835] //external/libgsm:libgsm clang src/decode.c
+[ 33% 23795/70835] //frameworks/native/services/gpuservice/gpumem:libgpumem clang++ GpuMem.cpp
+[ 33% 23796/70835] //external/libgsm:libgsm clang src/gsm_create.c
+[ 33% 23797/70835] //external/libgsm:libgsm clang src/gsm_destroy.c
+[ 33% 23798/70835] //system/gsid:libgsi clang++ libgsi.cpp
+[ 33% 23799/70835] //external/libgsm:libgsm clang src/gsm_option.c
+[ 33% 23800/70835] //system/gsid:libgsi static link libgsi.a
+[ 33% 23801/70835] //external/libgsm:libgsm clang src/gsm_encode.c
+[ 33% 23802/70835] //external/libgsm:libgsm clang src/gsm_decode.c
+[ 33% 23803/70835] //external/libgsm:libgsm clang src/preprocess.c
+[ 33% 23804/70835] //external/libgsm:libgsm clang src/lpc.c
+[ 33% 23805/70835] //external/libgsm:libgsm clang src/long_term.c
+[ 33% 23806/70835] //external/libgsm:libgsm clang src/rpe.c
+[ 33% 23807/70835] //external/libgsm:libgsm clang src/table.c
+[ 33% 23808/70835] //external/libgsm:libgsm clang src/short_term.c
+[ 33% 23809/70835] //external/libgsm:libgsm clang src/add.c
+[ 33% 23810/70835] //external/libgsm:libgsm clang src/code.c
+[ 33% 23811/70835] //external/libgsm:libgsm static link libgsm.a
+[ 33% 23812/70835] //external/libgsm:libgsm clang src/decode.c
+[ 33% 23813/70835] //external/libgsm:libgsm clang src/gsm_create.c
+[ 33% 23814/70835] //external/libgsm:libgsm clang src/gsm_destroy.c
+[ 33% 23815/70835] //external/libgsm:libgsm clang src/gsm_option.c
+[ 33% 23816/70835] //external/libgsm:libgsm clang src/gsm_decode.c
+[ 33% 23817/70835] //external/libgsm:libgsm clang src/gsm_encode.c
+[ 33% 23818/70835] //external/libgsm:libgsm clang src/preprocess.c
+[ 33% 23819/70835] //external/libgsm:libgsm clang src/long_term.c
+[ 33% 23820/70835] //external/libgsm:libgsm clang src/lpc.c
+[ 33% 23821/70835] //external/libgsm:libgsm clang src/table.c
+[ 33% 23822/70835] //external/libgsm:libgsm clang src/rpe.c
+[ 33% 23823/70835] //frameworks/native/libs/gui:libgui write aidl.sbox.textproto
+[ 33% 23824/70835] //frameworks/native/libs/gui:libgui_aidl_static write aidl.sbox.textproto
+[ 33% 23825/70835] //frameworks/native/libs/gui:libgui_aidl_static write aidl.sbox.textproto
+[ 33% 23826/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static write aidl.sbox.textproto
+[ 33% 23827/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static write aidl.sbox.textproto [com.android.media.swcodec]
+[ 33% 23828/70835] //frameworks/native/libs/gui:libgui_bufferqueue_static write aidl.sbox.textproto
+[ 33% 23829/70835] //frameworks/native/libs/gui:libgui_window_info_static write aidl.sbox.textproto
+[ 33% 23830/70835] //frameworks/native/libs/gui:libgui_window_info_static write aidl.sbox.textproto
+[ 33% 23831/70835] //frameworks/native/libs/gui:libgui_window_info_static write aidl.sbox.textproto [linux_glibc]
+[ 33% 23832/70835] //external/libgsm:libgsm clang src/short_term.c
+[ 33% 23833/70835] //external/libgsm:libgsm static link libgsm.a
+[ 33% 23834/70835] //bootable/recovery/gui:libguitwrp clang++ hardwarekeyboard.cpp
+[ 33% 23835/70835] //bootable/recovery/gui:libguitwrp clang++ gui.cpp
+[ 33% 23836/70835] //bootable/recovery/gui:libguitwrp clang++ resources.cpp
+[ 33% 23837/70835] //bootable/recovery/gui:libguitwrp clang++ text.cpp
+[ 33% 23838/70835] //bootable/recovery/gui:libguitwrp clang++ image.cpp
+[ 33% 23839/70835] //bootable/recovery/gui:libguitwrp clang++ console.cpp
+[ 33% 23840/70835] //bootable/recovery/gui:libguitwrp clang++ pages.cpp
+[ 33% 23841/70835] //bootable/recovery/gui:libguitwrp clang++ fill.cpp
+[ 33% 23842/70835] //bootable/recovery/gui:libguitwrp clang++ button.cpp
+[ 33% 23843/70835] //bootable/recovery/gui:libguitwrp clang++ checkbox.cpp
+[ 33% 23844/70835] //bootable/recovery/gui:libguitwrp clang++ action.cpp
+[ 33% 23845/70835] //bootable/recovery/gui:libguitwrp clang++ progressbar.cpp
+[ 33% 23846/70835] //bootable/recovery/gui:libguitwrp clang++ animation.cpp
+[ 33% 23847/70835] //bootable/recovery/gui:libguitwrp clang++ fileselector.cpp
+[ 33% 23848/70835] //bootable/recovery/gui:libguitwrp clang++ slider.cpp
+[ 33% 23849/70835] //bootable/recovery/gui:libguitwrp clang++ object.cpp
+[ 33% 23850/70835] //bootable/recovery/gui:libguitwrp clang++ slidervalue.cpp
+[ 33% 23851/70835] //external/googletest/googletest:libgtest clang++ src/gtest-all.cc [linux_glibc]
+[ 33% 23852/70835] //external/googletest/googletest:libgtest static link libgtest.a [linux_glibc]
+[ 33% 23853/70835] //bootable/recovery/gui:libguitwrp clang++ input.cpp
+[ 33% 23854/70835] //bootable/recovery/gui:libguitwrp clang++ keyboard.cpp
+[ 33% 23855/70835] //bootable/recovery/gui:libguitwrp clang++ listbox.cpp
+[ 33% 23856/70835] //bootable/recovery/gui:libguitwrp clang++ blanktimer.cpp
+[ 33% 23857/70835] //bootable/recovery/gui:libguitwrp clang++ mousecursor.cpp
+[ 33% 23858/70835] //bootable/recovery/gui:libguitwrp clang++ partitionlist.cpp
+[ 33% 23859/70835] //bootable/recovery/gui:libguitwrp clang++ scrolllist.cpp
+[ 33% 23860/70835] //bootable/recovery/gui:libguitwrp clang++ patternpassword.cpp
+[ 33% 23861/70835] //hardware/libhardware:libhardware clang hardware.c
+[ 33% 23862/70835] //bootable/recovery/gui:libguitwrp clang++ twmsg.cpp
+[ 33% 23863/70835] //bootable/recovery/gui:libguitwrp clang++ textbox.cpp
+[ 33% 23864/70835] //hardware/libhardware:libhardware clang hardware.c [apex29]
+[ 33% 23865/70835] //hardware/libhardware:libhardware clang hardware.c
+[ 33% 23866/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-blob.cc
+[ 33% 23867/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-aat-map.cc
+[ 33% 23868/70835] //bootable/recovery/gui:libguitwrp clang++ terminal.cpp
+[ 33% 23869/70835] //bootable/recovery/gui:libguitwrp static link libguitwrp.a
+[ 33% 23870/70835] target Prebuilt: libguitwrp (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libguitwrp_intermediates/libguitwrp.a)
+[ 33% 23871/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-buffer-serialize.cc
+[ 33% 23872/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-common.cc
+[ 33% 23873/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-buffer.cc
+[ 33% 23874/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-fallback-shape.cc
+[ 33% 23875/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-icu.cc
+[ 33% 23876/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-font.cc
+[ 33% 23877/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-number.cc
+[ 33% 23878/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-face.cc
+[ 33% 23879/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-cff2-table.cc
+[ 33% 23880/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-cff1-table.cc
+[ 33% 23881/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-aat-layout.cc
+[ 33% 23882/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-face.cc
+[ 33% 23883/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-map.cc
+[ 33% 23884/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-math.cc
+[ 33% 23885/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-metrics.cc
+[ 33% 23886/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-name.cc
+[ 33% 23887/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-font.cc
+[ 33% 23888/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-default.cc
+[ 33% 23889/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-hebrew.cc
+[ 33% 23890/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-hangul.cc
+[ 33% 23891/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-indic.cc
+[ 33% 23892/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-indic-table.cc
+[ 33% 23893/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-myanmar.cc
+[ 33% 23894/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-khmer.cc
+[ 33% 23895/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-use-table.cc
+[ 33% 23896/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-thai.cc
+[ 33% 23897/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-arabic.cc
+[ 33% 23898/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-vowel-constraints.cc
+[ 33% 23899/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-complex-use.cc
+[ 33% 23900/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-normalize.cc
+[ 33% 23901/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape.cc
+[ 33% 23902/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-tag.cc
+[ 33% 23903/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-var.cc
+[ 33% 23904/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-set.cc
+[ 33% 23905/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-shape-fallback.cc
+[ 33% 23906/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-shape.cc
+[ 33% 23907/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-shaper.cc
+[ 33% 23908/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-shape-plan.cc
+[ 33% 23909/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ucd.cc
+[ 33% 23910/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-unicode.cc
+[ 33% 23911/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-static.cc
+[ 33% 23912/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset-cff-common.cc
+[ 33% 23913/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-ot-layout.cc
+[ 33% 23914/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset-input.cc
+[ 33% 23915/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset-cff1.cc
+[ 33% 23916/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset-cff2.cc
+[ 33% 23917/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-map.cc
+[ 33% 23918/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset-plan.cc
+[ 33% 23919/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ HeadTrackingProcessor.cpp
+[ 33% 23920/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ ModeSelector.cpp
+[ 33% 23921/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ PoseDriftCompensator.cpp
+[ 33% 23922/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ PoseRateLimiter.cpp
+[ 33% 23923/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ Pose.cpp
+[ 33% 23924/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ QuaternionUtil.cpp
+[ 33% 23925/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ ScreenHeadFusion.cpp
+[ 33% 23926/70835] //frameworks/av/media/libheadtracking:libheadtracking clang++ Twist.cpp
+[ 33% 23927/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp
+[ 33% 23928/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp
+[ 33% 23929/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a
+[ 33% 23930/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp
+[ 33% 23931/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp
+[ 33% 23932/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a
+[ 33% 23933/70835] //external/libhevc:libhevcdec clang common/ihevc_quant_tables.c
+[ 33% 23934/70835] //external/libhevc:libhevcdec clang common/ihevc_inter_pred_filters.c
+[ 33% 23935/70835] //external/libhevc:libhevcdec clang common/ihevc_weighted_pred.c
+[ 33% 23936/70835] //external/libhevc:libhevcdec clang common/ihevc_padding.c
+[ 33% 23937/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp
+[ 33% 23938/70835] //external/libhevc:libhevcdec clang common/ihevc_deblk_tables.c
+[ 33% 23939/70835] //external/libhevc:libhevcdec clang common/ihevc_deblk_edge_filter.c
+[ 33% 23940/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp
+[ 33% 23941/70835] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a
+[ 33% 23942/70835] //external/libhevc:libhevcdec clang common/ihevc_common_tables.c
+[ 33% 23943/70835] //external/libhevc:libhevcdec clang common/ihevc_cabac_tables.c
+[ 33% 23944/70835] //external/libhevc:libhevcdec clang common/ihevc_mem_fns.c
+[ 33% 23945/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_intra_pred_filters.c
+[ 33% 23946/70835] //external/libhevc:libhevcdec clang common/ihevc_intra_pred_filters.c
+[ 33% 23947/70835] //external/libhevc:libhevcdec clang common/ihevc_trans_tables.c
+[ 33% 23948/70835] //external/libhevc:libhevcdec clang common/ihevc_recon.c
+[ 33% 23949/70835] //external/libhevc:libhevcdec clang common/ihevc_sao.c
+[ 33% 23950/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon.c
+[ 33% 23951/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans.c
+[ 33% 23952/70835] //external/libhevc:libhevcdec clang common/ihevc_iquant_itrans_recon.c
+[ 33% 23953/70835] //external/libhevc:libhevcdec clang common/ihevc_iquant_recon.c
+[ 33% 23954/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_8x8.c
+[ 33% 23955/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon.c
+[ 33% 23956/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_iquant_recon.c
+[ 33% 23957/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_16x16.c
+[ 33% 23958/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_recon.c
+[ 33% 23959/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_iquant_itrans_recon.c
+[ 33% 23960/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_32x32.c
+[ 33% 23961/70835] //external/libhevc:libhevcdec clang common/ihevc_buf_mgr.c
+[ 33% 23962/70835] //external/libhevc:libhevcdec clang common/ihevc_disp_mgr.c
+[ 33% 23963/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon_8x8.c
+[ 33% 23964/70835] //external/libhevc:libhevcdec clang common/ithread.c
+[ 33% 23965/70835] //external/libhevc:libhevcdec clang common/ihevc_dpb_mgr.c
+[ 33% 23966/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_version.c
+[ 33% 23967/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_decode.c
+[ 33% 23968/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon_16x16.c
+[ 33% 23969/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_nal.c
+[ 33% 23970/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_bitstream.c
+[ 33% 23971/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_api.c
+[ 33% 23972/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_slice_header.c
+[ 33% 23973/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_headers.c
+[ 33% 23974/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_residual.c
+[ 33% 23975/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_cabac.c
+[ 33% 23976/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_intra_pred_mode_prediction.c
+[ 33% 23977/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_slice.c
+[ 33% 23978/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_job_queue.c
+[ 33% 23979/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_utils.c
+[ 33% 23980/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_process_slice.c
+[ 33% 23981/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_get_mv.c
+[ 33% 23982/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_ref_list.c
+[ 33% 23983/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_mv_pred.c
+[ 33% 23984/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_mv_merge.c
+[ 33% 23985/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_common_tables.c
+[ 33% 23986/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_itrans_recon_dc.c
+[ 33% 23987/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_iquant_itrans_recon_ctb.c
+[ 33% 23988/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_boundary_strength.c
+[ 33% 23989/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_deblk.c
+[ 33% 23990/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_inter_pred.c
+[ 33% 23991/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_ilf_padding.c
+[ 33% 23992/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector.c
+[ 33% 23993/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_fmt_conv.c
+[ 33% 23994/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector_noneon.c
+[ 33% 23995/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector_a9q.c
+[ 33% 23996/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_ref_substitution_a9q.c
+[ 33% 23997/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_neon_intr.c
+[ 33% 23998/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_mem_fns.s
+[ 33% 23999/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_32x32.s
+[ 33% 24000/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_bi_default.s
+[ 33% 24001/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_bi.s
+[ 33% 24002/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_neon_intr.c
+[ 33% 24003/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_uni.s
+[ 33% 24004/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_luma_horz.s
+[ 33% 24005/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_luma_vert.s
+[ 33% 24006/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_chroma_vert.s
+[ 33% 24007/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_sao.c
+[ 33% 24008/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_chroma_horz.s
+[ 33% 24009/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_band_offset_luma.s
+[ 33% 24010/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class0.s
+[ 33% 24011/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_band_offset_chroma.s
+[ 33% 24012/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class0_chroma.s
+[ 33% 24013/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class1.s
+[ 33% 24014/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class1_chroma.s
+[ 33% 24015/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class2.s
+[ 33% 24016/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class3.s
+[ 33% 24017/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class2_chroma.s
+[ 33% 24018/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class3_chroma.s
+[ 33% 24019/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_horz_w16out.s
+[ 33% 24020/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_horz.s
+[ 33% 24021/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_vert.s
+[ 33% 24022/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_horz_w16out.s
+[ 33% 24023/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_horz.s
+[ 33% 24024/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert.s
+[ 33% 24025/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16out.s
+[ 33% 24026/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16inp.s
+[ 33% 24027/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16inp_w16out.s
+[ 33% 24028/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_vert_w16inp.s
+[ 33% 24029/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_vert_w16inp_w16out.s
+[ 33% 24030/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_copy_w16out.s
+[ 33% 24031/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_copy.s
+[ 33% 24032/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_copy.s
+[ 33% 24033/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_copy_w16out.s
+[ 33% 24034/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_4x4_ttype1.s
+[ 33% 24035/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_4x4.s
+[ 33% 24036/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_8x8.s
+[ 33% 24037/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_16x16.s
+[ 33% 24038/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_planar.s
+[ 33% 24039/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_dc.s
+[ 33% 24040/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_horz.s
+[ 33% 24041/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_ver.s
+[ 33% 24042/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode2.s
+[ 33% 24043/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_18_34.s
+[ 33% 24044/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_chroma_mode_11_to_17.s
+[ 33% 24045/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_chroma_mode_19_to_25.s
+[ 33% 24046/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_3_to_9.s
+[ 33% 24047/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_27_to_33.s
+[ 33% 24048/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_planar.s
+[ 33% 24049/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_horz.s
+[ 33% 24050/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_27_to_33.s
+[ 33% 24051/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode2.s
+[ 33% 24052/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_18_34.s
+[ 33% 24053/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_vert.s
+[ 33% 24054/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_dc.s
+[ 33% 24055/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_luma_mode_11_to_17.s
+[ 33% 24056/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_luma_mode_19_to_25.s
+[ 33% 24057/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_3_to_9.s
+[ 33% 24058/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_padding.s
+[ 33% 24059/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_itrans_recon_dc_luma.s
+[ 33% 24060/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_itrans_recon_dc_chroma.s
+[ 33% 24061/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_420p.s
+[ 33% 24062/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_420sp.s
+[ 33% 24063/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_rgba8888.s
+[ 33% 24064/70835] //external/libhevc:libhevcdec clang common/ihevc_quant_tables.c
+[ 33% 24065/70835] //external/libhevc:libhevcdec static link libhevcdec.a
+[ 33% 24066/70835] //external/libhevc:libhevcdec clang common/ihevc_weighted_pred.c
+[ 33% 24067/70835] //external/libhevc:libhevcdec clang common/ihevc_padding.c
+[ 33% 24068/70835] //external/libhevc:libhevcdec clang common/ihevc_deblk_tables.c
+[ 33% 24069/70835] //external/libhevc:libhevcdec clang common/ihevc_inter_pred_filters.c
+[ 33% 24070/70835] //external/libhevc:libhevcdec clang common/ihevc_common_tables.c
+[ 33% 24071/70835] //external/libhevc:libhevcdec clang common/ihevc_cabac_tables.c
+[ 33% 24072/70835] //external/libhevc:libhevcdec clang common/ihevc_deblk_edge_filter.c
+[ 33% 24073/70835] //external/libhevc:libhevcdec clang common/ihevc_mem_fns.c
+[ 33% 24074/70835] //external/libhevc:libhevcdec clang common/ihevc_intra_pred_filters.c
+[ 33% 24075/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_intra_pred_filters.c
+[ 33% 24076/70835] //external/libhevc:libhevcdec clang common/ihevc_trans_tables.c
+[ 33% 24077/70835] //external/libhevc:libhevcdec clang common/ihevc_recon.c
+[ 33% 24078/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon.c
+[ 33% 24079/70835] //external/libhevc:libhevcdec clang common/ihevc_sao.c
+[ 33% 24080/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans.c
+[ 33% 24081/70835] //external/libhevc:libhevcdec clang common/ihevc_iquant_recon.c
+[ 33% 24082/70835] //external/libhevc:libhevcdec clang common/ihevc_iquant_itrans_recon.c
+[ 33% 24083/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_8x8.c
+[ 34% 24084/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon.c
+[ 34% 24085/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_16x16.c
+[ 34% 24086/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_iquant_recon.c
+[ 34% 24087/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_iquant_itrans_recon.c
+[ 34% 24088/70835] //external/libhevc:libhevcdec clang common/ihevc_itrans_recon_32x32.c
+[ 34% 24089/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_recon.c
+[ 34% 24090/70835] //external/libhevc:libhevcdec clang common/ihevc_buf_mgr.c
+[ 34% 24091/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon_8x8.c
+[ 34% 24092/70835] //external/libhevc:libhevcdec clang common/ihevc_disp_mgr.c
+[ 34% 24093/70835] //external/libhevc:libhevcdec clang common/ihevc_dpb_mgr.c
+[ 34% 24094/70835] //external/libhevc:libhevcdec clang common/ithread.c
+[ 34% 24095/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_version.c
+[ 34% 24096/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_decode.c
+[ 34% 24097/70835] //external/libhevc:libhevcdec clang common/ihevc_chroma_itrans_recon_16x16.c
+[ 34% 24098/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_nal.c
+[ 34% 24099/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_bitstream.c
+[ 34% 24100/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_api.c
+[ 34% 24101/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_slice_header.c
+[ 34% 24102/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_residual.c
+[ 34% 24103/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_headers.c
+[ 34% 24104/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_intra_pred_mode_prediction.c
+[ 34% 24105/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_cabac.c
+[ 34% 24106/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_utils.c
+[ 34% 24107/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_parse_slice.c
+[ 34% 24108/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_job_queue.c
+[ 34% 24109/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_process_slice.c
+[ 34% 24110/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_ref_list.c
+[ 34% 24111/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_get_mv.c
+[ 34% 24112/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_mv_pred.c
+[ 34% 24113/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_mv_merge.c
+[ 34% 24114/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_itrans_recon_dc.c
+[ 34% 24115/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_common_tables.c
+[ 34% 24116/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_iquant_itrans_recon_ctb.c
+[ 34% 24117/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_deblk.c
+[ 34% 24118/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_boundary_strength.c
+[ 34% 24119/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_inter_pred.c
+[ 34% 24120/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_ilf_padding.c
+[ 34% 24121/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector.c
+[ 34% 24122/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_fmt_conv.c
+[ 34% 24123/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector_noneon.c
+[ 34% 24124/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_function_selector_a9q.c
+[ 34% 24125/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_ref_substitution_a9q.c
+[ 34% 24126/70835] //external/harfbuzz_ng:libharfbuzz_ng clang++ src/hb-subset.cc
+[ 34% 24127/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_mem_fns.s
+[ 34% 24128/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_32x32.s
+[ 34% 24129/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_bi_default.s
+[ 34% 24130/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_bi.s
+[ 34% 24131/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_uni.s
+[ 34% 24132/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_luma_horz.s
+[ 34% 24133/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_luma_vert.s
+[ 34% 24134/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_weighted_pred_neon_intr.c
+[ 34% 24135/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_chroma_vert.s
+[ 34% 24136/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_band_offset_luma.s
+[ 34% 24137/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_deblk_chroma_horz.s
+[ 34% 24138/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_band_offset_chroma.s
+[ 34% 24139/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class0.s
+[ 34% 24140/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class0_chroma.s
+[ 34% 24141/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class1.s
+[ 34% 24142/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class1_chroma.s
+[ 34% 24143/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class2.s
+[ 34% 24144/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class2_chroma.s
+[ 34% 24145/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class3.s
+[ 34% 24146/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_sao_edge_offset_class3_chroma.s
+[ 34% 24147/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_horz_w16out.s
+[ 34% 24148/70835] //external/libhevc:libhevcdec clang decoder/ihevcd_sao.c
+[ 34% 24149/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_neon_intr.c
+[ 34% 24150/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_horz.s
+[ 34% 24151/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_vert.s
+[ 34% 24152/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_horz.s
+[ 34% 24153/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_horz_w16out.s
+[ 34% 24154/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert.s
+[ 34% 24155/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16inp.s
+[ 34% 24156/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16out.s
+[ 34% 24157/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_vert_w16inp_w16out.s
+[ 34% 24158/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_filters_luma_vert_w16inp.s
+[ 34% 24159/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_vert_w16inp_w16out.s
+[ 34% 24160/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_copy_w16out.s
+[ 34% 24161/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_luma_copy.s
+[ 34% 24162/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_copy.s
+[ 34% 24163/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_inter_pred_chroma_copy_w16out.s
+[ 34% 24164/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_4x4_ttype1.s
+[ 34% 24165/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_4x4.s
+[ 34% 24166/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_8x8.s
+[ 34% 24167/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_itrans_recon_16x16.s
+[ 34% 24168/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_planar.s
+[ 34% 24169/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_dc.s
+[ 34% 24170/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_ver.s
+[ 34% 24171/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_horz.s
+[ 34% 24172/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode2.s
+[ 34% 24173/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_18_34.s
+[ 34% 24174/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_chroma_mode_11_to_17.s
+[ 34% 24175/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_chroma_mode_19_to_25.s
+[ 34% 24176/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_3_to_9.s
+[ 34% 24177/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_chroma_mode_27_to_33.s
+[ 34% 24178/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_planar.s
+[ 34% 24179/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_horz.s
+[ 34% 24180/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode2.s
+[ 34% 24181/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_27_to_33.s
+[ 34% 24182/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_18_34.s
+[ 34% 24183/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_vert.s
+[ 34% 24184/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_dc.s
+[ 34% 24185/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_luma_mode_11_to_17.s
+[ 34% 24186/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_filters_luma_mode_19_to_25.s
+[ 34% 24187/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_intra_pred_luma_mode_3_to_9.s
+[ 34% 24188/70835] //external/libhevc:libhevcdec clang common/arm/ihevc_padding.s
+[ 34% 24189/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_itrans_recon_dc_luma.s
+[ 34% 24190/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_420sp.s
+[ 34% 24191/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_itrans_recon_dc_chroma.s
+[ 34% 24192/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_420p.s
+[ 34% 24193/70835] //external/libhevc:libhevcdec clang decoder/arm/ihevcd_fmt_conv_420sp_to_rgba8888.s
+[ 34% 24194/70835] //external/libhevc:libhevcenc clang common/ihevc_chroma_itrans_recon.c
+[ 34% 24195/70835] //external/libhevc:libhevcdec static link libhevcdec.a
+[ 34% 24196/70835] //external/libhevc:libhevcenc clang common/ihevc_cabac_tables.c
+[ 34% 24197/70835] //external/libhevc:libhevcenc clang common/ihevc_common_tables.c
+[ 34% 24198/70835] //external/libhevc:libhevcenc clang common/ihevc_chroma_itrans_recon_8x8.c
+[ 34% 24199/70835] //external/libhevc:libhevcenc clang common/ihevc_chroma_intra_pred_filters.c
+[ 34% 24200/70835] //external/libhevc:libhevcenc clang common/ihevc_deblk_tables.c
+[ 34% 24201/70835] //external/libhevc:libhevcenc clang common/ihevc_deblk_edge_filter.c
+[ 34% 24202/70835] //external/libhevc:libhevcenc clang common/ihevc_inter_pred_filters.c
+[ 34% 24203/70835] //external/libhevc:libhevcenc clang common/ihevc_hbd_deblk_edge_filter.c
+[ 34% 24204/70835] //external/libhevc:libhevcenc clang common/ihevc_intra_pred_filters.c
+[ 34% 24205/70835] //external/libhevc:libhevcenc clang common/ihevc_chroma_itrans_recon_16x16.c
+[ 34% 24206/70835] //external/libhevc:libhevcenc clang common/ihevc_itrans_recon.c
+[ 34% 24207/70835] //external/libhevc:libhevcenc clang common/ihevc_iquant_recon.c
+[ 34% 24208/70835] //external/libhevc:libhevcenc clang common/ihevc_mem_fns.c
+[ 34% 24209/70835] //external/libhevc:libhevcenc clang common/ihevc_itrans_recon_8x8.c
+[ 34% 24210/70835] //external/libhevc:libhevcenc clang common/ihevc_padding.c
+[ 34% 24211/70835] //external/libhevc:libhevcenc clang common/ihevc_quant_tables.c
+[ 34% 24212/70835] //external/libhevc:libhevcenc clang common/ihevc_itrans_recon_16x16.c
+[ 34% 24213/70835] //external/libhevc:libhevcenc clang common/ihevc_itrans_recon_32x32.c
+[ 34% 24214/70835] //external/libhevc:libhevcenc clang common/ihevc_quant_iquant_ssd.c
+[ 34% 24215/70835] //external/libhevc:libhevcenc clang common/ihevc_trans_tables.c
+[ 34% 24216/70835] //external/libhevc:libhevcenc clang common/ihevc_weighted_pred.c
+[ 34% 24217/70835] //external/libhevc:libhevcenc clang common/ihevc_sao.c
+[ 34% 24218/70835] //external/libhevc:libhevcenc clang encoder/common_rom.c
+[ 34% 24219/70835] //external/libhevc:libhevcenc clang encoder/cbr_buffer_control.c
+[ 34% 24220/70835] //external/libhevc:libhevcenc clang common/ihevc_resi_trans.c
+[ 34% 24221/70835] //external/libhevc:libhevcenc clang encoder/convert_float_to_fix.c
+[ 34% 24222/70835] //external/libhevc:libhevcenc clang encoder/est_sad.c
+[ 34% 24223/70835] //external/libhevc:libhevcenc clang encoder/fixed_point_error_bits.c
+[ 34% 24224/70835] //external/libhevc:libhevcenc clang encoder/frame_info_collector.c
+[ 34% 24225/70835] //external/libhevc:libhevcenc clang encoder/hme_common_utils.c
+[ 34% 24226/70835] //external/libhevc:libhevcenc clang encoder/bit_allocation.c
+[ 34% 24227/70835] //external/libhevc:libhevcenc clang encoder/hme_fullpel.c
+[ 34% 24228/70835] //external/libhevc:libhevcenc clang encoder/hme_function_selector.c
+[ 34% 24229/70835] //external/libhevc:libhevcenc clang encoder/hme_coarse.c
+[ 34% 24230/70835] //external/libhevc:libhevcenc clang encoder/hme_globals.c
+[ 34% 24231/70835] //external/libhevc:libhevcenc clang encoder/hme_search_algo.c
+[ 34% 24232/70835] //external/libhevc:libhevcenc clang encoder/hme_err_compute.c
+[ 34% 24233/70835] //external/libhevc:libhevcenc clang encoder/hme_interface.c
+[ 34% 24234/70835] //external/libhevc:libhevcenc clang encoder/ihevce_bitstream.c
+[ 34% 24235/70835] //external/libhevc:libhevcenc clang encoder/hme_subpel.c
+[ 34% 24236/70835] //external/libhevc:libhevcenc clang encoder/ihevce_bs_compute_ctb.c
+[ 34% 24237/70835] //external/libhevc:libhevcenc clang encoder/ihevce_buffer_que.c
+[ 34% 24238/70835] //external/libhevc:libhevcenc clang encoder/ihevce_cabac.c
+[ 34% 24239/70835] //external/libhevc:libhevcenc clang encoder/ihevce_cabac_rdo.c
+[ 34% 24240/70835] //external/libhevc:libhevcenc clang encoder/ihevce_cabac_cu_pu.c
+[ 34% 24241/70835] //external/libhevc:libhevcenc clang encoder/hme_utils.c
+[ 34% 24242/70835] //external/libhevc:libhevcenc clang encoder/ihevce_chroma_had_satd.c
+[ 34% 24243/70835] //external/libhevc:libhevcenc clang encoder/ihevce_cmn_utils_instr_set_router.c
+[ 34% 24244/70835] //external/libhevc:libhevcenc clang encoder/ihevce_cabac_tu.c
+[ 34% 24245/70835] //external/libhevc:libhevcenc clang encoder/ihevce_coarse_me_pass.c
+[ 34% 24246/70835] //external/libhevc:libhevcenc clang encoder/ihevce_common_utils.c
+[ 34% 24247/70835] //external/libhevc:libhevcenc clang encoder/hme_refine.c
+[ 34% 24248/70835] //external/libhevc:libhevcenc clang encoder/ihevce_deblk.c
+[ 34% 24249/70835] //external/libhevc:libhevcenc clang encoder/ihevce_dep_mngr.c
+[ 34% 24250/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_cu_recursion.c
+[ 34% 24251/70835] //external/libhevc:libhevcenc clang encoder/ihevce_decomp_pre_intra_pass.c
+[ 34% 24252/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_sbh_funcs.c
+[ 34% 24253/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_subpel_gen.c
+[ 34% 24254/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_loop_pass.c
+[ 34% 24255/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_loop_inter_mode_sifter.c
+[ 34% 24256/70835] //external/libhevc:libhevcenc clang encoder/ihevce_entropy_cod.c
+[ 34% 24257/70835] //external/libhevc:libhevcenc clang encoder/ihevce_encode_header.c
+[ 34% 24258/70835] //external/libhevc:libhevcenc clang encoder/ihevce_entropy_interface.c
+[ 34% 24259/70835] //external/libhevc:libhevcenc clang encoder/ihevce_encode_header_sei_vui.c
+[ 34% 24260/70835] //external/libhevc:libhevcenc clang encoder/ihevce_frame_process_utils.c
+[ 34% 24261/70835] //external/libhevc:libhevcenc clang encoder/ihevce_error_check.c
+[ 34% 24262/70835] //external/libhevc:libhevcenc clang encoder/ihevce_function_selector.c
+[ 34% 24263/70835] //external/libhevc:libhevcenc clang encoder/ihevce_enc_loop_utils.c
+[ 34% 24264/70835] //external/libhevc:libhevcenc clang encoder/ihevce_global_tables.c
+[ 34% 24265/70835] //external/libhevc:libhevcenc clang encoder/ihevce_hle_q_func.c
+[ 34% 24266/70835] //external/libhevc:libhevcenc clang encoder/ihevce_had_satd.c
+[ 34% 24267/70835] //external/libhevc:libhevcenc clang encoder/ihevce_ipe_instr_set_router.c
+[ 34% 24268/70835] //external/libhevc:libhevcenc clang encoder/ihevce_inter_pred.c
+[ 34% 24269/70835] //external/libhevc:libhevcenc clang encoder/ihevce_hle_interface.c
+[ 34% 24270/70835] //external/libhevc:libhevcenc clang encoder/ihevce_me_instr_set_router.c
+[ 34% 24271/70835] //external/libhevc:libhevcenc clang encoder/ihevce_ipe_pass.c
+[ 34% 24272/70835] //external/libhevc:libhevcenc clang encoder/ihevce_frame_process.c
+[ 34% 24273/70835] //external/libhevc:libhevcenc clang encoder/ihevce_lap_interface.c
+[ 34% 24274/70835] //external/libhevc:libhevcenc clang encoder/ihevce_me_pass.c
+[ 34% 24275/70835] //external/libhevc:libhevcenc clang encoder/ihevce_multi_thrd_funcs.c
+[ 34% 24276/70835] //external/libhevc:libhevcenc clang encoder/ihevce_nbr_avail.c
+[ 34% 24277/70835] //external/libhevc:libhevcenc clang encoder/ihevce_mv_pred.c
+[ 34% 24278/70835] //external/libhevc:libhevcenc clang encoder/ihevce_mv_pred_merge.c
+[ 34% 24279/70835] //external/libhevc:libhevcenc clang encoder/ihevce_memory_init.c
+[ 34% 24280/70835] //external/libhevc:libhevcenc clang encoder/ihevce_profile.c
+[ 34% 24281/70835] //external/libhevc:libhevcenc clang encoder/ihevce_plugin.c
+[ 34% 24282/70835] //external/libhevc:libhevcenc clang encoder/ihevce_sao.c
+[ 34% 24283/70835] //external/libhevc:libhevcenc clang encoder/ihevce_stasino_helpers.c
+[ 34% 24284/70835] //external/libhevc:libhevcenc clang encoder/ihevce_sub_pic_rc.c
+[ 34% 24285/70835] //external/libhevc:libhevcenc clang encoder/ihevce_sys_api.c
+[ 34% 24286/70835] //external/libhevc:libhevcenc clang encoder/ihevce_trace.c
+[ 34% 24287/70835] //external/libhevc:libhevcenc clang encoder/ihevce_tile_interface.c
+[ 34% 24288/70835] //external/libhevc:libhevcenc clang encoder/init_qp.c
+[ 34% 24289/70835] //external/libhevc:libhevcenc clang encoder/mb_model_based.c
+[ 34% 24290/70835] //external/libhevc:libhevcenc clang encoder/osal.c
+[ 34% 24291/70835] //external/libhevc:libhevcenc clang encoder/ihevce_recur_bracketing.c
+[ 34% 24292/70835] //external/libhevc:libhevcenc clang encoder/osal_error.c
+[ 34% 24293/70835] //external/libhevc:libhevcenc clang encoder/osal_cond_var.c
+[ 34% 24294/70835] //external/libhevc:libhevcenc clang encoder/ihevce_rc_interface.c
+[ 34% 24295/70835] //external/libhevc:libhevcenc clang encoder/osal_mutex.c
+[ 34% 24296/70835] //external/libhevc:libhevcenc clang encoder/ihevce_tu_tree_selector.c
+[ 34% 24297/70835] //external/libhevc:libhevcenc clang encoder/osal_semaphore.c
+[ 34% 24298/70835] //external/libhevc:libhevcenc clang encoder/osal_thread.c
+[ 34% 24299/70835] //external/libhevc:libhevcenc clang encoder/rc_rd_model.c
+[ 34% 24300/70835] //external/libhevc:libhevcenc clang encoder/rc_sad_acc.c
+[ 34% 24301/70835] //external/libhevc:libhevcenc clang encoder/sqrt_interp.c
+[ 34% 24302/70835] //external/libhevc:libhevcenc clang encoder/picture_type.c
+[ 34% 24303/70835] //external/libhevc:libhevcenc clang encoder/rc_rd_model_fix.c
+[ 34% 24304/70835] //external/libhevc:libhevcenc clang encoder/vbr_storage_vbv.c
+[ 34% 24305/70835] //external/libhevc:libhevcenc clang encoder/vbr_str_prms.c
+[ 34% 24306/70835] //external/libhevc:libhevcenc clang encoder/var_q_operator.c
+[ 34% 24307/70835] //external/libhevc:libhevcenc clang encoder/rate_control_api.c
+[ 34% 24308/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_copy_neon.c
+[ 34% 24309/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_coarse_layer_sad_neon.c
+[ 34% 24310/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_hme_utils_neon.c
+[ 34% 24311/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_itrans_recon_neon.c
+[ 34% 24312/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_common_utils_neon.c
+[ 34% 24313/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_had_compute_neon.c
+[ 34% 24314/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_scale_by_2_neon.c
+[ 34% 24315/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_sad_compute_neon.c
+[ 34% 24316/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_me_neon.c
+[ 34% 24317/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_scan_coeffs_neon.c
+[ 34% 24318/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_ssd_and_sad_calculator_neon.c
+[ 34% 24319/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_ssd_calculator_neon.c
+[ 34% 24320/70835] //external/libhevc:libhevcenc clang encoder/arm/ihevce_subpel_neon.c
+[ 34% 24321/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_quant_iquant_ssd_neon_intr.c
+[ 34% 24322/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_resi_trans_neon_32x32.c
+[ 34% 24323/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_resi_trans_neon.c
+[ 34% 24324/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_ref_substitution_a9q.c
+[ 34% 24325/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_deblk_chroma_horz.s
+[ 34% 24326/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_deblk_chroma_vert.s
+[ 34% 24327/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_deblk_luma_horz.s
+[ 34% 24328/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_deblk_luma_vert.s
+[ 34% 24329/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_copy.s
+[ 34% 24330/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_copy_w16out.s
+[ 34% 24331/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_horz.s
+[ 34% 24332/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_horz_w16out.s
+[ 34% 24333/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_weighted_pred_neon_intr.c
+[ 34% 24334/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_vert.s
+[ 34% 24335/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_vert_w16inp_w16out.s
+[ 34% 24336/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_vert_w16inp.s
+[ 34% 24337/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_chroma_vert_w16out.s
+[ 34% 24338/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_filters_luma_horz.s
+[ 34% 24339/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_filters_luma_vert.s
+[ 34% 24340/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_filters_luma_vert_w16inp.s
+[ 34% 24341/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_luma_copy.s
+[ 34% 24342/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_luma_copy_w16out.s
+[ 34% 24343/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_luma_horz_w16out.s
+[ 34% 24344/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_inter_pred_luma_vert_w16inp_w16out.s
+[ 34% 24345/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_dc.s
+[ 34% 24346/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_horz.s
+[ 34% 24347/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_mode2.s
+[ 34% 24348/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_mode_18_34.s
+[ 34% 24349/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_mode_27_to_33.s
+[ 34% 24350/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_mode_3_to_9.s
+[ 34% 24351/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_planar.s
+[ 34% 24352/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_chroma_ver.s
+[ 34% 24353/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_filters_chroma_mode_19_to_25.s
+[ 34% 24354/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_filters_chroma_mode_11_to_17.s
+[ 34% 24355/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_filters_luma_mode_11_to_17.s
+[ 34% 24356/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_filters_luma_mode_19_to_25.s
+[ 34% 24357/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_dc.s
+[ 34% 24358/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_filters_neon_intr.c
+[ 34% 24359/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_horz.s
+[ 34% 24360/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_mode2.s
+[ 34% 24361/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_mode_18_34.s
+[ 34% 24362/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_mode_27_to_33.s
+[ 34% 24363/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_mode_3_to_9.s
+[ 34% 24364/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_planar.s
+[ 34% 24365/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_intra_pred_luma_vert.s
+[ 34% 24366/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_itrans_recon_16x16.s
+[ 34% 24367/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_itrans_recon_4x4.s
+[ 34% 24368/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_itrans_recon_32x32.s
+[ 34% 24369/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_itrans_recon_4x4_ttype1.s
+[ 34% 24370/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_itrans_recon_8x8.s
+[ 34% 24371/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_resi_trans.s
+[ 34% 24372/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_resi_trans_32x32_a9q.s
+[ 34% 24373/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_mem_fns.s
+[ 34% 24374/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_padding.s
+[ 34% 24375/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_band_offset_luma.s
+[ 34% 24376/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_band_offset_chroma.s
+[ 34% 24377/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class0.s
+[ 34% 24378/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class0_chroma.s
+[ 34% 24379/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class1.s
+[ 34% 24380/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class1_chroma.s
+[ 34% 24381/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class2.s
+[ 34% 24382/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class2_chroma.s
+[ 34% 24383/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class3.s
+[ 34% 24384/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_sao_edge_offset_class3_chroma.s
+[ 34% 24385/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_weighted_pred_bi_default.s
+[ 34% 24386/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_weighted_pred_bi.s
+[ 34% 24387/70835] //external/libhevc:libhevcenc clang common/arm/ihevc_weighted_pred_uni.s
+[ 34% 24388/70835] //external/libhevc:libhevcenc static link libhevcenc.a
+[ 34% 24389/70835] //system/tools/hidl:libhidl-gen clang++ Annotation.cpp [linux_glibc]
+[ 34% 24390/70835] //frameworks/base/cmds/hid/jni:libhidcommand_jni clang++ com_android_commands_hid_Device.cpp
+[ 34% 24391/70835] //system/tools/hidl:libhidl-gen clang++ ArrayType.cpp [linux_glibc]
+[ 34% 24392/70835] //system/tools/hidl:libhidl-gen clang++ DeathRecipientType.cpp [linux_glibc]
+[ 34% 24393/70835] //system/tools/hidl:libhidl-gen clang++ DocComment.cpp [linux_glibc]
+[ 34% 24394/70835] //system/tools/hidl:libhidl-gen clang++ ConstantExpression.cpp [linux_glibc]
+[ 34% 24395/70835] //system/tools/hidl:libhidl-gen clang++ FmqType.cpp [linux_glibc]
+[ 34% 24396/70835] //system/tools/hidl:libhidl-gen clang++ HandleType.cpp [linux_glibc]
+[ 34% 24397/70835] //system/tools/hidl:libhidl-gen clang++ HidlTypeAssertion.cpp [linux_glibc]
+[ 34% 24398/70835] //system/tools/hidl:libhidl-gen clang++ Location.cpp [linux_glibc]
+[ 34% 24399/70835] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc]
+[ 34% 24400/70835] //system/tools/hidl:libhidl-gen clang++ EnumType.cpp [linux_glibc]
+[ 34% 24401/70835] //system/tools/hidl:libhidl-gen clang++ NamedType.cpp [linux_glibc]
+[ 34% 24402/70835] //system/tools/hidl:libhidl-gen clang++ Method.cpp [linux_glibc]
+[ 34% 24403/70835] //system/tools/hidl:libhidl-gen clang++ PointerType.cpp [linux_glibc]
+[ 34% 24404/70835] //system/tools/hidl:libhidl-gen clang++ ScalarType.cpp [linux_glibc]
+[ 34% 24405/70835] //system/tools/hidl:libhidl-gen clang++ StringType.cpp [linux_glibc]
+[ 34% 24406/70835] //system/tools/hidl:libhidl-gen clang++ Scope.cpp [linux_glibc]
+[ 34% 24407/70835] //system/tools/hidl:libhidl-gen clang++ TypeDef.cpp [linux_glibc]
+[ 34% 24408/70835] //system/tools/hidl:libhidl-gen clang++ CompoundType.cpp [linux_glibc]
+[ 34% 24409/70835] //system/tools/hidl:libhidl-gen-ast lex hidl-gen_l.ll [linux_glibc]
+[ 34% 24410/70835] //system/tools/hidl:libhidl-gen-ast write yacc.sbox.textproto [linux_glibc]
+[ 34% 24411/70835] //system/tools/hidl:libhidl-gen clang++ Type.cpp [linux_glibc]
+[ 34% 24412/70835] //system/tools/hidl:libhidl-gen clang++ VectorType.cpp [linux_glibc]
+[ 34% 24413/70835] //system/tools/hidl:libhidl-gen clang++ Interface.cpp [linux_glibc]
+[ 34% 24414/70835] //system/tools/hidl:libhidl-gen static link libhidl-gen.a [linux_glibc]
+[ 34% 24415/70835] //system/tools/hidl/host_utils:libhidl-gen-host-utils clang++ Formatter.cpp [linux_glibc]
+[ 34% 24416/70835] //system/tools/hidl/host_utils:libhidl-gen-host-utils clang++ StringHelper.cpp [linux_glibc]
+[ 34% 24417/70835] //system/tools/hidl/host_utils:libhidl-gen-host-utils static link libhidl-gen-host-utils.a [linux_glibc]
+[ 34% 24418/70835] //system/tools/hidl/hashing:libhidl-gen-hash clang++ Hash.cpp [linux_glibc]
+[ 34% 24419/70835] //system/tools/hidl/hashing:libhidl-gen-hash static link libhidl-gen-hash.a [linux_glibc]
+[ 34% 24420/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp
+[ 34% 24421/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp
+[ 34% 24422/70835] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a
+[ 34% 24423/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp
+[ 34% 24424/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp [linux_glibc]
+[ 34% 24425/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FQName.cpp
+[ 34% 24426/70835] //system/tools/hidl/utils:libhidl-gen-utils clang++ FqInstance.cpp [linux_glibc]
+[ 34% 24427/70835] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [linux_glibc]
+[ 34% 24428/70835] //system/tools/hidl/hashing:libhidl-gen-hash clang++ Hash.cpp
+[ 34% 24429/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp
+[ 34% 24430/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp
+[ 34% 24431/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp
+[ 34% 24432/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp
+[ 34% 24433/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp
+[ 34% 24434/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp
+[ 34% 24435/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp
+[ 34% 24436/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp
+[ 34% 24437/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp
+[ 34% 24438/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp
+[ 34% 24439/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp
+[ 34% 24440/70835] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a
+[ 34% 24441/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp [apex29]
+[ 34% 24442/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp [apex29]
+[ 34% 24443/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp [apex29]
+[ 34% 24444/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp [apex29]
+[ 34% 24445/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp [apex29]
+[ 34% 24446/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp [apex29]
+[ 34% 24447/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp [apex29]
+[ 34% 24448/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp [apex29]
+[ 34% 24449/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp [apex29]
+[ 34% 24450/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp [apex29]
+[ 34% 24451/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp [apex29]
+[ 34% 24452/70835] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a [apex29]
+[ 34% 24453/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp [apex29]
+[ 34% 24454/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp [apex29]
+[ 34% 24455/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp [apex29]
+[ 34% 24456/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp [apex29]
+[ 34% 24457/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp [apex29]
+[ 34% 24458/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp [apex29]
+[ 34% 24459/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp [apex29]
+[ 34% 24460/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp [apex29]
+[ 34% 24461/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp [apex29]
+[ 34% 24462/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp [apex29]
+[ 34% 24463/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp [apex29]
+[ 34% 24464/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp
+[ 34% 24465/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp
+[ 34% 24466/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp
+[ 34% 24467/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp
+[ 34% 24468/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp
+[ 34% 24469/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp
+[ 34% 24470/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp
+[ 34% 24471/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp
+[ 34% 24472/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp
+[ 34% 24473/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp
+[ 34% 24474/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp
+[ 34% 24475/70835] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a
+[ 34% 24476/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp
+[ 34% 24477/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Binder.cpp
+[ 34% 24478/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp
+[ 34% 24479/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp
+[ 34% 24480/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp
+[ 34% 24481/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ ProcessState.cpp
+[ 34% 24482/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ IPCThreadState.cpp
+[ 34% 24483/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Utils.cpp
+[ 34% 24484/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Parcel.cpp
+[ 34% 24485/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ Static.cpp
+[ 34% 24486/70835] //system/libhwbinder:libhwbinder-impl-internal clang++ TextOutput.cpp
+[ 34% 24487/70835] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a
+[ 34% 24488/70835] //system/libhidl/minijail:libhwminijail clang++ HardwareMinijail.cpp
+[ 34% 24489/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ JniConstants.cpp [apex10000]
+[ 34% 24490/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ IcuUtilities.cpp [apex10000]
+[ 34% 24491/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ Register.cpp [apex10000]
+[ 34% 24492/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ MatcherState.cpp [apex10000]
+[ 34% 24493/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_i18n_util_Log.cpp [apex10000]
+[ 34% 24494/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_i18n_timezone_internal_Memory.cpp [apex10000]
+[ 34% 24495/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_charset_NativeConverter.cpp [apex10000]
+[ 34% 24496/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_text_TimeZoneNamesNative.cpp [apex10000]
+[ 34% 24497/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_util_CaseMapperNative.cpp [apex10000]
+[ 34% 24498/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_util_ICU4CMetadata.cpp [apex10000]
+[ 34% 24499/70835] //external/icu/libicu:libicu_ndk_headers install uconfig_local.h
+[ 34% 24500/70835] //external/icu/libicu:libicu_ndk_headers install char16ptr.h
+[ 34% 24501/70835] //external/icu/libicu:libicu_ndk_headers install platform.h
+[ 34% 24502/70835] //external/icu/libicu:libicu_ndk_headers install ptypes.h
+[ 34% 24503/70835] //external/icu/libicu:libicu_ndk_headers install putil.h
+[ 34% 24504/70835] //external/icu/libicu:libicu_ndk_headers install stringoptions.h
+[ 34% 24505/70835] //external/icu/libicu:libicu_ndk_headers install ubidi.h
+[ 34% 24506/70835] //external/icu/libicu:libicu_ndk_headers install ubrk.h
+[ 34% 24507/70835] //external/icu/libicu:libicu_ndk_headers install uchar.h
+[ 34% 24508/70835] //external/icu/libicu:libicu_ndk_headers install uconfig.h
+[ 34% 24509/70835] //external/icu/libicu:libicu_ndk_headers install ucpmap.h
+[ 34% 24510/70835] //external/icu/libicu:libicu_ndk_headers install udisplaycontext.h
+[ 34% 24511/70835] //external/icu/libicu:libicu_ndk_headers install uenum.h
+[ 34% 24512/70835] //external/icu/libicu:libicu_ndk_headers install uldnames.h
+[ 34% 24513/70835] //external/icu/libicu:libicu_ndk_headers install uloc.h
+[ 34% 24514/70835] //external/icu/libicu:libicu_ndk_headers install ulocdata.h
+[ 34% 24515/70835] //external/icu/libicu:libicu_ndk_headers install umachine.h
+[ 34% 24516/70835] //external/icu/libicu:libicu_ndk_headers install unorm2.h
+[ 34% 24517/70835] //external/icu/libicu:libicu_ndk_headers install urename.h
+[ 34% 24518/70835] //external/icu/libicu:libicu_ndk_headers install uscript.h
+[ 34% 24519/70835] //external/icu/libicu:libicu_ndk_headers install ustring.h
+[ 34% 24520/70835] //external/icu/libicu:libicu_ndk_headers install utext.h
+[ 34% 24521/70835] //external/icu/libicu:libicu_ndk_headers install utf.h
+[ 34% 24522/70835] //external/icu/libicu:libicu_ndk_headers install utf16.h
+[ 34% 24523/70835] //external/icu/libicu:libicu_ndk_headers install utf8.h
+[ 34% 24524/70835] //external/icu/libicu:libicu_ndk_headers install utf_old.h
+[ 34% 24525/70835] //external/icu/libicu:libicu_ndk_headers install utypes.h
+[ 34% 24526/70835] //external/icu/libicu:libicu_ndk_headers install uvernum.h
+[ 34% 24527/70835] //external/icu/libicu:libicu_ndk_headers install uversion.h
+[ 34% 24528/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_util_regex_MatcherNative.cpp [apex10000]
+[ 34% 24529/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_util_LocaleNative.cpp [apex10000]
+[ 34% 24530/70835] //external/icu/libicu/src:libicu_static clang++ shim.cpp [apex10000]
+[ 34% 24531/70835] //external/icu/libicu/src:libicu_static static link libicu_static.a [apex10000]
+[ 34% 24532/70835] //external/icu/android_icu4j/libcore_bridge/src/native:libicu_jni clang++ com_android_icu_util_regex_PatternNative.cpp [apex10000]
+[ 34% 24533/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ anytrans.cpp
+[ 34% 24534/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ basictz.cpp
+[ 34% 24535/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ astro.cpp
+[ 34% 24536/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ alphaindex.cpp
+[ 34% 24537/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ bocsu.cpp
+[ 34% 24538/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ brktrans.cpp
+[ 34% 24539/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ buddhcal.cpp
+[ 34% 24540/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ casetrn.cpp
+[ 34% 24541/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ cecal.cpp
+[ 34% 24542/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ chnsecal.cpp
+[ 34% 24543/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ choicfmt.cpp
+[ 34% 24544/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collation.cpp
+[ 34% 24545/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ coleitr.cpp
+[ 34% 24546/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ calendar.cpp
+[ 34% 24547/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ coll.cpp
+[ 34% 24548/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationcompare.cpp
+[ 34% 24549/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdata.cpp
+[ 34% 24550/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationbuilder.cpp
+[ 34% 24551/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatareader.cpp
+[ 34% 24552/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatawriter.cpp
+[ 34% 24553/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationfcd.cpp
+[ 34% 24554/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationdatabuilder.cpp
+[ 34% 24555/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationfastlatin.cpp
+[ 34% 24556/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationfastlatinbuilder.cpp
+[ 34% 24557/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationrootelements.cpp
+[ 34% 24558/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationroot.cpp
+[ 34% 24559/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationiterator.cpp
+[ 34% 24560/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationkeys.cpp
+[ 34% 24561/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationsettings.cpp
+[ 34% 24562/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationsets.cpp
+[ 34% 24563/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationtailoring.cpp
+[ 34% 24564/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationruleparser.cpp
+[ 34% 24565/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ collationweights.cpp
+[ 34% 24566/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ coptccal.cpp
+[ 34% 24567/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ compactdecimalformat.cpp
+[ 34% 24568/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ cpdtrans.cpp
+[ 34% 24569/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csrecog.cpp
+[ 34% 24570/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csmatch.cpp
+[ 34% 24571/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csr2022.cpp
+[ 34% 24572/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csrmbcs.cpp
+[ 34% 24573/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csdetect.cpp
+[ 34% 24574/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csrucode.cpp
+[ 34% 24575/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csrutf8.cpp
+[ 34% 24576/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ csrsbcs.cpp
+[ 34% 24577/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ curramt.cpp
+[ 34% 24578/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ currfmt.cpp
+[ 34% 24579/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ currunit.cpp
+[ 34% 24580/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ currpinf.cpp
+[ 34% 24581/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dangical.cpp
+[ 34% 24582/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ decContext.cpp
+[ 34% 24583/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ datefmt.cpp
+[ 34% 24584/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dayperiodrules.cpp
+[ 34% 24585/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dcfmtsym.cpp
+[ 34% 24586/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-bignum-dtoa.cpp
+[ 34% 24587/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-cached-powers.cpp
+[ 34% 24588/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-double-to-string.cpp
+[ 34% 24589/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-bignum.cpp
+[ 34% 24590/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-fast-dtoa.cpp
+[ 34% 24591/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-strtod.cpp
+[ 34% 24592/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ decimfmt.cpp
+[ 34% 24593/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-string-to-double.cpp
+[ 34% 24594/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ decNumber.cpp
+[ 34% 24595/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dtitvinf.cpp
+[ 34% 24596/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dtrule.cpp
+[ 34% 24597/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dtitvfmt.cpp
+[ 34% 24598/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ erarules.cpp
+[ 34% 24599/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ esctrn.cpp
+[ 34% 24600/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ ethpccal.cpp
+[ 34% 24601/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dtfmtsym.cpp
+[ 34% 24602/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ fmtable_cnv.cpp
+[ 34% 24603/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ dtptngen.cpp
+[ 34% 24604/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ format.cpp
+[ 34% 24605/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ fmtable.cpp
+[ 34% 24606/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ formattedval_iterimpl.cpp
+[ 34% 24607/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ formatted_string_builder.cpp
+[ 34% 24608/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ formattedvalue.cpp
+[ 34% 24609/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ fpositer.cpp
+[ 34% 24610/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ formattedval_sbimpl.cpp
+[ 34% 24611/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ fphdlimp.cpp
+[ 34% 24612/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ funcrepl.cpp
+[ 34% 24613/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ gregoimp.cpp
+[ 34% 24614/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ gender.cpp
+[ 34% 24615/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ gregocal.cpp
+[ 34% 24616/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ inputext.cpp
+[ 34% 24617/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ hebrwcal.cpp
+[ 34% 24618/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ indiancal.cpp
+[ 34% 24619/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ islamcal.cpp
+[ 34% 24620/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ japancal.cpp
+[ 34% 24621/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ listformatter.cpp
+[ 34% 24622/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ measfmt.cpp
+[ 34% 24623/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ measure.cpp
+[ 34% 24624/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ measunit_extra.cpp
+[ 34% 24625/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ measunit.cpp
+[ 34% 24626/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ name2uni.cpp
+[ 34% 24627/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ nfrs.cpp
+[ 34% 24628/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ nfrule.cpp
+[ 34% 24629/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ nortrans.cpp
+[ 34% 24630/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ msgfmt.cpp
+[ 34% 24631/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ nfsubs.cpp
+[ 34% 24632/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ nultrans.cpp
+[ 34% 24633/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_affixutils.cpp
+[ 34% 24634/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_asformat.cpp
+[ 34% 24635/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_capi.cpp
+[ 34% 24636/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_compact.cpp
+[ 34% 24637/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_currencysymbols.cpp
+[ 34% 24638/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_decimfmtprops.cpp
+[ 34% 24639/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_decimalquantity.cpp
+[ 34% 24640/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_grouping.cpp
+[ 34% 24641/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_formatimpl.cpp
+[ 34% 24642/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_integerwidth.cpp
+[ 34% 24643/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_fluent.cpp
+[ 34% 24644/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_longnames.cpp
+[ 34% 24645/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_mapper.cpp
+[ 34% 24646/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_multiplier.cpp
+[ 34% 24647/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_modifiers.cpp
+[ 34% 24648/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_notation.cpp
+[ 34% 24649/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_padding.cpp
+[ 34% 24650/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_output.cpp
+[ 34% 24651/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_patternmodifier.cpp
+[ 34% 24652/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_rounding.cpp
+[ 34% 24653/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_scientific.cpp
+[ 34% 24654/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_patternstring.cpp
+[ 34% 24655/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_symbolswrapper.cpp
+[ 34% 24656/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_skeletons.cpp
+[ 34% 24657/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_utils.cpp
+[ 34% 24658/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ number_usageprefs.cpp
+[ 34% 24659/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_compositions.cpp
+[ 34% 24660/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_currency.cpp
+[ 34% 24661/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numfmt.cpp
+[ 34% 24662/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_affixes.cpp
+[ 34% 24663/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_decimal.cpp
+[ 34% 24664/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_scientific.cpp
+[ 34% 24665/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_parsednumber.cpp
+[ 34% 24666/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_impl.cpp
+[ 34% 24667/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_symbols.cpp
+[ 34% 24668/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_validators.cpp
+[ 34% 24669/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_capi.cpp
+[ 34% 24670/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numsys.cpp
+[ 34% 24671/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_fluent.cpp
+[ 34% 24672/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_impl.cpp
+[ 34% 24673/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ olsontz.cpp
+[ 34% 24674/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ persncal.cpp
+[ 34% 24675/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ pluralranges.cpp
+[ 34% 24676/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ quant.cpp
+[ 34% 24677/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ plurfmt.cpp
+[ 34% 24678/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ quantityformatter.cpp
+[ 34% 24679/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt.cpp
+[ 34% 24680/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_data.cpp
+[ 34% 24681/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ plurrule.cpp
+[ 34% 24682/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbnf.cpp
+[ 34% 24683/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_rule.cpp
+[ 34% 24684/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_pars.cpp
+[ 34% 24685/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbt_set.cpp
+[ 34% 24686/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ rbtz.cpp
+[ 34% 24687/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ regeximp.cpp
+[ 34% 24688/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ regexst.cpp
+[ 34% 24689/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ regextxt.cpp
+[ 34% 24690/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ region.cpp
+[ 34% 24691/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ regexcmp.cpp
+[ 34% 24692/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ reldtfmt.cpp
+[ 34% 24693/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ remtrans.cpp
+[ 34% 24694/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ reldatefmt.cpp
+[ 34% 24695/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ repattrn.cpp
+[ 34% 24696/70835] //external/icu/icu4c/source/i18n:libicui18n clang++ scientificnumberformatter.cpp
+== STATS 16:03:09Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   68G   78G  47% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        2879        5758          49        7350       12791
+Mem:           15988        2925        5161          49        7901       12745
 Swap:              0           0           0
