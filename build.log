@@ -43909,9 +43909,602 @@ frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warn
 [ 55% 39482/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/face.pb.cc
 [ 55% 39483/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/fingerprint.pb.cc
 [ 55% 39484/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/intentresolver.pb.cc
-== STATS 16:51:42Z
+[ 55% 39485/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/notificationhistory.pb.cc
+[ 55% 39486/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/peopleservice.pb.cc
+[ 55% 39487/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powerstatsservice.pb.cc
+[ 55% 39488/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powermanagerservice.pb.cc
+[ 55% 39489/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/activitymanagerservice.pb.cc
+[ 55% 39490/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/statlogger.pb.cc
+[ 55% 39491/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/surfaceanimator.pb.cc
+[ 55% 39492/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/syncstorageengine.pb.cc
+[ 55% 39493/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice.pb.cc
+[ 55% 39494/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowcontainerthumbnail.pb.cc
+[ 55% 39495/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice_v2.pb.cc
+[ 55% 39496/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/jobscheduler.pb.cc
+[ 55% 39497/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagertrace.pb.cc
+[ 55% 39498/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/wirelesschargerdetector.pb.cc
+[ 55% 39499/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/inputmethod/inputmethodmanagerservice.pb.cc
+[ 55% 39500/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/location/context_hub.pb.cc
+[ 55% 39501/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/alarm/alarmmanagerservice.pb.cc
+[ 55% 39502/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/vibrator/vibratormanagerservice.pb.cc
+[ 55% 39503/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/adb.pb.cc
+[ 55% 39504/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/appwidget.pb.cc
+[ 55% 39505/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/battery.pb.cc
+[ 55% 39506/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/batterystats.pb.cc
+[ 55% 39507/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagerservice.pb.cc
+[ 55% 39508/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/dropbox.pb.cc
+[ 55% 39509/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/diskstats.pb.cc
+[ 55% 39510/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/graphicsstats.pb.cc
+[ 55% 39511/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/network_watchlist.pb.cc
+[ 55% 39512/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/netstats.pb.cc
+[ 55% 39513/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/package.pb.cc
+[ 55% 39514/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/notification.pb.cc
+[ 55% 39515/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/restricted_image.pb.cc
+[ 55% 39516/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/print.pb.cc
+[ 55% 39517/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/runtime.pb.cc
+[ 55% 39518/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/procstats.pb.cc
+[ 55% 39519/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/common.pb.cc
+[ 55% 39520/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/event_log_tags.pb.cc
+[ 55% 39521/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/sensor_service.pb.cc
+[ 55% 39522/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/log.pb.cc
+[ 55% 39523/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/quotatracker.pb.cc
+[ 55% 39524/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/display.pb.cc
+[ 55% 39525/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/textdump.pb.cc
+[ 55% 39526/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displaycutout.pb.cc
+[ 55% 39527/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imefocuscontroller.pb.cc
+[ 55% 39528/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displayinfo.pb.cc
+[ 55% 39529/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsanimationcontrolimpl.pb.cc
+[ 55% 39530/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imeinsetssourceconsumer.pb.cc
+[ 55% 39531/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/usb.pb.cc
+[ 55% 39532/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetscontroller.pb.cc
+[ 55% 39533/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssource.pb.cc
+[ 55% 39534/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourceconsumer.pb.cc
+[ 55% 39535/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourcecontrol.pb.cc
+[ 55% 39536/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsstate.pb.cc
+[ 55% 39537/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surface.pb.cc
+[ 55% 39538/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/remote_animation_target.pb.cc
+[ 55% 39539/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surfacecontrol.pb.cc
+[ 55% 39540/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/viewrootimpl.pb.cc
+[ 55% 39541/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/editorinfo.pb.cc
+[ 55% 39542/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/windowlayoutparams.pb.cc
+[ 55% 39543/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodmanager.pb.cc
+[ 55% 39544/70835] //frameworks/base:libplatformprotos protoc enums/app/enums.proto [linux_glibc]
+[ 55% 39545/70835] //frameworks/base:libplatformprotos protoc enums/app/media_output_enum.proto [linux_glibc]
+[ 55% 39546/70835] //frameworks/base:libplatformprotos protoc enums/app/settings_enums.proto [linux_glibc]
+[ 55% 39547/70835] //frameworks/base:libplatformprotos protoc enums/app/tvsettings_enums.proto [linux_glibc]
+[ 55% 39548/70835] //frameworks/base:libplatformprotos protoc enums/app/job/enums.proto [linux_glibc]
+[ 55% 39549/70835] //frameworks/base:libplatformprotos protoc enums/bluetooth/enums.proto [linux_glibc]
+[ 55% 39550/70835] //frameworks/base:libplatformprotos protoc enums/bluetooth/a2dp/enums.proto [linux_glibc]
+[ 55% 39551/70835] //frameworks/base:libplatformprotos protoc enums/bluetooth/hci/enums.proto [linux_glibc]
+[ 55% 39552/70835] //frameworks/base:libplatformprotos protoc enums/bluetooth/hfp/enums.proto [linux_glibc]
+[ 55% 39553/70835] //frameworks/base:libplatformprotos protoc enums/bluetooth/smp/enums.proto [linux_glibc]
+[ 55% 39554/70835] //frameworks/base:libplatformprotos protoc enums/debug/enums.proto [linux_glibc]
+[ 55% 39555/70835] //frameworks/base:libplatformprotos protoc enums/hardware/biometrics/enums.proto [linux_glibc]
+[ 55% 39556/70835] //frameworks/base:libplatformprotos protoc enums/hardware/sensor/assist/enums.proto [linux_glibc]
+[ 55% 39557/70835] //frameworks/base:libplatformprotos protoc enums/net/enums.proto [linux_glibc]
+[ 55% 39558/70835] //frameworks/base:libplatformprotos protoc enums/os/enums.proto [linux_glibc]
+[ 55% 39559/70835] //frameworks/base:libplatformprotos protoc enums/server/enums.proto [linux_glibc]
+[ 55% 39560/70835] //frameworks/base:libplatformprotos protoc enums/server/connectivity/data_stall_event.proto [linux_glibc]
+[ 55% 39561/70835] //frameworks/base:libplatformprotos protoc enums/server/job/enums.proto [linux_glibc]
+[ 55% 39562/70835] //frameworks/base:libplatformprotos protoc enums/server/location/enums.proto [linux_glibc]
+[ 55% 39563/70835] //frameworks/base:libplatformprotos protoc enums/service/enums.proto [linux_glibc]
+[ 55% 39564/70835] //frameworks/base:libplatformprotos protoc enums/service/procstats_enum.proto [linux_glibc]
+[ 55% 39565/70835] //frameworks/base:libplatformprotos protoc enums/stats/enums.proto [linux_glibc]
+[ 55% 39566/70835] //frameworks/base:libplatformprotos protoc enums/stats/accessibility/accessibility_enums.proto [linux_glibc]
+[ 55% 39567/70835] //frameworks/base:libplatformprotos protoc enums/stats/connectivity/network_stack.proto [linux_glibc]
+[ 55% 39568/70835] //frameworks/base:libplatformprotos protoc enums/stats/connectivity/tethering.proto [linux_glibc]
+[ 55% 39569/70835] //frameworks/base:libplatformprotos protoc enums/stats/devicepolicy/device_policy.proto [linux_glibc]
+[ 55% 39570/70835] //frameworks/base:libplatformprotos protoc enums/stats/devicepolicy/device_policy_enums.proto [linux_glibc]
+[ 55% 39571/70835] //frameworks/base:libplatformprotos protoc enums/stats/dnsresolver/dns_resolver.proto [linux_glibc]
+[ 55% 39572/70835] //frameworks/base:libplatformprotos protoc enums/stats/docsui/docsui_enums.proto [linux_glibc]
+[ 55% 39573/70835] //frameworks/base:libplatformprotos protoc enums/stats/hdmi/enums.proto [linux_glibc]
+[ 55% 39574/70835] //frameworks/base:libplatformprotos protoc enums/stats/intelligence/enums.proto [linux_glibc]
+[ 55% 39575/70835] //frameworks/base:libplatformprotos protoc enums/stats/launcher/launcher.proto [linux_glibc]
+[ 55% 39576/70835] //frameworks/base:libplatformprotos protoc enums/stats/location/location_enums.proto [linux_glibc]
+[ 55% 39577/70835] //frameworks/base:libplatformprotos protoc enums/stats/mediametrics/mediametrics.proto [linux_glibc]
+[ 55% 39578/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputconnection.pb.cc
+[ 55% 39579/70835] //frameworks/base:libplatformprotos protoc enums/stats/mediaprovider/mediaprovider_enums.proto [linux_glibc]
+[ 55% 39580/70835] //frameworks/base:libplatformprotos protoc enums/stats/otaupdate/updateengine_enums.proto [linux_glibc]
+[ 55% 39581/70835] //frameworks/base:libplatformprotos protoc enums/stats/storage/storage_enums.proto [linux_glibc]
+[ 55% 39582/70835] //frameworks/base:libplatformprotos protoc enums/stats/style/style_enums.proto [linux_glibc]
+[ 55% 39583/70835] //frameworks/base:libplatformprotos protoc enums/stats/sysui/notification_enums.proto [linux_glibc]
+[ 55% 39584/70835] //frameworks/base:libplatformprotos protoc enums/stats/textclassifier/textclassifier_enums.proto [linux_glibc]
+[ 55% 39585/70835] //frameworks/base:libplatformprotos protoc enums/stats/tls/enums.proto [linux_glibc]
+[ 55% 39586/70835] //frameworks/base:libplatformprotos protoc enums/stats/tv/tif_enums.proto [linux_glibc]
+[ 55% 39587/70835] //frameworks/base:libplatformprotos protoc enums/stats/wm/enums.proto [linux_glibc]
+[ 55% 39588/70835] //frameworks/base:libplatformprotos protoc enums/system/security/keystore2/enums.proto [linux_glibc]
+[ 55% 39589/70835] //frameworks/base:libplatformprotos protoc enums/telecomm/enums.proto [linux_glibc]
+[ 55% 39590/70835] //frameworks/base:libplatformprotos protoc enums/telephony/enums.proto [linux_glibc]
+[ 55% 39591/70835] //frameworks/base:libplatformprotos protoc enums/view/enums.proto [linux_glibc]
+[ 55% 39592/70835] //frameworks/base:libplatformprotos protoc enums/wifi/enums.proto [linux_glibc]
+[ 55% 39593/70835] //frameworks/base:libplatformprotos protoc core/proto/android/privacy.proto [linux_glibc]
+[ 55% 39594/70835] //frameworks/base:libplatformprotos protoc core/proto/android/section.proto [linux_glibc]
+[ 55% 39595/70835] //frameworks/base:libplatformprotos protoc message/mediametrics_message.proto [linux_glibc]
+[ 55% 39596/70835] //frameworks/base:libplatformprotos protoc core/proto/android/typedef.proto [linux_glibc]
+[ 55% 39597/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/activitymanager.proto [linux_glibc]
+[ 55% 39598/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/alarmmanager.proto [linux_glibc]
+[ 55% 39599/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/location_time_zone_manager.proto [linux_glibc]
+[ 55% 39600/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/appexitinfo.proto [linux_glibc]
+[ 55% 39601/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification.proto [linux_glibc]
+[ 55% 39602/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification_channel.proto [linux_glibc]
+[ 55% 39603/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/notification_channel_group.proto [linux_glibc]
+[ 55% 39604/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/notificationmanager.proto [linux_glibc]
+[ 55% 39605/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/pendingintent.proto [linux_glibc]
+[ 55% 39606/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/profilerinfo.proto [linux_glibc]
+[ 55% 39607/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/statusbarmanager.proto [linux_glibc]
+[ 55% 39608/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/time_zone_detector.proto [linux_glibc]
+[ 55% 39609/70835] //frameworks/base:libplatformprotos protoc core/proto/android/app/window_configuration.proto [linux_glibc]
+[ 55% 39610/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/activityinfo.proto [linux_glibc]
+[ 55% 39611/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/clipdata.proto [linux_glibc]
+[ 55% 39612/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/component_name.proto [linux_glibc]
+[ 55% 39613/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/clipdescription.proto [linux_glibc]
+[ 55% 39614/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/featureinfo.proto [linux_glibc]
+[ 55% 39615/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/configuration.proto [linux_glibc]
+[ 55% 39616/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/locale.proto [linux_glibc]
+[ 55% 39617/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/intent.proto [linux_glibc]
+[ 55% 39618/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/locusid.proto [linux_glibc]
+[ 55% 39619/70835] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/pixelformat.proto [linux_glibc]
+[ 55% 39620/70835] //frameworks/base:libplatformprotos protoc core/proto/android/content/package_item_info.proto [linux_glibc]
+[ 55% 39621/70835] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/point.proto [linux_glibc]
+[ 55% 39622/70835] //frameworks/base:libplatformprotos clang++ proto/packages/modules/Permission/service/proto/com/android/role/roleservice.pb.cc
+[ 55% 39623/70835] //frameworks/base:libplatformprotos protoc core/proto/android/graphics/rect.proto [linux_glibc]
+[ 55% 39624/70835] //frameworks/base:libplatformprotos protoc core/proto/android/hardware/sensorprivacy.proto [linux_glibc]
+[ 55% 39625/70835] //frameworks/base:libplatformprotos protoc core/proto/android/hardware/location/context_hub_info.proto [linux_glibc]
+[ 55% 39626/70835] //frameworks/base:libplatformprotos protoc core/proto/android/inputmethodservice/inputmethodservice.proto [linux_glibc]
+[ 55% 39627/70835] //frameworks/base:libplatformprotos protoc core/proto/android/inputmethodservice/softinputwindow.proto [linux_glibc]
+[ 55% 39628/70835] //frameworks/base:libplatformprotos protoc core/proto/android/internal/binder_latency.proto [linux_glibc]
+[ 55% 39629/70835] //frameworks/base:libplatformprotos protoc core/proto/android/internal/processstats.proto [linux_glibc]
+[ 55% 39630/70835] //frameworks/base:libplatformprotos protoc core/proto/android/internal/locallog.proto [linux_glibc]
+[ 55% 39631/70835] //frameworks/base:libplatformprotos protoc core/proto/android/internal/powerprofile.proto [linux_glibc]
+[ 55% 39632/70835] //frameworks/base:libplatformprotos protoc core/proto/android/internal/protolog.proto [linux_glibc]
+[ 55% 39633/70835] //frameworks/base:libplatformprotos protoc core/proto/android/net/network.proto [linux_glibc]
+[ 55% 39634/70835] //frameworks/base:libplatformprotos protoc core/proto/android/media/audioattributes.proto [linux_glibc]
+[ 55% 39635/70835] //frameworks/base:libplatformprotos protoc core/proto/android/net/networkcapabilities.proto [linux_glibc]
+[ 55% 39636/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/aid_group.proto [linux_glibc]
+[ 55% 39637/70835] //frameworks/base:libplatformprotos protoc core/proto/android/net/networkrequest.proto [linux_glibc]
+[ 55% 39638/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/apdu_service_info.proto [linux_glibc]
+[ 55% 39639/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/ndef.proto [linux_glibc]
+[ 55% 39640/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/card_emulation.proto [linux_glibc]
+[ 55% 39641/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/nfc_fservice_info.proto [linux_glibc]
+[ 55% 39642/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/backtrace.proto [linux_glibc]
+[ 55% 39643/70835] //frameworks/base:libplatformprotos protoc core/proto/android/nfc/nfc_service.proto [linux_glibc]
+[ 55% 39644/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/batterytype.proto [linux_glibc]
+[ 55% 39645/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/batteryusagestats.proto [linux_glibc]
+frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
+[ 55% 39646/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/bundle.proto [linux_glibc]
+[ 55% 39647/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpu_usage.proto [linux_glibc]
+[ 55% 39648/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpufreq.proto [linux_glibc]
+[ 55% 39649/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodeditortrace.pb.cc
+[ 55% 39650/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/data.proto [linux_glibc]
+[ 55% 39651/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/cpuinfo.proto [linux_glibc]
+[ 55% 39652/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/header.proto [linux_glibc]
+[ 55% 39653/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/kernelwake.proto [linux_glibc]
+[ 55% 39654/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/batterystats.proto [linux_glibc]
+[ 55% 39655/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/looper.proto [linux_glibc]
+[ 55% 39656/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/message.proto [linux_glibc]
+[ 55% 39657/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/messagequeue.proto [linux_glibc]
+[ 55% 39658/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/metadata.proto [linux_glibc]
+[ 55% 39659/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/patternmatcher.proto [linux_glibc]
+[ 55% 39660/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/pagetypeinfo.proto [linux_glibc]
+[ 55% 39661/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/persistablebundle.proto [linux_glibc]
+[ 55% 39662/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/powermanager.proto [linux_glibc]
+[ 55% 39663/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/procrank.proto [linux_glibc]
+[ 55% 39664/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/ps.proto [linux_glibc]
+[ 55% 39665/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/statsdata.proto [linux_glibc]
+[ 55% 39666/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/worksource.proto [linux_glibc]
+[ 55% 39667/70835] //frameworks/base:libplatformprotos static link libplatformprotos.a
+[ 56% 39668/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings.proto [linux_glibc]
+[ 56% 39669/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/common.proto [linux_glibc]
+[ 56% 39670/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/incident.proto [linux_glibc]
+[ 56% 39671/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/config.proto [linux_glibc]
+[ 56% 39672/70835] //frameworks/base:libplatformprotos protoc core/proto/android/os/system_properties.proto [linux_glibc]
+[ 56% 39673/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/accessibility.proto [linux_glibc]
+[ 56% 39674/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/system.proto [linux_glibc]
+[ 56% 39675/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/accessibilitytrace.proto [linux_glibc]
+[ 56% 39676/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/animationadapter.proto [linux_glibc]
+[ 56% 39677/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/apphibernationservice.proto [linux_glibc]
+[ 56% 39678/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/appstatetracker.proto [linux_glibc]
+[ 56% 39679/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/secure.proto [linux_glibc]
+[ 56% 39680/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/blobstoremanagerservice.proto [linux_glibc]
+[ 56% 39681/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/biometrics.proto [linux_glibc]
+[ 56% 39682/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/bluetooth_manager_service.proto [linux_glibc]
+[ 56% 39683/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/face.proto [linux_glibc]
+[ 56% 39684/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/fingerprint.proto [linux_glibc]
+[ 56% 39685/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/intentresolver.proto [linux_glibc]
+[ 56% 39686/70835] //frameworks/base:libplatformprotos protoc core/proto/android/providers/settings/global.proto [linux_glibc]
+[ 56% 39687/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/notificationhistory.proto [linux_glibc]
+[ 56% 39688/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/peopleservice.proto [linux_glibc]
+[ 56% 39689/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/powerstatsservice.proto [linux_glibc]
+[ 56% 39690/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/activitymanagerservice.proto [linux_glibc]
+[ 56% 39691/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/statlogger.proto [linux_glibc]
+[ 56% 39692/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/surfaceanimator.proto [linux_glibc]
+[ 56% 39693/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/syncstorageengine.proto [linux_glibc]
+[ 56% 39694/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/usagestatsservice.proto [linux_glibc]
+[ 56% 39695/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/powermanagerservice.proto [linux_glibc]
+[ 56% 39696/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowcontainerthumbnail.proto [linux_glibc]
+[ 56% 39697/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/usagestatsservice_v2.proto [linux_glibc]
+[ 56% 39698/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/jobscheduler.proto [linux_glibc]
+[ 56% 39699/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/wirelesschargerdetector.proto [linux_glibc]
+[ 56% 39700/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowmanagertrace.proto [linux_glibc]
+[ 56% 39701/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/inputmethod/inputmethodmanagerservice.proto [linux_glibc]
+[ 56% 39702/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/location/context_hub.proto [linux_glibc]
+[ 56% 39703/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/alarm/alarmmanagerservice.proto [linux_glibc]
+[ 56% 39704/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/adb.proto [linux_glibc]
+[ 56% 39705/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/vibrator/vibratormanagerservice.proto [linux_glibc]
+[ 56% 39706/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/appwidget.proto [linux_glibc]
+[ 56% 39707/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/battery.proto [linux_glibc]
+[ 56% 39708/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/diskstats.proto [linux_glibc]
+[ 56% 39709/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/dropbox.proto [linux_glibc]
+[ 56% 39710/70835] //frameworks/base:libplatformprotos protoc core/proto/android/server/windowmanagerservice.proto [linux_glibc]
+[ 56% 39711/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/batterystats.proto [linux_glibc]
+[ 56% 39712/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/network_watchlist.proto [linux_glibc]
+[ 56% 39713/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/graphicsstats.proto [linux_glibc]
+[ 56% 39714/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/netstats.proto [linux_glibc]
+[ 56% 39715/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/package.proto [linux_glibc]
+[ 56% 39716/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/print.proto [linux_glibc]
+[ 56% 39717/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/notification.proto [linux_glibc]
+[ 56% 39718/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/procstats.proto [linux_glibc]
+[ 56% 39719/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/restricted_image.proto [linux_glibc]
+[ 56% 39720/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/runtime.proto [linux_glibc]
+[ 56% 39721/70835] //frameworks/base:libplatformprotos protoc core/proto/android/util/common.proto [linux_glibc]
+[ 56% 39722/70835] //frameworks/base:libplatformprotos protoc core/proto/android/util/event_log_tags.proto [linux_glibc]
+[ 56% 39723/70835] //frameworks/base:libplatformprotos protoc core/proto/android/util/log.proto [linux_glibc]
+[ 56% 39724/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/sensor_service.proto [linux_glibc]
+[ 56% 39725/70835] //frameworks/base:libplatformprotos protoc core/proto/android/util/textdump.proto [linux_glibc]
+[ 56% 39726/70835] //frameworks/base:libplatformprotos protoc core/proto/android/util/quotatracker.proto [linux_glibc]
+[ 56% 39727/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/display.proto [linux_glibc]
+[ 56% 39728/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/displaycutout.proto [linux_glibc]
+[ 56% 39729/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/imefocuscontroller.proto [linux_glibc]
+[ 56% 39730/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/displayinfo.proto [linux_glibc]
+[ 56% 39731/70835] //frameworks/base:libplatformprotos protoc core/proto/android/service/usb.proto [linux_glibc]
+[ 56% 39732/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetsanimationcontrolimpl.proto [linux_glibc]
+[ 56% 39733/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/imeinsetssourceconsumer.proto [linux_glibc]
+frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
+[ 56% 39734/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetscontroller.proto [linux_glibc]
+[ 56% 39735/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssource.proto [linux_glibc]
+[ 56% 39736/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssourceconsumer.proto [linux_glibc]
+[ 56% 39737/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetssourcecontrol.proto [linux_glibc]
+[ 56% 39738/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/insetsstate.proto [linux_glibc]
+[ 56% 39739/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/surface.proto [linux_glibc]
+[ 56% 39740/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/remote_animation_target.proto [linux_glibc]
+[ 56% 39741/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/surfacecontrol.proto [linux_glibc]
+[ 56% 39742/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/viewrootimpl.proto [linux_glibc]
+[ 56% 39743/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/editorinfo.proto [linux_glibc]
+[ 56% 39744/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/windowlayoutparams.proto [linux_glibc]
+[ 56% 39745/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputmethodmanager.proto [linux_glibc]
+[ 56% 39746/70835] //frameworks/base:libplatformprotos protoc proto/com/android/role/roleservice.proto [linux_glibc]
+[ 56% 39747/70835] //packages/modules/common/proto:libsdk_proto protoc sdk.proto [apex30]
+[ 56% 39748/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputconnection.proto [linux_glibc]
+[ 56% 39749/70835] //frameworks/base:libplatformprotos protoc core/proto/android/view/inputmethod/inputmethodeditortrace.proto [linux_glibc]
+[ 56% 39750/70835] //system/extras/simpleperf:libsimpleperf protoc cmd_report_sample.proto
+[ 56% 39751/70835] //packages/modules/SdkExtensions/derive_sdk:derive_sdk clang++ main.cpp [apex30]
+[ 56% 39752/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/enums.pb.cc [linux_glibc]
+[ 56% 39753/70835] //packages/modules/SdkExtensions/derive_sdk:libderive_sdk clang++ derive_sdk.cpp [apex30]
+[ 56% 39754/70835] //packages/modules/SdkExtensions/derive_sdk:libderive_sdk static link libderive_sdk.a [apex30]
+[ 56% 39755/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/media_output_enum.pb.cc [linux_glibc]
+[ 56% 39756/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/settings_enums.pb.cc [linux_glibc]
+[ 56% 39757/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/tvsettings_enums.pb.cc [linux_glibc]
+[ 56% 39758/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/app/job/enums.pb.cc [linux_glibc]
+[ 56% 39759/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc [linux_glibc]
+[ 56% 39760/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/proto/src/ipconnectivity.pb.cc [linux_glibc]
+[ 56% 39761/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc [linux_glibc]
+[ 56% 39762/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc [linux_glibc]
+[ 56% 39763/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc [linux_glibc]
+[ 56% 39764/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc [linux_glibc]
+[ 56% 39765/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/debug/enums.pb.cc [linux_glibc]
+[ 56% 39766/70835] //frameworks/base/tools/incident_section_gen:incident-section-gen clang++ main.cpp [linux_glibc]
+[ 56% 39767/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/hardware/biometrics/enums.pb.cc [linux_glibc]
+[ 56% 39768/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/hardware/sensor/assist/enums.pb.cc [linux_glibc]
+[ 56% 39769/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/net/enums.pb.cc [linux_glibc]
+[ 56% 39770/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/os/enums.pb.cc [linux_glibc]
+[ 56% 39771/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/enums.pb.cc [linux_glibc]
+[ 56% 39772/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/job/enums.pb.cc [linux_glibc]
+[ 56% 39773/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/connectivity/data_stall_event.pb.cc [linux_glibc]
+[ 56% 39774/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/server/location/enums.pb.cc [linux_glibc]
+[ 56% 39775/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/service/enums.pb.cc [linux_glibc]
+[ 56% 39776/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/service/procstats_enum.pb.cc [linux_glibc]
+[ 56% 39777/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/enums.pb.cc [linux_glibc]
+[ 56% 39778/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/accessibility/accessibility_enums.pb.cc [linux_glibc]
+[ 56% 39779/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/network_stack.pb.cc [linux_glibc]
+[ 56% 39780/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/tethering.pb.cc [linux_glibc]
+[ 56% 39781/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy.pb.cc [linux_glibc]
+[ 56% 39782/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy_enums.pb.cc [linux_glibc]
+[ 56% 39783/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/docsui/docsui_enums.pb.cc [linux_glibc]
+[ 56% 39784/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/dnsresolver/dns_resolver.pb.cc [linux_glibc]
+[ 56% 39785/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/hdmi/enums.pb.cc [linux_glibc]
+[ 56% 39786/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/intelligence/enums.pb.cc [linux_glibc]
+[ 56% 39787/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/location/location_enums.pb.cc [linux_glibc]
+[ 56% 39788/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/mediametrics/mediametrics.pb.cc [linux_glibc]
+[ 56% 39789/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/mediaprovider/mediaprovider_enums.pb.cc [linux_glibc]
+[ 56% 39790/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/launcher/launcher.pb.cc [linux_glibc]
+[ 56% 39791/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/storage/storage_enums.pb.cc [linux_glibc]
+[ 56% 39792/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/style/style_enums.pb.cc [linux_glibc]
+[ 56% 39793/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/otaupdate/updateengine_enums.pb.cc [linux_glibc]
+[ 56% 39794/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/sysui/notification_enums.pb.cc [linux_glibc]
+[ 56% 39795/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/tls/enums.pb.cc [linux_glibc]
+[ 56% 39796/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/textclassifier/textclassifier_enums.pb.cc [linux_glibc]
+[ 56% 39797/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/tv/tif_enums.pb.cc [linux_glibc]
+[ 56% 39798/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/stats/wm/enums.pb.cc [linux_glibc]
+[ 56% 39799/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/system/security/keystore2/enums.pb.cc [linux_glibc]
+[ 56% 39800/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/telecomm/enums.pb.cc [linux_glibc]
+[ 56% 39801/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.cc [linux_glibc]
+[ 56% 39802/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/view/enums.pb.cc [linux_glibc]
+[ 56% 39803/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/enums/wifi/enums.pb.cc [linux_glibc]
+[ 56% 39804/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/privacy.pb.cc [linux_glibc]
+[ 56% 39805/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/section.pb.cc [linux_glibc]
+[ 56% 39806/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/typedef.pb.cc [linux_glibc]
+[ 56% 39807/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/activitymanager.pb.cc [linux_glibc]
+[ 56% 39808/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/alarmmanager.pb.cc [linux_glibc]
+[ 56% 39809/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/proto_logging/stats/message/mediametrics_message.pb.cc [linux_glibc]
+[ 56% 39810/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/appexitinfo.pb.cc [linux_glibc]
+[ 56% 39811/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/location_time_zone_manager.pb.cc [linux_glibc]
+[ 56% 39812/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification.pb.cc [linux_glibc]
+[ 56% 39813/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification_channel.pb.cc [linux_glibc]
+[ 56% 39814/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notification_channel_group.pb.cc [linux_glibc]
+[ 56% 39815/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/notificationmanager.pb.cc [linux_glibc]
+[ 56% 39816/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/pendingintent.pb.cc [linux_glibc]
+[ 56% 39817/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/statusbarmanager.pb.cc [linux_glibc]
+[ 56% 39818/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/profilerinfo.pb.cc [linux_glibc]
+[ 56% 39819/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/time_zone_detector.pb.cc [linux_glibc]
+[ 56% 39820/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/activityinfo.pb.cc [linux_glibc]
+[ 56% 39821/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/app/window_configuration.pb.cc [linux_glibc]
+[ 56% 39822/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/clipdata.pb.cc [linux_glibc]
+[ 56% 39823/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/clipdescription.pb.cc [linux_glibc]
+[ 56% 39824/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/component_name.pb.cc [linux_glibc]
+[ 56% 39825/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/featureinfo.pb.cc [linux_glibc]
+[ 56% 39826/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/configuration.pb.cc [linux_glibc]
+[ 56% 39827/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/locale.pb.cc [linux_glibc]
+[ 56% 39828/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/intent.pb.cc [linux_glibc]
+[ 56% 39829/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/locusid.pb.cc [linux_glibc]
+[ 56% 39830/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/pixelformat.pb.cc [linux_glibc]
+[ 56% 39831/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/content/package_item_info.pb.cc [linux_glibc]
+[ 56% 39832/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/point.pb.cc [linux_glibc]
+[ 56% 39833/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/graphics/rect.pb.cc [linux_glibc]
+[ 56% 39834/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/hardware/sensorprivacy.pb.cc [linux_glibc]
+[ 56% 39835/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/hardware/location/context_hub_info.pb.cc [linux_glibc]
+[ 56% 39836/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/inputmethodservice/softinputwindow.pb.cc [linux_glibc]
+[ 56% 39837/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/inputmethodservice/inputmethodservice.pb.cc [linux_glibc]
+[ 56% 39838/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/binder_latency.pb.cc [linux_glibc]
+[ 56% 39839/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/locallog.pb.cc [linux_glibc]
+[ 56% 39840/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/processstats.pb.cc [linux_glibc]
+[ 56% 39841/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/powerprofile.pb.cc [linux_glibc]
+[ 56% 39842/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/media/audioattributes.pb.cc [linux_glibc]
+[ 56% 39843/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/network.pb.cc [linux_glibc]
+[ 56% 39844/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/internal/protolog.pb.cc [linux_glibc]
+[ 56% 39845/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/networkcapabilities.pb.cc [linux_glibc]
+[ 56% 39846/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/net/networkrequest.pb.cc [linux_glibc]
+[ 56% 39847/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/aid_group.pb.cc [linux_glibc]
+[ 56% 39848/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/apdu_service_info.pb.cc [linux_glibc]
+[ 56% 39849/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/nfc_fservice_info.pb.cc [linux_glibc]
+[ 56% 39850/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/ndef.pb.cc [linux_glibc]
+[ 56% 39851/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/nfc_service.pb.cc [linux_glibc]
+[ 56% 39852/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/nfc/card_emulation.pb.cc [linux_glibc]
+[ 56% 39853/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/backtrace.pb.cc [linux_glibc]
+[ 56% 39854/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batterytype.pb.cc [linux_glibc]
+[ 56% 39855/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batteryusagestats.pb.cc [linux_glibc]
+[ 56% 39856/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/bundle.pb.cc [linux_glibc]
+[ 56% 39857/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpu_usage.pb.cc [linux_glibc]
+[ 56% 39858/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpufreq.pb.cc [linux_glibc]
+[ 56% 39859/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/cpuinfo.pb.cc [linux_glibc]
+[ 56% 39860/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/data.pb.cc [linux_glibc]
+[ 56% 39861/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/header.pb.cc [linux_glibc]
+[ 56% 39862/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/kernelwake.pb.cc [linux_glibc]
+[ 56% 39863/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/looper.pb.cc [linux_glibc]
+[ 56% 39864/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/message.pb.cc [linux_glibc]
+[ 56% 39865/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/messagequeue.pb.cc [linux_glibc]
+[ 56% 39866/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/metadata.pb.cc [linux_glibc]
+[ 56% 39867/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/batterystats.pb.cc [linux_glibc]
+[ 56% 39868/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/pagetypeinfo.pb.cc [linux_glibc]
+[ 56% 39869/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/patternmatcher.pb.cc [linux_glibc]
+[ 56% 39870/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/persistablebundle.pb.cc [linux_glibc]
+[ 56% 39871/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/powermanager.pb.cc [linux_glibc]
+[ 56% 39872/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/incident.pb.cc [linux_glibc]
+[ 56% 39873/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/procrank.pb.cc [linux_glibc]
+[ 56% 39874/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/statsdata.pb.cc [linux_glibc]
+[ 56% 39875/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/ps.pb.cc [linux_glibc]
+[ 56% 39876/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/common.pb.cc [linux_glibc]
+[ 56% 39877/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/worksource.pb.cc [linux_glibc]
+[ 56% 39878/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings.pb.cc [linux_glibc]
+[ 56% 39879/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/config.pb.cc [linux_glibc]
+[ 56% 39880/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/os/system_properties.pb.cc [linux_glibc]
+[ 56% 39881/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/system.pb.cc [linux_glibc]
+[ 56% 39882/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibility.pb.cc [linux_glibc]
+[ 56% 39883/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/accessibilitytrace.pb.cc [linux_glibc]
+[ 56% 39884/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/animationadapter.pb.cc [linux_glibc]
+[ 56% 39885/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/secure.pb.cc [linux_glibc]
+[ 56% 39886/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/apphibernationservice.pb.cc [linux_glibc]
+[ 56% 39887/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/appstatetracker.pb.cc [linux_glibc]
+[ 56% 39888/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/biometrics.pb.cc [linux_glibc]
+[ 56% 39889/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/blobstoremanagerservice.pb.cc [linux_glibc]
+[ 56% 39890/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/bluetooth_manager_service.pb.cc [linux_glibc]
+[ 56% 39891/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/providers/settings/global.pb.cc [linux_glibc]
+[ 56% 39892/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/face.pb.cc [linux_glibc]
+[ 56% 39893/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/fingerprint.pb.cc [linux_glibc]
+[ 56% 39894/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/intentresolver.pb.cc [linux_glibc]
+[ 56% 39895/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/notificationhistory.pb.cc [linux_glibc]
+[ 56% 39896/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/peopleservice.pb.cc [linux_glibc]
+[ 56% 39897/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powerstatsservice.pb.cc [linux_glibc]
+[ 56% 39898/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/powermanagerservice.pb.cc [linux_glibc]
+[ 56% 39899/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/statlogger.pb.cc [linux_glibc]
+[ 56% 39900/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/activitymanagerservice.pb.cc [linux_glibc]
+[ 56% 39901/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/surfaceanimator.pb.cc [linux_glibc]
+[ 56% 39902/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/syncstorageengine.pb.cc [linux_glibc]
+[ 56% 39903/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice.pb.cc [linux_glibc]
+[ 56% 39904/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowcontainerthumbnail.pb.cc [linux_glibc]
+[ 56% 39905/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/usagestatsservice_v2.pb.cc [linux_glibc]
+[ 56% 39906/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagertrace.pb.cc [linux_glibc]
+[ 56% 39907/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/jobscheduler.pb.cc [linux_glibc]
+[ 56% 39908/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/wirelesschargerdetector.pb.cc [linux_glibc]
+[ 56% 39909/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/inputmethod/inputmethodmanagerservice.pb.cc [linux_glibc]
+[ 56% 39910/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/location/context_hub.pb.cc [linux_glibc]
+[ 56% 39911/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/adb.pb.cc [linux_glibc]
+[ 56% 39912/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/alarm/alarmmanagerservice.pb.cc [linux_glibc]
+[ 56% 39913/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/vibrator/vibratormanagerservice.pb.cc [linux_glibc]
+[ 56% 39914/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/appwidget.pb.cc [linux_glibc]
+[ 56% 39915/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/battery.pb.cc [linux_glibc]
+[ 56% 39916/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/batterystats.pb.cc [linux_glibc]
+[ 56% 39917/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/diskstats.pb.cc [linux_glibc]
+[ 56% 39918/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/server/windowmanagerservice.pb.cc [linux_glibc]
+[ 56% 39919/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/dropbox.pb.cc [linux_glibc]
+[ 56% 39920/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/network_watchlist.pb.cc [linux_glibc]
+[ 56% 39921/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/graphicsstats.pb.cc [linux_glibc]
+[ 56% 39922/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/netstats.pb.cc [linux_glibc]
+[ 56% 39923/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/package.pb.cc [linux_glibc]
+[ 56% 39924/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/notification.pb.cc [linux_glibc]
+[ 56% 39925/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/restricted_image.pb.cc [linux_glibc]
+[ 56% 39926/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/print.pb.cc [linux_glibc]
+[ 56% 39927/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/runtime.pb.cc [linux_glibc]
+[ 56% 39928/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/procstats.pb.cc [linux_glibc]
+[ 56% 39929/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/common.pb.cc [linux_glibc]
+[ 56% 39930/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/event_log_tags.pb.cc [linux_glibc]
+[ 56% 39931/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/log.pb.cc [linux_glibc]
+[ 56% 39932/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/sensor_service.pb.cc [linux_glibc]
+[ 56% 39933/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/quotatracker.pb.cc [linux_glibc]
+[ 56% 39934/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/display.pb.cc [linux_glibc]
+[ 56% 39935/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/util/textdump.pb.cc [linux_glibc]
+[ 56% 39936/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displaycutout.pb.cc [linux_glibc]
+[ 56% 39937/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imefocuscontroller.pb.cc [linux_glibc]
+[ 56% 39938/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/displayinfo.pb.cc [linux_glibc]
+[ 56% 39939/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/imeinsetssourceconsumer.pb.cc [linux_glibc]
+[ 56% 39940/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsanimationcontrolimpl.pb.cc [linux_glibc]
+[ 56% 39941/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetscontroller.pb.cc [linux_glibc]
+[ 56% 39942/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/service/usb.pb.cc [linux_glibc]
+[ 56% 39943/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssource.pb.cc [linux_glibc]
+[ 56% 39944/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourceconsumer.pb.cc [linux_glibc]
+[ 56% 39945/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetssourcecontrol.pb.cc [linux_glibc]
+[ 56% 39946/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/insetsstate.pb.cc [linux_glibc]
+[ 56% 39947/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surface.pb.cc [linux_glibc]
+[ 56% 39948/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/remote_animation_target.pb.cc [linux_glibc]
+[ 56% 39949/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/surfacecontrol.pb.cc [linux_glibc]
+[ 56% 39950/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/viewrootimpl.pb.cc [linux_glibc]
+[ 56% 39951/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/editorinfo.pb.cc [linux_glibc]
+[ 56% 39952/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/windowlayoutparams.pb.cc [linux_glibc]
+[ 56% 39953/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodmanager.pb.cc [linux_glibc]
+[ 56% 39954/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputconnection.pb.cc [linux_glibc]
+[ 56% 39955/70835] //frameworks/base:libplatformprotos clang++ proto/packages/modules/Permission/service/proto/com/android/role/roleservice.pb.cc [linux_glibc]
+[ 56% 39956/70835] //system/extras/simpleperf:libsimpleperf protoc record_file.proto
+[ 56% 39957/70835] //system/extras/simpleperf:libsimpleperf protoc etm_branch_list.proto
+[ 56% 39958/70835] //system/core/fs_mgr/libsnapshot:libsnapshot protoc android/snapshot/snapshot.proto
+[ 56% 39959/70835] //frameworks/base:libplatformprotos clang++ proto/frameworks/base/core/proto/android/view/inputmethod/inputmethodeditortrace.pb.cc [linux_glibc]
+[ 56% 39960/70835] //frameworks/base:libplatformprotos link libplatformprotos.so [linux_glibc]
+[ 56% 39961/70835] //packages/modules/common/proto:libsdk_proto clang++ proto/packages/modules/common/proto/sdk.pb.cc [apex30]
+[ 56% 39962/70835] //packages/modules/common/proto:libsdk_proto static link libsdk_proto.a [apex30]
+[ 56% 39963/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_help.cpp
+[ 56% 39964/70835] //frameworks/base:libplatformprotos generate toc libplatformprotos.so [linux_glibc]
+[ 56% 39965/70835] //frameworks/base/tools/incident_section_gen:incident-section-gen link incident-section-gen [linux_glibc]
+[ 56% 39966/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_dumprecord.cpp
+[ 56% 39967/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_merge.cpp
+[ 56% 39968/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_kmem.cpp
+[ 56% 39969/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_inject.cpp
+[ 56% 39970/70835] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/cmd_report_sample.pb.cc
+[ 56% 39971/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_report.cpp
+[ 56% 39972/70835] //system/extras/simpleperf:libsimpleperf clang++ command.cpp
+[ 56% 39973/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_report_sample.cpp
+[ 56% 39974/70835] //system/extras/simpleperf:libsimpleperf clang++ event_attr.cpp
+[ 56% 39975/70835] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/etm_branch_list.pb.cc
+[ 56% 39976/70835] //system/extras/simpleperf:libsimpleperf clang++ dso.cpp
+[ 56% 39977/70835] //system/extras/simpleperf:libsimpleperf clang++ perf_regs.cpp
+[ 56% 39978/70835] //system/extras/simpleperf:libsimpleperf clang++ kallsyms.cpp
+[ 56% 39979/70835] //system/extras/simpleperf:libsimpleperf clang++ read_symbol_map.cpp
+[ 56% 39980/70835] //system/extras/simpleperf:libsimpleperf clang++ read_apk.cpp
+[ 56% 39981/70835] //system/extras/simpleperf:libsimpleperf clang++ read_elf.cpp
+[ 56% 39982/70835] //system/extras/simpleperf:libsimpleperf clang++ proto/system/extras/simpleperf/record_file.pb.cc
+[ 56% 39983/70835] //system/extras/simpleperf:libsimpleperf clang++ record.cpp
+[ 56% 39984/70835] //system/extras/simpleperf:libsimpleperf clang++ event_type.cpp
+[ 56% 39985/70835] //system/extras/simpleperf:libsimpleperf clang++ record_file_writer.cpp
+[ 56% 39986/70835] //system/extras/simpleperf:libsimpleperf clang++ report_utils.cpp
+[ 56% 39987/70835] //system/extras/simpleperf:libsimpleperf clang++ thread_tree.cpp
+[ 56% 39988/70835] //system/extras/simpleperf:libsimpleperf clang++ record_file_reader.cpp
+[ 56% 39989/70835] //system/extras/simpleperf:libsimpleperf clang++ utils.cpp
+[ 56% 39990/70835] //system/extras/simpleperf:libsimpleperf clang++ CallChainJoiner.cpp
+[ 56% 39991/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_api.cpp
+[ 56% 39992/70835] //system/extras/simpleperf:libsimpleperf clang++ tracing.cpp
+[ 56% 39993/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_list.cpp
+[ 56% 39994/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_monitor.cpp
+[ 56% 39995/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_debug_unwind.cpp
+[ 56% 39996/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_stat.cpp
+[ 56% 39997/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_trace_sched.cpp
+[ 56% 39998/70835] //system/extras/simpleperf:libsimpleperf clang++ environment.cpp
+[ 56% 39999/70835] //system/extras/simpleperf:libsimpleperf clang++ ETMRecorder.cpp
+[ 56% 40000/70835] //system/extras/simpleperf:libsimpleperf clang++ event_fd.cpp
+[ 56% 40001/70835] //system/extras/simpleperf:libsimpleperf clang++ IOEventLoop.cpp
+[ 56% 40002/70835] //system/extras/simpleperf:libsimpleperf clang++ cmd_record.cpp
+[ 56% 40003/70835] //system/extras/simpleperf:libsimpleperf clang++ MapRecordReader.cpp
+[ 56% 40004/70835] //system/extras/simpleperf:libsimpleperf clang++ event_selection_set.cpp
+[ 56% 40005/70835] //system/extras/simpleperf:libsimpleperf clang++ OfflineUnwinder.cpp
+[ 56% 40006/70835] //system/extras/simpleperf:libsimpleperf clang++ JITDebugReader.cpp
+[ 56% 40007/70835] //system/extras/simpleperf:libsimpleperf clang++ read_dex_file.cpp
+[ 56% 40008/70835] //system/extras/simpleperf:libsimpleperf clang++ workload.cpp
+[ 56% 40009/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto
+[ 56% 40010/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto
+[ 56% 40011/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder protoc android/snapshot/snapshot.proto
+[ 56% 40012/70835] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder protoc android/snapshot/snapshot.proto
+[ 56% 40013/70835] //system/extras/simpleperf:libsimpleperf clang++ RecordReadThread.cpp
+[ 56% 40014/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc atom_field_options.proto [linux_glibc]
+[ 56% 40015/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/app/enums.proto [linux_glibc]
+[ 56% 40016/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/app/media_output_enum.proto [linux_glibc]
+[ 56% 40017/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/app/settings_enums.proto [linux_glibc]
+[ 56% 40018/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/app/tvsettings_enums.proto [linux_glibc]
+[ 56% 40019/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/app/job/enums.proto [linux_glibc]
+[ 56% 40020/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/bluetooth/enums.proto [linux_glibc]
+[ 56% 40021/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/bluetooth/a2dp/enums.proto [linux_glibc]
+[ 56% 40022/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/bluetooth/hci/enums.proto [linux_glibc]
+[ 56% 40023/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/bluetooth/hfp/enums.proto [linux_glibc]
+[ 56% 40024/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/bluetooth/smp/enums.proto [linux_glibc]
+[ 56% 40025/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/debug/enums.proto [linux_glibc]
+[ 56% 40026/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/hardware/biometrics/enums.proto [linux_glibc]
+[ 56% 40027/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/hardware/sensor/assist/enums.proto [linux_glibc]
+[ 56% 40028/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/net/enums.proto [linux_glibc]
+[ 56% 40029/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/os/enums.proto [linux_glibc]
+[ 56% 40030/70835] //system/extras/simpleperf:libsimpleperf clang++ ProbeEvents.cpp
+[ 56% 40031/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/server/enums.proto [linux_glibc]
+[ 56% 40032/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/server/job/enums.proto [linux_glibc]
+[ 56% 40033/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/server/connectivity/data_stall_event.proto [linux_glibc]
+[ 56% 40034/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/server/location/enums.proto [linux_glibc]
+[ 56% 40035/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/service/enums.proto [linux_glibc]
+[ 56% 40036/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/service/procstats_enum.proto [linux_glibc]
+[ 56% 40037/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/enums.proto [linux_glibc]
+[ 56% 40038/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/accessibility/accessibility_enums.proto [linux_glibc]
+[ 56% 40039/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/connectivity/network_stack.proto [linux_glibc]
+[ 56% 40040/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/connectivity/tethering.proto [linux_glibc]
+[ 56% 40041/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/devicepolicy/device_policy.proto [linux_glibc]
+[ 56% 40042/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/devicepolicy/device_policy_enums.proto [linux_glibc]
+[ 56% 40043/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/docsui/docsui_enums.proto [linux_glibc]
+[ 56% 40044/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/dnsresolver/dns_resolver.proto [linux_glibc]
+[ 56% 40045/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/intelligence/enums.proto [linux_glibc]
+[ 56% 40046/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/hdmi/enums.proto [linux_glibc]
+[ 56% 40047/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/location/location_enums.proto [linux_glibc]
+[ 56% 40048/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/launcher/launcher.proto [linux_glibc]
+[ 56% 40049/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/mediametrics/mediametrics.proto [linux_glibc]
+[ 56% 40050/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/mediaprovider/mediaprovider_enums.proto [linux_glibc]
+[ 56% 40051/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/otaupdate/updateengine_enums.proto [linux_glibc]
+[ 56% 40052/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/storage/storage_enums.proto [linux_glibc]
+[ 56% 40053/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/style/style_enums.proto [linux_glibc]
+[ 56% 40054/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/sysui/notification_enums.proto [linux_glibc]
+[ 56% 40055/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/textclassifier/textclassifier_enums.proto [linux_glibc]
+[ 56% 40056/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/tls/enums.proto [linux_glibc]
+[ 56% 40057/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/tv/tif_enums.proto [linux_glibc]
+[ 56% 40058/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/stats/wm/enums.proto [linux_glibc]
+[ 56% 40059/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/system/security/keystore2/enums.proto [linux_glibc]
+[ 56% 40060/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/telecomm/enums.proto [linux_glibc]
+[ 56% 40061/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/telephony/enums.proto [linux_glibc]
+[ 56% 40062/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/view/enums.proto [linux_glibc]
+[ 56% 40063/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc enums/wifi/enums.proto [linux_glibc]
+[ 56% 40064/70835] //system/core/storaged:libstoraged protoc storaged.proto
+[ 56% 40065/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc message/mediametrics_message.proto [linux_glibc]
+[ 56% 40066/70835] //frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto:libtimestats_atoms_proto protoc timestats_atoms.proto
+[ 56% 40067/70835] //frameworks/native/services/surfaceflinger/TimeStats/timestatsproto:libtimestats_proto protoc timestats.proto
+[ 56% 40068/70835] //frameworks/proto_logging/stats:libstats_proto_host protoc atoms.proto [linux_glibc]
+[ 56% 40069/70835] //frameworks/native/services/surfaceflinger/TimeStats/timestatsproto:libtimestats_proto clang++ TimeStatsHelper.cpp
+[ 56% 40070/70835] //system/extras/simpleperf:libsimpleperf clang++ RecordFilter.cpp
+[ 56% 40071/70835] //system/extras/simpleperf:libsimpleperf static link libsimpleperf.a
+[ 56% 40072/70835] //frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto:libtimestats_atoms_proto clang++ proto/frameworks/native/services/surfaceflinger/TimeStats/timestatsatomsproto/timestats_atoms.pb.cc
+[ 56% 40073/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/enums.pb.cc [linux_glibc]
+[ 56% 40074/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/media_output_enum.pb.cc [linux_glibc]
+[ 56% 40075/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/atom_field_options.pb.cc [linux_glibc]
+== STATS 16:54:44Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   76G   71G  52% /
+/dev/root       146G   76G   70G  53% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3446         440          50       12101       12212
+Mem:           15988        3224         772          50       11991       12434
 Swap:              0           0           0
