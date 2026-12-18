@@ -76867,9 +76867,126 @@ packages/modules/Permission/PermissionController/src/com/android/permissioncontr
               ^
 [ 98% 69972/70835] //frameworks/base:framework-minus-apex javac20
 [ 98% 69973/70835] //frameworks/base:framework-minus-apex javac21
-== STATS 19:26:43Z
+[ 98% 69974/70835] //frameworks/base:framework-minus-apex javac22
+[ 98% 69975/70835] //frameworks/base:framework-minus-apex javac23
+[ 98% 69976/70835] //frameworks/base:framework-minus-apex javac24
+[ 98% 69977/70835] //frameworks/base:framework-minus-apex javac25
+[ 98% 69978/70835] //frameworks/base:framework-minus-apex javac26
+[ 98% 69979/70835] //frameworks/base:framework-minus-apex javac28
+[ 98% 69980/70835] //frameworks/base:framework-minus-apex javac27
+[ 98% 69981/70835] //packages/modules/Permission/PermissionController:PermissionController javac [apex30]
+[ 98% 69982/70835] //packages/modules/Permission/PermissionController:PermissionController for javac [apex30]
+[ 98% 69983/70835] //frameworks/base:framework-minus-apex javac29
+[ 98% 69984/70835] //frameworks/base:framework-minus-apex javac31
+[ 98% 69985/70835] //frameworks/base:framework-minus-apex javac30
+[ 98% 69986/70835] //frameworks/base/cmds/hid:hid turbine
+[ 98% 69987/70835] //frameworks/base/cmds/hid:hid for turbine
+[ 98% 69988/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/hid_intermediates/classes-header.jar
+[ 98% 69989/70835] //frameworks/base:framework-minus-apex javac32
+[ 98% 69990/70835] //frameworks/base/cmds/hid:hid javac
+[ 98% 69991/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/hid_intermediates/classes.jar
+[ 98% 69992/70835] //external/icu/icu4j:icu4j_calendar_astronomer turbine
+[ 98% 69993/70835] //external/icu/icu4j:icu4j_calendar_astronomer for turbine
+[ 98% 69994/70835] //external/icu/icu4j:icu4j_calendar_astronomer javac
+[ 98% 69995/70835] //frameworks/base/cmds/hid:hid d8
+[ 98% 69996/70835] //frameworks/base/cmds/hid:hid align
+[ 98% 69997/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/hid_intermediates/javalib.jar
+[ 98% 69998/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/hid_intermediates/javalib.jar
+[ 98% 69999/70835] Install: out/target/product/eros-p1/system/framework/hid.jar
+[ 98% 70000/70835] Install: out/target/product/eros-p1/system/bin/hid
+[ 98% 70001/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd turbine
+[ 98% 70002/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd for turbine
+[ 98% 70003/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/incident-helper-cmd_intermediates/classes-header.jar
+[ 98% 70004/70835] //frameworks/base/obex:javax.obex turbine
+[ 98% 70005/70835] //frameworks/base/obex:javax.obex for turbine
+[ 98% 70006/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/javax.obex_intermediates/classes-header.jar
+[ 98% 70007/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd javac
+[ 98% 70008/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/incident-helper-cmd_intermediates/classes.jar
+[ 98% 70009/70835] //frameworks/base/obex:javax.obex javac
+[ 98% 70010/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/javax.obex_intermediates/classes.jar
+[ 98% 70011/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd d8
+[ 98% 70012/70835] //frameworks/base/cmds/incident_helper:incident-helper-cmd align
+[ 98% 70013/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/incident-helper-cmd_intermediates/javalib.jar
+[ 98% 70014/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/incident-helper-cmd_intermediates/javalib.jar
+[ 98% 70015/70835] Install: out/target/product/eros-p1/system/framework/incident-helper-cmd.jar
+[ 98% 70016/70835] Install: out/target/product/eros-p1/system/bin/incident-helper-cmd
+[ 98% 70017/70835] //frameworks/base/tools/lock_agent:lockagent turbine
+[ 98% 70018/70835] //frameworks/base/tools/lock_agent:lockagent for turbine
+[ 98% 70019/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/lockagent_intermediates/classes-header.jar
+[ 98% 70020/70835] //frameworks/base/obex:javax.obex d8
+[ 98% 70021/70835] //frameworks/base/obex:javax.obex align
+[ 98% 70022/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/javax.obex_intermediates/javalib.jar
+[ 98% 70023/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/javax.obex_intermediates/javalib.jar
+[ 98% 70024/70835] Install: out/target/product/eros-p1/system/framework/javax.obex.jar
+[ 98% 70025/70835] //frameworks/base/tools/lock_agent:lockagent javac
+[ 98% 70026/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/lockagent_intermediates/classes.jar
+[ 98% 70027/70835] //frameworks/base/cmds/locksettings:locksettings turbine
+[ 98% 70028/70835] //frameworks/base/cmds/locksettings:locksettings for turbine
+[ 98% 70029/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/locksettings_intermediates/classes-header.jar
+[ 98% 70030/70835] //frameworks/base/tools/lock_agent:lockagent d8
+[ 98% 70031/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/lockagent_intermediates/javalib.jar
+[ 98% 70032/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/lockagent_intermediates/javalib.jar
+[ 98% 70033/70835] Install: out/target/product/eros-p1/system/framework/lockagent.jar
+[ 98% 70034/70835] Install: out/target/product/eros-p1/system/bin/start_with_lockagent
+[ 98% 70035/70835] //frameworks/base/cmds/locksettings:locksettings javac
+[ 98% 70036/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/locksettings_intermediates/classes.jar
+[ 98% 70037/70835] //packages/providers/MediaProvider:media-provider-platform-compat-config Extract compat/compat_config.xml and install it
+[ 98% 70038/70835] target Prebuilt: media-provider-platform-compat-config.com.android.mediaprovider (out/target/product/eros-p1/obj/ETC/media-provider-platform-compat-config.com.android.mediaprovider_intermediates/media-provider-platform-compat-config.xml)
+[ 98% 70039/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/etc/compatconfig/media-provider-platform-compat-config.xml
+[ 98% 70040/70835] //frameworks/base/cmds/locksettings:locksettings d8
+[ 98% 70041/70835] //frameworks/base/cmds/locksettings:locksettings align
+[ 98% 70042/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/locksettings_intermediates/javalib.jar
+[ 98% 70043/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/locksettings_intermediates/javalib.jar
+[ 98% 70044/70835] Install: out/target/product/eros-p1/system/framework/locksettings.jar
+[ 98% 70045/70835] Install: out/target/product/eros-p1/system/bin/locksettings
+[ 98% 70046/70835] //external/okio:okio-lib for javac
+[ 98% 70047/70835] //external/lottie:lottie for javac
+[ 98% 70048/70835] //frameworks/base/packages/SettingsLib/IllustrationPreference:SettingsLibIllustrationPreference for javac
+[ 98% 70049/70835] //frameworks/base/packages/SettingsLib:SettingsLib for javac
+[ 98% 70050/70835] //external/apache-http:org.apache.http.legacy turbine
+[ 98% 70051/70835] //external/apache-http:org.apache.http.legacy for turbine
+[ 98% 70052/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/org.apache.http.legacy_intermediates/classes-header.jar
+[ 98% 70053/70835] //external/apache-http:org.apache.http.legacy javac
+[ 98% 70054/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/org.apache.http.legacy_intermediates/classes.jar
+[ 98% 70055/70835] //frameworks/base:framework-minus-apex javac33
+[ 98% 70056/70835] //frameworks/base/packages/SystemUI/monet:monet kotlinc
+frameworks/base/packages/SystemUI/monet/src/com/android/systemui/monet/ColorScheme.kt:170:21: warning: variable 'lstar' is never used
+                val lstar = lstarFromInt(it.key)
+                    ^
+[ 98% 70057/70835] //frameworks/base:framework-minus-apex for javac
+[ 98% 70058/70835] //frameworks/base/packages/SystemUI/monet:monet turbine
+[ 98% 70059/70835] //frameworks/base/packages/SystemUI/monet:monet for turbine
+[ 98% 70060/70835] //frameworks/base/packages/SystemUI/monet:monet javac
+[ 98% 70061/70835] //frameworks/base/packages/SystemUI/monet:monet for javac
+[ 98% 70062/70835] //external/apache-http:org.apache.http.legacy d8
+[ 98% 70063/70835] //external/apache-http:org.apache.http.legacy align
+[ 98% 70064/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/org.apache.http.legacy_intermediates/javalib.jar
+[ 98% 70065/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/org.apache.http.legacy_intermediates/javalib.jar
+[ 98% 70066/70835] Install: out/target/product/eros-p1/system/framework/org.apache.http.legacy.jar
+[ 98% 70067/70835] //frameworks/base/core/java:protolog-groups javac
+[ 98% 70068/70835] //frameworks/base/core/java:protolog-lib turbine
+[ 98% 70069/70835] //frameworks/base/core/java:protolog-lib for turbine
+[ 98% 70070/70835] //frameworks/base/core/java:protolog-lib javac
+[ 98% 70071/70835] //frameworks/base/services/core:generate-protolog.json generate services.core.protolog.json
+[ 98% 70072/70835] //frameworks/base/services/core:checked-protolog.json generate services.core.protolog.json
+[ 98% 70073/70835] //frameworks/base/cmds/requestsync:requestsync turbine
+[ 98% 70074/70835] //frameworks/base/cmds/requestsync:requestsync for turbine
+[ 98% 70075/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/requestsync_intermediates/classes-header.jar
+[ 98% 70076/70835] //frameworks/base/cmds/requestsync:requestsync javac
+[ 98% 70077/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/requestsync_intermediates/classes.jar
+[ 98% 70078/70835] //frameworks/base/cmds/requestsync:requestsync d8
+[ 98% 70079/70835] //frameworks/base/cmds/requestsync:requestsync align
+[ 98% 70080/70835] Copy: out/target/common/obj/JAVA_LIBRARIES/requestsync_intermediates/javalib.jar
+[ 98% 70081/70835] Copy: out/target/product/eros-p1/obj/JAVA_LIBRARIES/requestsync_intermediates/javalib.jar
+[ 98% 70082/70835] Install: out/target/product/eros-p1/system/framework/requestsync.jar
+[ 98% 70083/70835] Install: out/target/product/eros-p1/system/bin/requestsync
+[ 98% 70084/70835] //frameworks/base/services/core:services.core.json.gz generate services.core.protolog.json.gz
+[ 98% 70085/70835] cp out/soong/.intermediates/frameworks/base/services/core/protolog.conf.json.gz/android_arm_armv8-a_cortex-a53/protolog.conf.json.gz
+[ 98% 70086/70835] target Prebuilt: protolog.conf.json.gz (out/target/product/eros-p1/obj/ETC/protolog.conf.json.gz_intermediates/protolog.conf.json.gz)
+[ 98% 70087/70835] Install: out/target/product/eros-p1/system/etc/protolog.conf.json.gz
+== STATS 19:29:46Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  104G   42G  72% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5140        4752          52        6096       10469
+Mem:           15988        7047        2342          52        6598        8563
 Swap:              0           0           0
