@@ -56297,9 +56297,191 @@ WARNING: packages/modules/StatsD/aidl/android/os/IStatsd.aidl:27.1-10: The inter
 [ 72% 51095/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiorecord.cpp
 [ 72% 51096/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiothread.cpp
 [ 72% 51097/70835] //external/rust/crates/libsqlite3-sys/android:sqlite3_bindgen_build rustc build.rs [linux_glibc]
-== STATS 17:52:26Z
+[ 72% 51098/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_audiotrack.cpp
+[ 72% 51099/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_audiorecord.cpp
+[ 72% 51100/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy AudioAnalytics.cpp
+[ 72% 51101/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_audiothread.cpp
+[ 72% 51102/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_codec.cpp
+[ 72% 51103/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_drm.cpp
+[ 72% 51104/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_extractor.cpp
+[ 72% 51105/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_audiotrack.cpp
+[ 72% 51106/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_mediaparser.cpp
+[ 72% 51107/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_drm.cpp
+[ 72% 51108/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_codec.cpp
+[ 72% 51109/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_extractor.cpp
+[ 72% 51110/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ StringUtils.cpp
+[ 72% 51111/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_nuplayer.cpp
+[ 72% 51112/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ statsd_recorder.cpp
+[ 72% 51113/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_mediaparser.cpp
+[ 72% 51114/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy StringUtils.cpp
+[ 72% 51115/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang++ ValidateId.cpp
+[ 72% 51116/70835] //frameworks/native/services/stats:libstatshidl clang++ StatsAidl.cpp
+[ 72% 51117/70835] //frameworks/native/services/stats:libstatshidl clang++ StatsHal.cpp
+[ 72% 51118/70835] //frameworks/proto_logging/stats/stats_log_api_gen:libstatslog clang++ statslog.cpp
+[ 72% 51119/70835] //art/runtime:libstatslog_art clang++ statslog_art.cpp [apex31]
+[ 72% 51120/70835] //art/runtime:libstatslog_art static link libstatslog_art.a [apex31]
+[ 72% 51121/70835] //external/rust/crates/libsqlite3-sys/android:sqlite3_bindgen_build install sqlite3_bindgen_build [linux_glibc]
+[ 72% 51122/70835] //external/rust/crates/libsqlite3-sys:libsqlite3_bindgen sqlite3_bindgen_build wrapper.h
+warning: argument unused during compilation: '-enable-trivial-auto-var-init-zero-knowing-it-will-be-removed-from-clang' [-Wunused-command-line-argument], err: false
+[ 72% 51123/70835] //external/rust/crates/libsqlite3-sys:liblibsqlite3_sys cp out
+[ 72% 51124/70835] //frameworks/base/libs/hwui:statslog_hwui.cpp write genrule.sbox.textproto
+[ 72% 51125/70835] //frameworks/base/libs/hwui:statslog_hwui.cpp generate statslog_hwui.cpp
+[ 72% 51126/70835] //frameworks/base/libs/hwui:statslog_hwui.h write genrule.sbox.textproto
+[ 72% 51127/70835] //frameworks/base/libs/hwui:statslog_hwui.h generate statslog_hwui.h
+[ 72% 51128/70835] //frameworks/base/libs/hwui:libstatslog_hwui clang++ statslog_hwui.cpp
+[ 72% 51129/70835] //frameworks/base/libs/hwui:libstatslog_hwui static link libstatslog_hwui.a
+[ 72% 51130/70835] //frameworks/av/media/libmediatranscoding:statslog_media.cpp write genrule.sbox.textproto
+[ 72% 51131/70835] //frameworks/av/media/libmediatranscoding:statslog_media.cpp generate statslog_media.cpp
+[ 72% 51132/70835] //frameworks/av/media/libmediatranscoding:statslog_media.h write genrule.sbox.textproto
+[ 72% 51133/70835] //frameworks/av/media/libmediatranscoding:statslog_media.h generate statslog_media.h
+[ 72% 51134/70835] //frameworks/av/media/libmediatranscoding:libstatslog_media clang++ statslog_media.cpp [apex29]
+[ 72% 51135/70835] //frameworks/av/media/libmediatranscoding:libstatslog_media static link libstatslog_media.a [apex29]
+[ 72% 51136/70835] //art/odrefresh:statslog_odrefresh.cpp write genrule.sbox.textproto
+[ 72% 51137/70835] //art/odrefresh:statslog_odrefresh.cpp generate statslog_odrefresh.cpp
+[ 72% 51138/70835] //art/odrefresh:statslog_odrefresh.h write genrule.sbox.textproto
+[ 72% 51139/70835] //art/odrefresh:statslog_odrefresh.h generate statslog_odrefresh.h
+[ 72% 51140/70835] //art/odrefresh:libodrstatslog clang++ odr_metrics_record.cc [apex31]
+[ 72% 51141/70835] //art/odrefresh:libodrstatslog clang++ odr_statslog_android.cc [apex31]
+[ 72% 51142/70835] //art/odrefresh:libodrstatslog clang++ statslog_odrefresh.cpp [apex31]
+[ 72% 51143/70835] //art/odrefresh:libodrstatslog static link libodrstatslog.a [apex31]
+[ 72% 51144/70835] //external/perfetto:statslog_perfetto.cpp write genrule.sbox.textproto
+[ 72% 51145/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy ValidateId.cpp
+[ 72% 51146/70835] //external/perfetto:statslog_perfetto.h write genrule.sbox.textproto
+[ 72% 51147/70835] //external/perfetto:statslog_perfetto.cpp generate statslog_perfetto.cpp
+[ 72% 51148/70835] //packages/modules/DnsResolver:statslog_resolv.cpp write genrule.sbox.textproto
+[ 72% 51149/70835] //external/perfetto:statslog_perfetto.h generate statslog_perfetto.h
+[ 72% 51150/70835] //packages/modules/DnsResolver:statslog_resolv.cpp generate statslog_resolv.cpp
+[ 72% 51151/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/atrace_hal.cc
+[ 72% 51152/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/health_hal.cc
+[ 72% 51153/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/incident_service.cc
+[ 72% 51154/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/statsd_logging.cc
+[ 72% 51155/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/tracing_service_proxy.cc
+[ 72% 51156/70835] //external/perfetto:libperfetto_android_internal clang++ src/android_internal/power_stats.cc
+[ 72% 51157/70835] //packages/modules/DnsResolver:statslog_resolv.h write genrule.sbox.textproto
+[ 72% 51158/70835] //external/perfetto:libstatslog_perfetto clang++ statslog_perfetto.cpp
+[ 72% 51159/70835] //external/perfetto:libstatslog_perfetto static link libstatslog_perfetto.a
+[ 72% 51160/70835] //packages/modules/StatsD/statsd:statslog_statsd.cpp write genrule.sbox.textproto
+[ 72% 51161/70835] //packages/modules/DnsResolver:statslog_resolv.h generate statslog_resolv.h
+[ 72% 51162/70835] //packages/modules/StatsD/statsd:statslog_statsd.cpp generate statslog_statsd.cpp
+[ 72% 51163/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ gethnamaddr.cpp [com.android.resolv]
+[ 72% 51164/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_nuplayer.cpp
+[ 72% 51165/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ getaddrinfo.cpp [com.android.resolv]
+[ 72% 51166/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ sethostent.cpp [com.android.resolv]
+[ 72% 51167/70835] //frameworks/av/services/mediametrics:libmediametricsservice clang-tidy statsd_recorder.cpp
+[ 72% 51168/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_cache.cpp [com.android.resolv]
+[ 72% 51169/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy sethostent.cpp [com.android.resolv]
+[ 72% 51170/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_comp.cpp [com.android.resolv]
+[ 72% 51171/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_comp.cpp [com.android.resolv]
+[ 72% 51172/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_debug.cpp [com.android.resolv]
+[ 72% 51173/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy gethnamaddr.cpp [com.android.resolv]
+[ 72% 51174/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_mkquery.cpp [com.android.resolv]
+[ 72% 51175/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_debug.cpp [com.android.resolv]
+[ 72% 51176/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_query.cpp [com.android.resolv]
+[ 72% 51177/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy getaddrinfo.cpp [com.android.resolv]
+[ 72% 51178/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_mkquery.cpp [com.android.resolv]
+[ 72% 51179/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_stats.cpp [com.android.resolv]
+[ 72% 51180/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ res_send.cpp [com.android.resolv]
+[ 72% 51181/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_stats.cpp [com.android.resolv]
+[ 72% 51182/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ util.cpp [com.android.resolv]
+[ 72% 51183/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_query.cpp [com.android.resolv]
+[ 72% 51184/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy util.cpp [com.android.resolv]
+[ 72% 51185/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_cache.cpp [com.android.resolv]
+[ 72% 51186/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ Dns64Configuration.cpp [com.android.resolv]
+[ 72% 51187/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsQueryLog.cpp [com.android.resolv]
+[ 72% 51188/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsProxyListener.cpp [com.android.resolv]
+[ 72% 51189/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsQueryLog.cpp [com.android.resolv]
+[ 72% 51190/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsResolver.cpp [com.android.resolv]
+[ 72% 51191/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy res_send.cpp [com.android.resolv]
+[ 72% 51192/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy Dns64Configuration.cpp [com.android.resolv]
+[ 72% 51193/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsResolverService.cpp [com.android.resolv]
+[ 72% 51194/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsStats.cpp [com.android.resolv]
+[ 72% 51195/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsResolver.cpp [com.android.resolv]
+[ 72% 51196/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsDispatcher.cpp [com.android.resolv]
+[ 72% 51197/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsResolverService.cpp [com.android.resolv]
+[ 72% 51198/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsQueryMap.cpp [com.android.resolv]
+[ 72% 51199/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsProxyListener.cpp [com.android.resolv]
+[ 72% 51200/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsQueryMap.cpp [com.android.resolv]
+[ 72% 51201/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsServer.cpp [com.android.resolv]
+[ 72% 51202/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsStats.cpp [com.android.resolv]
+[ 72% 51203/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsTransport.cpp [com.android.resolv]
+[ 72% 51204/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsSessionCache.cpp [com.android.resolv]
+[ 72% 51205/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsServer.cpp [com.android.resolv]
+[ 72% 51206/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ DnsTlsSocket.cpp [com.android.resolv]
+[ 72% 51207/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsSessionCache.cpp [com.android.resolv]
+[ 72% 51208/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ Experiments.cpp [com.android.resolv]
+[ 72% 51209/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsDispatcher.cpp [com.android.resolv]
+[ 72% 51210/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy Experiments.cpp [com.android.resolv]
+[ 72% 51211/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ PrivateDnsConfiguration.cpp [com.android.resolv]
+[ 72% 51212/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ ResolverController.cpp [com.android.resolv]
+[ 72% 51213/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsTransport.cpp [com.android.resolv]
+[ 72% 51214/70835] //packages/modules/DnsResolver:libnetd_resolv clang++ ResolverEventReporter.cpp [com.android.resolv]
+[ 72% 51215/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy ResolverEventReporter.cpp [com.android.resolv]
+[ 72% 51216/70835] //packages/modules/DnsResolver:libstatslog_resolv clang++ statslog_resolv.cpp [apex29]
+[ 72% 51217/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy ResolverController.cpp [com.android.resolv]
+[ 72% 51218/70835] //packages/modules/StatsD/statsd:statslog_statsd.h write genrule.sbox.textproto
+[ 72% 51219/70835] //packages/modules/StatsD/statsd:statslog_statsd.h generate statslog_statsd.h
+[ 72% 51220/70835] //packages/modules/StatsD/statsd:libstatslog_statsd clang++ statslog_statsd.cpp [com.android.os.statsd]
+[ 72% 51221/70835] //packages/modules/StatsD/statsd:libstatslog_statsd static link libstatslog_statsd.a [com.android.os.statsd]
+[ 72% 51222/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy DnsTlsSocket.cpp [com.android.resolv]
+[ 72% 51223/70835] //packages/modules/DnsResolver:libstatslog_resolv clang-tidy statslog_resolv.cpp [apex29]
+[ 72% 51224/70835] //packages/modules/DnsResolver:libstatslog_resolv static link libstatslog_resolv.a [apex29]
+[ 72% 51225/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/active_config_list.pb.cc [com.android.os.statsd]
+[ 72% 51226/70835] //packages/modules/StatsD/statsd:statsd clang++ src/anomaly/AlarmMonitor.cpp [com.android.os.statsd]
+[ 72% 51227/70835] //packages/modules/DnsResolver:libnetd_resolv clang-tidy PrivateDnsConfiguration.cpp [com.android.resolv]
+[ 72% 51228/70835] //packages/modules/StatsD/statsd:statsd clang++ src/anomaly/AlarmTracker.cpp [com.android.os.statsd]
+[ 72% 51229/70835] //packages/modules/StatsD/statsd:statsd clang++ src/anomaly/AnomalyTracker.cpp [com.android.os.statsd]
+[ 72% 51230/70835] //packages/modules/StatsD/statsd:statsd clang++ src/anomaly/subscriber_util.cpp [com.android.os.statsd]
+[ 72% 51231/70835] //packages/modules/StatsD/statsd:statsd clang++ src/anomaly/DurationAnomalyTracker.cpp [com.android.os.statsd]
+[ 72% 51232/70835] //packages/modules/StatsD/statsd:statsd clang++ src/condition/CombinationConditionTracker.cpp [com.android.os.statsd]
+[ 72% 51233/70835] //packages/modules/StatsD/statsd:statsd clang++ src/condition/condition_util.cpp [com.android.os.statsd]
+[ 72% 51234/70835] //packages/modules/StatsD/statsd:statsd clang++ src/condition/ConditionWizard.cpp [com.android.os.statsd]
+[ 72% 51235/70835] //packages/modules/StatsD/statsd:statsd clang++ src/config/ConfigKey.cpp [com.android.os.statsd]
+[ 72% 51236/70835] //packages/modules/StatsD/statsd:statsd clang++ src/config/ConfigListener.cpp [com.android.os.statsd]
+[ 72% 51237/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/experiment_ids.pb.cc [com.android.os.statsd]
+[ 72% 51238/70835] //packages/modules/StatsD/statsd:statsd clang++ src/condition/SimpleConditionTracker.cpp [com.android.os.statsd]
+[ 72% 51239/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/Perfetto.cpp [com.android.os.statsd]
+[ 72% 51240/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/PullResultReceiver.cpp [com.android.os.statsd]
+[ 72% 51241/70835] //packages/modules/StatsD/statsd:statsd clang++ src/config/ConfigManager.cpp [com.android.os.statsd]
+[ 72% 51242/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/puller_util.cpp [com.android.os.statsd]
+[ 72% 51243/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/StatsPuller.cpp [com.android.os.statsd]
+[ 72% 51244/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/StatsCallbackPuller.cpp [com.android.os.statsd]
+[ 72% 51245/70835] //packages/modules/StatsD/statsd:statsd clang++ src/flags/flags.cpp [com.android.os.statsd]
+[ 72% 51246/70835] //packages/modules/StatsD/statsd:statsd clang++ src/FieldValue.cpp [com.android.os.statsd]
+[ 72% 51247/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/TrainInfoPuller.cpp [com.android.os.statsd]
+[ 72% 51248/70835] //packages/modules/StatsD/statsd:statsd clang++ src/hash.cpp [com.android.os.statsd]
+[ 72% 51249/70835] //packages/modules/StatsD/statsd:statsd clang++ src/external/StatsPullerManager.cpp [com.android.os.statsd]
+[ 72% 51250/70835] //packages/modules/StatsD/statsd:statsd clang++ src/HashableDimensionKey.cpp [com.android.os.statsd]
+[ 72% 51251/70835] //packages/modules/StatsD/statsd:statsd clang++ src/logd/LogEventQueue.cpp [com.android.os.statsd]
+[ 72% 51252/70835] //packages/modules/StatsD/statsd:statsd clang++ src/logd/LogEvent.cpp [com.android.os.statsd]
+[ 72% 51253/70835] //packages/modules/StatsD/statsd:statsd clang++ src/guardrail/StatsdStats.cpp [com.android.os.statsd]
+[ 72% 51254/70835] //packages/modules/StatsD/statsd:statsd clang++ src/matchers/EventMatcherWizard.cpp [com.android.os.statsd]
+[ 72% 51255/70835] //packages/modules/StatsD/statsd:statsd clang++ src/matchers/CombinationAtomMatchingTracker.cpp [com.android.os.statsd]
+[ 72% 51256/70835] //packages/modules/StatsD/statsd:statsd clang++ src/matchers/matcher_util.cpp [com.android.os.statsd]
+[ 72% 51257/70835] //packages/modules/StatsD/statsd:statsd clang++ src/matchers/SimpleAtomMatchingTracker.cpp [com.android.os.statsd]
+[ 72% 51258/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metadata_util.cpp [com.android.os.statsd]
+[ 72% 51259/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/CountMetricProducer.cpp [com.android.os.statsd]
+[ 72% 51260/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/duration_helper/MaxDurationTracker.cpp [com.android.os.statsd]
+[ 72% 51261/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/duration_helper/OringDurationTracker.cpp [com.android.os.statsd]
+[ 72% 51262/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/DurationMetricProducer.cpp [com.android.os.statsd]
+[ 72% 51263/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/EventMetricProducer.cpp [com.android.os.statsd]
+[ 72% 51264/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/GaugeMetricProducer.cpp [com.android.os.statsd]
+[ 72% 51265/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/MetricProducer.cpp [com.android.os.statsd]
+[ 72% 51266/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/MetricsManager.cpp [com.android.os.statsd]
+[ 72% 51267/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/parsing_utils/config_update_utils.cpp [com.android.os.statsd]
+[ 72% 51268/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/shell/shell_config.pb.cc [com.android.os.statsd]
+[ 72% 51269/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/ValueMetricProducer.cpp [com.android.os.statsd]
+[ 72% 51270/70835] //packages/modules/StatsD/statsd:statsd clang++ src/metrics/parsing_utils/metrics_manager_util.cpp [com.android.os.statsd]
+[ 72% 51271/70835] //packages/modules/StatsD/statsd:statsd clang++ src/packages/UidMap.cpp [com.android.os.statsd]
+[ 72% 51272/70835] //packages/modules/StatsD/statsd:statsd clang++ src/shell/ShellSubscriber.cpp [com.android.os.statsd]
+[ 72% 51273/70835] //packages/modules/StatsD/statsd:statsd clang++ src/socket/StatsSocketListener.cpp [com.android.os.statsd]
+[ 72% 51274/70835] //packages/modules/StatsD/statsd:statsd clang++ src/statscompanion_util.cpp [com.android.os.statsd]
+[ 72% 51275/70835] //packages/modules/StatsD/statsd:statsd clang++ src/state/StateTracker.cpp [com.android.os.statsd]
+[ 72% 51276/70835] //packages/modules/StatsD/statsd:statsd clang++ src/state/StateManager.cpp [com.android.os.statsd]
+[ 72% 51277/70835] //packages/modules/StatsD/statsd:statsd clang++ src/stats_log_util.cpp [com.android.os.statsd]
+[ 72% 51278/70835] //packages/modules/StatsD/statsd:statsd clang++ proto/packages/modules/StatsD/statsd/src/statsd_metadata.pb.cc [com.android.os.statsd]
+== STATS 17:55:29Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   85G   61G  59% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4348        1364          51       10275       11292
+Mem:           15988        3489        2116          51       10383       12151
 Swap:              0           0           0
