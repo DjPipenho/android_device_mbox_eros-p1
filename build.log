@@ -49640,9 +49640,848 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 63% 45108/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/FrontendCallbackAll.cpp
 [ 63% 45109/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/types.cpp
 [ 63% 45110/70835] //hardware/interfaces/tv/tuner/1.1:android.hardware.tv.tuner@1.1 clang++ android/hardware/tv/tuner/1.1/TunerAll.cpp
-== STATS 17:15:59Z
+[ 63% 45111/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp
+[ 63% 45112/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
+[ 63% 45113/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 static link android.hidl.token@1.0.a [apex29]
+[ 63% 45114/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [apex29]
+[ 63% 45115/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp
+[ 63% 45116/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
+[ 63% 45117/70835] HIDL inheritance hierarchy: android.system.net.netd@1.0::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
+[ 63% 45118/70835] HIDL c++-sources: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++/gen/android/system/net/netd/1.0/NetdAll.cpp'
+[ 63% 45119/70835] HIDL c++-headers: system/hardware/interfaces/net/netd/1.0/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.0/android.system.net.netd@1.0_genc++_headers/gen/android/system/net/netd/1.0/INetd.h'
+[ 63% 45120/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp [apex29]
+[ 63% 45121/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils static link android.hidl.token@1.0-utils.a [apex29]
+[ 63% 45122/70835] HIDL inheritance hierarchy: android.system.net.netd@1.1::INetd => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1-inheritance-hierarchy/gen/INetd_inheritance_hierarchy.json'
+[ 63% 45123/70835] HIDL c++-sources: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++/gen/android/system/net/netd/1.1/NetdAll.cpp'
+[ 63% 45124/70835] HIDL c++-headers: system/hardware/interfaces/net/netd/1.1/INetd.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/net/netd/1.1/android.system.net.netd@1.1_genc++_headers/gen/android/system/net/netd/1.1/INetd.h'
+[ 63% 45125/70835] //system/libhidl/transport/token/1.0/utils:android.hidl.token@1.0-utils clang++ HybridInterface.cpp
+[ 63% 45126/70835] HIDL inheritance hierarchy: android.system.suspend@1.0::ISystemSuspend => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/ISystemSuspend_inheritance_hierarchy.json'
+[ 63% 45127/70835] HIDL inheritance hierarchy: android.system.suspend@1.0::IWakeLock => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0-inheritance-hierarchy/gen/IWakeLock_inheritance_hierarchy.json'
+[ 63% 45128/70835] HIDL c++-sources: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++/gen/android/system/suspend/1.0/SystemSuspendAll.cpp'
+[ 63% 45129/70835] HIDL c++-headers: system/hardware/interfaces/suspend/1.0/types.hal system/hardware/interfaces/suspend/1.0/ISystemSuspend.hal system/hardware/interfaces/suspend/1.0/IWakeLock.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/suspend/1.0/android.system.suspend@1.0_genc++_headers/gen/android/system/suspend/1.0/ISystemSuspend.h'
+[ 63% 45130/70835] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp
+[ 63% 45131/70835] //system/hardware/interfaces/net/netd/1.0:android.system.net.netd@1.0 clang++ android/system/net/netd/1.0/NetdAll.cpp
+[ 63% 45132/70835] //system/hardware/interfaces/net/netd/1.1:android.system.net.netd@1.1 clang++ android/system/net/netd/1.1/NetdAll.cpp
+[ 63% 45133/70835] HIDL inheritance hierarchy: android.system.wifi.keystore@1.0::IKeystore => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0-inheritance-hierarchy/gen/IKeystore_inheritance_hierarchy.json'
+[ 63% 45134/70835] HIDL c++-sources: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++/gen/android/system/wifi/keystore/1.0/KeystoreAll.cpp'
+[ 63% 45135/70835] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp
+[ 63% 45136/70835] HIDL c++-headers: system/hardware/interfaces/wifi/keystore/1.0/IKeystore.hal system/hardware/interfaces/current.txt => 'out/soong/.intermediates/system/hardware/interfaces/wifi/keystore/1.0/android.system.wifi.keystore@1.0_genc++_headers/gen/android/system/wifi/keystore/1.0/IKeystore.h'
+[ 63% 45137/70835] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp
+[ 63% 45138/70835] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp
+[ 63% 45139/70835] HIDL inheritance hierarchy: binderthreadstateutilstest@1.0::IHidlStuff => 'out/soong/.intermediates/frameworks/native/libs/binderthreadstate/1.0/binderthreadstateutilstest@1.0-inheritance-hierarchy/gen/IHidlStuff_inheritance_hierarchy.json'
+[ 63% 45140/70835] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudio => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudio_inheritance_hierarchy.json'
+[ 63% 45141/70835] HIDL inheritance hierarchy: com.qualcomm.qti.bluetooth_audio@1.0::IBluetoothAudioCallbacks => 'out/soong/.intermediates/vendor/qcom/opensource/interfaces/bluetooth_audio/1.0/com.qualcomm.qti.bluetooth_audio@1.0-inheritance-hierarchy/gen/IBluetoothAudioCallbacks_inheritance_hierarchy.json'
+[ 63% 45142/70835] //hardware/interfaces/light/utils:blank_screen clang++ main.cpp
+[ 63% 45143/70835] //frameworks/native/cmds/atrace:atrace clang++ atrace.cpp
+[ 63% 45144/70835] //system/security/identity:credstore clang++ main.cpp
+[ 63% 45145/70835] //system/security/identity:credstore clang++ CredentialStore.cpp
+[ 63% 45146/70835] //system/security/identity:credstore clang++ CredentialStoreFactory.cpp
+[ 63% 45147/70835] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp
+[ 63% 45148/70835] //system/security/identity:credstore clang++ WritableCredential.cpp
+[ 63% 45149/70835] //system/security/identity:credstore clang++ Util.cpp
+[ 63% 45150/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
+[ 63% 45151/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.0::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.0/device.google.atv.audio_proxy@5.0-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
+[ 63% 45152/70835] //system/security/identity:credstore clang++ Credential.cpp
+[ 63% 45153/70835] //system/security/identity:credstore clang++ CredentialData.cpp
+[ 63% 45154/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyDevicesManager => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyDevicesManager_inheritance_hierarchy.json'
+[ 63% 45155/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IAudioProxyStreamOut => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IAudioProxyStreamOut_inheritance_hierarchy.json'
+[ 63% 45156/70835] HIDL inheritance hierarchy: hidl.tests.vendor.android@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/android/1.0/hidl.tests.vendor.android@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 63% 45157/70835] HIDL inheritance hierarchy: hidl.tests.vendor@1.0::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.0/hidl.tests.vendor@1.0-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 63% 45158/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IBusDevice => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IBusDevice_inheritance_hierarchy.json'
+[ 63% 45159/70835] HIDL inheritance hierarchy: hidl2aidl.test.extension@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/extension/1.2/hidl2aidl.test.extension@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45160/70835] HIDL inheritance hierarchy: hidl.tests.vendor@1.1::IVendor => 'out/soong/.intermediates/system/tools/hidl/test/vendor/1.1/hidl.tests.vendor@1.1-inheritance-hierarchy/gen/IVendor_inheritance_hierarchy.json'
+[ 63% 45161/70835] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45162/70835] HIDL inheritance hierarchy: hidl2aidl.test@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.0/hidl2aidl.test@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
+[ 63% 45163/70835] HIDL inheritance hierarchy: hidl2aidl.test@1.1::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.1/hidl2aidl.test@1.1-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45164/70835] HIDL inheritance hierarchy: hidl2aidl.test@1.2::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/1.2/hidl2aidl.test@1.2-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45165/70835] HIDL inheritance hierarchy: hidl2aidl.test@3.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/hidl2aidl/test/3.0/hidl2aidl.test@3.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45166/70835] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IBar => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IBar_inheritance_hierarchy.json'
+[ 63% 45167/70835] HIDL inheritance hierarchy: hidl_format_test_pkg@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/format_test/1.0/hidl_format_test_pkg@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45168/70835] HIDL inheritance hierarchy: hidl_test_product@2.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/2.0/hidl_test_product@2.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45169/70835] HIDL inheritance hierarchy: hidl_test_system_ext@1.0::IFoo => 'out/soong/.intermediates/system/tools/hidl/test/build_variants/1.0/hidl_test_system_ext@1.0-inheritance-hierarchy/gen/IFoo_inheritance_hierarchy.json'
+[ 63% 45170/70835] HIDL inheritance hierarchy: device.google.atv.audio_proxy@5.1::IStreamEventListener => 'out/soong/.intermediates/device/google/atv/audio_proxy/interfaces/5.1/device.google.atv.audio_proxy@5.1-inheritance-hierarchy/gen/IStreamEventListener_inheritance_hierarchy.json'
+[ 63% 45171/70835] //system/hwservicemanager:hwservicemanager clang++ service.cpp
+[ 63% 45172/70835] //system/core/gatekeeperd:gatekeeperd clang++ gatekeeperd.cpp
+[ 63% 45173/70835] //frameworks/native/cmds/idlcli:idlcli clang++ main.cpp
+[ 63% 45174/70835] //frameworks/rs:libRS clang++ rsApiStubs.cpp
+[ 63% 45175/70835] //frameworks/rs:libRS clang++ rsFallbackAdaptation.cpp
+[ 63% 45176/70835] //frameworks/rs:libRS clang++ rsHidlAdaptation.cpp
+[ 63% 45177/70835] //frameworks/av/media/libaudiohal:libaudiohal clang++ DevicesFactoryHalInterface.cpp
+[ 63% 45178/70835] //frameworks/av/media/libaudiohal:libaudiohal clang++ EffectsFactoryHalInterface.cpp
+[ 63% 45179/70835] //frameworks/av/media/libaudiohal:libaudiohal clang++ FactoryHalHidl.cpp
+[ 63% 45180/70835] //frameworks/av/media/libaudiohal:libaudiohal_deathhandler clang++ HalDeathHandlerHidl.cpp
+[ 63% 45181/70835] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
+[ 63% 45182/70835] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
+[ 63% 45183/70835] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
+[ 63% 45184/70835] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
+[ 63% 45185/70835] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp
+[ 63% 45186/70835] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
+[ 63% 45187/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_base.cpp
+[ 63% 45188/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ buffer_hub_rpc.cpp
+[ 63% 45189/70835] //frameworks/base/cmds/idmap2:idmap2d clang-tidy idmap2d/Main.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
+  explicit Error(const Error& parent) = default;
+  ~~~~~~~~~^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string GetMessage() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(const T& value);      // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(const Error& error);      // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  std::string GetErrorMessage() const;
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  Error GetError() const;
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  bool is_ok() const;
+  ^
+  [[nodiscard]] 
+frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+using android::base::StringPrintf;
+^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:35:17: warning: member variable 'path' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string path;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:36:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string packageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:37:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string overlayName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:38:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetPackageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:39:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetOverlayable;
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:46:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:37:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string packageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string overlayName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:39:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetPackageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:40:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetOverlayable;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:41:64: warning: member variable 'entries' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::vector<::android::os::FabricatedOverlayInternalEntry> entries;
+                                                               ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:48:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:36:17: warning: member variable 'resourceName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string resourceName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:37:11: warning: member variable 'dataType' has public visibility [misc-non-private-member-variables-in-classes]
+  int32_t dataType = int32_t(0);
+          ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:38:11: warning: member variable 'data' has public visibility [misc-non-private-member-variables-in-classes]
+  int32_t data = int32_t(0);
+          ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:45:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:38:62: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status getIdmapPath(const ::std::string&, int32_t, ::std::string*) override {
+                                                             ^
+                                                              /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:41:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status removeIdmap(const ::std::string&, int32_t, bool*) override {
+                                                            ^
+                                                             /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:44:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status verifyIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, bool*) override {
+                                                            ^
+                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:47:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status createIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, ::std::optional<::std::string>*) override {
+                                                            ^
+                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:50:100: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status createFabricatedOverlay(const ::android::os::FabricatedOverlayInternal&, ::std::optional<::android::os::FabricatedOverlayInfo>*) override {
+                                                                                                   ^
+                                                                                                    /*overlay*/                                             /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:53:73: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status deleteFabricatedOverlay(const ::std::string&, bool*) override {
+                                                                        ^
+                                                                         /*path*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:62:108: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status nextFabricatedOverlayInfos(::std::vector<::android::os::FabricatedOverlayInfo>*) override {
+                                                                                                           ^
+                                                                                                            /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:65:59: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status dumpIdmap(const ::std::string&, ::std::string*) override {
+                                                          ^
+                                                           /*overlayApkPath*/  /*_aidl_return*/
+[ 63% 45190/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ consumer_buffer.cpp
+[ 63% 45191/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ ion_buffer.cpp
+[ 63% 45192/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub clang++ producer_buffer.cpp
+[ 63% 45193/70835] //frameworks/native/libs/vr/libbufferhub:libbufferhub static link libbufferhub.a
+[ 63% 45194/70835] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_parcelable.cpp
+[ 63% 45195/70835] //frameworks/base/cmds/idmap2:idmap2d clang-tidy idmap2d/Idmap2Service.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:91:3: warning: function 'GetMagic' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline uint32_t GetMagic() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:95:3: warning: function 'GetVersion' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline uint32_t GetVersion() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:99:3: warning: function 'GetTargetCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline uint32_t GetTargetCrc() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:103:3: warning: function 'GetOverlayCrc' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline uint32_t GetOverlayCrc() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:107:3: warning: function 'GetFulfilledPolicies' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline uint32_t GetFulfilledPolicies() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:111:3: warning: function 'GetEnforceOverlayable' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  bool GetEnforceOverlayable() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:115:3: warning: function 'GetTargetPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::string& GetTargetPath() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:119:3: warning: function 'GetOverlayPath' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::string& GetOverlayPath() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:123:3: warning: function 'GetOverlayName' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::string& GetOverlayName() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:127:3: warning: function 'GetDebugInfo' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::string& GetDebugInfo() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:134:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  Result<Unit> IsUpToDate(const TargetResourceContainer& target,
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:138:3: warning: function 'IsUpToDate' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  Result<Unit> IsUpToDate(const std::string& target_path, const std::string& overlay_path,
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:160:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
+  DISALLOW_COPY_AND_ASSIGN(IdmapHeader);
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:168:5: warning: function 'GetTargetEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    inline uint32_t GetTargetEntryCount() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:172:5: warning: function 'GetTargetInlineEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    inline uint32_t GetTargetInlineEntryCount() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:176:5: warning: function 'GetOverlayEntryCount' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    inline uint32_t GetOverlayEntryCount() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:180:5: warning: function 'GetStringPoolIndexOffset' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    inline uint32_t GetStringPoolIndexOffset() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:195:5: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
+    DISALLOW_COPY_AND_ASSIGN(Header);
+    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:218:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::unique_ptr<const Header>& GetHeader() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:222:3: warning: function 'GetTargetEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::vector<TargetEntry>& GetTargetEntries() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:226:3: warning: function 'GetTargetInlineEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::vector<TargetInlineEntry>& GetTargetInlineEntries() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:230:3: warning: function 'GetOverlayEntries' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::vector<OverlayEntry>& GetOverlayEntries() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:234:3: warning: function 'GetStringPoolData' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::string& GetStringPoolData() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:250:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
+  DISALLOW_COPY_AND_ASSIGN(IdmapData);
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:269:3: warning: function 'GetHeader' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::unique_ptr<const IdmapHeader>& GetHeader() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:273:3: warning: function 'GetData' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  const std::vector<std::unique_ptr<const IdmapData>>& GetData() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Idmap.h:285:3: warning: prefer deleting copy constructor and assignment operator over using macro 'DISALLOW_COPY_AND_ASSIGN' [modernize-replace-disallow-copy-and-assign-macro]
+  DISALLOW_COPY_AND_ASSIGN(Idmap);
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/LogInfo.h:69:3: warning: function 'GetString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string GetString() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:32:12: warning: copy constructor should not be declared explicit [google-explicit-constructor]
+  explicit Error(const Error& parent) = default;
+  ~~~~~~~~~^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:41:3: warning: function 'GetMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string GetMessage() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:52:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(const T& value);      // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:53:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(T&& value) noexcept;  // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:55:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(const Error& error);      // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:56:3: warning: single-argument constructors must be marked explicit to avoid unintentional implicit conversions [google-explicit-constructor]
+  Result(Error&& error) noexcept;  // NOLINT(runtime/explicit)
+  ^
+  explicit 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:71:3: warning: function 'GetErrorMessage' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  std::string GetErrorMessage() const;
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:72:3: warning: function 'GetError' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  Error GetError() const;
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/Result.h:75:3: warning: function 'is_ok' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  bool is_ok() const;
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:39:5: warning: function 'event' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    Event event() const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:40:5: warning: function 'name' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    std::string name() const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:42:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    Result<Res_value> GetAttributeValue(const std::string& name) const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:43:5: warning: function 'GetAttributeValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    Result<Res_value> GetAttributeValue(ResourceId attr, const std::string& label) const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:45:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    Result<std::string> GetAttributeStringValue(const std::string& name) const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:46:5: warning: function 'GetAttributeStringValue' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    Result<std::string> GetAttributeStringValue(ResourceId attr, const std::string& label) const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:56:5: warning: function 'get_position' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    ResXMLParser::ResXMLPosition get_position() const;
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:73:22: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+    inline iterator& operator=(const iterator& rhs) {
+                     ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:92:5: warning: function 'begin' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    iterator begin() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:99:5: warning: function 'end' should be marked [[nodiscard]] [modernize-use-nodiscard]
+    iterator end() const {
+    ^
+    [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/cmds/idmap2/include/idmap2/XmlParser.h:108:5: warning: return type 'const android::idmap2::XmlParser::Node' is 'const'-qualified at the top level, which may reduce code readability without improving const correctness [readability-const-return-type]
+    inline const Node operator*() {
+    ^      ~~~~~~
+frameworks/base/cmds/idmap2/libidmap2_policies/include/idmap2/Policies.h:29:1: warning: using declarations in the global namespace in headers are prohibited [google-global-names-in-headers]
+using android::base::StringPrintf;
+^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:92:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
+  virtual ~FabricatedOverlay();
+  ~~~~~~~~^
+                               override
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:100:29: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline FabricatedOverlay& operator=(const FabricatedOverlay& from) {
+                            ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:106:25: warning: statement should be inside braces [readability-braces-around-statements]
+      if (this != &from) InternalSwap(&from);
+                        ^
+                         {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:127:23: warning: statement should be inside braces [readability-braces-around-statements]
+    if (other == this) return;
+                      ^
+                       {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:168:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
+  private:
+  ^~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:159:3: note: previously declared here
+  private:
+  ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:169:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
+  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
+                                         ^                   ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:172:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
+  inline void* MaybeArenaPtr() const {
+               ^               ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:264:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
+  virtual ~ResourcePackage();
+  ~~~~~~~~^
+                             override
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:272:27: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ResourcePackage& operator=(const ResourcePackage& from) {
+                          ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:278:25: warning: statement should be inside braces [readability-braces-around-statements]
+      if (this != &from) InternalSwap(&from);
+                        ^
+                         {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:299:23: warning: statement should be inside braces [readability-braces-around-statements]
+    if (other == this) return;
+                      ^
+                       {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:340:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
+  private:
+  ^~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:331:3: note: previously declared here
+  private:
+  ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:341:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
+  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
+                                         ^                   ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:344:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
+  inline void* MaybeArenaPtr() const {
+               ^               ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:397:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
+  virtual ~ResourceType();
+  ~~~~~~~~^
+                          override
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:405:24: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ResourceType& operator=(const ResourceType& from) {
+                       ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:411:25: warning: statement should be inside braces [readability-braces-around-statements]
+      if (this != &from) InternalSwap(&from);
+                        ^
+                         {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:432:23: warning: statement should be inside braces [readability-braces-around-statements]
+    if (other == this) return;
+                      ^
+                       {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:473:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
+  private:
+  ^~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:464:3: note: previously declared here
+  private:
+  ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:474:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
+  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
+                                         ^                   ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:477:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
+  inline void* MaybeArenaPtr() const {
+               ^               ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:530:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
+  virtual ~ResourceEntry();
+  ~~~~~~~~^
+                           override
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:538:25: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment,cert-oop54-cpp]
+  inline ResourceEntry& operator=(const ResourceEntry& from) {
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:544:25: warning: statement should be inside braces [readability-braces-around-statements]
+      if (this != &from) InternalSwap(&from);
+                        ^
+                         {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:570:23: warning: statement should be inside braces [readability-braces-around-statements]
+    if (other == this) return;
+                      ^
+                       {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:611:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
+  private:
+  ^~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:602:3: note: previously declared here
+  private:
+  ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:612:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
+  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
+                                         ^                   ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:615:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
+  inline void* MaybeArenaPtr() const {
+               ^               ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:662:5: warning: use '= default' to define a trivial default constructor [modernize-use-equals-default]
+    ValueUnion() {}
+    ^            ~~
+                 = default;
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:676:11: warning: prefer using 'override' or (rarely) 'final' instead of 'virtual' [modernize-use-override]
+  virtual ~ResourceValue();
+  ~~~~~~~~^
+                           override
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:684:25: warning: operator=() does not handle self-assignment properly [cert-oop54-cpp]
+  inline ResourceValue& operator=(const ResourceValue& from) {
+                        ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:690:25: warning: statement should be inside braces [readability-braces-around-statements]
+      if (this != &from) InternalSwap(&from);
+                        ^
+                         {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:711:23: warning: statement should be inside braces [readability-braces-around-statements]
+    if (other == this) return;
+                      ^
+                       {
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:752:3: warning: redundant access specifier has the same accessibility as the previous access specifier [readability-redundant-access-specifiers]
+  private:
+  ^~~~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:743:3: note: previously declared here
+  private:
+  ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:753:42: warning: method 'GetArenaNoVirtual' can be made static [readability-convert-member-functions-to-static]
+  inline ::PROTOBUF_NAMESPACE_ID::Arena* GetArenaNoVirtual() const {
+                                         ^                   ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:756:16: warning: method 'MaybeArenaPtr' can be made static [readability-convert-member-functions-to-static]
+  inline void* MaybeArenaPtr() const {
+               ^               ~~~~~~
+  static 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1281:5: warning: do not use 'else' after 'return' [readability-else-after-return]
+  } else {
+    ^~~~~~
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1317:16: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
+  data_type_ = 0u;
+               ^~
+                U
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2_protos/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/cmds/idmap2/libidmap2/proto/fabricated_v1.pb.h:1331:17: warning: integer literal has suffix 'u', which is not uppercase [readability-uppercase-literal-suffix]
+  data_value_ = 0u;
+                ^~
+                 U
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:35:17: warning: member variable 'path' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string path;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:36:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string packageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:37:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string overlayName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:38:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetPackageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:39:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetOverlayable;
+                ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInfo.h:46:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:37:17: warning: member variable 'packageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string packageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:38:17: warning: member variable 'overlayName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string overlayName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:39:17: warning: member variable 'targetPackageName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetPackageName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:40:17: warning: member variable 'targetOverlayable' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string targetOverlayable;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:41:64: warning: member variable 'entries' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::vector<::android::os::FabricatedOverlayInternalEntry> entries;
+                                                               ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternal.h:48:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:36:17: warning: member variable 'resourceName' has public visibility [misc-non-private-member-variables-in-classes]
+  ::std::string resourceName;
+                ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:37:11: warning: member variable 'dataType' has public visibility [misc-non-private-member-variables-in-classes]
+  int32_t dataType = int32_t(0);
+          ^
+out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:38:11: warning: member variable 'data' has public visibility [misc-non-private-member-variables-in-classes]
+  int32_t data = int32_t(0);
+          ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/FabricatedOverlayInternalEntry.h:45:3: warning: function 'toString' should be marked [[nodiscard]] [modernize-use-nodiscard]
+  inline std::string toString() const {
+  ^
+  [[nodiscard]] 
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:38:62: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status getIdmapPath(const ::std::string&, int32_t, ::std::string*) override {
+                                                             ^
+                                                              /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:41:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status removeIdmap(const ::std::string&, int32_t, bool*) override {
+                                                            ^
+                                                             /*overlayApkPath*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:44:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status verifyIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, bool*) override {
+                                                            ^
+                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:47:61: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status createIdmap(const ::std::string&, const ::std::string&, const ::std::string&, int32_t, bool, int32_t, ::std::optional<::std::string>*) override {
+                                                            ^
+                                                             /*targetApkPath*/     /*overlayApkPath*/    /*overlayName*/  /*fulfilledPolicies*/  /*enforceOverlayable*/  /*userId*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:50:100: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status createFabricatedOverlay(const ::android::os::FabricatedOverlayInternal&, ::std::optional<::android::os::FabricatedOverlayInfo>*) override {
+                                                                                                   ^
+                                                                                                    /*overlay*/                                             /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:53:73: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status deleteFabricatedOverlay(const ::std::string&, bool*) override {
+                                                                        ^
+                                                                         /*path*/  /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:62:108: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status nextFabricatedOverlayInfos(::std::vector<::android::os::FabricatedOverlayInfo>*) override {
+                                                                                                           ^
+                                                                                                            /*_aidl_return*/
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/cmds/idmap2/libidmap2daidl/android_arm_armv8-a_cortex-a53_static/gen/aidl/android/os/IIdmap2.h:65:59: warning: all parameters should be named in a function [readability-named-parameter]
+  ::android::binder::Status dumpIdmap(const ::std::string&, ::std::string*) override {
+                                                          ^
+                                                           /*overlayApkPath*/  /*_aidl_return*/
+[ 63% 45196/70835] //frameworks/native/libs/vr/libbufferhubqueue:libbufferhubqueue clang++ buffer_hub_queue_client.cpp
+[ 63% 45197/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp
+[ 63% 45198/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp
+[ 63% 45199/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp
+[ 63% 45200/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp
+[ 63% 45201/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp
+[ 63% 45202/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp
+[ 63% 45203/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp
+[ 63% 45204/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 63% 45205/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Component.cpp [com.android.media.swcodec]
+[ 63% 45206/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp
+[ 63% 45207/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 63% 45208/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 63% 45209/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 63% 45210/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 63% 45211/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 63% 45212/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp
+[ 63% 45213/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp
+[ 63% 45214/70835] //frameworks/av/media/codec2/hidl/1.0/utils:libcodec2_hidl@1.0 clang++ types.cpp [com.android.media.swcodec]
+[ 63% 45215/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp
+[ 63% 45216/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp
+[ 63% 45217/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp
+[ 63% 45218/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp
+[ 63% 45219/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp
+[ 63% 45220/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp
+[ 63% 45221/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 63% 45222/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Component.cpp [com.android.media.swcodec]
+[ 63% 45223/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 63% 45224/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 63% 45225/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 63% 45226/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 63% 45227/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ types.cpp [com.android.media.swcodec]
+[ 63% 45228/70835] //frameworks/av/media/codec2/hidl/1.1/utils:libcodec2_hidl@1.1 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 63% 45229/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp
+[ 63% 45230/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp
+[ 63% 45231/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp
+[ 63% 45232/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp
+[ 63% 45233/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp
+[ 63% 45234/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp
+[ 63% 45235/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp
+[ 63% 45236/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp
+[ 63% 45237/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentInterface.cpp [com.android.media.swcodec]
+[ 63% 45238/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Component.cpp [com.android.media.swcodec]
+[ 63% 45239/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ Configurable.cpp [com.android.media.swcodec]
+[ 63% 45240/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ ComponentStore.cpp [com.android.media.swcodec]
+[ 63% 45241/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputBufferManager.cpp [com.android.media.swcodec]
+[ 63% 45242/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurface.cpp [com.android.media.swcodec]
+[ 63% 45243/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ types.cpp [com.android.media.swcodec]
+[ 63% 45244/70835] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ DefaultFilterPlugin.cpp
+[ 63% 45245/70835] //frameworks/av/media/codec2/hidl/1.2/utils:libcodec2_hidl@1.2 clang++ InputSurfaceConnection.cpp [com.android.media.swcodec]
+[ 63% 45246/70835] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ DrcPresModeWrap.cpp
+[ 63% 45247/70835] //frameworks/av/media/codec2/hidl/plugin:libcodec2_hidl_plugin_stub clang++ FilterWrapperStub.cpp
+[ 63% 45248/70835] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbdec clang++ C2SoftAmrDec.cpp
+[ 63% 45249/70835] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacenc clang++ C2SoftAacEnc.cpp
+[ 63% 45250/70835] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrnbenc clang++ C2SoftAmrNbEnc.cpp
+[ 63% 45251/70835] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbdec clang++ C2SoftAmrDec.cpp
+[ 63% 45252/70835] //frameworks/av/media/codec2/components/aac:libcodec2_soft_aacdec clang++ C2SoftAacDec.cpp
+[ 63% 45253/70835] //frameworks/av/media/codec2/components/amr_nb_wb:libcodec2_soft_amrwbenc clang++ C2SoftAmrWbEnc.cpp
+[ 63% 45254/70835] //frameworks/av/media/codec2/components/gav1:libcodec2_soft_av1dec_gav1 clang++ C2SoftGav1Dec.cpp
+[ 63% 45255/70835] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcdec clang++ C2SoftAvcDec.cpp
+[ 63% 45256/70835] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Component.cpp
+[ 63% 45257/70835] //external/rust/crates/bindgen:libbindgen rustc src/lib.rs [linux_glibc]
+[ 63% 45258/70835] //frameworks/av/media/codec2/components/avc:libcodec2_soft_avcenc clang++ C2SoftAvcEnc.cpp
+[ 63% 45259/70835] //external/rust/crates/bindgen/android/bindgen_cmd:libbindgen_cmd rustc src/lib.rs [linux_glibc]
+[ 63% 45260/70835] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacdec clang++ C2SoftFlacDec.cpp
+[ 63% 45261/70835] //frameworks/av/media/codec2/components/flac:libcodec2_soft_flacenc clang++ C2SoftFlacEnc.cpp
+[ 63% 45262/70835] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711alawdec clang++ C2SoftG711Dec.cpp
+[ 63% 45263/70835] //frameworks/av/media/codec2/components/base:libcodec2_soft_common clang++ SimpleC2Interface.cpp
+[ 63% 45264/70835] //frameworks/av/media/codec2/components/g711:libcodec2_soft_g711mlawdec clang++ C2SoftG711Dec.cpp
+[ 63% 45265/70835] //frameworks/av/media/codec2/components/gsm:libcodec2_soft_gsmdec clang++ C2SoftGsmDec.cpp
+[ 63% 45266/70835] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263dec clang++ C2SoftMpeg4Dec.cpp
+[ 63% 45267/70835] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_h263enc clang++ C2SoftMpeg4Enc.cpp
+[ 63% 45268/70835] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcdec clang++ C2SoftHevcDec.cpp
+[ 63% 45269/70835] //frameworks/av/media/codec2/components/mp3:libcodec2_soft_mp3dec clang++ C2SoftMp3Dec.cpp
+[ 63% 45270/70835] //frameworks/av/media/codec2/components/hevc:libcodec2_soft_hevcenc clang++ C2SoftHevcEnc.cpp
+[ 63% 45271/70835] //frameworks/av/media/codec2/components/mpeg2:libcodec2_soft_mpeg2dec clang++ C2SoftMpeg2Dec.cpp
+[ 63% 45272/70835] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4dec clang++ C2SoftMpeg4Dec.cpp
+[ 63% 45273/70835] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusdec clang++ C2SoftOpusDec.cpp
+[ 63% 45274/70835] //frameworks/av/media/codec2/components/mpeg4_h263:libcodec2_soft_mpeg4enc clang++ C2SoftMpeg4Enc.cpp
+[ 63% 45275/70835] //frameworks/av/media/codec2/components/opus:libcodec2_soft_opusenc clang++ C2SoftOpusEnc.cpp
+[ 63% 45276/70835] //frameworks/av/media/codec2/components/raw:libcodec2_soft_rawdec clang++ C2SoftRawDec.cpp
+[ 63% 45277/70835] //frameworks/av/media/codec2/components/vorbis:libcodec2_soft_vorbisdec clang++ C2SoftVorbisDec.cpp
+[ 63% 45278/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVpxEnc.cpp
+[ 63% 45279/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8dec clang++ C2SoftVpxDec.cpp
+[ 63% 45280/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp8enc clang++ C2SoftVp8Enc.cpp
+[ 63% 45281/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVpxEnc.cpp
+[ 63% 45282/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9dec clang++ C2SoftVpxDec.cpp
+[ 63% 45283/70835] //frameworks/av/media/codec2/components/vpx:libcodec2_soft_vp9enc clang++ C2SoftVp9Enc.cpp
+[ 63% 45284/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp
+[ 63% 45285/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp
+[ 63% 45286/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp
+[ 63% 45287/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp
+[ 63% 45288/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp
+[ 63% 45289/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp
+[ 63% 45290/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp
+[ 63% 45291/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp
+[ 63% 45292/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp
+[ 63% 45293/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp
+[ 63% 45294/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp
+[ 63% 45295/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp
+[ 63% 45296/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp
+[ 63% 45297/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp
+[ 63% 45298/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp
+[ 63% 45299/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorBlob.cpp [com.android.media.swcodec]
+[ 63% 45300/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorIon.cpp [com.android.media.swcodec]
+[ 63% 45301/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2AllocatorGralloc.cpp [com.android.media.swcodec]
+[ 63% 45302/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Buffer.cpp [com.android.media.swcodec]
+[ 63% 45303/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Config.cpp [com.android.media.swcodec]
+[ 63% 45304/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp
+[ 63% 45305/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Fence.cpp [com.android.media.swcodec]
+[ 63% 45306/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2PlatformStorePluginLoader.cpp [com.android.media.swcodec]
+[ 63% 45307/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2DmaBufAllocator.cpp [com.android.media.swcodec]
+[ 63% 45308/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2SurfaceSyncObj.cpp [com.android.media.swcodec]
+[ 63% 45309/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ types.cpp [com.android.media.swcodec]
+[ 63% 45310/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ platform/C2BqBuffer.cpp [com.android.media.swcodec]
+[ 63% 45311/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2Debug.cpp [com.android.media.swcodec]
+[ 63% 45312/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ C2Store.cpp [com.android.media.swcodec]
+[ 63% 45313/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceHelper.cpp [com.android.media.swcodec]
+[ 63% 45314/70835] //frameworks/av/media/libdatasource:libdatasource clang++ DataSourceFactory.cpp
+[ 63% 45315/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2ParamUtils.cpp [com.android.media.swcodec]
+[ 63% 45316/70835] //frameworks/av/media/libdatasource:libdatasource clang++ DataURISource.cpp
+[ 63% 45317/70835] //frameworks/av/media/libdatasource:libdatasource clang++ FileSource.cpp
+[ 63% 45318/70835] //frameworks/av/media/libdatasource:libdatasource clang++ HTTPBase.cpp
+[ 63% 45319/70835] //frameworks/av/media/libdatasource:libdatasource clang++ MediaHTTP.cpp
+[ 63% 45320/70835] //frameworks/av/media/libdatasource:libdatasource clang++ NuCachedSource2.cpp
+[ 63% 45321/70835] //frameworks/native/libs/dumputils:libdumputils clang++ dump_utils.cpp
+[ 63% 45322/70835] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp
+[ 63% 45323/70835] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp [com.android.media.swcodec]
+[ 63% 45324/70835] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
+[ 63% 45325/70835] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
+[ 63% 45326/70835] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp [apex29]
+[ 63% 45327/70835] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a [apex29]
+[ 63% 45328/70835] //system/core/libgrallocusage:libgrallocusage clang++ GrallocUsageConversion.cpp
+[ 63% 45329/70835] //system/core/libgrallocusage:libgrallocusage static link libgrallocusage.a
+[ 63% 45330/70835] //frameworks/av/media/codec2/vndk:libcodec2_vndk clang++ util/C2InterfaceUtils.cpp [com.android.media.swcodec]
+[ 63% 45331/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IFpsListener.cpp
+[ 63% 45332/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/DisplayBrightness.cpp
+[ 63% 45333/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IHdrLayerInfoListener.cpp
+[ 63% 45334/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITransactionTraceListener.cpp
+[ 64% 45335/70835] //frameworks/native/libs/gralloc/types:libgralloctypes clang++ Gralloc4.cpp
+[ 64% 45336/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ScreenCaptureResults.cpp
+[ 64% 45337/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/IScreenCaptureListener.cpp
+[ 64% 45338/70835] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c
+[ 64% 45339/70835] //frameworks/native/libs/gui:libgui_aidl_static clang++ android/gui/ITunnelModeEnabledListener.cpp
+[ 64% 45340/70835] //frameworks/native/libs/gui:libgui_aidl_static static link libgui_aidl_static.a
+[ 64% 45341/70835] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp
+[ 64% 45342/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp
+[ 64% 45343/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp
+[ 64% 45344/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp
+[ 64% 45345/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp
+[ 64% 45346/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a
+[ 64% 45347/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp
+[ 64% 45348/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp
+[ 64% 45349/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp
+[ 64% 45350/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp
+[ 64% 45351/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a
+[ 64% 45352/70835] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp
+[ 64% 45353/70835] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a
+[ 64% 45354/70835] //system/core/healthd:libhealthd_charger_nops clang++ healthd_mode_charger_nops.cpp
+[ 64% 45355/70835] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a
+[ 64% 45356/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 64% 45357/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 64% 45358/70835] target Prebuilt: libhealthhalutils (out/target/product/eros-p1/obj/STATIC_LIBRARIES/libhealthhalutils_intermediates/libhealthhalutils.a)
+[ 64% 45359/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp
+[ 64% 45360/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 64% 45361/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 64% 45362/70835] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a
+[ 64% 45363/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp
+[ 64% 45364/70835] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a
+[ 64% 45365/70835] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault clang++ StorageHealthDefault.cpp
+[ 64% 45366/70835] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault static link libhealthstoragedefault.a
+[ 64% 45367/70835] //hardware/interfaces/health/2.0/utils/libhealthservice:libhealthservice clang++ HealthServiceCommon.cpp
+[ 64% 45368/70835] //hardware/interfaces/health/2.0/utils/libhealthservice:libhealthservice static link libhealthservice.a
+[ 64% 45369/70835] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault clang++ StorageHealthDefault.cpp
+[ 64% 45370/70835] //hardware/interfaces/health/2.0/utils/libhealthstoragedefault:libhealthstoragedefault static link libhealthstoragedefault.a
+[ 64% 45371/70835] //system/libhidl/transport/allocator/1.0/utils:libhidlallocatorutils clang++ FrameworkUtils.cpp
+[ 64% 45372/70835] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp
+[ 64% 45373/70835] //system/libhidl:libhidlbase clang++ base/Status.cpp
+[ 64% 45374/70835] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp
+[ 64% 45375/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp
+[ 64% 45376/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp
+[ 64% 45377/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp
+[ 64% 45378/70835] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp
+[ 64% 45379/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp
+[ 64% 45380/70835] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp
+[ 64% 45381/70835] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp
+[ 64% 45382/70835] //system/libhidl:libhidlbase clang++ transport/Static.cpp
+[ 64% 45383/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp
+[ 64% 45384/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp
+[ 64% 45385/70835] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp
+[ 64% 45386/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp
+[ 64% 45387/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp
+[ 64% 45388/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp
+[ 64% 45389/70835] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp
+[ 64% 45390/70835] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [apex29]
+[ 64% 45391/70835] //system/libhidl:libhidlbase clang++ base/Status.cpp [apex29]
+[ 64% 45392/70835] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp
+[ 64% 45393/70835] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [apex29]
+[ 64% 45394/70835] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [apex29]
+[ 64% 45395/70835] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [apex29]
+[ 64% 45396/70835] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [apex29]
+[ 64% 45397/70835] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [apex29]
+== STATS 17:19:02Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   78G   68G  54% /
+/dev/root       146G   79G   67G  54% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3490        1344          50       11153       12168
+Mem:           15988        4469         481          50       11037       11117
 Swap:              0           0           0
