@@ -53801,9 +53801,823 @@ WARNING: frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaRes
 [ 68% 48631/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
 [ 68% 48632/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
 [ 68% 48633/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-== STATS 17:34:13Z
+[ 68% 48634/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
+[ 68% 48635/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
+[ 68% 48636/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
+[ 68% 48637/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
+[ 68% 48638/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
+[ 68% 48639/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
+[ 68% 48640/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
+[ 68% 48641/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
+[ 68% 48642/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
+[ 68% 48643/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
+[ 68% 48644/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
+[ 68% 48645/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
+[ 68% 48646/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
+[ 68% 48647/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
+[ 68% 48648/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
+[ 68% 48649/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
+[ 68% 48650/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
+[ 68% 48651/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
+[ 68% 48652/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
+[ 68% 48653/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
+[ 68% 48654/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
+[ 68% 48655/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc
+[ 68% 48656/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc
+[ 68% 48657/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc
+[ 68% 48658/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
+[ 68% 48659/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
+[ 68% 48660/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc
+[ 68% 48661/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc
+[ 68% 48662/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc
+[ 68% 48663/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc
+[ 68% 48664/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc
+[ 68% 48665/70835] //external/perfetto:libperfetto_client_experimental clang++ src/tracing/core/tracing_service_impl.cc [apex31]
+[ 68% 48666/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc
+[ 68% 48667/70835] //external/perfetto:libperfetto_client_experimental static link libperfetto_client_experimental.a [apex31]
+[ 68% 48668/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc
+[ 68% 48669/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc
+[ 68% 48670/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc
+[ 68% 48671/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc
+[ 68% 48672/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc
+[ 68% 48673/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc
+[ 68% 48674/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc
+[ 68% 48675/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc
+[ 68% 48676/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc
+[ 68% 48677/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc
+[ 68% 48678/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc
+[ 68% 48679/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc
+[ 68% 48680/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc
+[ 68% 48681/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc
+[ 68% 48682/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc
+[ 68% 48683/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc
+[ 68% 48684/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc
+[ 68% 48685/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc
+[ 68% 48686/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc
+[ 68% 48687/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc
+[ 68% 48688/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc
+[ 68% 48689/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc
+[ 68% 48690/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc
+[ 68% 48691/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc
+[ 68% 48692/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc
+[ 68% 48693/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc
+[ 68% 48694/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc
+[ 68% 48695/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc
+[ 68% 48696/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc
+[ 68% 48697/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc
+[ 68% 48698/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc
+[ 68% 48699/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc
+[ 68% 48700/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc
+[ 68% 48701/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc
+[ 68% 48702/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc
+[ 68% 48703/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc
+[ 68% 48704/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc
+[ 68% 48705/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc
+[ 68% 48706/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc
+[ 68% 48707/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc
+[ 68% 48708/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc
+[ 68% 48709/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc
+[ 68% 48710/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc
+[ 68% 48711/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc
+[ 68% 48712/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc
+[ 68% 48713/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc
+[ 68% 48714/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc
+[ 68% 48715/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc
+[ 68% 48716/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc
+[ 68% 48717/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc
+[ 68% 48718/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc
+[ 68% 48719/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc
+[ 68% 48720/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc
+[ 68% 48721/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc
+[ 68% 48722/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc
+[ 68% 48723/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc
+[ 68% 48724/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc
+[ 68% 48725/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc
+[ 68% 48726/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc
+[ 68% 48727/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc
+[ 68% 48728/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc
+[ 68% 48729/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc
+[ 68% 48730/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc
+[ 68% 48731/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc
+[ 68% 48732/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc
+[ 68% 48733/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc
+[ 68% 48734/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc
+[ 68% 48735/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc
+[ 68% 48736/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc
+[ 68% 48737/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc
+[ 68% 48738/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc
+[ 68% 48739/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc
+[ 68% 48740/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc
+[ 68% 48741/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc
+[ 68% 48742/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc
+[ 68% 48743/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc
+[ 68% 48744/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc
+[ 68% 48745/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc
+[ 68% 48746/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc
+[ 68% 48747/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc
+[ 68% 48748/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc
+[ 68% 48749/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc
+[ 68% 48750/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc
+[ 68% 48751/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc
+[ 68% 48752/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc
+[ 68% 48753/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc
+[ 68% 48754/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc
+[ 68% 48755/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc
+[ 68% 48756/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc
+[ 68% 48757/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc
+[ 68% 48758/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc
+[ 68% 48759/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc
+[ 68% 48760/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc
+[ 68% 48761/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc
+[ 68% 48762/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc
+[ 68% 48763/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc
+[ 68% 48764/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc
+[ 68% 48765/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc
+[ 68% 48766/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc
+[ 68% 48767/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc
+[ 68% 48768/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc
+[ 68% 48769/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc
+[ 68% 48770/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc
+[ 68% 48771/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc
+[ 68% 48772/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc
+[ 68% 48773/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc
+[ 68% 48774/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc
+[ 68% 48775/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc
+[ 68% 48776/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc
+[ 68% 48777/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc
+[ 68% 48778/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc
+[ 68% 48779/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc
+[ 68% 48780/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc
+[ 68% 48781/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc
+[ 68% 48782/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc
+[ 68% 48783/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc
+[ 68% 48784/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc
+[ 68% 48785/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc
+[ 68% 48786/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc
+[ 68% 48787/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc
+[ 68% 48788/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc
+[ 68% 48789/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc
+[ 68% 48790/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc
+[ 68% 48791/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc
+[ 68% 48792/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc
+[ 68% 48793/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc
+[ 68% 48794/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc
+[ 68% 48795/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc
+[ 68% 48796/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc
+[ 68% 48797/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc
+[ 68% 48798/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc
+[ 68% 48799/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc
+[ 68% 48800/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc
+[ 68% 48801/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc
+[ 68% 48802/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc
+[ 68% 48803/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc
+[ 68% 48804/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc
+[ 68% 48805/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.gen.cc
+[ 68% 48806/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.gen.cc
+[ 68% 48807/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.gen.cc
+[ 68% 48808/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.gen.cc
+[ 68% 48809/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.gen.cc
+[ 68% 48810/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.gen.cc
+[ 68% 48811/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.gen.cc
+[ 68% 48812/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.gen.cc
+[ 68% 48813/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.gen.cc
+[ 68% 48814/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.gen.cc
+[ 68% 48815/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.pbzero.cc
+[ 68% 48816/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.pbzero.cc
+[ 68% 48817/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.pbzero.cc
+[ 68% 48818/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.pbzero.cc
+[ 68% 48819/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.pbzero.cc
+[ 68% 48820/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.pbzero.cc
+[ 68% 48821/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.pbzero.cc
+[ 68% 48822/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.pbzero.cc
+[ 68% 48823/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.pbzero.cc
+[ 68% 48824/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.pbzero.cc
+[ 68% 48825/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.pbzero.cc
+[ 68% 48826/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_renderer_scheduler_state.pbzero.cc
+[ 68% 48827/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc
+[ 68% 48828/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc
+[ 68% 48829/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.gen.cc
+[ 68% 48830/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc
+[ 68% 48831/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc
+[ 68% 48832/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc
+[ 68% 48833/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc
+[ 68% 48834/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc
+[ 68% 48835/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc
+[ 68% 48836/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc
+[ 68% 48837/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc
+[ 68% 48838/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc
+[ 68% 48839/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc
+[ 68% 48840/70835] //external/perfetto:perfetto clang++ src/android_internal/lazy_library_loader.cc
+[ 68% 48841/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.gen.cc
+[ 68% 48842/70835] //external/perfetto:perfetto clang++ src/base/ctrl_c_handler.cc
+[ 68% 48843/70835] //external/perfetto:perfetto clang++ src/android_stats/statsd_logging_helper.cc
+[ 68% 48844/70835] //external/perfetto:perfetto clang++ src/base/event_fd.cc
+[ 68% 48845/70835] //external/perfetto:perfetto clang++ src/base/file_utils.cc
+[ 68% 48846/70835] //external/perfetto:perfetto clang++ src/base/getopt_compat.cc
+[ 68% 48847/70835] //external/perfetto:perfetto clang++ src/base/logging.cc
+[ 68% 48848/70835] //external/perfetto:perfetto clang++ src/base/paged_memory.cc
+[ 68% 48849/70835] //external/perfetto:perfetto clang++ src/base/metatrace.cc
+[ 68% 48850/70835] //external/perfetto:perfetto clang++ src/base/pipe.cc
+[ 68% 48851/70835] //external/perfetto:perfetto clang++ src/base/status.cc
+[ 68% 48852/70835] //external/perfetto:perfetto clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc
+[ 68% 48853/70835] //external/perfetto:perfetto clang++ src/base/periodic_task.cc
+[ 68% 48854/70835] //external/perfetto:perfetto clang++ src/base/string_splitter.cc
+[ 68% 48855/70835] //external/perfetto:perfetto clang++ src/base/string_view.cc
+[ 68% 48856/70835] //external/perfetto:perfetto clang++ src/base/string_utils.cc
+[ 68% 48857/70835] //external/perfetto:perfetto clang++ src/base/subprocess.cc
+[ 68% 48858/70835] //external/perfetto:perfetto clang++ src/base/subprocess_windows.cc
+[ 68% 48859/70835] //external/perfetto:perfetto clang++ src/base/thread_checker.cc
+[ 68% 48860/70835] //external/perfetto:perfetto clang++ src/base/subprocess_posix.cc
+[ 68% 48861/70835] //external/perfetto:perfetto clang++ src/base/temp_file.cc
+[ 68% 48862/70835] //external/perfetto:perfetto clang++ src/base/time.cc
+[ 68% 48863/70835] //external/perfetto:perfetto clang++ src/base/utils.cc
+[ 68% 48864/70835] //external/perfetto:perfetto clang++ src/base/version.cc
+[ 68% 48865/70835] //external/perfetto:perfetto clang++ src/base/virtual_destructors.cc
+[ 68% 48866/70835] //external/perfetto:perfetto clang++ src/base/thread_task_runner.cc
+[ 68% 48867/70835] //external/perfetto:perfetto clang++ src/base/waitable_event.cc
+[ 68% 48868/70835] //external/perfetto:perfetto clang++ src/base/uuid.cc
+[ 68% 48869/70835] //external/perfetto:perfetto clang++ src/base/unix_task_runner.cc
+[ 68% 48870/70835] //external/perfetto:perfetto clang++ src/base/watchdog_posix.cc
+[ 68% 48871/70835] //external/perfetto:perfetto clang++ src/ipc/service_proxy.cc
+[ 68% 48872/70835] //external/perfetto:perfetto clang++ src/base/unix_socket.cc
+[ 68% 48873/70835] //external/perfetto:perfetto clang++ src/ipc/buffered_frame_deserializer.cc
+[ 68% 48874/70835] //external/perfetto:perfetto clang++ src/ipc/client_impl.cc
+[ 68% 48875/70835] //external/perfetto:perfetto clang++ src/ipc/deferred.cc
+[ 68% 48876/70835] //external/perfetto:perfetto clang++ src/ipc/virtual_destructors.cc
+[ 69% 48877/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/packet_writer.cc
+[ 69% 48878/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/config.cc
+[ 69% 48879/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/perfetto_cmd_android.cc
+[ 69% 48880/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/rate_limiter.cc
+[ 69% 48881/70835] //external/perfetto:perfetto clang++ external/perfetto/src/perfetto_cmd/perfetto_cmd_state.gen.cc
+[ 69% 48882/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/trigger_producer.cc
+[ 69% 48883/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/pbtxt_to_pb.cc
+[ 69% 48884/70835] //external/perfetto:perfetto clang++ src/protozero/message.cc
+[ 69% 48885/70835] //external/perfetto:perfetto clang++ src/protozero/field.cc
+[ 69% 48886/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/perfetto_cmd.cc
+[ 69% 48887/70835] //external/perfetto:perfetto clang++ src/protozero/message_arena.cc
+[ 69% 48888/70835] //external/perfetto:perfetto clang++ src/protozero/message_handle.cc
+[ 69% 48889/70835] //external/perfetto:perfetto clang++ src/protozero/packed_repeated_fields.cc
+[ 69% 48890/70835] //external/perfetto:perfetto clang++ src/protozero/proto_decoder.cc
+[ 69% 48891/70835] //external/perfetto:perfetto clang++ src/protozero/scattered_stream_null_delegate.cc
+[ 69% 48892/70835] //external/perfetto:perfetto clang++ src/protozero/scattered_stream_writer.cc
+[ 69% 48893/70835] //external/perfetto:perfetto clang++ src/protozero/scattered_heap_buffer.cc
+[ 69% 48894/70835] //external/perfetto:perfetto clang++ src/protozero/static_buffer.cc
+[ 69% 48895/70835] //external/perfetto:perfetto clang++ src/protozero/virtual_destructors.cc
+[ 69% 48896/70835] //external/perfetto:perfetto clang++ src/tracing/trace_writer_base.cc
+[ 69% 48897/70835] //external/perfetto:perfetto clang++ src/tracing/core/id_allocator.cc
+[ 69% 48898/70835] //external/perfetto:perfetto clang++ src/tracing/core/shared_memory_abi.cc
+[ 69% 48899/70835] //external/perfetto:perfetto clang++ src/tracing/core/null_trace_writer.cc
+[ 69% 48900/70835] //external/perfetto:perfetto clang++ src/tracing/core/trace_packet.cc
+[ 69% 48901/70835] //external/perfetto:perfetto clang++ src/tracing/core/virtual_destructors.cc
+[ 69% 48902/70835] //external/perfetto:perfetto clang++ src/tracing/ipc/default_socket.cc
+[ 69% 48903/70835] //external/perfetto:perfetto clang++ src/tracing/ipc/memfd.cc
+[ 69% 48904/70835] //external/perfetto:perfetto clang++ src/tracing/core/trace_writer_impl.cc
+[ 69% 48905/70835] //external/perfetto:perfetto clang++ src/tracing/ipc/posix_shared_memory.cc
+[ 69% 48906/70835] //external/perfetto:perfetto clang++ src/perfetto_cmd/main.cc
+[ 69% 48907/70835] //external/perfetto:perfetto clang++ src/tracing/core/shared_memory_arbiter_impl.cc
+[ 69% 48908/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/IResourceManagerClient.cpp
+[ 69% 48909/70835] //external/perfetto:perfetto clang++ src/tracing/ipc/producer/producer_ipc_client_impl.cc
+[ 69% 48910/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/MediaResourcePolicyParcel.cpp
+[ 69% 48911/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform static link resourcemanager_aidl_interface-ndk_platform.a
+[ 69% 48912/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/MediaResourceType.cpp
+[ 69% 48913/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/MediaResourceType.cpp
+[ 69% 48914/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/MediaResourceSubType.cpp
+[ 69% 48915/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/MediaResourceSubType.cpp
+[ 69% 48916/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/IResourceManagerClient.cpp
+[ 69% 48917/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/IResourceManagerService.cpp
+[ 69% 48918/70835] //external/perfetto:perfetto clang++ src/tracing/ipc/consumer/consumer_ipc_client_impl.cc
+[ 69% 48919/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/MediaResourceParcel.cpp
+[ 69% 48920/70835] rm -rf "out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump" && mkdir -p "out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Iframeworks/av/services/mediaresourcemanager/aidl -Iframeworks/av/services/mediaresourcemanager/aidl  --out out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceObserver.aidl frameworks/av/services/mediaresourcemanager/aidl/android/media/IResourceObserverService.aidl frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaObservableEvent.aidl frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaObservableFilter.aidl frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaObservableType.aidl frameworks/av/services/mediaresourcemanager/aidl/android/media/MediaObservableParcel.aidl && (cd out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump/.hash 
+[ 69% 48921/70835] AIDL CHECK API: out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-api/dump against frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/current
+[ 69% 48922/70835] AIDL CHECK API: frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/current against frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1
+[ 69% 48923/70835] create out/soong/.intermediates/frameworks/av/services/mediaresourcemanager/resourceobserver_aidl_interface-V1-ndk_platform-source/gen/timestamp
+[ 69% 48924/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/IResourceObserver.aidl
+[ 69% 48925/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/IResourceObserverService.aidl
+[ 69% 48926/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/MediaObservableEvent.aidl
+[ 69% 48927/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/MediaObservableFilter.aidl
+[ 69% 48928/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/MediaObservableParcel.aidl
+[ 69% 48929/70835] AIDL ndk frameworks/av/services/mediaresourcemanager/aidl_api/resourceobserver_aidl_interface/1/android/media/MediaObservableType.aidl
+[ 69% 48930/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang++ android/media/MediaResourcePolicyParcel.cpp
+[ 69% 48931/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/IResourceObserver.cpp
+[ 69% 48932/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/IResourceManagerService.cpp
+[ 69% 48933/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/MediaResourceParcel.cpp
+[ 69% 48934/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableEvent.cpp
+[ 69% 48935/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableEvent.cpp
+[ 69% 48936/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform clang-tidy android/media/MediaResourcePolicyParcel.cpp
+[ 69% 48937/70835] //frameworks/av/services/mediaresourcemanager:resourcemanager_aidl_interface-ndk_platform static link resourcemanager_aidl_interface-ndk_platform.a
+[ 69% 48938/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableFilter.cpp
+[ 69% 48939/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/IResourceObserverService.cpp
+[ 69% 48940/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableParcel.cpp
+[ 69% 48941/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/IResourceObserver.cpp
+[ 69% 48942/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableType.cpp
+[ 69% 48943/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableType.cpp
+[ 69% 48944/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/IResourceObserver.cpp [com.android.media]
+[ 69% 48945/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableFilter.cpp
+[ 69% 48946/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableParcel.cpp
+[ 69% 48947/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableEvent.cpp [com.android.media]
+[ 69% 48948/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableEvent.cpp [com.android.media]
+[ 69% 48949/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/IResourceObserverService.cpp
+[ 69% 48950/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform static link resourceobserver_aidl_interface-V1-ndk_platform.a
+[ 69% 48951/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/IResourceObserverService.cpp [com.android.media]
+[ 69% 48952/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableFilter.cpp [com.android.media]
+[ 69% 48953/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableParcel.cpp [com.android.media]
+[ 69% 48954/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/IResourceObserver.cpp [com.android.media]
+[ 69% 48955/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang++ android/media/MediaObservableType.cpp [com.android.media]
+[ 69% 48956/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableType.cpp [com.android.media]
+[ 69% 48957/70835] //frameworks/rs:rs_generated_headers generate 0
+[ 69% 48958/70835] //frameworks/rs:rs_generated_sources generate 0
+[ 69% 48959/70835] //prebuilts/sdk:runtime-i18n-incompatibilities.api.public.latest generate runtime-i18n-incompatibilities.api.public.latest
+[ 69% 48960/70835] //prebuilts/sdk:runtime-i18n-removed.api.public.latest generate runtime-i18n-removed.api.public.latest
+[ 69% 48961/70835] //prebuilts/sdk:runtime-i18n.api.public.latest generate runtime-i18n.api.public.latest
+[ 69% 48962/70835] //prebuilts/sdk:sdk_public_30_core-for-system-modules for prebuilts
+[ 69% 48963/70835] //prebuilts/sdk:sdk_public_31_core-for-system-modules for prebuilts
+[ 69% 48964/70835] //prebuilts/sdk:sdk_system_current_android for prebuilts
+[ 69% 48965/70835] //prebuilts/sdk:sdk_system_current_android.net.ipsec.ike for prebuilts
+[ 69% 48966/70835] //frameworks/native/services/sensorservice:sensorservice clang++ main_sensorservice.cpp
+[ 69% 48967/70835] //frameworks/native/cmds/service:service clang++ service.cpp
+[ 69% 48968/70835] //prebuilts/sdk:service-permission-incompatibilities.api.system-server.latest generate service-permission-incompatibilities.api.system-server.latest
+[ 69% 48969/70835] //prebuilts/sdk:service-permission-removed.api.system-server.latest generate service-permission-removed.api.system-server.latest
+[ 69% 48970/70835] //prebuilts/sdk:service-permission.api.system-server.latest generate service-permission.api.system-server.latest
+[ 69% 48971/70835] //frameworks/base/services/incremental:service.incremental clang incremental_service.c
+[ 69% 48972/70835] //frameworks/base/services/incremental:service.incremental clang-tidy incremental_service.c
+[ 69% 48973/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/IResourceObserverService.cpp [com.android.media]
+[ 69% 48974/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableFilter.cpp [com.android.media]
+[ 69% 48975/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform clang-tidy android/media/MediaObservableParcel.cpp [com.android.media]
+[ 69% 48976/70835] //frameworks/av/services/mediaresourcemanager:resourceobserver_aidl_interface-V1-ndk_platform static link resourceobserver_aidl_interface-V1-ndk_platform.a [com.android.media]
+[ 69% 48977/70835] //frameworks/base/services/incremental:service.incremental clang++ IncrementalServiceValidation.cpp
+[ 69% 48978/70835] //frameworks/base/services/incremental:service.incremental clang++ path.cpp
+[ 69% 48979/70835] //frameworks/base/services/incremental:service.incremental clang++ BinderIncrementalService.cpp
+[ 69% 48980/70835] //frameworks/base/services/incremental:service.incremental clang-tidy IncrementalServiceValidation.cpp
+[ 69% 48981/70835] //frameworks/base/services/incremental:service.incremental clang-tidy path.cpp
+[ 69% 48982/70835] //frameworks/base/services/incremental:service.incremental clang++ ServiceWrappers.cpp
+[ 69% 48983/70835] //frameworks/base/services/incremental:service.incremental clang++ IncrementalService.cpp
+[ 69% 48984/70835] //frameworks/base/services/incremental:service.incremental clang-tidy BinderIncrementalService.cpp
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/services/incremental/BinderIncrementalService.cpp:31:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+using namespace android::incremental;
+^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/services/incremental/BinderIncrementalService.cpp:351:10: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+        ((android::os::incremental::BinderIncrementalService*)self)->onSystemReady();
+         ^
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/frameworks/base/services/incremental/BinderIncrementalService.cpp:356:10: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+        ((android::os::incremental::BinderIncrementalService*)self)->dump(fd, {});
+         ^
+[ 69% 48985/70835] //frameworks/native/cmds/servicemanager:servicemanager clang++ Access.cpp
+[ 69% 48986/70835] //frameworks/native/cmds/servicemanager:servicemanager clang++ ServiceManager.cpp
+[ 69% 48987/70835] //frameworks/native/cmds/servicemanager:servicemanager clang++ main.cpp
+[ 69% 48988/70835] //frameworks/base/services/core/java/com/android/server/speech:services.speech for turbine
+[ 69% 48989/70835] //frameworks/base/services/core/java/com/android/server/speech:services.speech for javac
+[ 69% 48990/70835] //system/core/set-verity-state:set-verity-state clang++ set-verity-state.cpp
+[ 69% 48991/70835] AIDL cpp frameworks/av/media/libshmem/aidl/android/media/SharedFileRegion.aidl
+[ 69% 48992/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/Endpoint.cpp
+[ 69% 48993/70835] //frameworks/base/services/incremental:service.incremental clang-tidy ServiceWrappers.cpp
+[ 69% 48994/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/Endpoint.cpp
+[ 69% 48995/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/RingBuffer.cpp
+[ 69% 48996/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/SharedRegion.cpp
+[ 69% 48997/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/RingBuffer.cpp
+[ 69% 48998/70835] //frameworks/base/services/incremental:service.incremental.proto clang-tidy proto/frameworks/base/services/incremental/Metadata.pb.cc
+/home/runner/work/android_device_mbox_eros-p1/android_device_mbox_eros-p1/lineage/out/soong/.intermediates/frameworks/base/services/incremental/service.incremental.proto/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/services/incremental/Metadata.pb.cc:1056:45: warning: suspicious usage of 'sizeof(A*)'; pointer to aggregate [bugprone-sizeof-expression]
+      reinterpret_cast<char*>(&storage_)) + sizeof(loader_));
+                                            ^
+out/soong/.intermediates/frameworks/base/services/incremental/service.incremental.proto/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/services/incremental/Metadata.pb.h:503:17: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment]
+  inline Mount& operator=(const Mount& from) {
+                ^
+[ 69% 48999/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/SharedRegion.cpp
+[ 69% 49000/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamParameters.cpp
+[ 69% 49001/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/StreamRequest.cpp
+[ 69% 49002/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioClient.cpp
+[ 69% 49003/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamParameters.cpp
+[ 69% 49004/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioClient.cpp
+[ 69% 49005/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/StreamRequest.cpp
+[ 69% 49006/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectRequest.cpp
+[ 69% 49007/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang++ aaudio/IAAudioService.cpp
+[ 69% 49008/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateEffectResponse.cpp
+[ 69% 49009/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectRequest.cpp
+[ 69% 49010/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateEffectResponse.cpp
+[ 69% 49011/70835] //frameworks/av/media/libaaudio/src:aaudio-aidl-cpp clang-tidy aaudio/IAAudioService.cpp
+[ 69% 49012/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordRequest.cpp
+[ 69% 49013/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateRecordResponse.cpp
+[ 69% 49014/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackRequest.cpp
+[ 69% 49015/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordRequest.cpp
+[ 69% 49016/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateRecordResponse.cpp
+[ 69% 49017/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/CreateTrackResponse.cpp
+[ 69% 49018/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackRequest.cpp
+[ 69% 49019/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputRequest.cpp
+[ 69% 49020/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenInputResponse.cpp
+[ 69% 49021/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputRequest.cpp
+[ 69% 49022/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/CreateTrackResponse.cpp
+[ 69% 49023/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenInputResponse.cpp
+[ 69% 49024/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputResponse.cpp
+[ 69% 49025/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/RenderPosition.cpp
+[ 69% 49026/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/OpenOutputRequest.cpp
+[ 69% 49027/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputResponse.cpp
+[ 69% 49028/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/RenderPosition.cpp
+[ 69% 49029/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerClient.cpp
+[ 69% 49030/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/OpenOutputRequest.cpp
+[ 69% 49031/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioRecord.cpp
+[ 69% 49032/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioFlingerService.cpp
+[ 69% 49033/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerClient.cpp
+[ 69% 49034/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrack.cpp
+[ 69% 49035/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioRecord.cpp
+[ 69% 49036/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang++ android/media/IAudioTrackCallback.cpp
+[ 69% 49037/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrack.cpp
+[ 69% 49038/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioTrackCallback.cpp
+[ 69% 49039/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffect.cpp
+[ 69% 49040/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang++ android/media/IEffectClient.cpp
+[ 69% 49041/70835] //frameworks/av/media/libaudioclient:audioflinger-aidl-cpp clang-tidy android/media/IAudioFlingerService.cpp
+[ 69% 49042/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffect.cpp
+[ 69% 49043/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp clang-tidy android/media/IEffectClient.cpp
+[ 69% 49044/70835] //frameworks/av/media/libaudioclient:effect-aidl-cpp static link effect-aidl-cpp.a
+[ 69% 49045/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioContainers.cpp
+[ 69% 49046/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioGain.cpp
+[ 69% 49047/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioDeviceTypeAddr.cpp
+[ 69% 49048/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioPort.cpp
+[ 69% 49049/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ AudioProfile.cpp
+[ 69% 49050/70835] //frameworks/av/media/utils:libmediautils clang++ AImageReaderUtils.cpp
+[ 69% 49051/70835] //frameworks/av/media/utils:libmediautils clang++ BatteryNotifier.cpp
+[ 69% 49052/70835] //frameworks/av/media/libaudiofoundation:libaudiofoundation clang++ DeviceDescriptorBase.cpp
+[ 69% 49053/70835] //frameworks/av/media/utils:libmediautils clang++ LimitProcessMemory.cpp
+[ 69% 49054/70835] //frameworks/av/media/utils:libmediautils clang++ ISchedulingPolicyService.cpp
+[ 69% 49055/70835] //frameworks/av/media/utils:libmediautils clang++ MemoryLeakTrackUtil.cpp
+[ 69% 49056/70835] //frameworks/av/media/utils:libmediautils clang++ ProcessInfo.cpp
+[ 69% 49057/70835] //frameworks/av/media/utils:libmediautils clang++ SchedulingPolicyService.cpp
+[ 69% 49058/70835] //frameworks/av/media/utils:libmediautils clang++ TimeCheck.cpp
+[ 69% 49059/70835] //frameworks/av/media/libaudioclient:libaudioclient_aidl_conversion clang++ AidlConversion.cpp
+[ 69% 49060/70835] //frameworks/av/media/libshmem:libshmemcompat clang++ ShmemCompat.cpp
+[ 69% 49061/70835] //frameworks/base/services/incremental:service.incremental.proto static link service.incremental.proto.a
+[ 69% 49062/70835] //frameworks/av/media/libshmem:libshmemutil clang++ ShmemUtil.cpp
+[ 69% 49063/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang++ android/media/SharedFileRegion.cpp
+[ 69% 49064/70835] compile out/soong/.primary/soong-shared/test/android/soong/shared.a
+[ 69% 49065/70835] gotestmain out/soong/.primary/soong-shared/test/test.go
+[ 69% 49066/70835] compile out/soong/.primary/soong-shared/test/test.a
+[ 69% 49067/70835] link out/soong/.primary/soong-shared/test/test
+[ 69% 49068/70835] test android/soong/shared
+[ 69% 49069/70835] compile out/soong/.primary/soong-shared/pkg/android/soong/shared.a
+[ 69% 49070/70835] compile out/soong/.primary/soong-symbol_inject/test/android/soong/symbol_inject.a
+[ 69% 49071/70835] gotestmain out/soong/.primary/soong-symbol_inject/test/test.go
+[ 69% 49072/70835] compile out/soong/.primary/soong-symbol_inject/test/test.a
+[ 69% 49073/70835] link out/soong/.primary/soong-symbol_inject/test/test
+[ 69% 49074/70835] test android/soong/symbol_inject
+[ 69% 49075/70835] compile out/soong/.primary/soong-symbol_inject/pkg/android/soong/symbol_inject.a
+[ 69% 49076/70835] compile out/soong/.primary/soong-ui-metrics_proto/pkg/android/soong/ui/metrics/metrics_proto.a
+[ 69% 49077/70835] //frameworks/av/media/utils:libmediautils clang++ ServiceUtilities.cpp
+[ 69% 49078/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp clang-tidy android/media/SharedFileRegion.cpp
+[ 69% 49079/70835] //frameworks/av/media/libshmem:shared-file-region-aidl-cpp static link shared-file-region-aidl-cpp.a
+[ 69% 49080/70835] compile out/soong/.primary/soong-zip/test/android/soong/zip.a
+[ 69% 49081/70835] gotestmain out/soong/.primary/soong-zip/test/test.go
+[ 69% 49082/70835] compile out/soong/.primary/soong-zip/test/test.a
+[ 69% 49083/70835] link out/soong/.primary/soong-zip/test/test
+[ 69% 49084/70835] test android/soong/zip
+[ 69% 49085/70835] compile out/soong/.primary/soong-zip/pkg/android/soong/zip.a
+[ 69% 49086/70835] compile out/soong/.primary/soong_javac_wrapper/test/soong_javac_wrapper.a
+[ 69% 49087/70835] gotestmain out/soong/.primary/soong_javac_wrapper/test/test.go
+[ 69% 49088/70835] compile out/soong/.primary/soong_javac_wrapper/test/test.a
+[ 69% 49089/70835] link out/soong/.primary/soong_javac_wrapper/test/test
+[ 69% 49090/70835] test soong_javac_wrapper
+[ 69% 49091/70835] compile out/soong/.primary/soong_javac_wrapper/obj/soong_javac_wrapper.a
+[ 69% 49092/70835] link out/soong/.primary/soong_javac_wrapper/obj/a.out
+[ 69% 49093/70835] cp out/soong/host/linux-x86/bin/soong_javac_wrapper
+[ 69% 49094/70835] compile out/soong/.primary/soong_zip/obj/soong_zip.a
+[ 69% 49095/70835] compile out/soong/.primary/soong-android/pkg/android/soong/android.a
+[ 69% 49096/70835] link out/soong/.primary/soong_zip/obj/a.out
+[ 69% 49097/70835] compile out/soong/.primary/soong-dexpreopt/test/android/soong/dexpreopt.a
+[ 69% 49098/70835] compile out/soong/.primary/soong-dexpreopt/test/test.a
+[ 69% 49099/70835] compile out/soong/.primary/soong-dexpreopt/pkg/android/soong/dexpreopt.a
+[ 69% 49100/70835] compile out/soong/.primary/dexpreopt_gen/obj/dexpreopt_gen.a
+[ 69% 49101/70835] compile out/soong/.primary/soong-android/test/android/soong/android.a
+[ 69% 49102/70835] compile out/soong/.primary/soong-android/test/test.a
+[ 69% 49103/70835] link out/soong/.primary/soong-dexpreopt/test/test
+[ 69% 49104/70835] cp out/soong/host/linux-x86/bin/soong_zip
+[ 69% 49105/70835] build out/target/product/eros-p1/obj/ETC/otacerts_intermediates/otacerts.zip
+[ 69% 49106/70835] Install: out/target/product/eros-p1/system/etc/security/otacerts.zip
+[ 69% 49107/70835] build out/target/product/eros-p1/obj/ETC/otacerts.recovery_intermediates/otacerts.zip
+[ 69% 49108/70835] Install: out/target/product/eros-p1/recovery/root/system/etc/security/otacerts.zip
+[ 69% 49109/70835] //packages/modules/Permission/PermissionController:PermissionController protoc [apex30]
+[ 69% 49110/70835] link out/soong/.primary/dexpreopt_gen/obj/a.out
+[ 69% 49111/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler aidl
+[ 69% 49112/70835] //frameworks/base/packages/Shell:Shell aidl
+[ 69% 49113/70835] //frameworks/base/packages/SystemUI:SystemUI-core aidl
+[ 69% 49114/70835] //frameworks/base/packages/SystemUI:SystemUI-proto protoc
+[libprotobuf WARNING external/protobuf/src/google/protobuf/compiler/parser.cc:647] No syntax specified for the proto file: frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/notification/logging/Notifications.proto. Please use 'syntax = "proto2";' or 'syntax = "proto3";' to specify a syntax version. (Defaulted to proto2 syntax.)
+[ 69% 49115/70835] link out/soong/.primary/soong-android/test/test
+[ 69% 49116/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell-proto protoc
+[ 69% 49117/70835] //frameworks/base/cmds/am:am protoc
+[ 69% 49118/70835] //frameworks/base/libs/WindowManager/Shell:WindowManager-Shell aidl
+[ 69% 49119/70835] //frameworks/base/packages/SystemUI/shared:SystemUISharedLib aidl
+[ 69% 49120/70835] //packages/services/Car/car-lib:android.car aidl 2
+[ 69% 49121/70835] //packages/services/Car/car-lib:android.car aidl 1
+[ 69% 49122/70835] //packages/services/Car/car-lib:android.car aidl 0
+[ 69% 49123/70835] HIDL java: hardware/interfaces/audio/common/2.0/types.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49124/70835] HIDL java: hardware/interfaces/authsecret/1.0/IAuthSecret.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49125/70835] HIDL java: hardware/interfaces/biometrics/face/1.0/types.hal hardware/interfaces/biometrics/face/1.0/IBiometricsFace.hal hardware/interfaces/biometrics/face/1.0/IBiometricsFaceClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49126/70835] HIDL java: hardware/interfaces/biometrics/fingerprint/2.1/types.hal hardware/interfaces/biometrics/fingerprint/2.1/IBiometricsFingerprint.hal hardware/interfaces/biometrics/fingerprint/2.1/IBiometricsFingerprintClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49127/70835] HIDL java: hardware/interfaces/biometrics/fingerprint/2.2/types.hal hardware/interfaces/biometrics/fingerprint/2.2/IBiometricsFingerprint.hal hardware/interfaces/biometrics/fingerprint/2.2/IBiometricsFingerprintClientCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49128/70835] HIDL java: hardware/interfaces/biometrics/fingerprint/2.3/IBiometricsFingerprint.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49129/70835] HIDL java: hardware/interfaces/boot/1.0/types.hal hardware/interfaces/boot/1.0/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49130/70835] HIDL java: hardware/interfaces/boot/1.1/types.hal hardware/interfaces/boot/1.1/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49131/70835] HIDL java: hardware/interfaces/boot/1.2/IBootControl.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49132/70835] HIDL java: hardware/interfaces/broadcastradio/2.0/types.hal hardware/interfaces/broadcastradio/2.0/IAnnouncementListener.hal hardware/interfaces/broadcastradio/2.0/IBroadcastRadio.hal hardware/interfaces/broadcastradio/2.0/ICloseHandle.hal hardware/interfaces/broadcastradio/2.0/ITunerCallback.hal hardware/interfaces/broadcastradio/2.0/ITunerSession.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49133/70835] HIDL java: hardware/interfaces/cas/1.0/types.hal hardware/interfaces/cas/1.0/ICas.hal hardware/interfaces/cas/1.0/ICasListener.hal hardware/interfaces/cas/1.0/IDescramblerBase.hal hardware/interfaces/cas/1.0/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49134/70835] HIDL java: hardware/interfaces/cas/1.1/ICas.hal hardware/interfaces/cas/1.1/ICasListener.hal hardware/interfaces/cas/1.1/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49135/70835] HIDL java: hardware/interfaces/cas/1.2/types.hal hardware/interfaces/cas/1.2/ICas.hal hardware/interfaces/cas/1.2/ICasListener.hal hardware/interfaces/cas/1.2/IMediaCasService.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49136/70835] HIDL java: hardware/interfaces/configstore/1.1/types.hal hardware/interfaces/configstore/1.1/ISurfaceFlingerConfigs.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49137/70835] HIDL java: hardware/interfaces/configstore/1.0/types.hal hardware/interfaces/configstore/1.0/ISurfaceFlingerConfigs.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49138/70835] HIDL java: hardware/interfaces/contexthub/1.0/types.hal hardware/interfaces/contexthub/1.0/IContexthub.hal hardware/interfaces/contexthub/1.0/IContexthubCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49139/70835] HIDL java: hardware/interfaces/contexthub/1.1/types.hal hardware/interfaces/contexthub/1.1/IContexthub.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49140/70835] HIDL java: hardware/interfaces/contexthub/1.2/types.hal hardware/interfaces/contexthub/1.2/IContexthub.hal hardware/interfaces/contexthub/1.2/IContexthubCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49141/70835] HIDL java: hardware/interfaces/gnss/1.1/IGnss.hal hardware/interfaces/gnss/1.1/IGnssCallback.hal hardware/interfaces/gnss/1.1/IGnssConfiguration.hal hardware/interfaces/gnss/1.1/IGnssMeasurement.hal hardware/interfaces/gnss/1.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49142/70835] HIDL java: hardware/interfaces/gnss/1.0/types.hal hardware/interfaces/gnss/1.0/IAGnss.hal hardware/interfaces/gnss/1.0/IAGnssCallback.hal hardware/interfaces/gnss/1.0/IAGnssRil.hal hardware/interfaces/gnss/1.0/IAGnssRilCallback.hal hardware/interfaces/gnss/1.0/IGnss.hal hardware/interfaces/gnss/1.0/IGnssBatching.hal hardware/interfaces/gnss/1.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/1.0/IGnssCallback.hal hardware/interfaces/gnss/1.0/IGnssConfiguration.hal hardware/interfaces/gnss/1.0/IGnssDebug.hal hardware/interfaces/gnss/1.0/IGnssGeofenceCallback.hal hardware/interfaces/gnss/1.0/IGnssGeofencing.hal hardware/interfaces/gnss/1.0/IGnssMeasurement.hal hardware/interfaces/gnss/1.0/IGnssMeasurementCallback.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessage.hal hardware/interfaces/gnss/1.0/IGnssNavigationMessageCallback.hal hardware/interfaces/gnss/1.0/IGnssNi.hal hardware/interfaces/gnss/1.0/IGnssNiCallback.hal hardware/interfaces/gnss/1.0/IGnssXtra.hal hardware/interfaces/gnss/1.0/IGnssXtraCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49143/70835] HIDL java: hardware/interfaces/gnss/2.0/types.hal hardware/interfaces/gnss/2.0/IAGnss.hal hardware/interfaces/gnss/2.0/IAGnssCallback.hal hardware/interfaces/gnss/2.0/IAGnssRil.hal hardware/interfaces/gnss/2.0/IGnss.hal hardware/interfaces/gnss/2.0/IGnssBatching.hal hardware/interfaces/gnss/2.0/IGnssBatchingCallback.hal hardware/interfaces/gnss/2.0/IGnssCallback.hal hardware/interfaces/gnss/2.0/IGnssConfiguration.hal hardware/interfaces/gnss/2.0/IGnssDebug.hal hardware/interfaces/gnss/2.0/IGnssMeasurement.hal hardware/interfaces/gnss/2.0/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49144/70835] HIDL java: hardware/interfaces/gnss/measurement_corrections/1.0/types.hal hardware/interfaces/gnss/measurement_corrections/1.0/IMeasurementCorrections.hal hardware/interfaces/gnss/measurement_corrections/1.0/IMeasurementCorrectionsCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49145/70835] HIDL java: hardware/interfaces/gnss/2.1/types.hal hardware/interfaces/gnss/2.1/IGnss.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfo.hal hardware/interfaces/gnss/2.1/IGnssAntennaInfoCallback.hal hardware/interfaces/gnss/2.1/IGnssCallback.hal hardware/interfaces/gnss/2.1/IGnssConfiguration.hal hardware/interfaces/gnss/2.1/IGnssMeasurement.hal hardware/interfaces/gnss/2.1/IGnssMeasurementCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49146/70835] HIDL java: hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControl.hal hardware/interfaces/gnss/visibility_control/1.0/IGnssVisibilityControlCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49147/70835] HIDL java: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49148/70835] HIDL java: hardware/interfaces/gnss/measurement_corrections/1.1/types.hal hardware/interfaces/gnss/measurement_corrections/1.1/IMeasurementCorrections.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49149/70835] HIDL java: hardware/interfaces/health/2.0/types.hal hardware/interfaces/health/2.0/IHealth.hal hardware/interfaces/health/2.0/IHealthInfoCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49150/70835] HIDL java: hardware/interfaces/health/2.1/types.hal hardware/interfaces/health/2.1/IHealth.hal hardware/interfaces/health/2.1/IHealthInfoCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49151/70835] HIDL java: hardware/interfaces/light/2.0/types.hal hardware/interfaces/light/2.0/ILight.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49152/70835] HIDL java: hardware/interfaces/power/1.0/types.hal hardware/interfaces/power/1.0/IPower.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49153/70835] HIDL java: hardware/interfaces/oemlock/1.0/types.hal hardware/interfaces/oemlock/1.0/IOemLock.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49154/70835] HIDL java: hardware/interfaces/radio/1.0/types.hal hardware/interfaces/radio/1.0/IRadio.hal hardware/interfaces/radio/1.0/IRadioIndication.hal hardware/interfaces/radio/1.0/IRadioResponse.hal hardware/interfaces/radio/1.0/ISap.hal hardware/interfaces/radio/1.0/ISapCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49155/70835] HIDL java: hardware/interfaces/radio/1.1/types.hal hardware/interfaces/radio/1.1/IRadio.hal hardware/interfaces/radio/1.1/IRadioIndication.hal hardware/interfaces/radio/1.1/IRadioResponse.hal hardware/interfaces/radio/1.1/ISap.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49156/70835] HIDL java: hardware/interfaces/radio/1.2/types.hal hardware/interfaces/radio/1.2/IRadio.hal hardware/interfaces/radio/1.2/IRadioIndication.hal hardware/interfaces/radio/1.2/IRadioResponse.hal hardware/interfaces/radio/1.2/ISap.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49157/70835] HIDL java: hardware/interfaces/radio/1.3/types.hal hardware/interfaces/radio/1.3/IRadio.hal hardware/interfaces/radio/1.3/IRadioIndication.hal hardware/interfaces/radio/1.3/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49158/70835] HIDL java: hardware/interfaces/radio/1.4/types.hal hardware/interfaces/radio/1.4/IRadio.hal hardware/interfaces/radio/1.4/IRadioIndication.hal hardware/interfaces/radio/1.4/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49159/70835] HIDL java: hardware/interfaces/radio/1.5/types.hal hardware/interfaces/radio/1.5/IRadio.hal hardware/interfaces/radio/1.5/IRadioIndication.hal hardware/interfaces/radio/1.5/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49160/70835] HIDL java: hardware/interfaces/radio/config/1.0/types.hal hardware/interfaces/radio/config/1.0/IRadioConfig.hal hardware/interfaces/radio/config/1.0/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.0/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49161/70835] //frameworks/base/services/incremental:service.incremental clang-tidy IncrementalService.cpp
+out/soong/.intermediates/frameworks/base/services/incremental/service.incremental.proto/android_arm_armv8-a_cortex-a53_static/gen/proto/frameworks/base/services/incremental/Metadata.pb.h:503:17: warning: operator=() does not handle self-assignment properly [bugprone-unhandled-self-assignment]
+  inline Mount& operator=(const Mount& from) {
+                ^
+[ 69% 49162/70835] HIDL java: hardware/interfaces/radio/config/1.1/types.hal hardware/interfaces/radio/config/1.1/IRadioConfig.hal hardware/interfaces/radio/config/1.1/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.1/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49163/70835] HIDL java: hardware/interfaces/radio/1.6/types.hal hardware/interfaces/radio/1.6/IRadio.hal hardware/interfaces/radio/1.6/IRadioIndication.hal hardware/interfaces/radio/1.6/IRadioResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49164/70835] HIDL java: hardware/interfaces/radio/config/1.2/types.hal hardware/interfaces/radio/config/1.2/IRadioConfigIndication.hal hardware/interfaces/radio/config/1.2/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49165/70835] HIDL java: hardware/interfaces/soundtrigger/2.0/types.hal hardware/interfaces/soundtrigger/2.0/ISoundTriggerHw.hal hardware/interfaces/soundtrigger/2.0/ISoundTriggerHwCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49166/70835] HIDL java: hardware/interfaces/radio/deprecated/1.0/IOemHook.hal hardware/interfaces/radio/deprecated/1.0/IOemHookIndication.hal hardware/interfaces/radio/deprecated/1.0/IOemHookResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49167/70835] HIDL java: hardware/interfaces/soundtrigger/2.1/ISoundTriggerHw.hal hardware/interfaces/soundtrigger/2.1/ISoundTriggerHwCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49168/70835] HIDL java: hardware/interfaces/soundtrigger/2.2/ISoundTriggerHw.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49169/70835] HIDL java: hardware/interfaces/tetheroffload/config/1.0/IOffloadConfig.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49170/70835] HIDL java: hardware/interfaces/soundtrigger/2.3/types.hal hardware/interfaces/soundtrigger/2.3/ISoundTriggerHw.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49171/70835] HIDL java: hardware/interfaces/tetheroffload/control/1.0/types.hal hardware/interfaces/tetheroffload/control/1.0/IOffloadControl.hal hardware/interfaces/tetheroffload/control/1.0/ITetheringOffloadCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49172/70835] HIDL java: hardware/interfaces/tetheroffload/control/1.1/types.hal hardware/interfaces/tetheroffload/control/1.1/IOffloadControl.hal hardware/interfaces/tetheroffload/control/1.1/ITetheringOffloadCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49173/70835] HIDL java: hardware/interfaces/thermal/1.0/types.hal hardware/interfaces/thermal/1.0/IThermal.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49174/70835] HIDL java: hardware/interfaces/radio/config/1.3/IRadioConfig.hal hardware/interfaces/radio/config/1.3/IRadioConfigResponse.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49175/70835] HIDL java: hardware/interfaces/thermal/1.1/IThermal.hal hardware/interfaces/thermal/1.1/IThermalCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49176/70835] HIDL java: hardware/interfaces/thermal/2.0/types.hal hardware/interfaces/thermal/2.0/IThermal.hal hardware/interfaces/thermal/2.0/IThermalChangedCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49177/70835] HIDL java: hardware/interfaces/tv/cec/1.0/types.hal hardware/interfaces/tv/cec/1.0/IHdmiCec.hal hardware/interfaces/tv/cec/1.0/IHdmiCecCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49178/70835] HIDL java: hardware/interfaces/tv/cec/1.1/types.hal hardware/interfaces/tv/cec/1.1/IHdmiCec.hal hardware/interfaces/tv/cec/1.1/IHdmiCecCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49179/70835] HIDL java: hardware/interfaces/usb/1.0/types.hal hardware/interfaces/usb/1.0/IUsb.hal hardware/interfaces/usb/1.0/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49180/70835] HIDL java: hardware/interfaces/usb/1.1/types.hal hardware/interfaces/usb/1.1/IUsb.hal hardware/interfaces/usb/1.1/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49181/70835] HIDL java: hardware/interfaces/usb/1.3/IUsb.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49182/70835] HIDL java: hardware/interfaces/usb/1.2/types.hal hardware/interfaces/usb/1.2/IUsb.hal hardware/interfaces/usb/1.2/IUsbCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49183/70835] HIDL java: hardware/interfaces/usb/gadget/1.0/types.hal hardware/interfaces/usb/gadget/1.0/IUsbGadget.hal hardware/interfaces/usb/gadget/1.0/IUsbGadgetCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49184/70835] HIDL java: hardware/interfaces/usb/gadget/1.1/IUsbGadget.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49185/70835] HIDL java: hardware/interfaces/usb/gadget/1.2/types.hal hardware/interfaces/usb/gadget/1.2/IUsbGadget.hal hardware/interfaces/usb/gadget/1.2/IUsbGadgetCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49186/70835] HIDL java: hardware/interfaces/vibrator/1.0/types.hal hardware/interfaces/vibrator/1.0/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49187/70835] HIDL java: hardware/interfaces/vibrator/1.1/types.hal hardware/interfaces/vibrator/1.1/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49188/70835] HIDL java: hardware/interfaces/vibrator/1.2/types.hal hardware/interfaces/vibrator/1.2/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49189/70835] HIDL java: hardware/interfaces/weaver/1.0/types.hal hardware/interfaces/weaver/1.0/IWeaver.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49190/70835] HIDL java: hardware/interfaces/vibrator/1.3/types.hal hardware/interfaces/vibrator/1.3/IVibrator.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49191/70835] HIDL java: hardware/interfaces/wifi/1.0/types.hal hardware/interfaces/wifi/1.0/IWifi.hal hardware/interfaces/wifi/1.0/IWifiApIface.hal hardware/interfaces/wifi/1.0/IWifiChip.hal hardware/interfaces/wifi/1.0/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.0/IWifiEventCallback.hal hardware/interfaces/wifi/1.0/IWifiIface.hal hardware/interfaces/wifi/1.0/IWifiNanIface.hal hardware/interfaces/wifi/1.0/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.0/IWifiP2pIface.hal hardware/interfaces/wifi/1.0/IWifiRttController.hal hardware/interfaces/wifi/1.0/IWifiRttControllerEventCallback.hal hardware/interfaces/wifi/1.0/IWifiStaIface.hal hardware/interfaces/wifi/1.0/IWifiStaIfaceEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49192/70835] HIDL java: hardware/interfaces/wifi/1.1/IWifi.hal hardware/interfaces/wifi/1.1/IWifiChip.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49193/70835] HIDL java: hardware/interfaces/wifi/1.3/types.hal hardware/interfaces/wifi/1.3/IWifi.hal hardware/interfaces/wifi/1.3/IWifiChip.hal hardware/interfaces/wifi/1.3/IWifiStaIface.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49194/70835] HIDL java: hardware/interfaces/wifi/1.2/types.hal hardware/interfaces/wifi/1.2/IWifi.hal hardware/interfaces/wifi/1.2/IWifiChip.hal hardware/interfaces/wifi/1.2/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.2/IWifiNanIface.hal hardware/interfaces/wifi/1.2/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.2/IWifiStaIface.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49195/70835] HIDL java: hardware/interfaces/wifi/hostapd/1.0/types.hal hardware/interfaces/wifi/hostapd/1.0/IHostapd.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49196/70835] HIDL java: hardware/interfaces/wifi/hostapd/1.1/IHostapd.hal hardware/interfaces/wifi/hostapd/1.1/IHostapdCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49197/70835] HIDL java: hardware/interfaces/wifi/1.4/types.hal hardware/interfaces/wifi/1.4/IWifi.hal hardware/interfaces/wifi/1.4/IWifiApIface.hal hardware/interfaces/wifi/1.4/IWifiChip.hal hardware/interfaces/wifi/1.4/IWifiChipEventCallback.hal hardware/interfaces/wifi/1.4/IWifiNanIface.hal hardware/interfaces/wifi/1.4/IWifiRttController.hal hardware/interfaces/wifi/1.4/IWifiRttControllerEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49198/70835] HIDL java: hardware/interfaces/wifi/1.5/types.hal hardware/interfaces/wifi/1.5/IWifi.hal hardware/interfaces/wifi/1.5/IWifiChip.hal hardware/interfaces/wifi/1.5/IWifiApIface.hal hardware/interfaces/wifi/1.5/IWifiNanIface.hal hardware/interfaces/wifi/1.5/IWifiNanIfaceEventCallback.hal hardware/interfaces/wifi/1.5/IWifiStaIface.hal hardware/interfaces/wifi/1.5/IWifiEventCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49199/70835] HIDL java: hardware/interfaces/wifi/hostapd/1.2/types.hal hardware/interfaces/wifi/hostapd/1.2/IHostapd.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49200/70835] HIDL java: hardware/interfaces/wifi/hostapd/1.3/types.hal hardware/interfaces/wifi/hostapd/1.3/IHostapd.hal hardware/interfaces/wifi/hostapd/1.3/IHostapdCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49201/70835] HIDL java: hardware/interfaces/wifi/supplicant/1.0/types.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantP2pNetworkCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaNetwork.hal hardware/interfaces/wifi/supplicant/1.0/ISupplicantStaNetworkCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49202/70835] HIDL java: hardware/interfaces/wifi/supplicant/1.1/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.1/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49203/70835] HIDL java: system/libhidl/transport/base/1.0/types.hal system/libhidl/transport/base/1.0/IBase.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 69% 49204/70835] HIDL java: system/libhidl/transport/manager/1.0/IServiceManager.hal system/libhidl/transport/manager/1.0/IServiceNotification.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 69% 49205/70835] HIDL java: system/libhidl/transport/manager/1.1/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 69% 49206/70835] HIDL java: system/libhidl/transport/manager/1.2/IClientCallback.hal system/libhidl/transport/manager/1.2/IServiceManager.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 69% 49207/70835] HIDL java: system/libhidl/transport/safe_union/1.0/types.hal system/libhidl/transport/current.txt => srcs.srcjar
+[ 69% 49208/70835] //frameworks/base/test-mock:android.test.mock aidl
+[ 69% 49209/70835] HIDL java: hardware/interfaces/wifi/supplicant/1.2/types.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.2/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49210/70835] //external/apache-xml:apache-xml jar [apex31]
+[ 69% 49211/70835] //system/apex/apexer:apex_manifest python library archive [linux_glibc]
+[ 69% 49212/70835] //frameworks/base/test-mock:android.test.mock.stubs.source.system aidl
+[ 69% 49213/70835] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
+[ 69% 49214/70835] //system/apex/proto:apex_manifest_proto protoc apex_manifest.proto [linux_glibc]
+[ 69% 49215/70835] HIDL java: hardware/interfaces/wifi/supplicant/1.3/types.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.3/ISupplicantStaNetwork.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49216/70835] HIDL java: hardware/interfaces/wifi/supplicant/1.4/types.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicant.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantP2pIfaceCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIface.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetwork.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaNetworkCallback.hal hardware/interfaces/wifi/supplicant/1.4/ISupplicantStaIfaceCallback.hal hardware/interfaces/current.txt => srcs.srcjar
+[ 69% 49217/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 1
+[ 69% 49218/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 2
+[ 69% 49219/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 3
+[ 69% 49220/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 4
+[ 69% 49221/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 0
+[ 69% 49222/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 5
+[ 69% 49223/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 6
+[ 69% 49224/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 8
+[ 69% 49225/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 7
+[ 69% 49226/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 10
+[ 69% 49227/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 9
+[ 69% 49228/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 13
+[ 69% 49229/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 12
+[ 69% 49230/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 11
+[ 69% 49231/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 14
+[ 69% 49232/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 18
+[ 69% 49233/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 16
+[ 69% 49234/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 15
+[ 69% 49235/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 17
+[ 69% 49236/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 19
+[ 69% 49237/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 21
+[ 69% 49238/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 20
+[ 69% 49239/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 22
+[ 69% 49240/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 23
+[ 69% 49241/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 25
+[ 69% 49242/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 27
+[ 69% 49243/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 24
+[ 69% 49244/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 26
+[ 69% 49245/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 28
+[ 69% 49246/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 29
+[ 69% 49247/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 30
+[ 69% 49248/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 34
+[ 69% 49249/70835] //external/avb:avbtool python library archive [linux_glibc]
+[ 69% 49250/70835] //build/make/tools/releasetools:build_image python library archive [linux_glibc]
+[ 69% 49251/70835] //system/sepolicy/build:build_sepolicy python library archive [linux_glibc]
+[ 69% 49252/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 32
+[ 69% 49253/70835] //system/sepolicy/build:build_sepolicy host python archive [linux_glibc]
+[ 69% 49254/70835] //build/make/tools/releasetools:build_super_image python library archive [linux_glibc]
+[ 69% 49255/70835] //system/sepolicy/build:build_sepolicy install build_sepolicy [linux_glibc]
+[ 69% 49256/70835] //system/sepolicy/tests:check_prop_prefix python library archive [linux_glibc]
+[ 69% 49257/70835] host Prebuilt: build_sepolicy (out/host/linux-x86/obj/EXECUTABLES/build_sepolicy_intermediates/build_sepolicy)
+[ 69% 49258/70835] //system/sepolicy/tests:check_prop_prefix host python archive [linux_glibc]
+[ 69% 49259/70835] //system/sepolicy/tests:check_prop_prefix install check_prop_prefix [linux_glibc]
+[ 69% 49260/70835] //system/sepolicy/tests:combine_maps python library archive [linux_glibc]
+[ 69% 49261/70835] //packages/modules/common/proto:classpaths_proto_python protoc classpaths.proto [linux_glibc]
+[ 69% 49262/70835] //tools/platform-compat/java/android/processor/compat/changeid:compat-changeid-annotation-processor jar [linux_glibc common]
+[ 69% 49263/70835] //build/soong/scripts:construct_context python library archive [linux_glibc]
+[ 69% 49264/70835] //system/apex/apexer:conv_apex_manifest python library archive [linux_glibc]
+[ 69% 49265/70835] //packages/modules/common/tools:conv_classpaths_proto python library archive [linux_glibc]
+[ 69% 49266/70835] //build/soong/scripts:conv_linker_config python library archive [linux_glibc]
+[ 69% 49267/70835] //libcore:core-oj jar [apex31]
+[ 69% 49268/70835] //libcore:core-all jar
+[ 69% 49269/70835] //external/icu/android_icu4j:core-repackaged-icu4j jar [apex10000]
+[ 69% 49270/70835] //external/icu/android_icu4j:core-repackaged-icu4j jar
+[ 69% 49271/70835] //external/dagger2:dagger2-compiler-lib jar [linux_glibc common]
+[ 69% 49272/70835] //system/apex/tools:deapexer python library archive [linux_glibc]
+[ 69% 49273/70835] //frameworks/proto_logging/stats/enums/server/connectivity:datastallprotosnano protoc
+[ 69% 49274/70835] //packages/services/Telephony/ecc/conversion_toolset_v1/proto:ecc-protos-lite protoc
+[ 69% 49275/70835] //frameworks/proto_logging/stats/enums/stats/devicepolicy:devicepolicyprotosnano protoc
+[ 69% 49276/70835] //system/sepolicy/tests:fc_sort python library archive [linux_glibc]
+[ 69% 49277/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 31
+[ 69% 49278/70835] //frameworks/base:api-stubs-docs-non-updatable aidl 33
+[ 69% 49279/70835] //frameworks/base:framework-javastream-protos generate 0
+[ 69% 49280/70835] //frameworks/base:framework-javastream-protos generate 1
+[ 69% 49281/70835] //frameworks/base:framework-javastream-protos generate 4
+[ 69% 49282/70835] //frameworks/base:framework-javastream-protos generate 3
+frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
+[ 69% 49283/70835] //frameworks/base:framework-javastream-protos generate 2
+frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
+[ 69% 49284/70835] //frameworks/base:framework-minus-apex aidl 1
+[ 69% 49285/70835] //frameworks/base:framework-minus-apex aidl 2
+[ 69% 49286/70835] //frameworks/base:framework-minus-apex aidl 3
+[ 69% 49287/70835] //frameworks/base:framework-minus-apex aidl 4
+[ 69% 49288/70835] //frameworks/base:framework-minus-apex aidl 0
+[ 69% 49289/70835] //frameworks/base:framework-minus-apex aidl 5
+[ 69% 49290/70835] //frameworks/base:framework-minus-apex aidl 6
+[ 69% 49291/70835] //frameworks/base:framework-minus-apex aidl 8
+[ 69% 49292/70835] //frameworks/base:framework-minus-apex aidl 7
+[ 69% 49293/70835] //frameworks/base:framework-minus-apex aidl 10
+[ 69% 49294/70835] //frameworks/base:framework-minus-apex aidl 9
+[ 69% 49295/70835] //frameworks/base:framework-minus-apex aidl 13
+[ 69% 49296/70835] //frameworks/base:framework-minus-apex aidl 11
+[ 69% 49297/70835] //frameworks/base:framework-minus-apex aidl 12
+[ 69% 49298/70835] //frameworks/base:framework-minus-apex aidl 14
+[ 69% 49299/70835] //frameworks/base:framework-minus-apex aidl 18
+[ 69% 49300/70835] //frameworks/base:framework-minus-apex aidl 16
+[ 69% 49301/70835] //frameworks/base:framework-minus-apex aidl 15
+[ 69% 49302/70835] //frameworks/base:framework-minus-apex aidl 17
+[ 69% 49303/70835] //frameworks/base:framework-minus-apex aidl 19
+[ 69% 49304/70835] //frameworks/base:framework-minus-apex aidl 21
+[ 69% 49305/70835] //frameworks/base:framework-minus-apex aidl 20
+[ 69% 49306/70835] //frameworks/base:framework-minus-apex aidl 22
+[ 69% 49307/70835] //frameworks/base:framework-minus-apex aidl 23
+[ 69% 49308/70835] //frameworks/base:framework-minus-apex aidl 24
+[ 69% 49309/70835] //frameworks/base:framework-minus-apex aidl 25
+[ 69% 49310/70835] //frameworks/base:framework-minus-apex aidl 27
+[ 69% 49311/70835] //frameworks/base:framework-minus-apex aidl 26
+[ 69% 49312/70835] //frameworks/base:framework-minus-apex aidl 28
+[ 69% 49313/70835] //frameworks/base:framework-minus-apex aidl 29
+[ 69% 49314/70835] //frameworks/base:framework-minus-apex aidl 30
+[ 69% 49315/70835] //frameworks/base:framework-minus-apex aidl 34
+[ 69% 49316/70835] //frameworks/base:framework-minus-apex aidl 32
+[ 69% 49317/70835] //build/soong/scripts:gen-kotlin-build-file.py python library archive [linux_glibc]
+[ 69% 49318/70835] //packages/modules/SdkExtensions/gen_sdk:gen_sdk python library archive [linux_glibc]
+[ 69% 49319/70835] //packages/modules/common/tools:gen_sdkinfo python library archive [linux_glibc]
+[ 69% 49320/70835] //build/soong/scripts/hiddenapi:generate_hiddenapi_lists python library archive [linux_glibc]
+[ 69% 49321/70835] //art/tools:generate_operator_out python library archive [linux_glibc]
+[ 69% 49322/70835] //art/tools:generate_operator_out host python archive [linux_glibc]
+[ 69% 49323/70835] //frameworks/base/proto:framework-protos protoc
+[ 69% 49324/70835] //frameworks/base:framework-minus-apex aidl 31
+[ 69% 49325/70835] //art/odrefresh:art-odrefresh-operator-srcs generate 0
+[ 69% 49326/70835] //frameworks/base:framework-minus-apex aidl 33
+[ 69% 49327/70835] //art/dex2oat:art_dex2oat_operator_srcs generate 0
+[ 69% 49328/70835] //art/perfetto_hprof:art_perfetto_hprof_operator_srcs generate 0
+[ 69% 49329/70835] //art/libartbase:art_libartbase_operator_srcs generate 0
+[ 69% 49330/70835] //bionic/libc/tools:genfunctosyscallnrs python library archive [linux_glibc]
+[ 69% 49331/70835] //bionic/libc/tools:genfunctosyscallnrs host python archive [linux_glibc]
+[ 69% 49332/70835] //art/compiler:art_compiler_operator_srcs generate 0
+[ 69% 49333/70835] //bionic/libc/tools:genseccomp python library archive [linux_glibc]
+[ 69% 49334/70835] //art/libdexfile:dexfile_operator_srcs generate 0
+[ 69% 49335/70835] //bionic/libc/tools:genseccomp host python archive [linux_glibc]
+[ 69% 49336/70835] //external/jarjar:jarjar jar [linux_glibc common]
+[ 69% 49337/70835] //external/libchrome:jni_generator python library archive [linux_glibc]
+[ 69% 49338/70835] //external/libchrome:jni_generator host python archive [linux_glibc]
+[ 69% 49339/70835] //external/libchrome:jni_registration_generator python library archive [linux_glibc]
+[ 69% 49340/70835] //external/libchrome:jni_registration_generator host python archive [linux_glibc]
+[ 69% 49341/70835] //build/soong/scripts:jsonmodify python library archive [linux_glibc]
+[ 69% 49342/70835] //build/soong/scripts:jsonmodify host python archive [linux_glibc]
+[ 69% 49343/70835] //build/soong/scripts:jsonmodify install jsonmodify [linux_glibc]
+[ 69% 49344/70835] //external/icing/proto:icing-java-proto-lite protoc [apex10000]
+[ 69% 49345/70835] prepare out/soong/.intermediates/packages/modules/adb/apex/com.android.adbd/android_common_com.android.adbd_flattened/apex_manifest_full.json
+[ 69% 49346/70835] prepare out/soong/.intermediates/frameworks/base/apex/appsearch/com.android.appsearch/android_common_com.android.appsearch_flattened/apex_manifest_full.json
+[ 69% 49347/70835] prepare out/soong/.intermediates/art/build/apex/com.android.art/android_common_com.android.art_flattened/apex_manifest_full.json
+[ 69% 49348/70835] prepare out/soong/.intermediates/external/conscrypt/apex/com.android.conscrypt/android_common_com.android.conscrypt_flattened/apex_manifest_full.json
+[ 69% 49349/70835] prepare out/soong/.intermediates/packages/modules/RuntimeI18n/apex/com.android.i18n/android_common_com.android.i18n_flattened/apex_manifest_full.json
+[ 69% 49350/70835] prepare out/soong/.intermediates/packages/modules/IPsec/apex/com.android.ipsec/android_common_com.android.ipsec_flattened/apex_manifest_full.json
+[ 69% 49351/70835] //bionic/libc:func_to_syscall_nrs generate func_to_syscall_nrs.h
+[ 69% 49352/70835] prepare out/soong/.intermediates/frameworks/av/apex/com.android.media/android_common_cfi_com.android.media_flattened/apex_manifest_full.json
+[ 69% 49353/70835] prepare out/soong/.intermediates/frameworks/av/apex/com.android.media.swcodec/android_common_cfi_com.android.media.swcodec_flattened/apex_manifest_full.json
+[ 69% 49354/70835] prepare out/soong/.intermediates/packages/providers/MediaProvider/apex/com.android.mediaprovider/android_common_com.android.mediaprovider_flattened/apex_manifest_full.json
+[ 69% 49355/70835] prepare out/soong/.intermediates/packages/modules/StatsD/apex/com.android.os.statsd/android_common_com.android.os.statsd_flattened/apex_manifest_full.json
+[ 69% 49356/70835] prepare out/soong/.intermediates/packages/modules/Permission/com.android.permission/android_common_com.android.permission_flattened/apex_manifest_full.json
+[ 69% 49357/70835] prepare out/soong/.intermediates/packages/modules/DnsResolver/apex/com.android.resolv/android_common_cfi_com.android.resolv_flattened/apex_manifest_full.json
+[ 69% 49358/70835] prepare out/soong/.intermediates/bionic/apex/com.android.runtime/android_common_com.android.runtime_flattened/apex_manifest_full.json
+[ 69% 49359/70835] prepare out/soong/.intermediates/packages/modules/Scheduling/apex/com.android.scheduling/android_common_com.android.scheduling_flattened/apex_manifest_full.json
+[ 69% 49360/70835] prepare out/soong/.intermediates/packages/modules/Connectivity/Tethering/apex/com.android.tethering/android_common_com.android.tethering_flattened/apex_manifest_full.json
+[ 69% 49361/70835] prepare out/soong/.intermediates/packages/modules/SdkExtensions/com.android.sdkext/android_common_com.android.sdkext_flattened/apex_manifest_full.json
+[ 69% 49362/70835] //kernel/configs/tools:kconfig_xml_fixup python library archive [linux_glibc]
+[ 69% 49363/70835] //kernel/configs/tools:kconfig_xml_fixup host python archive [linux_glibc]
+[ 69% 49364/70835] //kernel/configs/tools:kconfig_xml_fixup install kconfig_xml_fixup [linux_glibc]
+[ 69% 49365/70835] prepare out/soong/.intermediates/system/timezone/apex/com.android.tzdata/android_common_com.android.tzdata_flattened/apex_manifest_full.json
+[ 69% 49366/70835] prepare out/soong/.intermediates/packages/modules/Wifi/apex/com.android.wifi/android_common_com.android.wifi_flattened/apex_manifest_full.json
+[ 69% 49367/70835] //kernel/configs/p/android-4.14:kernel_config_p_4.14 Fixup kernel config meta
+[ 69% 49368/70835] //kernel/configs/p/android-4.14:kernel_config_p_4.14 Framework Compatibility Matrix kernel fragment
+[ 69% 49369/70835] //kernel/configs/p/android-4.4:kernel_config_p_4.4 Fixup kernel config meta
+[ 69% 49370/70835] //kernel/configs/p/android-4.4:kernel_config_p_4.4 Framework Compatibility Matrix kernel fragment
+[ 69% 49371/70835] //kernel/configs/p/android-4.9:kernel_config_p_4.9 Fixup kernel config meta
+[ 69% 49372/70835] //kernel/configs/p/android-4.9:kernel_config_p_4.9 Framework Compatibility Matrix kernel fragment
+[ 69% 49373/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.3.xml Framework Compatibility Matrix
+[ 69% 49374/70835] //kernel/configs/q/android-4.14:kernel_config_q_4.14 Fixup kernel config meta
+[ 69% 49375/70835] //kernel/configs/q/android-4.14:kernel_config_q_4.14 Framework Compatibility Matrix kernel fragment
+[ 69% 49376/70835] //kernel/configs/q/android-4.19:kernel_config_q_4.19 Fixup kernel config meta
+[ 69% 49377/70835] //kernel/configs/q/android-4.19:kernel_config_q_4.19 Framework Compatibility Matrix kernel fragment
+[ 69% 49378/70835] //kernel/configs/q/android-4.9:kernel_config_q_4.9 Fixup kernel config meta
+[ 69% 49379/70835] //kernel/configs/q/android-4.9:kernel_config_q_4.9 Framework Compatibility Matrix kernel fragment
+[ 69% 49380/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.4.xml Framework Compatibility Matrix
+[ 69% 49381/70835] //kernel/configs/r/android-4.14:kernel_config_r_4.14 Fixup kernel config meta
+[ 69% 49382/70835] //kernel/configs/r/android-4.14:kernel_config_r_4.14 Framework Compatibility Matrix kernel fragment
+[ 69% 49383/70835] //kernel/configs/r/android-4.19:kernel_config_r_4.19 Fixup kernel config meta
+[ 69% 49384/70835] //kernel/configs/r/android-4.19:kernel_config_r_4.19 Framework Compatibility Matrix kernel fragment
+[ 69% 49385/70835] //kernel/configs/r/android-5.4:kernel_config_r_5.4 Fixup kernel config meta
+[ 69% 49386/70835] //kernel/configs/r/android-5.4:kernel_config_r_5.4 Framework Compatibility Matrix kernel fragment
+[ 69% 49387/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.5.xml Framework Compatibility Matrix
+[ 69% 49388/70835] //kernel/configs/s/android-4.19:kernel_config_s_4.19 Fixup kernel config meta
+[ 69% 49389/70835] //kernel/configs/s/android-5.10:kernel_config_s_5.10 Fixup kernel config meta
+[ 69% 49390/70835] //kernel/configs/s/android-4.19:kernel_config_s_4.19 Framework Compatibility Matrix kernel fragment
+[ 69% 49391/70835] //kernel/configs/s/android-5.10:kernel_config_s_5.10 Framework Compatibility Matrix kernel fragment
+[ 69% 49392/70835] //kernel/configs/s/android-5.4:kernel_config_s_5.4 Fixup kernel config meta
+[ 69% 49393/70835] //kernel/configs/s/android-5.4:kernel_config_s_5.4 Framework Compatibility Matrix kernel fragment
+[ 69% 49394/70835] //hardware/interfaces/compatibility_matrices:framework_compatibility_matrix.6.xml Framework Compatibility Matrix
+[ 69% 49395/70835] //art/runtime:art_operator_srcs generate 0
+[ 69% 49396/70835] //art/compiler:libart-compiler clang++ compiled_method.cc [apex31]
+[ 69% 49397/70835] //art/compiler:libart-compiler clang++ dex/verification_results.cc [apex31]
+[ 69% 49398/70835] //art/compiler:libart-compiler clang++ dex/inline_method_analyser.cc [apex31]
+[ 69% 49399/70835] //art/compiler:libart-compiler clang++ dex/verified_method.cc [apex31]
+[ 69% 49400/70835] //art/compiler:libart-compiler clang++ driver/compiled_method_storage.cc [apex31]
+[ 69% 49401/70835] //art/compiler:libart-compiler clang++ driver/dex_compilation_unit.cc [apex31]
+[ 69% 49402/70835] //art/compiler:libart-compiler clang++ jit/jit_compiler.cc [apex31]
+[ 69% 49403/70835] //art/compiler:libart-compiler clang++ jni/quick/calling_convention.cc [apex31]
+[ 69% 49404/70835] //art/compiler:libart-compiler clang++ debug/elf_debug_writer.cc [apex31]
+[ 69% 49405/70835] //art/compiler:libart-compiler clang++ jit/jit_logger.cc [apex31]
+[ 69% 49406/70835] //art/compiler:libart-compiler clang++ jni/quick/jni_compiler.cc [apex31]
+[ 69% 49407/70835] //art/compiler:libart-compiler clang++ optimizing/block_namer.cc [apex31]
+[ 69% 49408/70835] //art/compiler:libart-compiler clang++ optimizing/block_builder.cc [apex31]
+[ 69% 49409/70835] //art/compiler:libart-compiler clang++ driver/compiler_options.cc [apex31]
+[ 69% 49410/70835] //art/compiler:libart-compiler clang++ optimizing/cha_guard_optimization.cc [apex31]
+[ 69% 49411/70835] //art/compiler:libart-compiler clang++ optimizing/bounds_check_elimination.cc [apex31]
+[ 69% 49412/70835] //art/compiler:libart-compiler clang++ optimizing/builder.cc [apex31]
+[ 69% 49413/70835] //art/compiler:libart-compiler clang++ optimizing/code_generator_utils.cc [apex31]
+[ 69% 49414/70835] //art/compiler:libart-compiler clang++ optimizing/code_sinking.cc [apex31]
+[ 69% 49415/70835] //art/compiler:libart-compiler clang++ optimizing/data_type.cc [apex31]
+[ 69% 49416/70835] //art/compiler:libart-compiler clang++ optimizing/constant_folding.cc [apex31]
+[ 69% 49417/70835] //art/compiler:libart-compiler clang++ optimizing/constructor_fence_redundancy_elimination.cc [apex31]
+[ 69% 49418/70835] //art/compiler:libart-compiler clang++ optimizing/dead_code_elimination.cc [apex31]
+[ 69% 49419/70835] //art/compiler:libart-compiler clang++ optimizing/escape.cc [apex31]
+[ 69% 49420/70835] //art/compiler:libart-compiler clang++ optimizing/code_generator.cc [apex31]
+[ 69% 49421/70835] //art/compiler:libart-compiler clang++ optimizing/execution_subgraph.cc [apex31]
+[ 69% 49422/70835] //art/compiler:libart-compiler clang++ optimizing/gvn.cc [apex31]
+[ 69% 49423/70835] //art/compiler:libart-compiler clang++ optimizing/graph_checker.cc [apex31]
+[ 69% 49424/70835] //art/compiler:libart-compiler clang++ optimizing/induction_var_analysis.cc [apex31]
+[ 69% 49425/70835] //art/compiler:libart-compiler clang++ optimizing/induction_var_range.cc [apex31]
+[ 69% 49426/70835] //art/compiler:libart-compiler clang++ optimizing/graph_visualizer.cc [apex31]
+== STATS 17:37:15Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   81G   66G  56% /
+/dev/root       146G   81G   65G  56% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3764        1395          50       10828       11893
+Mem:           15988        3914         702          50       11371       11743
 Swap:              0           0           0
