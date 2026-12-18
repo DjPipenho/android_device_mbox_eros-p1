@@ -44502,9 +44502,990 @@ frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warn
 [ 56% 40073/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/enums.pb.cc [linux_glibc]
 [ 56% 40074/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/media_output_enum.pb.cc [linux_glibc]
 [ 56% 40075/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/atom_field_options.pb.cc [linux_glibc]
-== STATS 16:54:44Z
+[ 56% 40076/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/settings_enums.pb.cc [linux_glibc]
+[ 56% 40077/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/job/enums.pb.cc [linux_glibc]
+[ 56% 40078/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/app/tvsettings_enums.pb.cc [linux_glibc]
+[ 56% 40079/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/enums.pb.cc [linux_glibc]
+[ 56% 40080/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/a2dp/enums.pb.cc [linux_glibc]
+[ 56% 40081/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hci/enums.pb.cc [linux_glibc]
+[ 56% 40082/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/hfp/enums.pb.cc [linux_glibc]
+[ 56% 40083/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/bluetooth/smp/enums.pb.cc [linux_glibc]
+[ 56% 40084/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/debug/enums.pb.cc [linux_glibc]
+[ 56% 40085/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/hardware/biometrics/enums.pb.cc [linux_glibc]
+[ 56% 40086/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/hardware/sensor/assist/enums.pb.cc [linux_glibc]
+[ 56% 40087/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/net/enums.pb.cc [linux_glibc]
+[ 56% 40088/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/os/enums.pb.cc [linux_glibc]
+[ 56% 40089/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/server/enums.pb.cc [linux_glibc]
+[ 56% 40090/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/server/connectivity/data_stall_event.pb.cc [linux_glibc]
+[ 56% 40091/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/server/job/enums.pb.cc [linux_glibc]
+[ 56% 40092/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/server/location/enums.pb.cc [linux_glibc]
+[ 56% 40093/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/service/enums.pb.cc [linux_glibc]
+[ 56% 40094/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/service/procstats_enum.pb.cc [linux_glibc]
+[ 56% 40095/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/enums.pb.cc [linux_glibc]
+[ 56% 40096/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/accessibility/accessibility_enums.pb.cc [linux_glibc]
+[ 56% 40097/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/network_stack.pb.cc [linux_glibc]
+[ 56% 40098/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/connectivity/tethering.pb.cc [linux_glibc]
+[ 56% 40099/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy.pb.cc [linux_glibc]
+[ 56% 40100/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/devicepolicy/device_policy_enums.pb.cc [linux_glibc]
+[ 56% 40101/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/dnsresolver/dns_resolver.pb.cc [linux_glibc]
+[ 56% 40102/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/docsui/docsui_enums.pb.cc [linux_glibc]
+[ 56% 40103/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/hdmi/enums.pb.cc [linux_glibc]
+[ 56% 40104/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/intelligence/enums.pb.cc [linux_glibc]
+[ 56% 40105/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/location/location_enums.pb.cc [linux_glibc]
+[ 56% 40106/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/launcher/launcher.pb.cc [linux_glibc]
+[ 56% 40107/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/mediametrics/mediametrics.pb.cc [linux_glibc]
+[ 56% 40108/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/mediaprovider/mediaprovider_enums.pb.cc [linux_glibc]
+[ 56% 40109/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/otaupdate/updateengine_enums.pb.cc [linux_glibc]
+[ 56% 40110/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/storage/storage_enums.pb.cc [linux_glibc]
+[ 56% 40111/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/style/style_enums.pb.cc [linux_glibc]
+[ 56% 40112/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/sysui/notification_enums.pb.cc [linux_glibc]
+[ 56% 40113/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/textclassifier/textclassifier_enums.pb.cc [linux_glibc]
+[ 56% 40114/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/tls/enums.pb.cc [linux_glibc]
+[ 56% 40115/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/tv/tif_enums.pb.cc [linux_glibc]
+[ 56% 40116/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/stats/wm/enums.pb.cc [linux_glibc]
+[ 56% 40117/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/system/security/keystore2/enums.pb.cc [linux_glibc]
+[ 56% 40118/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/telecomm/enums.pb.cc [linux_glibc]
+[ 56% 40119/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/telephony/enums.pb.cc [linux_glibc]
+[ 56% 40120/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/view/enums.pb.cc [linux_glibc]
+[ 56% 40121/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/enums/wifi/enums.pb.cc [linux_glibc]
+[ 56% 40122/70835] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto
+[ 56% 40123/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp
+[ 56% 40124/70835] //frameworks/native/services/surfaceflinger/TimeStats/timestatsproto:libtimestats_proto clang++ proto/frameworks/native/services/surfaceflinger/TimeStats/timestatsproto/timestats.pb.cc
+[ 56% 40125/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp
+[ 56% 40126/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/message/mediametrics_message.pb.cc [linux_glibc]
+[ 56% 40127/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp
+[ 56% 40128/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/scudo.cpp
+[ 56% 40129/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp
+[ 56% 40130/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto.cpp
+[ 56% 40131/70835] //system/core/debuggerd:libdebuggerd_handler_core clang++ handler/debuggerd_handler.cpp
+[ 56% 40132/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto_to_text.cpp
+[ 56% 40133/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/utility.cpp
+[ 56% 40134/70835] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto [apex10000]
+[ 56% 40135/70835] //system/core/debuggerd:libdebuggerd_handler_fallback clang++ handler/debuggerd_fallback.cpp
+[ 56% 40136/70835] //system/core/debuggerd:crash_dump clang++ util.cpp [apex10000]
+[ 56% 40137/70835] //system/core/debuggerd:crash_dump clang++ crash_dump.cpp [apex10000]
+[ 56% 40138/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp [apex10000]
+[ 56% 40139/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp [apex10000]
+[ 56% 40140/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp [apex10000]
+[ 56% 40141/70835] //system/core/debuggerd/proto:libtombstone_proto clang++ proto/system/core/debuggerd/proto/tombstone.pb.cc
+[ 56% 40142/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/scudo.cpp [apex10000]
+[ 56% 40143/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp [apex10000]
+[ 56% 40144/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto.cpp [apex10000]
+[ 56% 40145/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto_to_text.cpp [apex10000]
+[ 56% 40146/70835] //system/core/debuggerd:libdebuggerd_handler_fallback static link libdebuggerd_handler_fallback.a
+[ 56% 40147/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/utility.cpp [apex10000]
+[ 56% 40148/70835] //system/core/debuggerd:libdebuggerd_handler_core clang++ handler/debuggerd_handler.cpp [apex10000]
+[ 56% 40149/70835] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto
+[ 56% 40150/70835] //system/core/debuggerd:libdebuggerd_handler_fallback clang++ handler/debuggerd_fallback.cpp [apex10000]
+[ 56% 40151/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp
+[ 56% 40152/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp
+[ 56% 40153/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp
+[ 56% 40154/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/scudo.cpp
+[ 56% 40155/70835] //system/core/debuggerd/proto:libtombstone_proto clang++ proto/system/core/debuggerd/proto/tombstone.pb.cc [apex10000]
+[ 56% 40156/70835] //system/core/debuggerd:libdebuggerd static link libdebuggerd.a [apex10000]
+[ 56% 40157/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone.cpp
+[ 56% 40158/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/utility.cpp
+[ 56% 40159/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto.cpp
+[ 56% 40160/70835] //system/core/debuggerd:libdebuggerd_handler_fallback static link libdebuggerd_handler_fallback.a [apex10000]
+[ 56% 40161/70835] //system/core/debuggerd:libdebuggerd_handler_core clang++ handler/debuggerd_handler.cpp
+[ 56% 40162/70835] //system/core/debuggerd/proto:libtombstone_proto static link libtombstone_proto.a [apex10000]
+[ 56% 40163/70835] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/tombstone_proto_to_text.cpp
+[ 56% 40164/70835] //frameworks/native/cmds/surfacereplayer/proto:libtrace_proto protoc src/trace.proto
+[ 56% 40165/70835] //system/core/debuggerd:libdebuggerd_handler_fallback clang++ handler/debuggerd_fallback.cpp
+[ 56% 40166/70835] //bionic/linker:linker clang++ dlfcn.cpp
+[ 56% 40167/70835] //frameworks/native/cmds/surfacereplayer/proto:libtrace_proto clang++ proto/frameworks/native/cmds/surfacereplayer/proto/src/trace.pb.cc
+[ 56% 40168/70835] //frameworks/native/cmds/surfacereplayer/proto:libtrace_proto static link libtrace_proto.a
+[ 56% 40169/70835] //bionic/linker:linker clang++ linker_block_allocator.cpp
+[ 56% 40170/70835] //bionic/linker:linker clang++ linker_dlwarning.cpp
+[ 56% 40171/70835] //system/core/debuggerd/proto:libtombstone_proto clang++ proto/system/core/debuggerd/proto/tombstone.pb.cc
+[ 56% 40172/70835] //system/core/debuggerd:libdebuggerd_handler_fallback static link libdebuggerd_handler_fallback.a
+[ 56% 40173/70835] //bionic/linker:linker clang++ linker_cfi.cpp
+[ 56% 40174/70835] //bionic/linker:linker clang++ linker_debug.cpp
+[ 56% 40175/70835] //bionic/linker:linker clang++ linker_gdb_support.cpp
+[ 56% 40176/70835] //bionic/linker:linker clang++ linker.cpp
+[ 56% 40177/70835] //bionic/linker:linker clang linker_libc_support.c
+[ 56% 40178/70835] //bionic/linker:linker clang++ linker_libcxx_support.cpp
+[ 56% 40179/70835] //bionic/linker:linker clang++ linker_globals.cpp
+[ 56% 40180/70835] //bionic/linker:linker clang++ linker_namespaces.cpp
+[ 56% 40181/70835] //bionic/linker:linker clang++ linker_logger.cpp
+[ 56% 40182/70835] //bionic/linker:linker clang++ linker_mapped_file_fragment.cpp
+[ 56% 40183/70835] //bionic/linker:linker clang++ linker_note_gnu_property.cpp
+[ 56% 40184/70835] //bionic/linker:linker clang++ linker_config.cpp
+[ 56% 40185/70835] //bionic/linker:linker clang++ linker_phdr.cpp
+[ 56% 40186/70835] //bionic/linker:linker clang++ linker_sdk_versions.cpp
+[ 56% 40187/70835] //bionic/linker:linker clang++ linker_relocate.cpp
+[ 56% 40188/70835] //bionic/linker:linker clang++ linker_transparent_hugepage_support.cpp
+[ 56% 40189/70835] //bionic/linker:linker clang++ linker_tls.cpp
+[ 56% 40190/70835] //bionic/linker:linker clang++ rt.cpp
+[ 56% 40191/70835] //bionic/linker:linker clang++ linker_soinfo.cpp
+[ 56% 40192/70835] //bionic/linker:linker clang++ linker_debuggerd_android.cpp
+[ 56% 40193/70835] //bionic/linker:linker clang arch/arm/begin.S
+[ 56% 40194/70835] //bionic/linker:linker clang++ linker_translate_path.cpp
+[ 56% 40195/70835] //bionic/linker:linker clang++ arch/arm_neon/linker_gnu_hash_neon.cpp
+[ 56% 40196/70835] //bionic/linker:linker clang++ linker_utils.cpp
+[ 56% 40197/70835] //bionic/linker:linker clang++ linker_block_allocator.cpp [apex10000]
+[ 56% 40198/70835] //bionic/linker:linker clang++ dlfcn.cpp [apex10000]
+[ 56% 40199/70835] //bionic/linker:linker clang++ linker_dlwarning.cpp [apex10000]
+[ 56% 40200/70835] //bionic/linker:linker clang++ linker_cfi.cpp [apex10000]
+[ 56% 40201/70835] //bionic/linker:linker clang++ linker_debug.cpp [apex10000]
+[ 56% 40202/70835] //bionic/linker:linker clang++ linker_gdb_support.cpp [apex10000]
+[ 56% 40203/70835] //bionic/linker:linker clang++ linker_globals.cpp [apex10000]
+[ 56% 40204/70835] //bionic/linker:linker clang linker_libc_support.c [apex10000]
+[ 56% 40205/70835] //bionic/linker:linker clang++ linker_libcxx_support.cpp [apex10000]
+[ 56% 40206/70835] //bionic/linker:linker clang++ linker_namespaces.cpp [apex10000]
+[ 56% 40207/70835] //bionic/linker:linker clang++ linker_config.cpp [apex10000]
+[ 56% 40208/70835] //bionic/linker:linker clang++ linker_logger.cpp [apex10000]
+[ 56% 40209/70835] //bionic/linker:linker clang++ linker_mapped_file_fragment.cpp [apex10000]
+[ 56% 40210/70835] //bionic/linker:linker clang++ linker_note_gnu_property.cpp [apex10000]
+[ 56% 40211/70835] //bionic/linker:linker clang++ linker_phdr.cpp [apex10000]
+[ 56% 40212/70835] //bionic/linker:linker clang++ linker.cpp [apex10000]
+[ 56% 40213/70835] //bionic/linker:linker clang++ linker_sdk_versions.cpp [apex10000]
+[ 56% 40214/70835] //bionic/linker:linker clang++ linker_relocate.cpp [apex10000]
+[ 56% 40215/70835] //bionic/linker:linker clang++ linker_transparent_hugepage_support.cpp [apex10000]
+[ 56% 40216/70835] //bionic/linker:linker clang++ linker_tls.cpp [apex10000]
+[ 56% 40217/70835] //bionic/linker:linker clang++ rt.cpp [apex10000]
+[ 56% 40218/70835] //bionic/linker:linker clang++ linker_soinfo.cpp [apex10000]
+[ 56% 40219/70835] //bionic/linker:linker clang++ linker_debuggerd_android.cpp [apex10000]
+[ 56% 40220/70835] //bionic/linker:linker clang arch/arm/begin.S [apex10000]
+[ 56% 40221/70835] //bionic/linker:linker clang++ linker_translate_path.cpp [apex10000]
+[ 56% 40222/70835] //bionic/linker:linker clang++ arch/arm_neon/linker_gnu_hash_neon.cpp [apex10000]
+[ 56% 40223/70835] //bionic/linker:linker clang++ linker_utils.cpp [apex10000]
+[ 56% 40224/70835] //bionic/linker:linker clang++ linker_block_allocator.cpp
+[ 56% 40225/70835] //bionic/linker:linker clang++ dlfcn.cpp
+[ 56% 40226/70835] //bionic/linker:linker clang++ linker_dlwarning.cpp
+[ 56% 40227/70835] //bionic/linker:linker clang++ linker_cfi.cpp
+[ 56% 40228/70835] //bionic/linker:linker clang++ linker_debug.cpp
+[ 56% 40229/70835] //bionic/linker:linker clang++ linker_gdb_support.cpp
+[ 56% 40230/70835] //bionic/linker:linker clang++ linker_globals.cpp
+[ 56% 40231/70835] //bionic/linker:linker clang linker_libc_support.c
+[ 56% 40232/70835] //bionic/linker:linker clang++ linker_libcxx_support.cpp
+[ 56% 40233/70835] //bionic/linker:linker clang++ linker_namespaces.cpp
+[ 56% 40234/70835] //bionic/linker:linker clang++ linker_config.cpp
+[ 56% 40235/70835] //bionic/linker:linker clang++ linker_logger.cpp
+[ 56% 40236/70835] //bionic/linker:linker clang++ linker_mapped_file_fragment.cpp
+[ 56% 40237/70835] //bionic/linker:linker clang++ linker_note_gnu_property.cpp
+[ 56% 40238/70835] //bionic/linker:linker clang++ linker_phdr.cpp
+[ 56% 40239/70835] //bionic/linker:linker clang++ linker.cpp
+[ 56% 40240/70835] //bionic/linker:linker clang++ linker_relocate.cpp
+[ 56% 40241/70835] //bionic/linker:linker clang++ linker_sdk_versions.cpp
+[ 56% 40242/70835] //bionic/linker:linker clang++ linker_transparent_hugepage_support.cpp
+[ 56% 40243/70835] //bionic/linker:linker clang++ linker_tls.cpp
+[ 56% 40244/70835] //bionic/linker:linker clang++ rt.cpp
+[ 56% 40245/70835] //bionic/linker:linker clang++ linker_soinfo.cpp
+[ 56% 40246/70835] //bionic/linker:linker clang++ linker_debuggerd_android.cpp
+[ 56% 40247/70835] //bionic/linker:linker clang arch/arm/begin.S
+[ 56% 40248/70835] //bionic/linker:linker clang++ linker_translate_path.cpp
+[ 56% 40249/70835] //bionic/linker:linker clang++ arch/arm_neon/linker_gnu_hash_neon.cpp
+[ 56% 40250/70835] //bionic/linker:linker clang++ linker_utils.cpp
+[ 56% 40251/70835] //system/linkerconfig:linkerconfig clang++ main.cc
+[ 56% 40252/70835] //system/linkerconfig:linkerconfig clang++ main.cc [linux_glibc]
+[ 56% 40253/70835] //system/linkerconfig:linkerconfig clang++ main.cc [apex10000]
+[ 56% 40254/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexdefault.cc
+[ 56% 40255/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexemptydefault.cc
+[ 56% 40256/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexplatform.cc
+[ 56% 40257/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/isolateddefault.cc
+[ 56% 40258/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/postinstall.cc
+[ 56% 40259/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/productdefault.cc
+[ 56% 40260/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/recoverydefault.cc
+[ 56% 40261/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/rs.cc
+[ 56% 40262/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/sphal.cc
+[ 56% 40263/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/system.cc
+[ 56% 40264/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/systemdefault.cc
+[ 56% 40265/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/unrestricteddefault.cc
+[ 56% 40266/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vendordefault.cc
+[ 56% 40267/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndkinsystem.cc
+[ 56% 40268/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndk.cc
+[ 56% 40269/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/isolated.cc
+[ 56% 40270/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/legacy.cc
+[ 56% 40271/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/apexdefault.cc
+[ 56% 40272/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/postinstall.cc
+[ 56% 40273/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/product.cc
+[ 56% 40274/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/recovery.cc
+[ 56% 40275/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/sectionbuilder.cc
+[ 56% 40276/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/system.cc
+[ 56% 40277/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/unrestricted.cc
+[ 56% 40278/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/vendor.cc
+[ 56% 40279/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/apexconfig.cc
+[ 56% 40280/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/baseconfig.cc
+[ 56% 40281/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/legacy.cc
+[ 56% 40282/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/recovery.cc
+[ 56% 40283/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/context/context.cc
+[ 56% 40284/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/common/system_links.cc
+[ 56% 40285/70835] //system/linkerconfig:linkerconfig_contents static link linkerconfig_contents.a
+[ 56% 40286/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexdefault.cc [apex10000]
+[ 56% 40287/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexemptydefault.cc [apex10000]
+[ 56% 40288/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexplatform.cc [apex10000]
+[ 56% 40289/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/isolateddefault.cc [apex10000]
+[ 56% 40290/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/postinstall.cc [apex10000]
+[ 56% 40291/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/recoverydefault.cc [apex10000]
+[ 56% 40292/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/productdefault.cc [apex10000]
+[ 56% 40293/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/rs.cc [apex10000]
+[ 56% 40294/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/system.cc [apex10000]
+[ 56% 40295/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/sphal.cc [apex10000]
+[ 56% 40296/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/systemdefault.cc [apex10000]
+[ 56% 40297/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/unrestricteddefault.cc [apex10000]
+[ 56% 40298/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vendordefault.cc [apex10000]
+[ 56% 40299/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndk.cc [apex10000]
+[ 56% 40300/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndkinsystem.cc [apex10000]
+[ 56% 40301/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/isolated.cc [apex10000]
+[ 56% 40302/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/apexdefault.cc [apex10000]
+[ 56% 40303/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/legacy.cc [apex10000]
+[ 56% 40304/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/postinstall.cc [apex10000]
+[ 56% 40305/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/product.cc [apex10000]
+[ 56% 40306/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/recovery.cc [apex10000]
+[ 56% 40307/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/sectionbuilder.cc [apex10000]
+[ 56% 40308/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/system.cc [apex10000]
+[ 56% 40309/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/unrestricted.cc [apex10000]
+[ 56% 40310/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/vendor.cc [apex10000]
+[ 56% 40311/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/apexconfig.cc [apex10000]
+[ 56% 40312/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/baseconfig.cc [apex10000]
+[ 56% 40313/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/legacy.cc [apex10000]
+[ 56% 40314/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/recovery.cc [apex10000]
+[ 56% 40315/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/context/context.cc [apex10000]
+[ 56% 40316/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/common/system_links.cc [apex10000]
+[ 56% 40317/70835] //system/linkerconfig:linkerconfig_contents static link linkerconfig_contents.a [apex10000]
+[ 56% 40318/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexdefault.cc [linux_glibc]
+[ 56% 40319/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexemptydefault.cc [linux_glibc]
+[ 56% 40320/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/postinstall.cc [linux_glibc]
+[ 56% 40321/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexplatform.cc [linux_glibc]
+[ 56% 40322/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/isolateddefault.cc [linux_glibc]
+[ 56% 40323/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/recoverydefault.cc [linux_glibc]
+[ 56% 40324/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/productdefault.cc [linux_glibc]
+[ 56% 40325/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/rs.cc [linux_glibc]
+[ 56% 40326/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/system.cc [linux_glibc]
+[ 56% 40327/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/systemdefault.cc [linux_glibc]
+[ 56% 40328/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/sphal.cc [linux_glibc]
+[ 56% 40329/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/unrestricteddefault.cc [linux_glibc]
+[ 56% 40330/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vendordefault.cc [linux_glibc]
+[ 56% 40331/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndk.cc [linux_glibc]
+[ 56% 40332/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndkinsystem.cc [linux_glibc]
+[ 56% 40333/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/isolated.cc [linux_glibc]
+[ 56% 40334/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/apexdefault.cc [linux_glibc]
+[ 56% 40335/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/legacy.cc [linux_glibc]
+[ 56% 40336/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/postinstall.cc [linux_glibc]
+[ 56% 40337/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/product.cc [linux_glibc]
+[ 56% 40338/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/recovery.cc [linux_glibc]
+[ 56% 40339/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/sectionbuilder.cc [linux_glibc]
+[ 56% 40340/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/system.cc [linux_glibc]
+[ 56% 40341/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/unrestricted.cc [linux_glibc]
+[ 56% 40342/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/section/vendor.cc [linux_glibc]
+[ 56% 40343/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/apexconfig.cc [linux_glibc]
+[ 56% 40344/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/baseconfig.cc [linux_glibc]
+[ 56% 40345/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/legacy.cc [linux_glibc]
+[ 56% 40346/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/recovery.cc [linux_glibc]
+[ 56% 40347/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/context/context.cc [linux_glibc]
+[ 56% 40348/70835] //system/linkerconfig:linkerconfig_contents clang++ contents/common/system_links.cc [linux_glibc]
+[ 56% 40349/70835] //system/linkerconfig:linkerconfig_contents static link linkerconfig_contents.a [linux_glibc]
+[ 56% 40350/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/variableloader.cc
+[ 56% 40351/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/librarylistloader.cc
+[ 56% 40352/70835] //system/linkerconfig:linkerconfig_generator static link linkerconfig_generator.a
+[ 56% 40353/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/librarylistloader.cc [apex10000]
+[ 56% 40354/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/variableloader.cc [apex10000]
+[ 56% 40355/70835] //system/linkerconfig:linkerconfig_generator static link linkerconfig_generator.a [apex10000]
+[ 56% 40356/70835] compile out/soong/.primary/merge_zips/test/merge_zips.a
+[ 56% 40357/70835] compile out/soong/.primary/merge_zips/test/test.a
+[ 56% 40358/70835] link out/soong/.primary/merge_zips/test/test
+[ 56% 40359/70835] compile out/soong/.primary/merge_zips/obj/merge_zips.a
+[ 56% 40360/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/variableloader.cc [linux_glibc]
+[ 56% 40361/70835] //build/make/tools/releasetools:ota_metadata_proto_cc protoc ota_metadata.proto
+[ 56% 40362/70835] link out/soong/.primary/merge_zips/obj/a.out
+[ 56% 40363/70835] compile out/soong/.primary/sbox/obj/sbox.a
+[ 56% 40364/70835] //system/linkerconfig:linkerconfig_generator clang++ generator/librarylistloader.cc [linux_glibc]
+[ 56% 40365/70835] //system/linkerconfig:linkerconfig_generator static link linkerconfig_generator.a [linux_glibc]
+[ 56% 40366/70835] //frameworks/base/services/incremental:service.incremental.proto protoc Metadata.proto
+[ 56% 40367/70835] link out/soong/.primary/sbox/obj/a.out
+[ 56% 40368/70835] test android/soong/remoteexec
+[ 56% 40369/70835] compile out/soong/.primary/soong-response/test/test.a
+[ 56% 40370/70835] link out/soong/.primary/soong-response/test/test
+[ 56% 40371/70835] test android/soong/response
+[ 56% 40372/70835] test merge_zips
+[ 56% 40373/70835] cp out/soong/host/linux-x86/bin/merge_zips
+[ 56% 40374/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-common-nodeps for prebuilts
+[ 56% 40375/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-runtime-nodeps unzip AAR
+[ 57% 40376/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-common-nodeps for prebuilts
+[ 57% 40377/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-livedata-core-nodeps unzip AAR
+[ 57% 40378/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-runtime-nodeps unzip AAR
+[ 57% 40379/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-viewmodel-nodeps unzip AAR
+[ 57% 40380/70835] //prebuilts/sdk/current/support:android-support-annotations-nodeps for prebuilts
+[ 57% 40381/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-common for javac
+[ 57% 40382/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-common for javac
+[ 57% 40383/70835] //prebuilts/sdk/current/support:android-support-annotations for turbine
+[ 57% 40384/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-core-common for turbine
+[ 57% 40385/70835] //prebuilts/sdk/current/extras/app-toolkit:android-arch-lifecycle-common for turbine
+[ 57% 40386/70835] //prebuilts/sdk/current/support:android-support-asynclayoutinflater-nodeps unzip AAR
+[ 57% 40387/70835] //prebuilts/sdk/current/support:android-support-collections-nodeps for prebuilts
+[ 57% 40388/70835] //prebuilts/sdk/current/support:android-support-collections for turbine
+[ 57% 40389/70835] //prebuilts/sdk/current/support:android-support-collections for javac
+[ 57% 40390/70835] //prebuilts/sdk/current/support:android-support-compat-nodeps unzip AAR
+[ 57% 40391/70835] //prebuilts/sdk/current/support:android-support-coordinatorlayout-nodeps unzip AAR
+[ 57% 40392/70835] //prebuilts/sdk/current/support:android-support-core-ui-nodeps unzip AAR
+[ 57% 40393/70835] //prebuilts/sdk/current/support:android-support-core-utils-nodeps unzip AAR
+[ 57% 40394/70835] //prebuilts/sdk/current/support:android-support-cursoradapter-nodeps unzip AAR
+[ 57% 40395/70835] //prebuilts/sdk/current/support:android-support-customview-nodeps unzip AAR
+[ 57% 40396/70835] //prebuilts/sdk/current/support:android-support-documentfile-nodeps unzip AAR
+[ 57% 40397/70835] //prebuilts/sdk/current/support:android-support-drawerlayout-nodeps unzip AAR
+[ 57% 40398/70835] //prebuilts/sdk/current/support:android-support-fragment-nodeps unzip AAR
+[ 57% 40399/70835] //prebuilts/sdk/current/support:android-support-interpolator-nodeps unzip AAR
+[ 57% 40400/70835] //prebuilts/sdk/current/support:android-support-loader-nodeps unzip AAR
+[ 57% 40401/70835] //prebuilts/sdk/current/support:android-support-localbroadcastmanager-nodeps unzip AAR
+[ 57% 40402/70835] //prebuilts/sdk/current/support:android-support-media-compat-nodeps unzip AAR
+[ 57% 40403/70835] //prebuilts/sdk/current/support:android-support-print-nodeps unzip AAR
+[ 57% 40404/70835] //prebuilts/sdk/current/support:android-support-slidingpanelayout-nodeps unzip AAR
+[ 57% 40405/70835] //prebuilts/sdk/current/support:android-support-swiperefreshlayout-nodeps unzip AAR
+[ 57% 40406/70835] //prebuilts/sdk/current/support:android-support-v7-recyclerview-nodeps unzip AAR
+[ 57% 40407/70835] //frameworks/base/services/incremental:service.incremental.proto clang++ proto/frameworks/base/services/incremental/Metadata.pb.cc
+[ 57% 40408/70835] //prebuilts/sdk/current/support:android-support-viewpager-nodeps unzip AAR
+[ 57% 40409/70835] //prebuilts/sdk/current/support:android-versionedparcelable-nodeps unzip AAR
+[ 57% 40410/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps unzip AAR
+[ 57% 40411/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-solver-nodeps for prebuilts
+[ 57% 40412/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-solver for turbine
+[ 57% 40413/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-solver-nodeps for prebuilts [apex30]
+[ 57% 40414/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-solver for turbine [apex30]
+[ 57% 40415/70835] //prebuilts/sdk/current/extras/constraint-layout-x:androidx-constraintlayout_constraintlayout-nodeps unzip AAR [apex30]
+[ 57% 40416/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-ktx-nodeps unzip AAR [apex30]
+[ 57% 40417/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps unzip AAR
+[ 57% 40418/70835] //prebuilts/sdk/current/androidx:androidx.activity_activity-nodeps unzip AAR [apex30]
+[ 57% 40419/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps unzip AAR
+[ 57% 40420/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-nodeps for prebuilts
+[ 57% 40421/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation for turbine
+[ 57% 40422/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-nodeps for prebuilts [apex29]
+[ 57% 40423/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation for turbine [apex29]
+[ 57% 40424/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-nodeps for prebuilts [apex30]
+[ 57% 40425/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation-experimental-nodeps unzip AAR [apex30]
+[ 57% 40426/70835] //prebuilts/sdk/current/androidx:androidx.annotation_annotation for turbine [apex30]
+[ 57% 40427/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps unzip AAR [apex30]
+[ 57% 40428/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-nodeps unzip AAR
+[ 57% 40429/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps unzip AAR
+[ 57% 40430/70835] //prebuilts/sdk/current/androidx:androidx.appcompat_appcompat-resources-nodeps unzip AAR [apex30]
+[ 57% 40431/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common-nodeps for prebuilts
+[ 57% 40432/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common-nodeps for prebuilts [apex30]
+[ 57% 40433/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common for turbine
+[ 57% 40434/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common for javac
+[ 57% 40435/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common for turbine [apex30]
+[ 57% 40436/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-common for javac [apex30]
+[ 57% 40437/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps unzip AAR [apex30]
+[ 57% 40438/70835] //prebuilts/sdk/current/androidx:androidx.arch.core_core-runtime-nodeps unzip AAR
+[ 57% 40439/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps unzip AAR
+[ 57% 40440/70835] //prebuilts/sdk/current/androidx:androidx.asynclayoutinflater_asynclayoutinflater-nodeps unzip AAR [apex30]
+[ 57% 40441/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps unzip AAR
+[ 57% 40442/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx-nodeps for prebuilts
+[ 57% 40443/70835] //prebuilts/sdk/current/androidx:androidx.cardview_cardview-nodeps unzip AAR [apex30]
+[ 57% 40444/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx-nodeps for prebuilts [apex30]
+[ 57% 40445/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-nodeps for prebuilts
+[ 57% 40446/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-nodeps for prebuilts [apex30]
+[ 57% 40447/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection for turbine
+[ 57% 40448/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection for javac
+[ 57% 40449/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection for turbine [apex30]
+[ 57% 40450/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection for javac [apex30]
+[ 57% 40451/70835] //prebuilts/sdk/current/androidx:androidx.concurrent_concurrent-futures-nodeps for prebuilts
+[ 57% 40452/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps unzip AAR
+[ 57% 40453/70835] //prebuilts/sdk/current/androidx:androidx.coordinatorlayout_coordinatorlayout-nodeps unzip AAR [apex30]
+[ 57% 40454/70835] //prebuilts/sdk/current/androidx:androidx.core_core-ktx-nodeps unzip AAR [apex30]
+[ 57% 40455/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps unzip AAR
+[ 57% 40456/70835] //prebuilts/sdk/current/androidx:androidx.core_core-nodeps unzip AAR [apex30]
+[ 57% 40457/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps unzip AAR
+[ 57% 40458/70835] //prebuilts/sdk/current/androidx:androidx.cursoradapter_cursoradapter-nodeps unzip AAR [apex30]
+[ 57% 40459/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps unzip AAR
+[ 57% 40460/70835] //prebuilts/sdk/current/androidx:androidx.customview_customview-nodeps unzip AAR [apex30]
+[ 57% 40461/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps unzip AAR
+[ 57% 40462/70835] //prebuilts/sdk/current/androidx:androidx.documentfile_documentfile-nodeps unzip AAR [apex30]
+[ 57% 40463/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps unzip AAR
+[ 57% 40464/70835] //build/make/tools/releasetools:ota_metadata_proto_cc clang++ proto/ota_metadata.pb.cc
+[ 57% 40465/70835] //prebuilts/sdk/current/androidx:androidx.drawerlayout_drawerlayout-nodeps unzip AAR [apex30]
+[ 57% 40466/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps unzip AAR
+[ 57% 40467/70835] //prebuilts/sdk/current/androidx:androidx.dynamicanimation_dynamicanimation-nodeps unzip AAR [apex30]
+[ 57% 40468/70835] //prebuilts/sdk/current/androidx:androidx.exifinterface_exifinterface-nodeps unzip AAR
+[ 57% 40469/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-ktx-nodeps unzip AAR [apex30]
+[ 57% 40470/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps unzip AAR
+[ 57% 40471/70835] //prebuilts/sdk/current/androidx:androidx.fragment_fragment-nodeps unzip AAR [apex30]
+[ 57% 40472/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps unzip AAR
+[ 57% 40473/70835] //prebuilts/sdk/current/androidx:androidx.interpolator_interpolator-nodeps unzip AAR [apex30]
+[ 57% 40474/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-preference-nodeps unzip AAR [apex30]
+[ 57% 40475/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps unzip AAR
+[ 57% 40476/70835] //prebuilts/sdk/current/androidx-legacy:androidx.legacy_legacy-support-core-ui-nodeps unzip AAR [apex30]
+[ 57% 40477/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps unzip AAR
+[ 57% 40478/70835] //prebuilts/sdk/current/androidx:androidx.leanback_leanback-nodeps unzip AAR [apex30]
+[ 57% 40479/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps unzip AAR
+[ 57% 40480/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common-java8-nodeps for prebuilts [apex30]
+[ 57% 40481/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common-nodeps for prebuilts
+[ 57% 40482/70835] //prebuilts/sdk/current/androidx:androidx.legacy_legacy-support-core-utils-nodeps unzip AAR [apex30]
+[ 57% 40483/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common-nodeps for prebuilts [apex30]
+[ 57% 40484/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common for turbine
+[ 57% 40485/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common for javac
+[ 57% 40486/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common for turbine [apex30]
+[ 57% 40487/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common for javac [apex30]
+[ 57% 40488/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common-java8 for turbine [apex30]
+[ 57% 40489/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-common-java8 for javac [apex30]
+[ 57% 40490/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps unzip AAR
+[ 57% 40491/70835] //prebuilts/sdk/current/androidx-legacy:androidx.lifecycle_lifecycle-extensions-nodeps unzip AAR [apex30]
+[ 57% 40492/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-ktx-nodeps unzip AAR [apex30]
+[ 57% 40493/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps unzip AAR
+[ 57% 40494/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-core-nodeps unzip AAR [apex30]
+[ 57% 40495/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps unzip AAR
+[ 57% 40496/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-livedata-nodeps unzip AAR [apex30]
+[ 57% 40497/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps unzip AAR
+[ 57% 40498/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-process-nodeps unzip AAR [apex30]
+[ 57% 40499/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-ktx-nodeps unzip AAR [apex30]
+[ 57% 40500/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps unzip AAR
+[ 57% 40501/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-runtime-nodeps unzip AAR [apex30]
+[ 57% 40502/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps unzip AAR
+[ 57% 40503/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-service-nodeps unzip AAR [apex30]
+[ 57% 40504/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-ktx-nodeps unzip AAR [apex30]
+[ 57% 40505/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps unzip AAR
+[ 57% 40506/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-nodeps unzip AAR [apex30]
+[ 57% 40507/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps unzip AAR
+[ 57% 40508/70835] //prebuilts/sdk/current/androidx:androidx.lifecycle_lifecycle-viewmodel-savedstate-nodeps unzip AAR [apex30]
+[ 57% 40509/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps unzip AAR
+[ 57% 40510/70835] //prebuilts/sdk/current/androidx:androidx.loader_loader-nodeps unzip AAR [apex30]
+[ 57% 40511/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps unzip AAR
+[ 57% 40512/70835] //prebuilts/sdk/current/androidx:androidx.localbroadcastmanager_localbroadcastmanager-nodeps unzip AAR [apex30]
+[ 57% 40513/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps unzip AAR
+[ 57% 40514/70835] //prebuilts/sdk/current/androidx:androidx.media_media-nodeps unzip AAR [apex30]
+[ 57% 40515/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-ktx-nodeps unzip AAR [apex30]
+[ 57% 40516/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-common-nodeps unzip AAR [apex30]
+[ 57% 40517/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-ktx-nodeps unzip AAR [apex30]
+[ 57% 40518/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-fragment-nodeps unzip AAR [apex30]
+[ 57% 40519/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-ktx-nodeps unzip AAR [apex30]
+[ 57% 40520/70835] //prebuilts/sdk/current/androidx:androidx.mediarouter_mediarouter-nodeps unzip AAR
+[ 57% 40521/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-runtime-nodeps unzip AAR [apex30]
+[ 57% 40522/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-ktx-nodeps unzip AAR [apex30]
+[ 57% 40523/70835] //prebuilts/sdk/current/androidx:androidx.palette_palette-nodeps unzip AAR
+[ 57% 40524/70835] //prebuilts/sdk/current/androidx:androidx.navigation_navigation-ui-nodeps unzip AAR [apex30]
+[ 57% 40525/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps unzip AAR
+[ 57% 40526/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps unzip AAR
+[ 57% 40527/70835] //prebuilts/sdk/current/androidx:androidx.preference_preference-nodeps unzip AAR [apex30]
+[ 57% 40528/70835] //prebuilts/sdk/current/androidx:androidx.print_print-nodeps unzip AAR [apex30]
+[ 57% 40529/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps unzip AAR
+[ 57% 40530/70835] //prebuilts/sdk/current/androidx:androidx.room_room-common-nodeps for prebuilts
+[ 57% 40531/70835] //prebuilts/sdk/current/androidx:androidx.recyclerview_recyclerview-nodeps unzip AAR [apex30]
+[ 57% 40532/70835] //prebuilts/sdk/current/androidx:androidx.room_room-common for turbine
+[ 57% 40533/70835] //prebuilts/sdk/current/androidx:androidx.room_room-common for javac
+[ 57% 40534/70835] //prebuilts/sdk/current/androidx:androidx.remotecallback_remotecallback-nodeps unzip AAR
+[ 57% 40535/70835] //prebuilts/sdk/current/androidx:androidx.room_room-runtime-nodeps unzip AAR
+[ 57% 40536/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-ktx-nodeps unzip AAR [apex30]
+[ 57% 40537/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps unzip AAR
+[ 57% 40538/70835] //prebuilts/sdk/current/androidx:androidx.savedstate_savedstate-nodeps unzip AAR [apex30]
+[ 57% 40539/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-builders-nodeps unzip AAR
+[ 57% 40540/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps unzip AAR
+[ 57% 40541/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-core-nodeps unzip AAR
+[ 57% 40542/70835] //prebuilts/sdk/current/androidx:androidx.slidingpanelayout_slidingpanelayout-nodeps unzip AAR [apex30]
+[ 57% 40543/70835] //prebuilts/sdk/current/androidx:androidx.slice_slice-view-nodeps unzip AAR
+[ 57% 40544/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-framework-nodeps unzip AAR
+[ 57% 40545/70835] //prebuilts/sdk/current/androidx:androidx.sqlite_sqlite-nodeps unzip AAR
+[ 57% 40546/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps unzip AAR
+[ 57% 40547/70835] //prebuilts/sdk/current/androidx:androidx.swiperefreshlayout_swiperefreshlayout-nodeps unzip AAR [apex30]
+[ 57% 40548/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps unzip AAR
+[ 57% 40549/70835] //prebuilts/sdk/current/androidx:androidx.tracing_tracing-nodeps unzip AAR [apex30]
+[ 57% 40550/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps unzip AAR
+[ 57% 40551/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps unzip AAR
+[ 57% 40552/70835] //prebuilts/sdk/current/androidx:androidx.transition_transition-nodeps unzip AAR [apex30]
+[ 57% 40553/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-animated-nodeps unzip AAR [apex30]
+[ 57% 40554/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps unzip AAR [apex30]
+[ 57% 40555/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps unzip AAR
+[ 57% 40556/70835] //prebuilts/sdk/current/androidx:androidx.vectordrawable_vectordrawable-nodeps unzip AAR
+[ 57% 40557/70835] //prebuilts/sdk/current/androidx:androidx.versionedparcelable_versionedparcelable-nodeps unzip AAR [apex30]
+[ 57% 40558/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps unzip AAR
+[ 57% 40559/70835] //prebuilts/sdk/current/androidx:androidx.viewpager2_viewpager2-nodeps unzip AAR [apex30]
+[ 57% 40560/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps unzip AAR
+[ 57% 40561/70835] //prebuilts/sdk/current/androidx:androidx.viewpager_viewpager-nodeps unzip AAR [apex30]
+[ 57% 40562/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-ktx-nodeps unzip AAR
+[ 57% 40563/70835] //prebuilts/misc/common/asm:asm-6.0 for prebuilts [linux_glibc common]
+[ 57% 40564/70835] //prebuilts/misc/common/asm:asm-analysis-6.0 for prebuilts [linux_glibc common]
+[ 57% 40565/70835] //prebuilts/misc/common/asm:asm-7.0 for prebuilts
+[ 57% 40566/70835] //prebuilts/misc/common/asm:asm-commons-6.0 for prebuilts [linux_glibc common]
+[ 57% 40567/70835] //prebuilts/misc/common/asm:asm-commons-7.0 for prebuilts
+[ 57% 40568/70835] //prebuilts/misc/common/asm:asm-tree-6.0 for prebuilts [linux_glibc common]
+[ 57% 40569/70835] //prebuilts/misc/common/asm:asm-tree-7.0 for prebuilts
+[ 57% 40570/70835] //prebuilts/sdk/current/androidx:androidx.work_work-runtime-nodeps unzip AAR
+[ 57% 40571/70835] //prebuilts/misc/common/commons-cli:commons-cli-1.2 for prebuilts [linux_glibc common]
+[ 57% 40572/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps unzip AAR
+[ 57% 40573/70835] //external/error_prone:error_prone_annotations for prebuilts
+[ 57% 40574/70835] //external/error_prone:error_prone_annotations for prebuilts [linux_glibc common]
+[ 57% 40575/70835] //prebuilts/sdk/current/extras/material-design-x:com.google.android.material_material-nodeps unzip AAR [apex30]
+[ 57% 40576/70835] //prebuilts/tools/common/m2:gson-prebuilt-jar for prebuilts [linux_glibc common]
+[ 57% 40577/70835] //prebuilts/misc/common/guava:guava-21.0 for prebuilts [linux_glibc common]
+[ 57% 40578/70835] //prebuilts/tools/common/m2:guava-listenablefuture-prebuilt-jar for prebuilts
+[ 57% 40579/70835] //prebuilts/sdk/current/androidx:androidx.concurrent_concurrent-futures for turbine
+[ 57% 40580/70835] //prebuilts/sdk/current/androidx:androidx.concurrent_concurrent-futures for javac
+[ 57% 40581/70835] //external/jarjar:jarjar-apache-ant for prebuilts [linux_glibc common]
+[ 57% 40582/70835] //external/jarjar:jarjar-maven-plugin-api for prebuilts [linux_glibc common]
+[ 57% 40583/70835] //external/kotlinc:kotlin-annotations for prebuilts
+[ 57% 40584/70835] //external/dagger2:dagger2-bootstrap-compiler-jar for prebuilts [linux_glibc common]
+[ 57% 40585/70835] //external/kotlinc:kotlin-reflect for prebuilts [linux_glibc common]
+[ 57% 40586/70835] //external/kotlinc:kotlin-stdlib for prebuilts
+[ 57% 40587/70835] //external/kotlinc:kotlin-stdlib for prebuilts [apex30]
+[ 57% 40588/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx for turbine
+[ 57% 40589/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx for javac
+[ 57% 40590/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx for turbine [apex30]
+[ 57% 40591/70835] //prebuilts/sdk/current/androidx:androidx.collection_collection-ktx for javac [apex30]
+[ 57% 40592/70835] //external/kotlinc:kotlin-stdlib-jdk7 for prebuilts
+[ 57% 40593/70835] //external/kotlinc:kotlin-stdlib-jdk7 for prebuilts [linux_glibc common]
+[ 57% 40594/70835] //external/kotlinc:kotlin-stdlib-jdk8 for prebuilts
+[ 57% 40595/70835] //external/kotlinc:kotlin-stdlib-jdk8 for prebuilts [linux_glibc common]
+[ 57% 40596/70835] //external/kotlinc:kotlin-stdlib for prebuilts [linux_glibc common]
+[ 57% 40597/70835] //external/error_prone:error_prone_core for prebuilts [linux_glibc common]
+[ 57% 40598/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android-nodeps for prebuilts
+[ 57% 40599/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android-nodeps for prebuilts [apex30]
+[ 57% 40600/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core-nodeps for prebuilts
+[ 57% 40601/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core-nodeps for prebuilts [apex30]
+[ 57% 40602/70835] //external/kotlinx.metadata:kotlinx_metadata_jvm for prebuilts [linux_glibc common]
+[ 57% 40603/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core for turbine
+[ 57% 40604/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core for javac
+[ 57% 40605/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core for turbine [apex30]
+[ 57% 40606/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android for javac
+[ 57% 40607/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android for turbine
+[ 57% 40608/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android for turbine [apex30]
+[ 57% 40609/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-core for javac [apex30]
+[ 57% 40610/70835] //prebuilts/manifest-merger:manifest-merger-jars for prebuilts [linux_glibc common]
+[ 57% 40611/70835] //prebuilts/tools/common/m2:kotlinx-coroutines-android for javac [apex30]
+[ 57% 40612/70835] //prebuilts/tools/common/m2:metalava-tools-common-m2-deps for prebuilts [linux_glibc common]
+[ 57% 40613/70835] //build/make/tools/releasetools:ota_metadata_proto_cc static link ota_metadata_proto_cc.a
+[ 57% 40614/70835] //prebuilts/manifest-merger:manifest-merger for javac [linux_glibc common]
+[ 57% 40615/70835] //prebuilts/manifest-merger:manifest-merger install manifest-merger.jar [linux_glibc common]
+[ 57% 40616/70835] //prebuilts/manifest-merger:manifest-merger install manifest-merger [linux_glibc]
+[ 57% 40617/70835] cp out/soong/host/linux-x86/bin/sbox
+[ 57% 40618/70835] //packages/services/Car/car-lib:android-car-last-released-api generate last-released-api.txt
+[ 57% 40619/70835] //prebuilts/r8:r8 for prebuilts [linux_glibc common]
+[ 57% 40620/70835] //packages/services/Car/car-lib:android-car-last-released-system-api generate last-released-system-api.txt
+[ 57% 40621/70835] //prebuilts/sdk:android-non-updatable-incompatibilities.api.public.latest generate android-non-updatable-incompatibilities.api.public.latest
+[ 57% 40622/70835] //prebuilts/sdk:android-non-updatable-incompatibilities.api.system.latest generate android-non-updatable-incompatibilities.api.system.latest
+[ 57% 40623/70835] //prebuilts/sdk:android-non-updatable-removed.api.module-lib.latest generate android-non-updatable-removed.api.module-lib.latest
+[ 57% 40624/70835] //prebuilts/sdk:android-non-updatable-removed.api.public.latest generate android-non-updatable-removed.api.public.latest
+[ 57% 40625/70835] //prebuilts/sdk:android-non-updatable-removed.api.system.latest generate android-non-updatable-removed.api.system.latest
+[ 57% 40626/70835] //prebuilts/sdk:android-non-updatable.api.module-lib.latest generate android-non-updatable.api.module-lib.latest
+[ 57% 40627/70835] //prebuilts/sdk:android-non-updatable.api.public.latest generate android-non-updatable.api.public.latest
+[ 57% 40628/70835] //prebuilts/sdk:android-non-updatable.api.system-server.latest generate android-non-updatable.api.system-server.latest
+[ 57% 40629/70835] //prebuilts/sdk:android.api.module-lib.latest generate android.api.module-lib.latest
+[ 57% 40630/70835] //prebuilts/sdk:android-non-updatable.api.system.latest generate android-non-updatable.api.system.latest
+[ 57% 40631/70835] //prebuilts/sdk:android.api.system.latest generate android.api.system.latest
+[ 57% 40632/70835] //prebuilts/sdk:android.api.public.latest generate android.api.public.latest
+[ 57% 40633/70835] //frameworks/base/mime:android.mime.types.minimized generate android.mime.types
+[ 57% 40634/70835] //prebuilts/sdk:android.net.ipsec.ike-incompatibilities.api.module-lib.latest generate android.net.ipsec.ike-incompatibilities.api.module-lib.latest
+[ 57% 40635/70835] //prebuilts/sdk:android.net.ipsec.ike-incompatibilities.api.system.latest generate android.net.ipsec.ike-incompatibilities.api.system.latest
+[ 57% 40636/70835] //prebuilts/sdk:android.net.ipsec.ike-incompatibilities.api.public.latest generate android.net.ipsec.ike-incompatibilities.api.public.latest
+[ 57% 40637/70835] //prebuilts/sdk:android.net.ipsec.ike-removed.api.module-lib.latest generate android.net.ipsec.ike-removed.api.module-lib.latest
+[ 57% 40638/70835] //prebuilts/sdk:android.net.ipsec.ike-removed.api.public.latest generate android.net.ipsec.ike-removed.api.public.latest
+[ 57% 40639/70835] //prebuilts/sdk:android.net.ipsec.ike-removed.api.system.latest generate android.net.ipsec.ike-removed.api.system.latest
+[ 57% 40640/70835] //prebuilts/sdk:android.net.ipsec.ike.api.module-lib.latest generate android.net.ipsec.ike.api.module-lib.latest
+[ 57% 40641/70835] //prebuilts/sdk:android.net.ipsec.ike.api.public.latest generate android.net.ipsec.ike.api.public.latest
+[ 57% 40642/70835] //prebuilts/sdk:android.net.ipsec.ike.api.system.latest generate android.net.ipsec.ike.api.system.latest
+[ 57% 40643/70835] //prebuilts/sdk:android.test.base-incompatibilities.api.system.latest generate android.test.base-incompatibilities.api.system.latest
+[ 57% 40644/70835] //prebuilts/sdk:android.test.base-removed.api.system.latest generate android.test.base-removed.api.system.latest
+[ 57% 40645/70835] //prebuilts/sdk:android.test.base.api.system.latest generate android.test.base.api.system.latest
+[ 57% 40646/70835] //prebuilts/sdk:android.test.mock-incompatibilities.api.system.latest generate android.test.mock-incompatibilities.api.system.latest
+[ 57% 40647/70835] //prebuilts/sdk:android.test.mock-removed.api.system.latest generate android.test.mock-removed.api.system.latest
+[ 57% 40648/70835] //prebuilts/sdk:android.test.mock.api.system.latest generate android.test.mock.api.system.latest
+[ 57% 40649/70835] //prebuilts/sdk:android.test.runner-incompatibilities.api.system.latest generate android.test.runner-incompatibilities.api.system.latest
+[ 57% 40650/70835] //prebuilts/sdk:android.test.runner-removed.api.system.latest generate android.test.runner-removed.api.system.latest
+[ 57% 40651/70835] //prebuilts/sdk:android.test.runner.api.system.latest generate android.test.runner.api.system.latest
+[ 57% 40652/70835] //prebuilts/sdk:art-incompatibilities.api.module-lib.latest generate art-incompatibilities.api.module-lib.latest
+[ 57% 40653/70835] //prebuilts/sdk:art-incompatibilities.api.public.latest generate art-incompatibilities.api.public.latest
+[ 57% 40654/70835] //prebuilts/sdk:art-incompatibilities.api.system.latest generate art-incompatibilities.api.system.latest
+[ 57% 40655/70835] //prebuilts/sdk:art-removed.api.module-lib.latest generate art-removed.api.module-lib.latest
+[ 57% 40656/70835] //prebuilts/sdk:art-removed.api.public.latest generate art-removed.api.public.latest
+[ 57% 40657/70835] //prebuilts/sdk:art-removed.api.system.latest generate art-removed.api.system.latest
+[ 57% 40658/70835] //prebuilts/sdk:art.api.module-lib.latest generate art.api.module-lib.latest
+[ 57% 40659/70835] //prebuilts/sdk:art.api.public.latest generate art.api.public.latest
+[ 57% 40660/70835] //prebuilts/sdk:art.api.system.latest generate art.api.system.latest
+[ 57% 40661/70835] //external/one-true-awk:awkgram.tab.c generate awkgram.tab.c
+external/one-true-awk/awkgram.y: warning: 44 shift/reduce conflicts [-Wconflicts-sr]
+external/one-true-awk/awkgram.y: warning: 85 reduce/reduce conflicts [-Wconflicts-rr]
+[ 57% 40662/70835] //external/bc:bc-bc_help.c generate bc_help.c
+[ 57% 40663/70835] //external/bc:bc-lib.c generate lib.c
+[ 57% 40664/70835] //external/one-true-awk:awkgram.tab.h generate awkgram.tab.h
+external/one-true-awk/awkgram.y: warning: 44 shift/reduce conflicts [-Wconflicts-sr]
+external/one-true-awk/awkgram.y: warning: 85 reduce/reduce conflicts [-Wconflicts-rr]
+[ 57% 40665/70835] //external/bc:bc-version.h generate bc-version.h
+[ 57% 40666/70835] //prebuilts/gradle-plugin:metalava-gradle-plugin-deps for prebuilts [linux_glibc common]
+[ 57% 40667/70835] //external/one-true-awk:awk clang lex.c
+[ 57% 40668/70835] //external/one-true-awk:awk clang b.c
+[ 57% 40669/70835] //external/one-true-awk:awk clang lib.c
+[ 57% 40670/70835] //external/one-true-awk:awk clang main.c
+[ 57% 40671/70835] //external/one-true-awk:awk clang parse.c
+[ 57% 40672/70835] //external/one-true-awk:awk clang tran.c
+[ 57% 40673/70835] //external/one-true-awk:awk clang awkgram.tab.c
+[ 57% 40674/70835] //external/one-true-awk:awk-maketab clang maketab.c [linux_glibc]
+[ 57% 40675/70835] //external/one-true-awk:awk-maketab link awk-maketab [linux_glibc]
+[ 57% 40676/70835] //external/one-true-awk:awk_vendor clang lex.c
+[ 57% 40677/70835] //external/one-true-awk:awk_vendor clang b.c
+[ 57% 40678/70835] //external/one-true-awk:awk_vendor clang main.c
+[ 57% 40679/70835] //external/one-true-awk:awk_vendor clang parse.c
+[ 57% 40680/70835] //external/one-true-awk:awk clang run.c
+[ 57% 40681/70835] //external/one-true-awk:awk_vendor clang lib.c
+[ 57% 40682/70835] //external/one-true-awk:awk_vendor clang tran.c
+[ 57% 40683/70835] //external/one-true-awk:awk_vendor clang awkgram.tab.c
+[ 57% 40684/70835] //external/bc:bc clang src/bc.c
+[ 57% 40685/70835] //external/bc:bc clang src/args.c
+[ 57% 40686/70835] //external/bc:bc clang src/bc_lex.c
+[ 57% 40687/70835] //external/bc:bc clang src/data.c
+[ 57% 40688/70835] //external/bc:bc clang src/dc.c
+[ 57% 40689/70835] //external/bc:bc clang src/dc_lex.c
+[ 57% 40690/70835] //external/bc:bc clang src/dc_parse.c
+[ 57% 40691/70835] //external/bc:bc clang src/file.c
+[ 57% 40692/70835] //external/bc:bc clang src/bc_parse.c
+[ 57% 40693/70835] //external/bc:bc clang src/history.c
+[ 57% 40694/70835] //external/bc:bc clang src/lang.c
+[ 57% 40695/70835] //external/bc:bc clang src/library.c
+[ 57% 40696/70835] //external/bc:bc clang src/lex.c
+[ 57% 40697/70835] //external/bc:bc clang src/main.c
+[ 57% 40698/70835] //external/one-true-awk:awk_vendor clang run.c
+[ 57% 40699/70835] //external/bc:bc clang src/parse.c
+[ 57% 40700/70835] //external/bc:bc clang src/opt.c
+[ 57% 40701/70835] //external/bc:bc clang src/rand.c
+[ 57% 40702/70835] //external/bc:bc clang src/read.c
+[ 57% 40703/70835] //external/bc:bc clang src/vector.c
+[ 57% 40704/70835] //external/bc:bc clang src/program.c
+[ 57% 40705/70835] //external/bc:bc clang gen/bc_help.c
+[ 57% 40706/70835] //external/bc:bc clang gen/lib.c
+[ 57% 40707/70835] //external/libcap:cap_names.list.h generate cap_names.list.h
+[ 57% 40708/70835] //external/libcap:_makenames clang libcap/_makenames.c [linux_glibc]
+[ 57% 40709/70835] //external/bc:bc clang src/vm.c
+[ 57% 40710/70835] //external/libcap:_makenames link _makenames [linux_glibc]
+[ 57% 40711/70835] //external/bc:bc clang src/num.c
+[ 57% 40712/70835] //external/libcap:cap_names.h generate cap_names.h
+[ 57% 40713/70835] //prebuilts/sdk:conscrypt-incompatibilities.api.public.latest generate conscrypt-incompatibilities.api.public.latest
+[ 57% 40714/70835] //prebuilts/sdk:conscrypt-removed.api.public.latest generate conscrypt-removed.api.public.latest
+[ 57% 40715/70835] //external/clang:clang-version generate Version.inc
+[ 57% 40716/70835] //prebuilts/sdk:conscrypt.api.public.latest generate conscrypt.api.public.latest
+[ 57% 40717/70835] //external/conscrypt:conscrypt-unbundled_generated_constants generate NativeConstants.java
+[ 57% 40718/70835] //external/rust/crates/bindgen:copy_bindgen_build_out generate
+[ 57% 40719/70835] //external/rust/crates/bindgen:bindgen cp out [linux_glibc]
+[ 57% 40720/70835] //external/conscrypt:conscrypt_generated_constants generate NativeConstants.java
+[ 57% 40721/70835] //external/rust/crates/clang-sys:copy_clang-sys_build_out generate
+[ 57% 40722/70835] //external/selinux/checkpolicy:checkpolicy gen yacc [linux_glibc]
+[ 57% 40723/70835] //external/selinux/checkpolicy:checkpolicy clang yacc/external/selinux/checkpolicy/policy_parse.c [linux_glibc]
+[ 57% 40724/70835] //art/tools/cpp-define-generator:cpp-define-generator-asm-support generate asm_defines.h [linux_glibc]
+[ 57% 40725/70835] //art/tools/cpp-define-generator:cpp-define-generator-asm-support generate asm_defines.h [apex31]
+[ 57% 40726/70835] //external/selinux/checkpolicy:checkpolicy clang queue.c [linux_glibc]
+[ 57% 40727/70835] //external/selinux/checkpolicy:checkpolicy clang parse_util.c [linux_glibc]
+[ 57% 40728/70835] //external/selinux/checkpolicy:checkpolicy clang lex/external/selinux/checkpolicy/policy_scan.c [linux_glibc]
+[ 57% 40729/70835] //external/selinux/checkpolicy:checkpolicy clang module_compiler.c [linux_glibc]
+[ 57% 40730/70835] //external/rust/cxx:cxx-bridge-header generate cxx.h
+[ 57% 40731/70835] //prebuilts/r8:d8 install d8.jar [linux_glibc common]
+[ 57% 40732/70835] //prebuilts/r8:d8 install d8 [linux_glibc]
+[ 57% 40733/70835] //external/selinux/checkpolicy:checkpolicy clang checkpolicy.c [linux_glibc]
+[ 57% 40734/70835] //external/selinux/checkpolicy:checkpolicy clang policy_define.c [linux_glibc]
+[ 57% 40735/70835] //external/selinux/checkpolicy:checkpolicy link checkpolicy [linux_glibc]
+[ 57% 40736/70835] //external/selinux/checkpolicy:checkpolicy install checkpolicy [linux_glibc]
+[ 57% 40737/70835] host Prebuilt: checkpolicy (out/host/linux-x86/obj/EXECUTABLES/checkpolicy_intermediates/checkpolicy)
+[ 57% 40738/70835] Install: out/host/linux-x86/bin/checkpolicy
+[ 57% 40739/70835] build out/target/product/eros-p1/obj/FAKE/sepolicy_neverallows_intermediates/sepolicy_neverallows
+[ 57% 40740/70835] //frameworks/proto_logging/stats:libstats_proto_host clang++ proto/frameworks/proto_logging/stats/atoms.pb.cc [linux_glibc]
+[ 57% 40741/70835] build out/target/product/eros-p1/obj/ETC/sepolicy.recovery_intermediates/sepolicy
+[ 57% 40742/70835] Install: out/target/product/eros-p1/recovery/root/sepolicy
+[ 57% 40743/70835] //art/dex2oat:dex2oat clang++ dex2oat.cc [apex31]
+[ 57% 40744/70835] //art/dexoptanalyzer:dexoptanalyzer clang++ dexoptanalyzer.cc [apex31]
+[ 57% 40745/70835] //external/erofs-utils:erofs-utils-version.h generate erofs-utils-version.h
+[ 57% 40746/70835] //prebuilts/sdk:framework-connectivity-incompatibilities.api.module-lib.latest generate framework-connectivity-incompatibilities.api.module-lib.latest
+[ 57% 40747/70835] //prebuilts/sdk:framework-connectivity-incompatibilities.api.public.latest generate framework-connectivity-incompatibilities.api.public.latest
+[ 57% 40748/70835] //prebuilts/sdk:framework-connectivity-incompatibilities.api.system.latest generate framework-connectivity-incompatibilities.api.system.latest
+[ 57% 40749/70835] //prebuilts/sdk:framework-connectivity-removed.api.module-lib.latest generate framework-connectivity-removed.api.module-lib.latest
+[ 57% 40750/70835] //prebuilts/sdk:framework-connectivity-removed.api.public.latest generate framework-connectivity-removed.api.public.latest
+[ 57% 40751/70835] //prebuilts/sdk:framework-connectivity-removed.api.system.latest generate framework-connectivity-removed.api.system.latest
+[ 57% 40752/70835] //prebuilts/sdk:framework-connectivity.api.module-lib.latest generate framework-connectivity.api.module-lib.latest
+[ 57% 40753/70835] //prebuilts/sdk:framework-connectivity.api.public.latest generate framework-connectivity.api.public.latest
+[ 57% 40754/70835] //prebuilts/sdk:framework-connectivity.api.system.latest generate framework-connectivity.api.system.latest
+[ 57% 40755/70835] //frameworks/base:framework-cppstream-protos generate 0
+[ 57% 40756/70835] //frameworks/base:framework-cppstream-protos generate 1
+[ 57% 40757/70835] //frameworks/base:framework-cppstream-protos generate 2
+frameworks/base/core/proto/android/os/batteryusagestats.proto:22:1: warning: Import frameworks/proto_logging/stats/enums/os/enums.proto but not used.
+[ 57% 40758/70835] //frameworks/base:framework-cppstream-protos generate 3
+frameworks/base/core/proto/android/view/imeinsetssourceconsumer.proto:19:1: warning: Import frameworks/base/core/proto/android/view/inputmethod/editorinfo.proto but not used.
+[ 57% 40759/70835] //frameworks/base:framework-cppstream-protos generate 4
+[ 57% 40760/70835] //prebuilts/sdk:framework-media-incompatibilities.api.module-lib.latest generate framework-media-incompatibilities.api.module-lib.latest
+[ 57% 40761/70835] //prebuilts/sdk:framework-media-incompatibilities.api.public.latest generate framework-media-incompatibilities.api.public.latest
+[ 57% 40762/70835] //prebuilts/sdk:framework-media-incompatibilities.api.system.latest generate framework-media-incompatibilities.api.system.latest
+[ 57% 40763/70835] //prebuilts/sdk:framework-media-removed.api.module-lib.latest generate framework-media-removed.api.module-lib.latest
+[ 57% 40764/70835] //prebuilts/sdk:framework-media-removed.api.public.latest generate framework-media-removed.api.public.latest
+[ 57% 40765/70835] //prebuilts/sdk:framework-media-removed.api.system.latest generate framework-media-removed.api.system.latest
+[ 57% 40766/70835] //prebuilts/sdk:framework-media.api.module-lib.latest generate framework-media.api.module-lib.latest
+[ 57% 40767/70835] //prebuilts/sdk:framework-media.api.public.latest generate framework-media.api.public.latest
+[ 57% 40768/70835] //prebuilts/sdk:framework-media.api.system.latest generate framework-media.api.system.latest
+[ 57% 40769/70835] //prebuilts/sdk:framework-mediaprovider-incompatibilities.api.module-lib.latest generate framework-mediaprovider-incompatibilities.api.module-lib.latest
+[ 57% 40770/70835] //art/dex2oat:dex2oat clang++ dex2oat_options.cc [apex31]
+[ 57% 40771/70835] //prebuilts/sdk:framework-mediaprovider-incompatibilities.api.public.latest generate framework-mediaprovider-incompatibilities.api.public.latest
+[ 57% 40772/70835] //prebuilts/sdk:framework-mediaprovider-incompatibilities.api.system.latest generate framework-mediaprovider-incompatibilities.api.system.latest
+[ 57% 40773/70835] //prebuilts/sdk:framework-mediaprovider-removed.api.module-lib.latest generate framework-mediaprovider-removed.api.module-lib.latest
+[ 57% 40774/70835] //prebuilts/sdk:framework-mediaprovider-removed.api.public.latest generate framework-mediaprovider-removed.api.public.latest
+[ 57% 40775/70835] //prebuilts/sdk:framework-mediaprovider-removed.api.system.latest generate framework-mediaprovider-removed.api.system.latest
+[ 57% 40776/70835] //prebuilts/sdk:framework-mediaprovider.api.module-lib.latest generate framework-mediaprovider.api.module-lib.latest
+[ 57% 40777/70835] //prebuilts/sdk:framework-mediaprovider.api.public.latest generate framework-mediaprovider.api.public.latest
+[ 57% 40778/70835] //prebuilts/sdk:framework-mediaprovider.api.system.latest generate framework-mediaprovider.api.system.latest
+[ 57% 40779/70835] //prebuilts/sdk:framework-permission-incompatibilities.api.module-lib.latest generate framework-permission-incompatibilities.api.module-lib.latest
+[ 57% 40780/70835] //prebuilts/sdk:framework-permission-incompatibilities.api.public.latest generate framework-permission-incompatibilities.api.public.latest
+[ 57% 40781/70835] //prebuilts/sdk:framework-permission-incompatibilities.api.system.latest generate framework-permission-incompatibilities.api.system.latest
+[ 57% 40782/70835] //prebuilts/sdk:framework-permission-removed.api.module-lib.latest generate framework-permission-removed.api.module-lib.latest
+[ 57% 40783/70835] //prebuilts/sdk:framework-permission-removed.api.public.latest generate framework-permission-removed.api.public.latest
+[ 57% 40784/70835] //prebuilts/sdk:framework-permission-removed.api.system.latest generate framework-permission-removed.api.system.latest
+[ 57% 40785/70835] //prebuilts/sdk:framework-permission-s-incompatibilities.api.module-lib.latest generate framework-permission-s-incompatibilities.api.module-lib.latest
+[ 57% 40786/70835] //prebuilts/sdk:framework-permission-s-incompatibilities.api.public.latest generate framework-permission-s-incompatibilities.api.public.latest
+[ 57% 40787/70835] //prebuilts/sdk:framework-permission-s-incompatibilities.api.system.latest generate framework-permission-s-incompatibilities.api.system.latest
+[ 57% 40788/70835] //prebuilts/sdk:framework-permission-s-removed.api.module-lib.latest generate framework-permission-s-removed.api.module-lib.latest
+[ 57% 40789/70835] //prebuilts/sdk:framework-permission-s-removed.api.public.latest generate framework-permission-s-removed.api.public.latest
+[ 57% 40790/70835] //prebuilts/sdk:framework-permission-s-removed.api.system.latest generate framework-permission-s-removed.api.system.latest
+[ 57% 40791/70835] //prebuilts/sdk:framework-permission-s.api.module-lib.latest generate framework-permission-s.api.module-lib.latest
+[ 57% 40792/70835] //prebuilts/sdk:framework-permission-s.api.public.latest generate framework-permission-s.api.public.latest
+[ 57% 40793/70835] //prebuilts/sdk:framework-permission-s.api.system.latest generate framework-permission-s.api.system.latest
+[ 57% 40794/70835] //prebuilts/sdk:framework-permission.api.module-lib.latest generate framework-permission.api.module-lib.latest
+[ 57% 40795/70835] //prebuilts/sdk:framework-permission.api.public.latest generate framework-permission.api.public.latest
+[ 57% 40796/70835] //prebuilts/sdk:framework-permission.api.system.latest generate framework-permission.api.system.latest
+[ 57% 40797/70835] //prebuilts/sdk:framework-scheduling-incompatibilities.api.module-lib.latest generate framework-scheduling-incompatibilities.api.module-lib.latest
+[ 57% 40798/70835] //prebuilts/sdk:framework-scheduling-incompatibilities.api.public.latest generate framework-scheduling-incompatibilities.api.public.latest
+[ 57% 40799/70835] //prebuilts/sdk:framework-scheduling-incompatibilities.api.system.latest generate framework-scheduling-incompatibilities.api.system.latest
+[ 57% 40800/70835] //prebuilts/sdk:framework-scheduling-removed.api.module-lib.latest generate framework-scheduling-removed.api.module-lib.latest
+[ 57% 40801/70835] //prebuilts/sdk:framework-scheduling-removed.api.public.latest generate framework-scheduling-removed.api.public.latest
+[ 57% 40802/70835] //prebuilts/sdk:framework-scheduling-removed.api.system.latest generate framework-scheduling-removed.api.system.latest
+[ 57% 40803/70835] //prebuilts/sdk:framework-scheduling.api.module-lib.latest generate framework-scheduling.api.module-lib.latest
+[ 57% 40804/70835] //prebuilts/sdk:framework-scheduling.api.public.latest generate framework-scheduling.api.public.latest
+[ 57% 40805/70835] //prebuilts/sdk:framework-scheduling.api.system.latest generate framework-scheduling.api.system.latest
+[ 57% 40806/70835] //prebuilts/sdk:framework-sdkextensions-incompatibilities.api.module-lib.latest generate framework-sdkextensions-incompatibilities.api.module-lib.latest
+[ 57% 40807/70835] //prebuilts/sdk:framework-sdkextensions-incompatibilities.api.public.latest generate framework-sdkextensions-incompatibilities.api.public.latest
+[ 57% 40808/70835] //prebuilts/sdk:framework-sdkextensions-incompatibilities.api.system.latest generate framework-sdkextensions-incompatibilities.api.system.latest
+[ 57% 40809/70835] //prebuilts/sdk:framework-sdkextensions-removed.api.module-lib.latest generate framework-sdkextensions-removed.api.module-lib.latest
+[ 57% 40810/70835] //prebuilts/sdk:framework-sdkextensions-removed.api.public.latest generate framework-sdkextensions-removed.api.public.latest
+[ 57% 40811/70835] //prebuilts/sdk:framework-sdkextensions.api.module-lib.latest generate framework-sdkextensions.api.module-lib.latest
+[ 57% 40812/70835] //prebuilts/sdk:framework-sdkextensions-removed.api.system.latest generate framework-sdkextensions-removed.api.system.latest
+[ 57% 40813/70835] //prebuilts/sdk:framework-sdkextensions.api.public.latest generate framework-sdkextensions.api.public.latest
+[ 57% 40814/70835] //prebuilts/sdk:framework-sdkextensions.api.system.latest generate framework-sdkextensions.api.system.latest
+[ 57% 40815/70835] //prebuilts/sdk:framework-statsd-incompatibilities.api.module-lib.latest generate framework-statsd-incompatibilities.api.module-lib.latest
+[ 57% 40816/70835] //prebuilts/sdk:framework-statsd-incompatibilities.api.public.latest generate framework-statsd-incompatibilities.api.public.latest
+[ 57% 40817/70835] //prebuilts/sdk:framework-statsd-incompatibilities.api.system.latest generate framework-statsd-incompatibilities.api.system.latest
+[ 57% 40818/70835] //prebuilts/sdk:framework-statsd-removed.api.module-lib.latest generate framework-statsd-removed.api.module-lib.latest
+[ 57% 40819/70835] //prebuilts/sdk:framework-statsd-removed.api.public.latest generate framework-statsd-removed.api.public.latest
+[ 57% 40820/70835] //prebuilts/sdk:framework-statsd-removed.api.system.latest generate framework-statsd-removed.api.system.latest
+[ 57% 40821/70835] //prebuilts/sdk:framework-statsd.api.module-lib.latest generate framework-statsd.api.module-lib.latest
+[ 57% 40822/70835] //prebuilts/sdk:framework-statsd.api.public.latest generate framework-statsd.api.public.latest
+[ 57% 40823/70835] //prebuilts/sdk:framework-statsd.api.system.latest generate framework-statsd.api.system.latest
+[ 57% 40824/70835] //prebuilts/sdk:framework-tethering-incompatibilities.api.module-lib.latest generate framework-tethering-incompatibilities.api.module-lib.latest
+[ 57% 40825/70835] //prebuilts/sdk:framework-tethering-incompatibilities.api.public.latest generate framework-tethering-incompatibilities.api.public.latest
+[ 57% 40826/70835] //prebuilts/sdk:framework-tethering-incompatibilities.api.system.latest generate framework-tethering-incompatibilities.api.system.latest
+[ 57% 40827/70835] //prebuilts/sdk:framework-tethering-removed.api.module-lib.latest generate framework-tethering-removed.api.module-lib.latest
+[ 57% 40828/70835] //prebuilts/sdk:framework-tethering-removed.api.public.latest generate framework-tethering-removed.api.public.latest
+[ 57% 40829/70835] //prebuilts/sdk:framework-tethering-removed.api.system.latest generate framework-tethering-removed.api.system.latest
+[ 57% 40830/70835] //prebuilts/sdk:framework-tethering.api.module-lib.latest generate framework-tethering.api.module-lib.latest
+[ 57% 40831/70835] //prebuilts/sdk:framework-tethering.api.public.latest generate framework-tethering.api.public.latest
+[ 57% 40832/70835] //prebuilts/sdk:framework-tethering.api.system.latest generate framework-tethering.api.system.latest
+[ 57% 40833/70835] //prebuilts/sdk:framework-wifi-incompatibilities.api.module-lib.latest generate framework-wifi-incompatibilities.api.module-lib.latest
+[ 57% 40834/70835] //prebuilts/sdk:framework-wifi-incompatibilities.api.public.latest generate framework-wifi-incompatibilities.api.public.latest
+[ 57% 40835/70835] //prebuilts/sdk:framework-wifi-incompatibilities.api.system.latest generate framework-wifi-incompatibilities.api.system.latest
+[ 57% 40836/70835] //prebuilts/sdk:framework-wifi-removed.api.module-lib.latest generate framework-wifi-removed.api.module-lib.latest
+[ 57% 40837/70835] //prebuilts/sdk:framework-wifi-removed.api.public.latest generate framework-wifi-removed.api.public.latest
+[ 57% 40838/70835] //prebuilts/sdk:framework-wifi-removed.api.system.latest generate framework-wifi-removed.api.system.latest
+[ 57% 40839/70835] //prebuilts/sdk:framework-wifi.api.module-lib.latest generate framework-wifi.api.module-lib.latest
+[ 57% 40840/70835] //prebuilts/sdk:framework-wifi.api.public.latest generate framework-wifi.api.public.latest
+[ 57% 40841/70835] //prebuilts/sdk:framework-wifi.api.system.latest generate framework-wifi.api.system.latest
+[ 57% 40842/70835] //bionic/libc:generate_app_zygote_blocklist generate SECCOMP_BLOCKLIST_APP_ZYGOTE.TXT
+[ 57% 40843/70835] //bionic/libc:generated_android_ids generate generated_android_ids.h
+[ 57% 40844/70835] //system/core/init:generated_stub_builtin_function_map generate generated_stub_builtin_function_map.h
+[ 57% 40845/70835] //external/guice:guice_munge_manifest generate guice_munge.manifest
+[ 57% 40846/70835] //external/guice:guice_munge_srcjar generate guice_munge.srcjar
+[ 57% 40847/70835] //system/core/init:host_init_verifier clang++ action_manager.cpp [linux_glibc]
+[ 57% 40848/70835] //system/core/init:host_init_verifier clang++ action.cpp [linux_glibc]
+[ 57% 40849/70835] //system/core/init:host_init_verifier clang++ capabilities.cpp [linux_glibc]
+[ 57% 40850/70835] //art/dex2oat:dex2oatd clang++ dex2oat.cc [linux_glibc]
+[ 57% 40851/70835] //system/core/init:host_init_verifier clang++ action_parser.cpp [linux_glibc]
+[ 57% 40852/70835] //system/core/init:host_init_verifier clang++ import_parser.cpp [linux_glibc]
+[ 57% 40853/70835] //system/core/init:host_init_verifier clang++ epoll.cpp [linux_glibc]
+[ 57% 40854/70835] //system/core/init:host_init_verifier clang++ interface_utils.cpp [linux_glibc]
+[ 57% 40855/70835] //system/core/init:host_init_verifier clang++ property_type.cpp [linux_glibc]
+[ 57% 40856/70835] //system/core/init:host_init_verifier clang++ keychords.cpp [linux_glibc]
+[ 57% 40857/70835] //system/core/init:host_init_verifier clang++ parser.cpp [linux_glibc]
+[ 57% 40858/70835] //system/core/init:host_init_verifier clang++ rlimit_parser.cpp [linux_glibc]
+[ 57% 40859/70835] //system/core/init:host_init_verifier clang++ service_list.cpp [linux_glibc]
+[ 57% 40860/70835] //system/core/init:host_init_verifier clang++ service.cpp [linux_glibc]
+[ 57% 40861/70835] //system/core/init:host_init_verifier clang++ service_utils.cpp [linux_glibc]
+[ 57% 40862/70835] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc]
+[ 57% 40863/70835] //system/core/init:host_init_verifier clang++ tokenizer.cpp [linux_glibc]
+[ 57% 40864/70835] //system/core/init:host_init_verifier clang++ proto/system/core/init/subcontext.pb.cc [linux_glibc]
+[ 57% 40865/70835] //system/core/init:host_init_verifier clang++ subcontext.cpp [linux_glibc]
+[ 57% 40866/70835] //system/core/init:host_init_verifier clang++ host_import_parser.cpp [linux_glibc]
+[ 57% 40867/70835] //art/dex2oat:dex2oatd clang++ dex2oat_options.cc [linux_glibc]
+[ 57% 40868/70835] //frameworks/base/cmds/incident:incident_sections generate incident_sections.cpp
+[ 57% 40869/70835] //system/core/init:host_init_verifier clang++ check_builtins.cpp [linux_glibc]
+[ 57% 40870/70835] //system/core/init:host_init_verifier clang++ util.cpp [linux_glibc]
+[ 57% 40871/70835] //frameworks/base/cmds/incidentd:incidentd_section_list generate section_list.cpp
+[ 57% 40872/70835] //frameworks/compile/slang/BitWriter_2_9:libLLVMBitWriter_2_9 clang++ BitcodeWriterPass.cpp [linux_glibc]
+[ 57% 40873/70835] //system/core/init:host_init_verifier clang++ host_init_verifier.cpp [linux_glibc]
+[ 57% 40874/70835] //frameworks/compile/slang/BitWriter_2_9:libLLVMBitWriter_2_9 clang++ ValueEnumerator.cpp [linux_glibc]
+[ 57% 40875/70835] //frameworks/compile/slang/BitWriter_2_9_func:libLLVMBitWriter_2_9_func clang++ BitcodeWriterPass.cpp [linux_glibc]
+[ 57% 40876/70835] //frameworks/compile/slang/BitWriter_2_9:libLLVMBitWriter_2_9 clang++ BitcodeWriter.cpp [linux_glibc]
+[ 57% 40877/70835] //frameworks/compile/slang/BitWriter_2_9:libLLVMBitWriter_2_9 static link libLLVMBitWriter_2_9.a [linux_glibc]
+[ 57% 40878/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ BitcodeWriterPass.cpp
+[ 57% 40879/70835] //frameworks/compile/slang/BitWriter_2_9_func:libLLVMBitWriter_2_9_func clang++ BitcodeWriter.cpp [linux_glibc]
+[ 57% 40880/70835] //frameworks/compile/slang/BitWriter_2_9_func:libLLVMBitWriter_2_9_func clang++ ValueEnumerator.cpp [linux_glibc]
+[ 57% 40881/70835] //frameworks/compile/slang/BitWriter_2_9_func:libLLVMBitWriter_2_9_func static link libLLVMBitWriter_2_9_func.a [linux_glibc]
+[ 57% 40882/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ BitcodeWriterPass.cpp [linux_glibc]
+[ 57% 40883/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ BitcodeWriter.cpp
+[ 57% 40884/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ ValueEnumerator.cpp
+[ 57% 40885/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 static link libLLVMBitWriter_3_2.a
+[ 57% 40886/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr clang++ strip_unknown_attributes.cpp
+[ 57% 40887/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr clang++ strip_unknown_attributes_pass.cpp
+[ 57% 40888/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr static link libStripUnkAttr.a
+[ 57% 40889/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr clang++ strip_unknown_attributes.cpp [linux_glibc]
+[ 57% 40890/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ BitcodeWriter.cpp [linux_glibc]
+[ 57% 40891/70835] //system/tools/aidl:libaidl-common gen yacc [linux_glibc]
+[ 57% 40892/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr clang++ strip_unknown_attributes_pass.cpp [linux_glibc]
+[ 57% 40893/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 clang++ ValueEnumerator.cpp [linux_glibc]
+[ 57% 40894/70835] //frameworks/compile/slang/StripUnkAttr:libStripUnkAttr static link libStripUnkAttr.a [linux_glibc]
+[ 57% 40895/70835] //frameworks/compile/slang/BitWriter_3_2:libLLVMBitWriter_3_2 static link libLLVMBitWriter_3_2.a [linux_glibc]
+[ 57% 40896/70835] //system/tools/aidl:libaidl-common clang++ aidl_dumpapi.cpp [linux_glibc]
+[ 57% 40897/70835] //system/tools/aidl:libaidl-common clang++ aidl_const_expressions.cpp [linux_glibc]
+[ 57% 40898/70835] //system/tools/aidl:libaidl-common clang++ aidl_checkapi.cpp [linux_glibc]
+[ 57% 40899/70835] //system/tools/aidl:libaidl-common clang++ lex/system/tools/aidl/aidl_language_l.cpp [linux_glibc]
+[ 57% 40900/70835] //art/adbconnection:libadbconnection clang++ adbconnection.cc [apex31]
+[ 57% 40901/70835] //system/tools/aidl:libaidl-common clang++ yacc/system/tools/aidl/aidl_language_y.cpp [linux_glibc]
+[ 57% 40902/70835] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp_common.cpp [linux_glibc]
+[ 57% 40903/70835] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp.cpp [linux_glibc]
+[ 57% 40904/70835] //system/tools/aidl:libaidl-common clang++ aidl_language.cpp [linux_glibc]
+[ 57% 40905/70835] //system/tools/aidl:libaidl-common clang++ aidl_to_rust.cpp [linux_glibc]
+[ 57% 40906/70835] //system/tools/aidl:libaidl-common clang++ aidl_to_ndk.cpp [linux_glibc]
+[ 57% 40907/70835] //system/tools/aidl:libaidl-common clang++ aidl_typenames.cpp [linux_glibc]
+[ 57% 40908/70835] //system/tools/aidl:libaidl-common clang++ ast_cpp.cpp [linux_glibc]
+[ 57% 40909/70835] //system/tools/aidl:libaidl-common clang++ ast_java.cpp [linux_glibc]
+[ 57% 40910/70835] //system/tools/aidl:libaidl-common clang++ aidl.cpp [linux_glibc]
+[ 57% 40911/70835] //system/tools/aidl:libaidl-common clang++ code_writer.cpp [linux_glibc]
+[ 57% 40912/70835] //system/tools/aidl:libaidl-common clang++ comments.cpp [linux_glibc]
+[ 57% 40913/70835] //system/tools/aidl:libaidl-common clang++ generate_aidl_mappings.cpp [linux_glibc]
+[ 57% 40914/70835] //system/tools/aidl:libaidl-common clang++ diagnostics.cpp [linux_glibc]
+[ 57% 40915/70835] //system/tools/aidl:libaidl-common clang++ aidl_to_java.cpp [linux_glibc]
+[ 57% 40916/70835] //system/tools/aidl:libaidl-common clang++ generate_cpp.cpp [linux_glibc]
+[ 57% 40917/70835] //system/tools/aidl:libaidl-common clang++ generate_java.cpp [linux_glibc]
+[ 57% 40918/70835] //system/tools/aidl:libaidl-common clang++ generate_ndk.cpp [linux_glibc]
+[ 57% 40919/70835] //system/tools/aidl:libaidl-common clang++ generate_rust.cpp [linux_glibc]
+[ 57% 40920/70835] //system/tools/aidl:libaidl-common clang++ import_resolver.cpp [linux_glibc]
+[ 57% 40921/70835] //system/tools/aidl:libaidl-common clang++ io_delegate.cpp [linux_glibc]
+[ 57% 40922/70835] //system/tools/aidl:libaidl-common clang++ generate_java_binder.cpp [linux_glibc]
+[ 57% 40923/70835] //system/tools/aidl:libaidl-common clang++ line_reader.cpp [linux_glibc]
+[ 57% 40924/70835] //system/tools/aidl:libaidl-common clang++ location.cpp [linux_glibc]
+[ 57% 40925/70835] //art/runtime:libart_mterp.arm generate mterp_arm.S
+[ 57% 40926/70835] //system/tools/aidl:libaidl-common clang++ logging.cpp [linux_glibc]
+[ 57% 40927/70835] //art/runtime:libart_mterp.armng generate mterp_armng.S
+[ 57% 40928/70835] //art/runtime:libart_mterp.x86_64 generate mterp_x86_64.S
+[ 57% 40929/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo link libbcinfo.so [linux_glibc]
+[ 57% 40930/70835] //art/runtime:libart_mterp.x86_64ng generate mterp_x86_64ng.S
+[ 57% 40931/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo install libbcinfo.so [linux_glibc]
+[ 57% 40932/70835] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc]
+[ 57% 40933/70835] //frameworks/compile/libbcc/bcinfo:libbcinfo generate toc libbcinfo.so [linux_glibc]
+[ 57% 40934/70835] //system/tools/aidl:libaidl-common clang++ options.cpp [linux_glibc]
+[ 57% 40935/70835] //bionic/libc:libc.arm.map generate libc.arm.map
+[ 57% 40936/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/NetdClientDispatch.cpp
+[ 57% 40937/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__bionic_get_shell_path.cpp
+[ 57% 40938/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__cmsg_nxthdr.cpp
+[ 57% 40939/70835] //system/tools/aidl:libaidl-common clang++ parser.cpp [linux_glibc]
+[ 57% 40940/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__gnu_basename.cpp
+[ 57% 40941/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmax.cpp
+[ 57% 40942/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__errno.cpp
+[ 57% 40943/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/__libc_current_sigrtmin.cpp
+[ 57% 40944/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/abort.cpp
+[ 57% 40945/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/accept.cpp
+[ 57% 40946/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/access.cpp
+[ 57% 40947/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/assert.cpp
+[ 57% 40948/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/atof.cpp
+[ 57% 40949/70835] //system/tools/aidl:libaidl-common static link libaidl-common.a [linux_glibc]
+[ 57% 40950/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/arpa_inet.cpp
+[ 57% 40951/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_arc4random.cpp
+[ 57% 40952/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_allocator.cpp
+[ 57% 40953/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_futex.cpp
+[ 57% 40954/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_time_conversions.cpp
+[ 57% 40955/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/brk.cpp
+[ 57% 40956/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/bionic_netlink.cpp
+[ 57% 40957/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/c16rtomb.cpp
+[ 57% 40958/70835] //system/tools/aidl:aidl-cpp link aidl-cpp [linux_glibc]
+[ 57% 40959/70835] //system/tools/aidl:aidl link aidl [linux_glibc]
+[ 57% 40960/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/chmod.cpp
+[ 57% 40961/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/c32rtomb.cpp
+[ 57% 40962/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/chown.cpp
+[ 57% 40963/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/clearenv.cpp
+[ 57% 40964/70835] //system/tools/aidl:aidl-cpp install aidl-cpp [linux_glibc]
+[ 57% 40965/70835] //system/tools/aidl:aidl install aidl [linux_glibc]
+[ 57% 40966/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/clock.cpp
+[ 57% 40967/70835] //bionic/libc:libc_bionic_ndk clang++ bionic/clock_getcpuclockid.cpp
+[ 57% 40968/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/Endpoint.aidl
+[ 57% 40969/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/SharedRegion.aidl
+[ 57% 40970/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/RingBuffer.aidl
+[ 57% 40971/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/StreamParameters.aidl
+WARNING: frameworks/av/media/libaaudio/src/binding/aidl/aaudio/StreamParameters.aidl:26.16-58: The enum field 'audioFormat' has no explicit value. [-Wenum-explicit-default]
+[ 57% 40972/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/StreamRequest.aidl
+[ 57% 40973/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/IAAudioClient.aidl
+[ 57% 40974/70835] AIDL cpp frameworks/av/media/libaaudio/src/binding/aidl/aaudio/IAAudioService.aidl
+[ 57% 40975/70835] AIDL CHECK API: frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1
+[ 57% 40976/70835] rm -rf "out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump" && mkdir -p "out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Iframeworks/hardware/interfaces/stats/aidl -Iframeworks/hardware/interfaces/stats/aidl --stability vintf --out out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump frameworks/hardware/interfaces/stats/aidl/android/frameworks/stats/IStats.aidl frameworks/hardware/interfaces/stats/aidl/android/frameworks/stats/VendorAtom.aidl frameworks/hardware/interfaces/stats/aidl/android/frameworks/stats/VendorAtomValue.aidl && (cd out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump/.hash 
+[ 57% 40977/70835] AIDL CHECK API: hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/current against hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/1
+[ 57% 40978/70835] AIDL CHECK API: out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-api/dump against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current
+[ 57% 40979/70835] rm -rf "out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/biometrics/common/aidl -Ihardware/interfaces/biometrics/common/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/CommonProps.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/ComponentInfo.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/ICancellationSignal.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/SensorStrength.aidl && (cd out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump/.hash 
+[ 57% 40980/70835] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-api/dump against hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/current
+[ 57% 40981/70835] create out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-V1-ndk_platform-source/gen/timestamp
+[ 57% 40982/70835] //frameworks/native/cmds/installd:installd gen aidl
+[ 57% 40983/70835] create out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common-V1-java-source/gen/timestamp
+[ 57% 40984/70835] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/IStats.aidl
+[ 57% 40985/70835] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtom.aidl
+[ 57% 40986/70835] AIDL Java hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/1/android/hardware/biometrics/common/CommonProps.aidl
+[ 57% 40987/70835] AIDL ndk frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1/android/frameworks/stats/VendorAtomValue.aidl
+[ 57% 40988/70835] AIDL Java hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/1/android/hardware/biometrics/common/ComponentInfo.aidl
+[ 57% 40989/70835] AIDL Java hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/1/android/hardware/biometrics/common/ICancellationSignal.aidl
+[ 57% 40990/70835] rm -rf "out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/biometrics/face/aidl -Ihardware/interfaces/biometrics/common/aidl -Ihardware/interfaces/common/aidl -Ihardware/interfaces/keymaster/aidl -Ihardware/interfaces/biometrics/face/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/AcquiredInfo.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/AuthenticationFrame.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/BaseFrame.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/Cell.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/EnrollmentFrame.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/EnrollmentStage.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/EnrollmentStageConfig.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/EnrollmentType.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/Error.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/FaceSensorType.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/Feature.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/IFace.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/ISession.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/ISessionCallback.aidl hardware/interfaces/biometrics/face/aidl/android/hardware/biometrics/face/SensorProps.aidl && (cd out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump/.hash 
+[ 57% 40991/70835] AIDL Java hardware/interfaces/biometrics/common/aidl/aidl_api/android.hardware.biometrics.common/1/android/hardware/biometrics/common/SensorStrength.aidl
+[ 57% 40992/70835] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-api/dump against hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/current
+[ 57% 40993/70835] AIDL CHECK API: hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/current against hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1
+[ 57% 40994/70835] create out/soong/.intermediates/hardware/interfaces/biometrics/face/aidl/android.hardware.biometrics.face-V1-java-source/gen/timestamp
+[ 57% 40995/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/AcquiredInfo.aidl
+[ 57% 40996/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/AuthenticationFrame.aidl
+[ 57% 40997/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/BaseFrame.aidl
+[ 57% 40998/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/Cell.aidl
+[ 57% 40999/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/EnrollmentFrame.aidl
+[ 57% 41000/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/EnrollmentStage.aidl
+[ 57% 41001/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/EnrollmentStageConfig.aidl
+[ 57% 41002/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/EnrollmentType.aidl
+[ 57% 41003/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/Error.aidl
+[ 57% 41004/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/FaceSensorType.aidl
+[ 57% 41005/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/Feature.aidl
+[ 57% 41006/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/IFace.aidl
+[ 57% 41007/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/ISession.aidl
+[ 57% 41008/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/ISessionCallback.aidl
+[ 57% 41009/70835] AIDL Java hardware/interfaces/biometrics/face/aidl/aidl_api/android.hardware.biometrics.face/1/android/hardware/biometrics/face/SensorProps.aidl
+[ 57% 41010/70835] rm -rf "out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/biometrics/fingerprint/aidl -Ihardware/interfaces/biometrics/common/aidl -Ihardware/interfaces/keymaster/aidl -Ihardware/interfaces/biometrics/fingerprint/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/AcquiredInfo.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/Error.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/FingerprintSensorType.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/IFingerprint.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/ISession.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/ISessionCallback.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/SensorLocation.aidl hardware/interfaces/biometrics/fingerprint/aidl/android/hardware/biometrics/fingerprint/SensorProps.aidl && (cd out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 1) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump/.hash 
+[ 57% 41011/70835] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-api/dump against hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/current
+[ 57% 41012/70835] AIDL CHECK API: hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/current against hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1
+[ 57% 41013/70835] create out/soong/.intermediates/hardware/interfaces/biometrics/fingerprint/aidl/android.hardware.biometrics.fingerprint-V1-java-source/gen/timestamp
+[ 57% 41014/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/AcquiredInfo.aidl
+[ 57% 41015/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/Error.aidl
+[ 57% 41016/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/FingerprintSensorType.aidl
+[ 57% 41017/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/IFingerprint.aidl
+[ 57% 41018/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/ISession.aidl
+[ 57% 41019/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/ISessionCallback.aidl
+[ 57% 41020/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/SensorLocation.aidl
+[ 57% 41021/70835] AIDL Java hardware/interfaces/biometrics/fingerprint/aidl/aidl_api/android.hardware.biometrics.fingerprint/1/android/hardware/biometrics/fingerprint/SensorProps.aidl
+[ 57% 41022/70835] rm -rf "out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump" && mkdir -p "out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump" && out/soong/host/linux-x86/bin/aidl --dumpapi --structured -Ihardware/interfaces/common/aidl -Ihardware/interfaces/common/aidl --stability vintf --out out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump hardware/interfaces/common/aidl/android/hardware/common/Ashmem.aidl hardware/interfaces/common/aidl/android/hardware/common/MappableFile.aidl hardware/interfaces/common/aidl/android/hardware/common/NativeHandle.aidl && (cd out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump && find ./ -name "*.aidl" -print0 | LC_ALL=C sort -z | xargs -0 sha1sum && echo 2) | sha1sum | cut -d " " -f 1 > out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump/.hash 
+[ 57% 41023/70835] AIDL CHECK API: out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-api/dump against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/current
+[ 57% 41024/70835] AIDL CHECK API: hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2 against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/1
+[ 57% 41025/70835] AIDL CHECK API: hardware/interfaces/common/aidl/aidl_api/android.hardware.common/current against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2
+[ 57% 41026/70835] create out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-V2-java-source/gen/timestamp
+[ 57% 41027/70835] AIDL Java hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/Ashmem.aidl
+[ 57% 41028/70835] AIDL Java hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/MappableFile.aidl
+[ 57% 41029/70835] AIDL Java hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/NativeHandle.aidl
+[ 57% 41030/70835] create out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common-V2-ndk_platform-source/gen/timestamp
+[ 57% 41031/70835] AIDL ndk hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/Ashmem.aidl
+[ 57% 41032/70835] AIDL ndk hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/MappableFile.aidl
+[ 57% 41033/70835] AIDL ndk hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2/android/hardware/common/NativeHandle.aidl
+[ 57% 41034/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang++ android/frameworks/stats/VendorAtomValue.cpp
+[ 57% 41035/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang++ android/frameworks/stats/VendorAtom.cpp
+[ 57% 41036/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang++ android/frameworks/stats/IStats.cpp
+[ 57% 41037/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang++ android/hardware/common/Ashmem.cpp
+[ 57% 41038/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang-tidy android/hardware/common/Ashmem.cpp
+[ 57% 41039/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang-tidy android/frameworks/stats/VendorAtomValue.cpp
+[ 57% 41040/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang-tidy android/frameworks/stats/IStats.cpp
+[ 57% 41041/70835] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk_platform clang-tidy android/frameworks/stats/VendorAtom.cpp
+[ 57% 41042/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang++ android/hardware/common/MappableFile.cpp
+[ 57% 41043/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang++ android/hardware/common/NativeHandle.cpp
+[ 57% 41044/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang++ android/hardware/common/MappableFile.cpp [com.android.media.swcodec]
+[ 57% 41045/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang++ android/hardware/common/Ashmem.cpp [com.android.media.swcodec]
+[ 57% 41046/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang-tidy android/hardware/common/MappableFile.cpp
+[ 57% 41047/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang-tidy android/hardware/common/MappableFile.cpp [com.android.media.swcodec]
+[ 57% 41048/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang-tidy android/hardware/common/NativeHandle.cpp
+[ 57% 41049/70835] //hardware/interfaces/common/aidl:android.hardware.common-V2-ndk_platform clang-tidy android/hardware/common/Ashmem.cpp [com.android.media.swcodec]
+== STATS 16:57:46Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   76G   70G  53% /
+/dev/root       146G   77G   69G  53% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3224         772          50       11991       12434
+Mem:           15988        3148        3179          50        9660       12510
 Swap:              0           0           0
