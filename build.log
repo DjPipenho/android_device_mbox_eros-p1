@@ -49230,9 +49230,247 @@ WARNING: system/gsid/aidl/android/gsi/IGsiService.aidl:26.1-10: The interface 'I
 [ 63% 44698/70835] //hardware/interfaces/gnss/visibility_control/1.0:android.hardware.gnss.visibility_control@1.0 clang++ android/hardware/gnss/visibility_control/1.0/GnssVisibilityControlCallbackAll.cpp
 [ 63% 44699/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/AGnssAll.cpp
 [ 63% 44700/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/AGnssCallbackAll.cpp
-== STATS 17:09:54Z
+[ 63% 44701/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/AGnssRilAll.cpp
+[ 63% 44702/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/AGnssRilCallbackAll.cpp
+[ 63% 44703/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssBatchingAll.cpp
+[ 63% 44704/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssAll.cpp
+[ 63% 44705/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssBatchingCallbackAll.cpp
+[ 63% 44706/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssCallbackAll.cpp
+[ 63% 44707/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssConfigurationAll.cpp
+[ 63% 44708/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssDebugAll.cpp
+[ 63% 44709/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssGeofenceCallbackAll.cpp
+[ 63% 44710/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssGeofencingAll.cpp
+[ 63% 44711/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssMeasurementAll.cpp
+[ 63% 44712/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssMeasurementCallbackAll.cpp
+[ 63% 44713/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssNavigationMessageAll.cpp
+[ 63% 44714/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssNavigationMessageCallbackAll.cpp
+[ 63% 44715/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssNiAll.cpp
+[ 63% 44716/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/types.cpp
+[ 63% 44717/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssNiCallbackAll.cpp
+[ 63% 44718/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssXtraAll.cpp
+[ 63% 44719/70835] //hardware/interfaces/gnss/1.0:android.hardware.gnss@1.0 clang++ android/hardware/gnss/1.0/GnssXtraCallbackAll.cpp
+[ 63% 44720/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss@1.1 clang++ android/hardware/gnss/1.1/GnssCallbackAll.cpp
+[ 63% 44721/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss@1.1 clang++ android/hardware/gnss/1.1/GnssConfigurationAll.cpp
+[ 63% 44722/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss@1.1 clang++ android/hardware/gnss/1.1/GnssMeasurementAll.cpp
+[ 63% 44723/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss@1.1 clang++ android/hardware/gnss/1.1/GnssAll.cpp
+[ 63% 44724/70835] //hardware/interfaces/gnss/1.1:android.hardware.gnss@1.1 clang++ android/hardware/gnss/1.1/GnssMeasurementCallbackAll.cpp
+[ 63% 44725/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/AGnssCallbackAll.cpp
+[ 63% 44726/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/AGnssAll.cpp
+[ 63% 44727/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/AGnssRilAll.cpp
+[ 63% 44728/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssBatchingCallbackAll.cpp
+[ 63% 44729/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssBatchingAll.cpp
+[ 63% 44730/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssCallbackAll.cpp
+[ 63% 44731/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssAll.cpp
+[ 63% 44732/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssConfigurationAll.cpp
+[ 63% 44733/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssDebugAll.cpp
+[ 63% 44734/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/types.cpp
+[ 63% 44735/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssMeasurementAll.cpp
+[ 63% 44736/70835] //hardware/interfaces/gnss/2.0:android.hardware.gnss@2.0 clang++ android/hardware/gnss/2.0/GnssMeasurementCallbackAll.cpp
+[ 63% 44737/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssAntennaInfoAll.cpp
+[ 63% 44738/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssAntennaInfoCallbackAll.cpp
+[ 63% 44739/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssCallbackAll.cpp
+[ 63% 44740/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssAll.cpp
+[ 63% 44741/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/types.cpp
+[ 63% 44742/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssConfigurationAll.cpp
+[ 63% 44743/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssMeasurementAll.cpp
+[ 63% 44744/70835] //hardware/interfaces/gnss/2.1:android.hardware.gnss@2.1 clang++ android/hardware/gnss/2.1/GnssMeasurementCallbackAll.cpp
+[ 63% 44745/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 clang++ android/hardware/graphics/allocator/2.0/AllocatorAll.cpp
+[ 63% 44746/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 clang++ android/hardware/graphics/allocator/2.0/AllocatorAll.cpp [apex29]
+[ 63% 44747/70835] //hardware/interfaces/graphics/allocator/2.0:android.hardware.graphics.allocator@2.0 clang++ android/hardware/graphics/allocator/2.0/AllocatorAll.cpp
+[ 63% 44748/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 clang++ android/hardware/graphics/allocator/3.0/AllocatorAll.cpp
+[ 63% 44749/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 clang++ android/hardware/graphics/allocator/3.0/AllocatorAll.cpp [apex29]
+[ 63% 44750/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 clang++ android/hardware/graphics/allocator/4.0/AllocatorAll.cpp
+[ 63% 44751/70835] //hardware/interfaces/graphics/allocator/3.0:android.hardware.graphics.allocator@3.0 clang++ android/hardware/graphics/allocator/3.0/AllocatorAll.cpp
+[ 63% 44752/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 clang++ android/hardware/graphics/allocator/4.0/AllocatorAll.cpp [apex29]
+[ 63% 44753/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/ProducerListenerAll.cpp
+[ 63% 44754/70835] //hardware/interfaces/graphics/allocator/4.0:android.hardware.graphics.allocator@4.0 clang++ android/hardware/graphics/allocator/4.0/AllocatorAll.cpp
+[ 63% 44755/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/ProducerListenerAll.cpp [apex29]
+[ 63% 44756/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/ProducerListenerAll.cpp
+[ 63% 44757/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/GraphicBufferProducerAll.cpp
+[ 63% 44758/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/GraphicBufferProducerAll.cpp [apex29]
+[ 63% 44759/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/types.cpp
+[ 63% 44760/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/ProducerListenerAll.cpp
+[ 63% 44761/70835] //hardware/interfaces/graphics/bufferqueue/1.0:android.hardware.graphics.bufferqueue@1.0 clang++ android/hardware/graphics/bufferqueue/1.0/GraphicBufferProducerAll.cpp
+[ 63% 44762/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/types.cpp [apex29]
+[ 63% 44763/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/ProducerListenerAll.cpp [apex29]
+[ 63% 44764/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/GraphicBufferProducerAll.cpp
+[ 63% 44765/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/types.cpp
+[ 63% 44766/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 clang++ android/hardware/graphics/common/1.0/types.cpp
+[ 63% 44767/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/ProducerListenerAll.cpp
+[ 63% 44768/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/GraphicBufferProducerAll.cpp [apex29]
+[ 63% 44769/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 clang++ android/hardware/graphics/common/1.0/types.cpp [apex29]
+[ 63% 44770/70835] //hardware/interfaces/graphics/common/1.0:android.hardware.graphics.common@1.0 clang++ android/hardware/graphics/common/1.0/types.cpp
+[ 63% 44771/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 clang++ android/hardware/graphics/common/1.1/types.cpp
+[ 63% 44772/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 clang++ android/hardware/graphics/common/1.1/types.cpp [apex29]
+[ 63% 44773/70835] //hardware/interfaces/graphics/common/1.1:android.hardware.graphics.common@1.1 clang++ android/hardware/graphics/common/1.1/types.cpp
+[ 63% 44774/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 clang++ android/hardware/graphics/common/1.2/types.cpp
+[ 63% 44775/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 clang++ android/hardware/graphics/common/1.2/types.cpp [apex29]
+[ 63% 44776/70835] //hardware/interfaces/graphics/common/1.2:android.hardware.graphics.common@1.2 clang++ android/hardware/graphics/common/1.2/types.cpp
+[ 63% 44777/70835] //hardware/interfaces/graphics/bufferqueue/2.0:android.hardware.graphics.bufferqueue@2.0 clang++ android/hardware/graphics/bufferqueue/2.0/GraphicBufferProducerAll.cpp
+[ 63% 44778/70835] //hardware/interfaces/graphics/composer/2.1:android.hardware.graphics.composer@2.1 clang++ android/hardware/graphics/composer/2.1/types.cpp
+[ 63% 44779/70835] //hardware/interfaces/graphics/composer/2.1:android.hardware.graphics.composer@2.1 clang++ android/hardware/graphics/composer/2.1/ComposerCallbackAll.cpp
+[ 63% 44780/70835] //hardware/interfaces/graphics/composer/2.1:android.hardware.graphics.composer@2.1 clang++ android/hardware/graphics/composer/2.1/ComposerAll.cpp
+[ 63% 44781/70835] //hardware/interfaces/graphics/composer/2.2:android.hardware.graphics.composer@2.2 clang++ android/hardware/graphics/composer/2.2/ComposerAll.cpp
+[ 63% 44782/70835] //hardware/interfaces/graphics/composer/2.3:android.hardware.graphics.composer@2.3 clang++ android/hardware/graphics/composer/2.3/ComposerAll.cpp
+[ 63% 44783/70835] //hardware/interfaces/graphics/composer/2.1:android.hardware.graphics.composer@2.1 clang++ android/hardware/graphics/composer/2.1/ComposerClientAll.cpp
+[ 63% 44784/70835] //hardware/interfaces/graphics/composer/2.2:android.hardware.graphics.composer@2.2 clang++ android/hardware/graphics/composer/2.2/ComposerClientAll.cpp
+[ 63% 44785/70835] //hardware/interfaces/graphics/composer/2.4:android.hardware.graphics.composer@2.4 clang++ android/hardware/graphics/composer/2.4/ComposerAll.cpp
+[ 63% 44786/70835] //hardware/interfaces/graphics/composer/2.4:android.hardware.graphics.composer@2.4 clang++ android/hardware/graphics/composer/2.4/types.cpp
+[ 63% 44787/70835] //hardware/interfaces/graphics/composer/2.4:android.hardware.graphics.composer@2.4 clang++ android/hardware/graphics/composer/2.4/ComposerCallbackAll.cpp
+[ 63% 44788/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/types.cpp
+[ 63% 44789/70835] //hardware/interfaces/graphics/composer/2.3:android.hardware.graphics.composer@2.3 clang++ android/hardware/graphics/composer/2.3/ComposerClientAll.cpp
+[ 63% 44790/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/types.cpp [apex29]
+[ 63% 44791/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/MapperAll.cpp
+[ 63% 44792/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/types.cpp
+[ 63% 44793/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/MapperAll.cpp [apex29]
+[ 63% 44794/70835] //hardware/interfaces/graphics/mapper/2.0:android.hardware.graphics.mapper@2.0 clang++ android/hardware/graphics/mapper/2.0/MapperAll.cpp
+[ 63% 44795/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 clang++ android/hardware/graphics/mapper/2.1/MapperAll.cpp
+[ 63% 44796/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 clang++ android/hardware/graphics/mapper/2.1/MapperAll.cpp [apex29]
+[ 63% 44797/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/types.cpp
+[ 63% 44798/70835] //hardware/interfaces/graphics/composer/2.4:android.hardware.graphics.composer@2.4 clang++ android/hardware/graphics/composer/2.4/ComposerClientAll.cpp
+[ 63% 44799/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/types.cpp [apex29]
+[ 63% 44800/70835] //hardware/interfaces/graphics/mapper/2.1:android.hardware.graphics.mapper@2.1 clang++ android/hardware/graphics/mapper/2.1/MapperAll.cpp
+[ 63% 44801/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/types.cpp
+[ 63% 44802/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/MapperAll.cpp
+[ 63% 44803/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/types.cpp
+[ 63% 44804/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/MapperAll.cpp [apex29]
+[ 63% 44805/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/types.cpp [apex29]
+[ 63% 44806/70835] //hardware/interfaces/graphics/mapper/3.0:android.hardware.graphics.mapper@3.0 clang++ android/hardware/graphics/mapper/3.0/MapperAll.cpp
+[ 63% 44807/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/types.cpp
+[ 63% 44808/70835] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp
+[ 63% 44809/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/MapperAll.cpp
+[ 63% 44810/70835] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/types.cpp
+[ 63% 44811/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp
+[ 63% 44812/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp
+[ 63% 44813/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/MapperAll.cpp [apex29]
+[ 63% 44814/70835] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp
+[ 63% 44815/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp
+[ 63% 44816/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
+[ 63% 44817/70835] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp
+[ 63% 44818/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp
+[ 63% 44819/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
+[ 63% 44820/70835] //hardware/interfaces/graphics/mapper/4.0:android.hardware.graphics.mapper@4.0 clang++ android/hardware/graphics/mapper/4.0/MapperAll.cpp
+[ 63% 44821/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp
+[ 63% 44822/70835] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
+[ 63% 44823/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp
+[ 63% 44824/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp
+[ 63% 44825/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp
+[ 63% 44826/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp
+[ 63% 44827/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp
+[ 63% 44828/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp
+[ 63% 44829/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp
+[ 63% 44830/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp
+[ 63% 44831/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl clang++ healthd_common_adapter.cpp
+[ 63% 44832/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl clang++ Health.cpp
+[ 63% 44833/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl static link android.hardware.health@2.0-impl.a
+[ 63% 44834/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl clang++ healthd_common_adapter.cpp
+[ 63% 44835/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl clang++ Health.cpp
+[ 63% 44836/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl static link android.hardware.health@2.0-impl.a
+[ 63% 44837/70835] //hardware/interfaces/health/2.0/default:android.hardware.health@2.0-impl-default clang++ HealthImplDefault.cpp
+[ 63% 44838/70835] //system/core/healthd:android.hardware.health@2.0-service clang++ HealthServiceDefault.cpp
+[ 63% 44839/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp
+[ 63% 44840/70835] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp
+[ 63% 44841/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp
+[ 63% 44842/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp
+[ 63% 44843/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp
+[ 63% 44844/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp
+[ 63% 44845/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp
+[ 63% 44846/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp
+[ 63% 44847/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-impl clang++ impl.cpp
+[ 63% 44848/70835] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service clang++ service.cpp
+[ 63% 44849/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp
+[ 63% 44850/70835] //hardware/interfaces/input/common/1.0:android.hardware.input.common@1.0 clang++ android/hardware/input/common/1.0/types.cpp
+[ 63% 44851/70835] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp
+[ 63% 44852/70835] //hardware/interfaces/ir/1.0:android.hardware.ir@1.0 clang++ android/hardware/ir/1.0/types.cpp
+[ 63% 44853/70835] //hardware/interfaces/input/classifier/1.0:android.hardware.input.classifier@1.0 clang++ android/hardware/input/classifier/1.0/InputClassifierAll.cpp
+[ 63% 44854/70835] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 clang++ android/hardware/keymaster/3.0/types.cpp
+[ 63% 44855/70835] //hardware/interfaces/identity/support:android.hardware.identity-support-lib clang++ src/IdentityCredentialSupport.cpp
+[ 63% 44856/70835] //hardware/interfaces/ir/1.0:android.hardware.ir@1.0 clang++ android/hardware/ir/1.0/ConsumerIrAll.cpp
+[ 63% 44857/70835] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp
+[ 63% 44858/70835] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 clang++ android/hardware/keymaster/4.1/types.cpp
+[ 63% 44859/70835] //hardware/interfaces/light/2.0:android.hardware.light@2.0 clang++ android/hardware/light/2.0/LightAll.cpp
+[ 63% 44860/70835] //hardware/interfaces/light/2.0:android.hardware.light@2.0 clang++ android/hardware/light/2.0/types.cpp
+[ 63% 44861/70835] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 clang++ android/hardware/keymaster/4.1/KeymasterDeviceAll.cpp
+[ 63% 44862/70835] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 clang++ android/hardware/keymaster/3.0/KeymasterDeviceAll.cpp
+[ 63% 44863/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/AccessorAll.cpp
+[ 63% 44864/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ClientManagerAll.cpp
+[ 63% 44865/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/types.cpp
+[ 63% 44866/70835] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/KeymasterDeviceAll.cpp
+[ 63% 44867/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ConnectionAll.cpp
+[ 63% 44868/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ObserverAll.cpp
+[ 63% 44869/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/AccessorAll.cpp [apex29]
+[ 63% 44870/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ClientManagerAll.cpp [apex29]
+[ 63% 44871/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ConnectionAll.cpp [apex29]
+[ 63% 44872/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/types.cpp [apex29]
+[ 63% 44873/70835] //hardware/interfaces/media/bufferpool/2.0:android.hardware.media.bufferpool@2.0 clang++ android/hardware/media/bufferpool/2.0/ObserverAll.cpp [apex29]
+[ 63% 44874/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxBufferSourceAll.cpp
+[ 63% 44875/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/GraphicBufferSourceAll.cpp
+[ 63% 44876/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxAll.cpp
+[ 63% 44877/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/types.cpp
+[ 63% 44878/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxObserverAll.cpp
+[ 63% 44879/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxNodeAll.cpp
+[ 63% 44880/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxStoreAll.cpp
+[ 63% 44881/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/GraphicBufferSourceAll.cpp [apex29]
+[ 63% 44882/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxAll.cpp [apex29]
+[ 63% 44883/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxObserverAll.cpp [apex29]
+[ 63% 44884/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxBufferSourceAll.cpp [apex29]
+[ 63% 44885/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/types.cpp [apex29]
+[ 63% 44886/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxNodeAll.cpp [apex29]
+[ 63% 44887/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxStoreAll.cpp [apex29]
+[ 63% 44888/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/GraphicBufferSourceAll.cpp
+[ 63% 44889/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxAll.cpp
+[ 63% 44890/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxObserverAll.cpp
+[ 63% 44891/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxBufferSourceAll.cpp
+[ 63% 44892/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/types.cpp
+[ 63% 44893/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 clang++ android/hardware/media/1.0/types.cpp
+[ 63% 44894/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 clang++ android/hardware/media/1.0/types.cpp [apex29]
+[ 63% 44895/70835] //hardware/interfaces/media/1.0:android.hardware.media@1.0 clang++ android/hardware/media/1.0/types.cpp
+[ 63% 44896/70835] //hardware/interfaces/memtrack/1.0:android.hardware.memtrack@1.0 clang++ android/hardware/memtrack/1.0/types.cpp
+[ 63% 44897/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxStoreAll.cpp
+[ 63% 44898/70835] //hardware/interfaces/power/stats/1.0:android.hardware.power.stats@1.0 clang++ android/hardware/power/stats/1.0/types.cpp
+[ 63% 44899/70835] //hardware/interfaces/media/omx/1.0:android.hardware.media.omx@1.0 clang++ android/hardware/media/omx/1.0/OmxNodeAll.cpp
+[ 63% 44900/70835] //hardware/interfaces/power/1.0:android.hardware.power@1.0 clang++ android/hardware/power/1.0/types.cpp
+[ 63% 44901/70835] //hardware/interfaces/memtrack/1.0:android.hardware.memtrack@1.0 clang++ android/hardware/memtrack/1.0/MemtrackAll.cpp
+[ 63% 44902/70835] //hardware/interfaces/power/1.1:android.hardware.power@1.1 clang++ android/hardware/power/1.1/types.cpp
+[ 63% 44903/70835] //hardware/interfaces/power/1.0:android.hardware.power@1.0 clang++ android/hardware/power/1.0/PowerAll.cpp
+[ 63% 44904/70835] //hardware/interfaces/power/1.2:android.hardware.power@1.2 clang++ android/hardware/power/1.2/types.cpp
+[ 63% 44905/70835] //hardware/interfaces/power/stats/1.0:android.hardware.power.stats@1.0 clang++ android/hardware/power/stats/1.0/PowerStatsAll.cpp
+[ 63% 44906/70835] //hardware/interfaces/power/1.1:android.hardware.power@1.1 clang++ android/hardware/power/1.1/PowerAll.cpp
+[ 63% 44907/70835] //hardware/interfaces/power/1.3:android.hardware.power@1.3 clang++ android/hardware/power/1.3/types.cpp
+[ 63% 44908/70835] //hardware/interfaces/power/1.2:android.hardware.power@1.2 clang++ android/hardware/power/1.2/PowerAll.cpp
+[ 63% 44909/70835] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/types.cpp
+[ 63% 44910/70835] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/DeviceAll.cpp
+[ 63% 44911/70835] //hardware/interfaces/power/1.3:android.hardware.power@1.3 clang++ android/hardware/power/1.3/PowerAll.cpp
+[ 63% 44912/70835] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/types.cpp
+[ 63% 44913/70835] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert clang++ convert.cpp
+[ 63% 44914/70835] //hardware/interfaces/sensors/1.0/default:android.hardware.sensors@1.0-convert static link android.hardware.sensors@1.0-convert.a
+[ 63% 44915/70835] //hardware/interfaces/sensors/1.0:android.hardware.sensors@1.0 clang++ android/hardware/sensors/1.0/SensorsAll.cpp
+[ 63% 44916/70835] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/types.cpp
+[ 63% 44917/70835] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsCallbackAll.cpp
+[ 63% 44918/70835] //hardware/interfaces/sensors/2.0:android.hardware.sensors@2.0 clang++ android/hardware/sensors/2.0/SensorsAll.cpp
+[ 63% 44919/70835] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/types.cpp
+[ 63% 44920/70835] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsCallbackAll.cpp
+[ 63% 44921/70835] //hardware/interfaces/renderscript/1.0:android.hardware.renderscript@1.0 clang++ android/hardware/renderscript/1.0/ContextAll.cpp
+[ 63% 44922/70835] //hardware/interfaces/sensors/2.1:android.hardware.sensors@2.1 clang++ android/hardware/sensors/2.1/SensorsAll.cpp
+[ 63% 44923/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/types.cpp
+[ 63% 44924/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/types.cpp
+[ 63% 44925/70835] //hardware/interfaces/thermal/1.0:android.hardware.thermal@1.0 clang++ android/hardware/thermal/1.0/ThermalAll.cpp
+[ 63% 44926/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputCallbackAll.cpp
+[ 63% 44927/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/types.cpp
+[ 63% 44928/70835] //hardware/interfaces/tv/input/1.0:android.hardware.tv.input@1.0 clang++ android/hardware/tv/input/1.0/TvInputAll.cpp
+[ 63% 44929/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/UsbGadgetAll.cpp
+[ 63% 44930/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp
+[ 63% 44931/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp
+[ 63% 44932/70835] //hardware/interfaces/usb/gadget/1.0:android.hardware.usb.gadget@1.0 clang++ android/hardware/usb/gadget/1.0/UsbGadgetCallbackAll.cpp
+[ 63% 44933/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp
+[ 63% 44934/70835] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp
+[ 63% 44935/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/types.cpp
+[ 63% 44936/70835] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp
+[ 63% 44937/70835] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp
+[ 63% 44938/70835] //hardware/interfaces/vibrator/1.3:android.hardware.vibrator@1.3 clang++ android/hardware/vibrator/1.3/VibratorAll.cpp
+== STATS 17:12:57Z
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   78G   68G  54% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3395        2167          50       10425       12263
+Mem:           15988        3479        1722          50       10786       12179
 Swap:              0           0           0
