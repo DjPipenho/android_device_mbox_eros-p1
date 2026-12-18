@@ -76052,9 +76052,158 @@ external/okio/okio/src/jvmMain/kotlin/okio/Timeout.kt:167:21: warning: this clas
 [ 97% 69412/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/BackupRestoreConfirmation_intermediates/proguard_usage.zip
 [ 97% 69413/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation align
 [ 97% 69414/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/BackupRestoreConfirmation-unsigned.apk out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/aligned/BackupRestoreConfirmation.jar out/soong/.intermediates/frameworks/base/packages/BackupRestoreConfirmation/BackupRestoreConfirmation/android_common/package-res.apk
-== STATS 19:14:33Z
+[ 97% 69415/70835] //frameworks/base/packages/BackupRestoreConfirmation:BackupRestoreConfirmation signapk
+[ 97% 69416/70835] Copy: out/target/product/eros-p1/obj/APPS/BackupRestoreConfirmation_intermediates/package.apk
+[ 97% 69417/70835] Install: out/target/product/eros-p1/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk
+[ 97% 69418/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider javac
+[ 98% 69419/70835] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/classes.jar
+[ 98% 69420/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/classes.jar
+[ 98% 69421/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager r8
+[ 98% 69422/70835] Copy: out/target/common/obj/APPS/CompanionDeviceManager_intermediates/proguard_dictionary
+[ 98% 69423/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/CompanionDeviceManager_intermediates/proguard_dictionary
+[ 98% 69424/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/CompanionDeviceManager_intermediates/proguard_usage.zip
+[ 98% 69425/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager align
+[ 98% 69426/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/CompanionDeviceManager/CompanionDeviceManager/android_common/CompanionDeviceManager-unsigned.apk out/soong/.intermediates/frameworks/base/packages/CompanionDeviceManager/CompanionDeviceManager/android_common/aligned/CompanionDeviceManager.jar out/soong/.intermediates/frameworks/base/packages/CompanionDeviceManager/CompanionDeviceManager/android_common/package-res.apk
+[ 98% 69427/70835] //frameworks/base/packages/CompanionDeviceManager:CompanionDeviceManager signapk
+[ 98% 69428/70835] Copy: out/target/product/eros-p1/obj/APPS/CompanionDeviceManager_intermediates/package.apk
+[ 98% 69429/70835] Install: out/target/product/eros-p1/system/app/CompanionDeviceManager/CompanionDeviceManager.apk
+[ 98% 69430/70835] //frameworks/base/packages/ExtShared:ExtShared r8
+[ 98% 69431/70835] Copy: out/target/common/obj/APPS/ExtShared_intermediates/proguard_dictionary
+[ 98% 69432/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExtShared_intermediates/proguard_dictionary
+[ 98% 69433/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/ExtShared_intermediates/proguard_usage.zip
+[ 98% 69434/70835] //frameworks/base/packages/ExtShared:ExtShared align
+[ 98% 69435/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/ExtShared-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/aligned/ExtShared.jar out/soong/.intermediates/frameworks/base/packages/ExtShared/ExtShared/android_common/package-res.apk
+[ 98% 69436/70835] //frameworks/base/packages/ExtShared:ExtShared signapk
+[ 98% 69437/70835] Copy: out/target/product/eros-p1/obj/APPS/ExtShared_intermediates/package.apk
+[ 98% 69438/70835] Install: out/target/product/eros-p1/system/app/ExtShared/ExtShared.apk
+[ 98% 69439/70835] //frameworks/base/packages/LocalTransport:LocalTransport javac
+[ 98% 69440/70835] Copy: out/target/common/obj/APPS/LocalTransport_intermediates/classes.jar
+[ 98% 69441/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LocalTransport_intermediates/classes.jar
+[ 98% 69442/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider r8
+[ 98% 69443/70835] Copy: out/target/common/obj/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
+[ 98% 69444/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_dictionary
+[ 98% 69445/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/ExternalStorageProvider_intermediates/proguard_usage.zip
+[ 98% 69446/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider align
+[ 98% 69447/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/ExternalStorageProvider-unsigned.apk out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/aligned/ExternalStorageProvider.jar out/soong/.intermediates/frameworks/base/packages/ExternalStorageProvider/ExternalStorageProvider/android_common/package-res.apk
+[ 98% 69448/70835] //frameworks/base/packages/InputDevices:InputDevices r8
+[ 98% 69449/70835] Copy: out/target/common/obj/APPS/InputDevices_intermediates/proguard_dictionary
+[ 98% 69450/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/InputDevices_intermediates/proguard_dictionary
+[ 98% 69451/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/InputDevices_intermediates/proguard_usage.zip
+[ 98% 69452/70835] //frameworks/base/packages/InputDevices:InputDevices align
+[ 98% 69453/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/InputDevices-unsigned.apk out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/aligned/InputDevices.jar out/soong/.intermediates/frameworks/base/packages/InputDevices/InputDevices/android_common/package-res.apk
+[ 98% 69454/70835] //frameworks/base/packages/ExternalStorageProvider:ExternalStorageProvider signapk
+[ 98% 69455/70835] Copy: out/target/product/eros-p1/obj/APPS/ExternalStorageProvider_intermediates/package.apk
+[ 98% 69456/70835] Install: out/target/product/eros-p1/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
+[ 98% 69457/70835] //frameworks/base/packages/InputDevices:InputDevices signapk
+[ 98% 69458/70835] Copy: out/target/product/eros-p1/obj/APPS/InputDevices_intermediates/package.apk
+[ 98% 69459/70835] Install: out/target/product/eros-p1/system/priv-app/InputDevices/InputDevices.apk
+[ 98% 69460/70835] //frameworks/base/packages/LocalTransport:LocalTransport r8
+[ 98% 69461/70835] Copy: out/target/common/obj/APPS/LocalTransport_intermediates/proguard_dictionary
+[ 98% 69462/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/LocalTransport_intermediates/proguard_dictionary
+[ 98% 69463/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/LocalTransport_intermediates/proguard_usage.zip
+[ 98% 69464/70835] //frameworks/base/packages/LocalTransport:LocalTransport align
+[ 98% 69465/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/LocalTransport-unsigned.apk out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/aligned/LocalTransport.jar out/soong/.intermediates/frameworks/base/packages/LocalTransport/LocalTransport/android_common/package-res.apk
+[ 98% 69466/70835] //frameworks/base/packages/LocalTransport:LocalTransport signapk
+[ 98% 69467/70835] Copy: out/target/product/eros-p1/obj/APPS/LocalTransport_intermediates/package.apk
+[ 98% 69468/70835] Install: out/target/product/eros-p1/system/priv-app/LocalTransport/LocalTransport.apk
+[ 98% 69469/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy javac
+[ 98% 69470/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy for javac
+[ 98% 69471/70835] Copy: out/target/common/obj/APPS/MediaProviderLegacy_intermediates/classes.jar
+[ 98% 69472/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MediaProviderLegacy_intermediates/classes.jar
+[ 98% 69473/70835] //packages/providers/MediaProvider:MediaProvider r8
+Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.hash.AbstractHashFunction and 2 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+[ 98% 69474/70835] //packages/providers/MediaProvider:MediaProvider align
+[ 98% 69475/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/MediaProvider-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/aligned/MediaProvider.jar out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common/package-res.apk
+[ 98% 69476/70835] //packages/providers/MediaProvider:MediaProvider signapk
+[ 98% 69477/70835] //packages/providers/MediaProvider:MediaProvider r8 [apex30]
+Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.Immutable (referenced from: com.google.common.hash.AbstractHashFunction and 2 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+[ 98% 69478/70835] //packages/providers/MediaProvider:MediaProvider align [apex30]
+[ 98% 69479/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/MediaProvider-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/aligned/MediaProvider.jar out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/package-res.apk out/soong/.intermediates/packages/providers/MediaProvider/MediaProvider/android_common_apex30/jnilibs.zip
+[ 98% 69480/70835] //packages/providers/MediaProvider:MediaProvider signapk [apex30]
+[ 98% 69481/70835] Copy: out/target/product/eros-p1/obj/ETC/MediaProvider.com.android.mediaprovider_intermediates/package.apk
+[ 98% 69482/70835] Install: out/target/product/eros-p1/system/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk
+[ 98% 69483/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor javac
+[ 98% 69484/70835] Copy: out/target/common/obj/APPS/PacProcessor_intermediates/classes.jar
+[ 98% 69485/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PacProcessor_intermediates/classes.jar
+[ 98% 69486/70835] //packages/modules/Wifi/OsuLogin:OsuLogin r8 [apex30]
+[ 98% 69487/70835] //packages/modules/Wifi/OsuLogin:OsuLogin align [apex30]
+[ 98% 69488/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/OsuLogin-unsigned.apk out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/aligned/OsuLogin.jar out/soong/.intermediates/packages/modules/Wifi/OsuLogin/OsuLogin/android_common_apex30/package-res.apk
+[ 98% 69489/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy r8
+Warning: Missing class com.google.errorprone.annotations.CanIgnoreReturnValue (referenced from: java.lang.Object com.google.common.base.AbstractIterator.endOfData() and 105 other contexts)
+Missing class com.google.errorprone.annotations.CompatibleWith (referenced from: boolean com.google.common.collect.Multimap.containsEntry(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.DoNotMock (referenced from: com.google.common.base.Optional and 6 other contexts)
+Missing class com.google.errorprone.annotations.ForOverride (referenced from: boolean com.google.common.base.Equivalence.doEquivalent(java.lang.Object, java.lang.Object) and 1 other context)
+Missing class com.google.errorprone.annotations.concurrent.GuardedBy (referenced from: void com.google.common.collect.MapMakerInternalMap$Segment.drainKeyReferenceQueue(java.lang.ref.ReferenceQueue) and 5 other contexts)
+Missing class com.google.errorprone.annotations.concurrent.LazyInit (referenced from: com.google.common.collect.ImmutableSet com.google.common.collect.ImmutableMap.entrySet and 5 other contexts)
+[ 98% 69490/70835] Copy: out/target/common/obj/APPS/MediaProviderLegacy_intermediates/proguard_dictionary
+[ 98% 69491/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/MediaProviderLegacy_intermediates/proguard_dictionary
+[ 98% 69492/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/MediaProviderLegacy_intermediates/proguard_usage.zip
+[ 98% 69493/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy align
+[ 98% 69494/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/MediaProviderLegacy-unsigned.apk out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/aligned/MediaProviderLegacy.jar out/soong/.intermediates/packages/providers/MediaProvider/legacy/MediaProviderLegacy/android_common/package-res.apk
+[ 98% 69495/70835] //packages/modules/Wifi/OsuLogin:OsuLogin signapk [apex30]
+[ 98% 69496/70835] Copy: out/target/product/eros-p1/obj/ETC/OsuLogin.com.android.wifi_intermediates/package.apk
+[ 98% 69497/70835] Install: out/target/product/eros-p1/system/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk
+[ 98% 69498/70835] //packages/providers/MediaProvider/legacy:MediaProviderLegacy signapk
+[ 98% 69499/70835] Copy: out/target/product/eros-p1/obj/APPS/MediaProviderLegacy_intermediates/package.apk
+[ 98% 69500/70835] Install: out/target/product/eros-p1/system/priv-app/MediaProviderLegacy/MediaProviderLegacy.apk
+[ 98% 69501/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor r8
+[ 98% 69502/70835] Copy: out/target/common/obj/APPS/PacProcessor_intermediates/proguard_dictionary
+[ 98% 69503/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PacProcessor_intermediates/proguard_dictionary
+[ 98% 69504/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/PacProcessor_intermediates/proguard_usage.zip
+[ 98% 69505/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor align
+[ 98% 69506/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/PacProcessor-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/aligned/PacProcessor.jar out/soong/.intermediates/frameworks/base/packages/services/PacProcessor/PacProcessor/android_common/package-res.apk
+[ 98% 69507/70835] //frameworks/base/packages/services/PacProcessor:PacProcessor signapk
+[ 98% 69508/70835] Copy: out/target/product/eros-p1/obj/APPS/PacProcessor_intermediates/package.apk
+[ 98% 69509/70835] Install: out/target/product/eros-p1/system/app/PacProcessor/PacProcessor.apk
+[ 98% 69510/70835] //frameworks/base/packages/services/Proxy:ProxyHandler javac
+[ 98% 69511/70835] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/classes.jar
+[ 98% 69512/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ProxyHandler_intermediates/classes.jar
+[ 98% 69513/70835] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils turbine
+[ 98% 69514/70835] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils for turbine
+[ 98% 69515/70835] //frameworks/base/packages/SettingsLib/DisplayDensityUtils:SettingsLibDisplayDensityUtils javac
+[ 98% 69516/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler javac
+[ 98% 69517/70835] //frameworks/base/packages/PrintSpooler:PrintSpooler for javac
+[ 98% 69518/70835] Copy: out/target/common/obj/APPS/PrintSpooler_intermediates/classes.jar
+[ 98% 69519/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/PrintSpooler_intermediates/classes.jar
+[ 98% 69520/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile turbine
+[ 98% 69521/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile for turbine
+[ 98% 69522/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon turbine
+[ 98% 69523/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon for turbine
+[ 98% 69524/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon javac
+[ 98% 69525/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile javac
+[ 98% 69526/70835] //frameworks/base/packages/SettingsLib/Tile:SettingsLibTile for javac
+[ 98% 69527/70835] //frameworks/base/packages/SettingsLib/AdaptiveIcon:SettingsLibAdaptiveIcon for javac
+[ 98% 69528/70835] //frameworks/base/packages/services/Proxy:ProxyHandler r8
+[ 98% 69529/70835] Copy: out/target/common/obj/APPS/ProxyHandler_intermediates/proguard_dictionary
+[ 98% 69530/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/ProxyHandler_intermediates/proguard_dictionary
+[ 98% 69531/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_usage_intermediates/APPS/ProxyHandler_intermediates/proguard_usage.zip
+[ 98% 69532/70835] //frameworks/base/packages/services/Proxy:ProxyHandler align
+[ 98% 69533/70835] out/soong/host/linux-x86/bin/merge_zips out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/ProxyHandler-unsigned.apk out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/aligned/ProxyHandler.jar out/soong/.intermediates/frameworks/base/packages/services/Proxy/ProxyHandler/android_common/package-res.apk
+[ 98% 69534/70835] //frameworks/base/packages/services/Proxy:ProxyHandler signapk
+[ 98% 69535/70835] Copy: out/target/product/eros-p1/obj/APPS/ProxyHandler_intermediates/package.apk
+[ 98% 69536/70835] Install: out/target/product/eros-p1/system/priv-app/ProxyHandler/ProxyHandler.apk
+[ 98% 69537/70835] //frameworks/base/packages/SharedStorageBackup:SharedStorageBackup javac
+[ 98% 69538/70835] Copy: out/target/common/obj/APPS/SharedStorageBackup_intermediates/classes.jar
+[ 98% 69539/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/SharedStorageBackup_intermediates/classes.jar
+[ 98% 69540/70835] //frameworks/base/packages/Shell:Shell javac
+[ 98% 69541/70835] //frameworks/base/packages/Shell:Shell for javac
+[ 98% 69542/70835] Copy: out/target/common/obj/APPS/Shell_intermediates/classes.jar
+[ 98% 69543/70835] Copy: out/target/product/eros-p1/obj/PACKAGING/proguard_dictionary_intermediates/APPS/Shell_intermediates/classes.jar
+== STATS 19:17:36Z
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  103G   43G  71% /
+/dev/root       146G  104G   43G  71% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        7119         901          52        7968        8494
+Mem:           15988       10195         857          52        4935        5414
 Swap:              0           0           0
